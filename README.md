@@ -10,6 +10,7 @@ It does not recover the exact notes or voicing played.
 ## Submission and working demo
 
 The finalized **three-page proposal** is [report/group26_project_proposal.pdf](report/group26_project_proposal.pdf).
+An editable [Word version](report/group26_project_proposal.docx) is also included.
 The audio-preserving [demo video](results/recorded_demo/guitar_chord_demo.mp4) shows
 predicted chords and reference tabs on third-strum clips from all five supplied
 recordings. No additional footage is needed to reproduce this proposal's results.
@@ -152,6 +153,7 @@ completed individual contributions.
 
 The proposal PDF and its reproducible generator are under `report/` and `scripts/`.
 To regenerate, install `requirements-report.txt` and run `python scripts/build_proposal.py`.
+For the editable Word version, run `python scripts/build_proposal_docx.py` after the PDF builder.
 The final report includes measured iterations, limitations, planned duties, and AI disclosure.
 No submission to Gradescope has been made.
 
