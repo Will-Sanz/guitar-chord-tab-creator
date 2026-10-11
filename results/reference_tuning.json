@@ -1,0 +1,90 @@
+{
+  "source": "data/audio/guitar_standard_tuning.ogg",
+  "note": "Reference recording, not a calibrated laboratory frequency standard. Windows isolate the successive open strings.",
+  "strings": [
+    {
+      "string": "E2",
+      "target_hz": 82.4069,
+      "status": "in_tune",
+      "measured_hz": 82.58255450180371,
+      "cents": 3.686286135165129,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.8035714285714286,
+      "interval_seconds": [
+        0.5,
+        1.15
+      ]
+    },
+    {
+      "string": "A2",
+      "target_hz": 110.0,
+      "status": "insufficient_signal",
+      "measured_hz": null,
+      "cents": null,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.0,
+      "interval_seconds": [
+        1.6,
+        2.25
+      ]
+    },
+    {
+      "string": "D3",
+      "target_hz": 146.8324,
+      "status": "insufficient_signal",
+      "measured_hz": null,
+      "cents": null,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.0,
+      "interval_seconds": [
+        2.6,
+        3.25
+      ]
+    },
+    {
+      "string": "G3",
+      "target_hz": 195.9977,
+      "status": "insufficient_signal",
+      "measured_hz": null,
+      "cents": null,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.0,
+      "interval_seconds": [
+        3.6,
+        4.25
+      ]
+    },
+    {
+      "string": "B3",
+      "target_hz": 246.9417,
+      "status": "insufficient_signal",
+      "measured_hz": null,
+      "cents": null,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.0,
+      "interval_seconds": [
+        4.6,
+        5.25
+      ]
+    },
+    {
+      "string": "E4",
+      "target_hz": 329.6276,
+      "status": "insufficient_signal",
+      "measured_hz": null,
+      "cents": null,
+      "instruction": "Pluck only the selected open string; mute all other strings. Not valid for chords.",
+      "reference": "A4 = 440 Hz; standard guitar tuning",
+      "reliable_frame_fraction": 0.0,
+      "interval_seconds": [
+        5.6,
+        6.25
+      ]
+    }
+  ]
+}

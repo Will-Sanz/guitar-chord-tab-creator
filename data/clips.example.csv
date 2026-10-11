@@ -1,0 +1,16 @@
+video,chord,split,start,end
+recordings/G_take1.mp4,G,train,1,6
+recordings/G_take2.mp4,G,valid,1,6
+recordings/G_take3.mp4,G,test,1,6
+recordings/C_take1.mp4,C,train,1,6
+recordings/C_take2.mp4,C,valid,1,6
+recordings/C_take3.mp4,C,test,1,6
+recordings/D_take1.mp4,D,train,1,6
+recordings/D_take2.mp4,D,valid,1,6
+recordings/D_take3.mp4,D,test,1,6
+recordings/Em_take1.mp4,Em,train,1,6
+recordings/Em_take2.mp4,Em,valid,1,6
+recordings/Em_take3.mp4,Em,test,1,6
+recordings/Am_take1.mp4,Am,train,1,6
+recordings/Am_take2.mp4,Am,valid,1,6
+recordings/Am_take3.mp4,Am,test,1,6

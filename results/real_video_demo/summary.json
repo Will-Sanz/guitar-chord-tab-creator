@@ -1,0 +1,19 @@
+{
+  "source": "data/videos/bernd_voss_blues_excerpt.mp4",
+  "frames": 500,
+  "fps": 25.0,
+  "accepted_frames": 474,
+  "elapsed_seconds": 2.8014554590336047,
+  "processing_fps_including_encoding": 178.47865415375225,
+  "edge_weight": 1.0,
+  "window_frames": 5,
+  "roi": [
+    0.53,
+    0.02,
+    0.99,
+    0.55
+  ],
+  "min_neighbor_agreement": 0.6666666666666666,
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
+}

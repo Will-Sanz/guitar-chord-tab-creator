@@ -1,0 +1,97 @@
+[
+  {
+    "start_seconds": 0.0,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 3.68,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 4.04,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 4.2,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 4.24,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 4.28,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 4.52,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 4.6,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 4.64,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 8.12,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 8.16,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 8.2,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 8.24,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 10.8,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 10.92,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 11.04,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 11.16,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 15.12,
+    "chord": "unknown",
+    "reference_tab": ""
+  },
+  {
+    "start_seconds": 15.16,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  }
+]
