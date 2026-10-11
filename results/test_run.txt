@@ -23,18 +23,13 @@ test_model_rejects_wrong_dimensions (test_pipeline.PipelineTests.test_model_reje
 test_recordings_to_model_to_video_cli (test_pipeline.PipelineTests.test_recordings_to_model_to_video_cli) ... ok
 test_roi_boundaries (test_pipeline.PipelineTests.test_roi_boundaries) ... ok
 test_video_roundtrip_frame_count_unknown_and_outputs (test_pipeline.PipelineTests.test_video_roundtrip_frame_count_unknown_and_outputs) ... ok
-
-----------------------------------------------------------------------
-Ran 25 tests in 3.675s
-
-OK
-{
-  "source": "/var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/tmpd5pj8od5/blank.avi",
+test_export_preserves_audio_timing_source_and_group (test_recordings.RecordingTests.test_export_preserves_audio_timing_source_and_group) ... {
+  "source": "/var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/tmpsbdfa3ro/blank.avi",
   "frames": 6,
   "fps": 10.0,
   "accepted_frames": 0,
-  "elapsed_seconds": 0.042539749993011355,
-  "processing_fps_including_encoding": 141.04455247117602,
+  "elapsed_seconds": 0.050673792022280395,
+  "processing_fps_including_encoding": 118.40440118161875,
   "edge_weight": 1.0,
   "window_frames": 5,
   "roi": [
@@ -47,3 +42,12 @@ OK
   "chord_accuracy": null,
   "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
 }
+C_strum1.mp4: 0.60s
+ok
+test_export_rejects_parent_path (test_recordings.RecordingTests.test_export_rejects_parent_path) ... ok
+test_recorded_intervals_do_not_overlap_and_retain_parent_groups (test_recordings.RecordingTests.test_recorded_intervals_do_not_overlap_and_retain_parent_groups) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 4.440s
+
+OK

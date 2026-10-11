@@ -43,7 +43,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
     if not np.isfinite(fps) or fps<=0 or fps>240:
         cap.release();raise ValueError('Video has unsupported frame rate')
     output.mkdir(parents=True)
-    writer=cv2.VideoWriter(str(output/'annotated.mp4'),cv2.VideoWriter_fourcc(*'mp4v'),fps,(960,800))
+    writer=cv2.VideoWriter(str(output/'annotated.mp4'),cv2.VideoWriter_fourcc(*'mp4v'),fps,(960,960))
     if not writer.isOpened():cap.release();raise RuntimeError('MP4 encoder unavailable')
     count=0;accepted=0;rows=[];events=[];previous=None;last_timestamp=-1
     started=time.perf_counter()
@@ -66,7 +66,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
                 events.append({'start_seconds':round(t,3),'chord':label,'reference_tab':reference_tab(label)})
                 previous=label
             a,b,c,d=box;cv2.rectangle(frame,(a,b),(c,d),(90,220,170),2)
-            canvas=np.full((800,960,3),(29,34,31),np.uint8)
+            canvas=np.full((960,960,3),(29,34,31),np.uint8)
             factor=min(960/frame.shape[1],640/frame.shape[0]);ww=int(frame.shape[1]*factor);hh=int(frame.shape[0]*factor)
             px=(960-ww)//2;py=(640-hh)//2
             canvas[py:py+hh,px:px+ww]=cv2.resize(frame,(ww,hh))
@@ -75,7 +75,10 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
             cv2.putText(canvas,'Reference fingering; exact played notes are not inferred.',(22,745),0,.53,(205,205,205),1)
             cv2.putText(canvas,f'Neighbor agreement: {vote:.0%} (not calibrated confidence)',(22,777),0,.48,(180,180,180),1)
             thumb=cv2.cvtColor(cv2.resize(edge_map,(112,112),interpolation=cv2.INTER_NEAREST),cv2.COLOR_GRAY2BGR)
-            canvas[660:772,830:942]=thumb
+            canvas[808:920,830:942]=thumb
+            for line_index,line in enumerate(reference_tab(label).splitlines()):
+                cv2.putText(canvas,line,(28,806+23*line_index),cv2.FONT_HERSHEY_SIMPLEX,.60,(235,235,235),1)
+            cv2.putText(canvas,'Canny edges',(820,946),0,.42,(180,180,180),1)
             writer.write(canvas);count+=1
             if count%250==0:print(f'Processed {count} frames',flush=True)
     finally:
@@ -97,7 +100,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
 def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('video',type=Path);p.add_argument('--output',type=Path,required=True)
-    p.add_argument('--model',type=Path,default=ROOT/'models/appearance.npz')
+    p.add_argument('--model',type=Path,default=ROOT/'models/recorded.npz')
     p.add_argument('--roi',nargs=4,type=float,required=True,metavar=('X0','Y0','X1','Y1'),help='Normalized fixed hand/fretboard crop; match training framing.')
     p.add_argument('--window',type=int,default=5);p.add_argument('--min-vote',type=float,default=2/3)
     a=p.parse_args();run(a.video,a.output,a.model,a.roi,a.window,a.min_vote)

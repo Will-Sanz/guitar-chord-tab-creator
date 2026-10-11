@@ -78,3 +78,13 @@ source research. Initial project code was generated with OpenAI Codex.
   Included unchanged under that license. Sustaining/overlapping strings make most
   tested windows unsuitable for the conservative isolated-string tuner. Results in
   `results/reference_tuning.json` retain this negative test rather than hiding it.
+
+## User-provided project recordings
+
+Will Sanz supplied G.MOV, C.MOV, D.MOV, Em.MOV, and Am.MOV on October 11, 2026.
+We extracted three strum segments per original into `recorded_strums/clips/`,
+re-encoded to H.264/AAC with correct displayed orientation, and retained source
+hashes and time intervals. Filenames supply the chord labels. The originals were
+not modified. These project recordings are not licensed for public reuse.
+See `recorded_strums/README.md` for the source-sharing limitation and evaluation
+protocol. The demo is an edited montage, not a continuous chord progression.

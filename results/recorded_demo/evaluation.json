@@ -1,0 +1,122 @@
+{
+  "protocol": "Third strum per source, same-recording development holdout; five original single-chord recordings, no independent test recordings.",
+  "frames": {
+    "n": 326,
+    "accuracy": 0.9969325153374233,
+    "macro_f1": 0.997004825558822,
+    "labels": [
+      "G",
+      "C",
+      "D",
+      "Em",
+      "Am"
+    ],
+    "prediction_columns": [
+      "G",
+      "C",
+      "D",
+      "Em",
+      "Am",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        60,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        60,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        74,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        68,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        63,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "G": 1.0,
+      "C": 0.9917355371900827,
+      "D": 0.9932885906040269,
+      "Em": 1.0,
+      "Am": 1.0
+    }
+  },
+  "clip_majority_accuracy": 1.0,
+  "clips": [
+    {
+      "source": "data/recorded_strums/clips/G_strum3.mp4",
+      "truth": "G",
+      "majority_prediction": "G",
+      "correct_frames": 60,
+      "frames": 60,
+      "accepted_frames": 60,
+      "processing_fps": 84.82839443855578
+    },
+    {
+      "source": "data/recorded_strums/clips/C_strum3.mp4",
+      "truth": "C",
+      "majority_prediction": "C",
+      "correct_frames": 60,
+      "frames": 61,
+      "accepted_frames": 61,
+      "processing_fps": 87.56294563237046
+    },
+    {
+      "source": "data/recorded_strums/clips/D_strum3.mp4",
+      "truth": "D",
+      "majority_prediction": "D",
+      "correct_frames": 74,
+      "frames": 74,
+      "accepted_frames": 74,
+      "processing_fps": 89.05763925936384
+    },
+    {
+      "source": "data/recorded_strums/clips/Em_strum3.mp4",
+      "truth": "Em",
+      "majority_prediction": "Em",
+      "correct_frames": 68,
+      "frames": 68,
+      "accepted_frames": 68,
+      "processing_fps": 92.25042190555104
+    },
+    {
+      "source": "data/recorded_strums/clips/Am_strum3.mp4",
+      "truth": "Am",
+      "majority_prediction": "Am",
+      "correct_frames": 63,
+      "frames": 63,
+      "accepted_frames": 63,
+      "processing_fps": 89.26576776141425
+    }
+  ],
+  "montage_note": "Edited clips joined with cuts; not a live progression or switch-latency benchmark.",
+  "training": "First strums only; second strums select edge weight; fixed 5-frame causal vote."
+}

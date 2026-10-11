@@ -7,53 +7,75 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
-## Current result — read before using the demo
+## Submission and working demo
 
-| Experiment | Image accuracy | Macro F1 |
-|---|---:|---:|
-| Original MediaPipe landmarks + 3-NN | 7.9% | 0.136 |
-| Direct normalized grayscale + 3-NN | 73.0% | 0.731 |
-| Grayscale + Canny edges + 3-NN | 76.2% | 0.764 |
+The finalized **three-page proposal** is [report/group26_project_proposal.pdf](report/group26_project_proposal.pdf).
+The audio-preserving [demo video](results/recorded_demo/guitar_chord_demo.mp4) shows
+predicted chords and reference tabs on third-strum clips from all five supplied
+recordings. No additional footage is needed to reproduce this proposal's results.
+The PDF is ready to upload; nothing has been submitted to Gradescope automatically.
 
-These are **exploratory results on 63 labeled photographs**, with 300 training and
-100 validation images. The supplied split has no verified player/take separation;
-near-duplicates and background shortcuts remain possible. Exact pixel copies and
-shared Roboflow source names are checked across splits. No such overlap was found
-in the selected subset. The test split was inspected during development and is not
-a fresh blind evaluation. Adding edges changes 46/63 correct to 48/63; this small
-change is not evidence of a statistically established gain.
+Will's five recordings were cut into **15 strum segments**, with originals preserved.
+[Source intervals and provenance](data/recorded_strums/README.md) identify every clip.
+First strums train, second strums select edge weight, third strums are held out.
+This is a **within-recording development test**, not a test on independent takes.
 
-The 20-second real performance clip is a **runtime demonstration, not successful
-transcription evidence**. The unfamiliar performance mostly produces G/unknown;
-no human-verified chord annotations exist for it. A separate audio comparison is
-saved in `results/audio_crosscheck.json`. Do not describe its guesses as ground truth.
-**We still need group-recorded, labeled takes to validate useful video recognition.**
+| Development experiment | Correct | Accuracy | Macro F1 |
+|---|---:|---:|---:|
+| Original image model on sampled third strums | 6/48 | 12.5% | 0.068 |
+| Retrained grayscale model | 48/48 | 100.0% | 1.000 |
+| Retrained grayscale + Canny model | 48/48 | 100.0% | 1.000 |
+| Control excluding the fretting hand | 48/48 | 100.0% | 1.000 |
+| Retrained model on every third-strum video frame | 325/326 | 99.7% | 0.997 |
+
+All five clip-majority predictions are correct. **The background control is also
+perfect, so this does not prove hand-shape learning or accuracy on new recordings.**
+The same player, scene, and pose occur across strums; frames are highly correlated.
+The test has now been inspected during development. Edges add no measured benefit
+on these recordings. The demo is an edited montage, not a continuous progression.
+
+Earlier exploratory public-image results (300 train / 100 valid / 63 test):
+landmarks 7.9%, direct grayscale 73.0%, grayscale+Canny 76.2%. Source-player/take
+separation is unknown; exact pixels and named augmentation sources are checked.
+The unfamiliar licensed blues performance remains an unsuccessful transfer case,
+mostly G/unknown, and is retained in `results/real_video_demo`.
 
 ## Quick start
 
-Use Python 3.12 (tested on macOS arm64). Install FFmpeg for audio/video conversion.
+Use Python 3.12 and install FFmpeg. Tested locally on macOS arm64 and in GitHub CI
+on Linux. The models and demo inputs are included; no training download is needed.
 
 ```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m unittest discover -s tests -v
-python predict.py data/videos/bernd_voss_blues_excerpt.mp4 \
-  --roi .53 .02 .99 .55 --output results/my_demo
+python predict.py data/recorded_strums/clips/D_strum3.mp4 \
+  --roi .45 .20 .92 .85 --output results/my_demo
 ```
 
-A trained image model and the licensed real-video excerpt are included. Each video
-output directory must be new, to avoid overwriting results. `--roi` is a fixed,
-normalized crop `left top right bottom` containing the fretting hand and fretboard;
-it must match training framing. The green box displays that manual crop, not an
-automatically detected fretboard. Camera motion or another player may break it.
+The default model is `models/recorded.npz`, trained only on the first strums.
+Every output directory must be new. `--roi` is a fixed normalized crop: left, top,
+right, bottom. One identical crop is used for all five supplied chord recordings.
+It is not automatic hand/fretboard localization. Another camera position may fail.
 
-Open `results/my_demo/annotated.mp4`, `predictions.csv`, `timeline.json`, and
-`reference_tabs.txt`. The video has a five-frame causal vote filter. Neighbor
-agreement is a vote fraction, **not calibrated confidence**. Unsupported chords
-can still be assigned a supported label. Flat images and insufficient vote
-agreement return `unknown`. Output video is silent, at nominal source frame rate;
-CSV retains decoder timestamps. Live webcam capture has not been implemented.
+`predict.py` exports a silent annotated video with reference tabs, `predictions.csv`,
+`timeline.json`, and `reference_tabs.txt`. A trailing five-frame vote reduces jitter;
+neighbor agreement is **not calibrated confidence**. Unsupported chords can still
+receive a supported label; weak votes and flat images return `unknown`.
+Live webcam capture and exact played voicing reconstruction are not implemented.
+
+Reproduce the recorded-data experiment and an audio-preserving demo:
+
+```sh
+python recorded_experiment.py
+python scripts/build_recorded_demo.py --output scratch/rebuilt_demo
+```
+
+The demo evaluates all third-strum frames before joining the annotated clips.
+Labels are used for scoring only. The independent audio checker agrees with the
+supplied labels on 7/10 one-second windows and abstains on 3; those guesses are
+corroboration, not ground truth or string-tuning measurements.
 
 ## Reproduce the proposal experiments
 
@@ -72,7 +94,7 @@ The appearance iteration selects edge weight from 0.25, 0.5, 1, 2 using validati
 macro F1; it uses fixed k=3. No chord labels or audio are inputs to video inference.
 See [data provenance](data/SOURCES.md) and [course connections](COURSE_CONNECTIONS.md).
 
-## Train on your own real recordings
+## Future evaluation on independent recordings
 
 1. Record **three separate takes per chord**, 5–10 seconds each. Release and reform
    the shape between takes. Keep the fretting hand visible and camera fixed. More
@@ -130,13 +152,14 @@ completed individual contributions.
 
 The proposal PDF and its reproducible generator are under `report/` and `scripts/`.
 To regenerate, install `requirements-report.txt` and run `python scripts/build_proposal.py`.
-Review the draft's claims, proposed duties, and current deadline before submitting.
+The final report includes measured iterations, limitations, planned duties, and AI disclosure.
 No submission to Gradescope has been made.
 
 ## AI use
 
 OpenAI Codex generated the initial implementation, tests, experiment scripts, and
-proposal draft, helped locate external sources, and ran the recorded local checks.
+proposal, helped locate external sources, and ran the recorded local checks.
 The group should review the generated code and results and retain this disclosure
-in the submitted report. The original supplied animation was treated as a design
+in the submitted report. Will supplied the labeled recordings used in the new development test.
+The original supplied animation was treated as a design
 reference, not as empirical evidence or footage for model training.

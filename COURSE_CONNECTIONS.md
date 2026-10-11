@@ -34,3 +34,12 @@ Occlusion robustness; new players/guitars; camera motion; exact played fingering
 end-to-end chord accuracy and chord-change latency on labeled raw videos; tuner
 accuracy on recorded isolated guitar strings. Unit tests establish algorithm and
 I/O behavior, not these empirical performance claims.
+
+## Iteration using the supplied recordings
+
+The fixed-crop Canny/intensity classifier is retrained using first strums from the
+five supplied recordings. A background-region control deliberately excludes the
+fretting hand. Its perfect same-recording score exposes recording-specific cues:
+our within-recording result is not evidence of hand-shape learning. The report
+retains this negative finding alongside the working demo. Frame-level scores have
+strong temporal correlation and must not be treated as hundreds of independent trials.
