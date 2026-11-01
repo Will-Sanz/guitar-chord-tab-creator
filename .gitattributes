@@ -1,2 +1,5 @@
 *.pdf binary
 *.csv text eol=lf
+# Preserve the byte hashes in frozen research evidence.
+data/online_pilot/**/*.csv -text -eol whitespace=cr-at-eol
+results/**/*.csv -text -eol whitespace=cr-at-eol

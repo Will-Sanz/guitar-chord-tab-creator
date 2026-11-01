@@ -1,0 +1,2885 @@
+{
+  "purpose": "Read-only source-influence explanation of already-scored V7; fixed k3 and tight_edges. No method selection or new test data.",
+  "checks": {
+    "old_112_sample_prefix_identical": true,
+    "old_112_feature_prefix_identical_for_every_original_control": true,
+    "old_and_new_predictions_match_saved_runs": true,
+    "source_hashes_verified": true,
+    "reserved_or_test_accessed": false
+  },
+  "old_protocol_sha256": "3daf85e7dfdc5cc8cdac1ac66af21995a234ffb0442d215b942758b5f6de9cd2",
+  "new_protocol_sha256": "385f4167fe82e2bc896746bafd7c918e114285273348e691a2fdf67fb9b2a11a",
+  "feature": "Existing normalized 16x16 grayscale + 16x16 Canny density, edge weight1, unmodified 512D Euclidean k3",
+  "counts": {
+    "old_train": 72,
+    "new_train": 108,
+    "valid": 40
+  },
+  "overall": {
+    "n": 40,
+    "before_correct": 17,
+    "after_correct": 10,
+    "fixed_errors": 7,
+    "new_errors": 14,
+    "prediction_changed": 24,
+    "rows_with_added_justin_in_top3": 30,
+    "all_top3_from_added_justin": 27,
+    "new_neighbors_per_row": {
+      "1": 3,
+      "0": 10,
+      "3": 27
+    },
+    "before_neighbor_creators": {
+      "tony_valley": 120
+    },
+    "after_neighbor_creators": {
+      "tony_valley": 36,
+      "justin_sandercoe": 84
+    },
+    "after_added_justin_neighbor_chords": {
+      "C": 53,
+      "G": 31
+    },
+    "before_predictions": {
+      "C": 16,
+      "D": 24
+    },
+    "after_predictions": {
+      "C": 32,
+      "G": 8
+    },
+    "median_nearest_distance_before": 1.6298298239707947,
+    "median_nearest_distance_after": 1.5973302721977234
+  },
+  "by_truth_class": {
+    "G": {
+      "n": 13,
+      "before_correct": 0,
+      "after_correct": 0,
+      "fixed_errors": 0,
+      "new_errors": 0,
+      "prediction_changed": 0,
+      "rows_with_added_justin_in_top3": 3,
+      "all_top3_from_added_justin": 0,
+      "new_neighbors_per_row": {
+        "1": 3,
+        "0": 10
+      },
+      "before_neighbor_creators": {
+        "tony_valley": 39
+      },
+      "after_neighbor_creators": {
+        "tony_valley": 36,
+        "justin_sandercoe": 3
+      },
+      "after_added_justin_neighbor_chords": {
+        "C": 3
+      },
+      "before_predictions": {
+        "C": 13
+      },
+      "after_predictions": {
+        "C": 13
+      },
+      "median_nearest_distance_before": 1.4802632331848145,
+      "median_nearest_distance_after": 1.4802632331848145
+    },
+    "C": {
+      "n": 13,
+      "before_correct": 3,
+      "after_correct": 10,
+      "fixed_errors": 7,
+      "new_errors": 0,
+      "prediction_changed": 10,
+      "rows_with_added_justin_in_top3": 13,
+      "all_top3_from_added_justin": 13,
+      "new_neighbors_per_row": {
+        "3": 13
+      },
+      "before_neighbor_creators": {
+        "tony_valley": 39
+      },
+      "after_neighbor_creators": {
+        "justin_sandercoe": 39
+      },
+      "after_added_justin_neighbor_chords": {
+        "C": 28,
+        "G": 11
+      },
+      "before_predictions": {
+        "D": 10,
+        "C": 3
+      },
+      "after_predictions": {
+        "C": 10,
+        "G": 3
+      },
+      "median_nearest_distance_before": 1.6244510412216187,
+      "median_nearest_distance_after": 1.5953634977340698
+    },
+    "D": {
+      "n": 14,
+      "before_correct": 14,
+      "after_correct": 0,
+      "fixed_errors": 0,
+      "new_errors": 14,
+      "prediction_changed": 14,
+      "rows_with_added_justin_in_top3": 14,
+      "all_top3_from_added_justin": 14,
+      "new_neighbors_per_row": {
+        "3": 14
+      },
+      "before_neighbor_creators": {
+        "tony_valley": 42
+      },
+      "after_neighbor_creators": {
+        "justin_sandercoe": 42
+      },
+      "after_added_justin_neighbor_chords": {
+        "C": 22,
+        "G": 20
+      },
+      "before_predictions": {
+        "D": 14
+      },
+      "after_predictions": {
+        "C": 9,
+        "G": 5
+      },
+      "median_nearest_distance_before": 1.6923876404762268,
+      "median_nearest_distance_after": 1.6254726648330688
+    }
+  },
+  "frames": [
+    {
+      "video": "data/recorded_strums/clips/G_strum1.mp4",
+      "seconds": 0.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 1,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4774143695831299,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.509770154953003,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.517445683479309,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4774143695831299,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.509770154953003,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.516055703163147,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum1.mp4",
+      "seconds": 0.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 1,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4729766845703125,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5152522325515747,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5184513330459595,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4729766845703125,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5152522325515747,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.5182679891586304,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum1.mp4",
+      "seconds": 1.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4796676635742188,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.515575885772705,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5225369930267334,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4796676635742188,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.515575885772705,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5225369930267334,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum1.mp4",
+      "seconds": 1.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4624485969543457,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.510266661643982,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5131381750106812,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4624485969543457,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.510266661643982,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5131381750106812,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum2.mp4",
+      "seconds": 0.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 1,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4802632331848145,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.516401767730713,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5314149856567383,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4802632331848145,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.516401767730713,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.531395673751831,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum2.mp4",
+      "seconds": 0.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.483585000038147,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5179144144058228,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5335420370101929,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.483585000038147,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5179144144058228,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5335420370101929,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum2.mp4",
+      "seconds": 1.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4968794584274292,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.525572657585144,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5387500524520874,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4968794584274292,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.525572657585144,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5387500524520874,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum2.mp4",
+      "seconds": 1.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4931532144546509,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5272263288497925,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5360281467437744,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4931532144546509,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5272263288497925,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5360281467437744,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum2.mp4",
+      "seconds": 2.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4927351474761963,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.533087968826294,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5425105094909668,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4927351474761963,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.533087968826294,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5425105094909668,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum3.mp4",
+      "seconds": 0.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4651423692703247,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5273011922836304,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.528243064880371,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4651423692703247,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5273011922836304,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.528243064880371,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum3.mp4",
+      "seconds": 0.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4610143899917603,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5255086421966553,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5268909931182861,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4610143899917603,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.5255086421966553,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5268909931182861,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum3.mp4",
+      "seconds": 1.25,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4803502559661865,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5344747304916382,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.535614252090454,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4803502559661865,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5344747304916382,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.535614252090454,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/G_strum3.mp4",
+      "seconds": 1.75,
+      "truth": "G",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 0,
+      "before_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4918971061706543,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5256412029266357,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5348347425460815,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 99,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.5,
+          "distance": 1.4918971061706543,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5256412029266357,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 94,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.0,
+          "distance": 1.5348347425460815,
+          "is_added_justin": false
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum1.mp4",
+      "seconds": 0.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6226460933685303,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6248244047164917,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 106,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 215.0,
+          "distance": 1.6291085481643677,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 115,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 85.5,
+          "distance": 1.5852710008621216,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.586017370223999,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.5889651775360107,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum1.mp4",
+      "seconds": 0.75,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.613749623298645,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6139165163040161,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6162679195404053,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.5953634977340698,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 115,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 85.5,
+          "distance": 1.5988454818725586,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 116,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 86.0,
+          "distance": 1.6021732091903687,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum1.mp4",
+      "seconds": 1.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6244510412216187,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.626486897468567,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6295279264450073,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.599784016609192,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6106685400009155,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 115,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 85.5,
+          "distance": 1.6116034984588623,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum1.mp4",
+      "seconds": 1.75,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6425048112869263,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6440907716751099,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 106,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 215.0,
+          "distance": 1.649810552597046,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 115,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 85.5,
+          "distance": 1.599297046661377,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.6013766527175903,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6022989749908447,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum2.mp4",
+      "seconds": 0.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6404675245285034,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6418216228485107,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.64986252784729,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6102027893066406,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.613493800163269,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6162290573120117,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum2.mp4",
+      "seconds": 0.75,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.639371395111084,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6400600671768188,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6447970867156982,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.6096868515014648,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.611972689628601,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6172536611557007,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum2.mp4",
+      "seconds": 1.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6352086067199707,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.635564923286438,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6390516757965088,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.605133295059204,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.610801100730896,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 135,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 87.5,
+          "distance": 1.6114234924316406,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum2.mp4",
+      "seconds": 1.75,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": false,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.636080026626587,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6368268728256226,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 108,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.0,
+          "distance": 1.6437329053878784,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.6051831245422363,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6065208911895752,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6134288311004639,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum2.mp4",
+      "seconds": 2.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6371102333068848,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6373941898345947,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6457692384719849,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 126,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 83.0,
+          "distance": 1.5951497554779053,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6044583320617676,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 125,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 82.5,
+          "distance": 1.6049996614456177,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum3.mp4",
+      "seconds": 0.25,
+      "truth": "C",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": false,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6203124523162842,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.627471923828125,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 102,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.0,
+          "distance": 1.628316044807434,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.5819741487503052,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.5855940580368042,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 130,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 85.0,
+          "distance": 1.5856478214263916,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum3.mp4",
+      "seconds": 0.75,
+      "truth": "C",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.6084152460098267,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6118953227996826,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 93,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 136.5,
+          "distance": 1.6194065809249878,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.5636624097824097,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.5652474164962769,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 116,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 86.0,
+          "distance": 1.566525936126709,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum3.mp4",
+      "seconds": 1.25,
+      "truth": "C",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.5992690324783325,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6011098623275757,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 91,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 135.5,
+          "distance": 1.6096941232681274,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.5465755462646484,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 116,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 86.0,
+          "distance": 1.5527950525283813,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 121,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 88.5,
+          "distance": 1.5561498403549194,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/C_strum3.mp4",
+      "seconds": 1.75,
+      "truth": "C",
+      "before_prediction": "C",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": true,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.6086164712905884,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.61093270778656,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 95,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 137.5,
+          "distance": 1.6158018112182617,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.5623167753219604,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 116,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 86.0,
+          "distance": 1.565041184425354,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.56745445728302,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum1.mp4",
+      "seconds": 0.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6920405626296997,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6933594942092896,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6951327323913574,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6360399723052979,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6398751735687256,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 125,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 82.5,
+          "distance": 1.6404247283935547,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum1.mp4",
+      "seconds": 0.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.7094273567199707,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.7135467529296875,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.714512586593628,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 125,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 82.5,
+          "distance": 1.652665615081787,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6527897119522095,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.6539459228515625,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum1.mp4",
+      "seconds": 1.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.688672423362732,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6948565244674683,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.6959856748580933,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 125,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 82.5,
+          "distance": 1.626220941543579,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 129,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 84.5,
+          "distance": 1.6292405128479004,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.6305886507034302,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum1.mp4",
+      "seconds": 1.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6905843019485474,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 111,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 217.5,
+          "distance": 1.6999621391296387,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 109,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 216.5,
+          "distance": 1.7014456987380981,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 131,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 85.5,
+          "distance": 1.6285215616226196,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 130,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 85.0,
+          "distance": 1.6301462650299072,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 125,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 82.5,
+          "distance": 1.6352958679199219,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum2.mp4",
+      "seconds": 0.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6806542873382568,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6916255950927734,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 103,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.5,
+          "distance": 1.6981220245361328,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.610272765159607,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 129,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 84.5,
+          "distance": 1.6111313104629517,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 133,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.5,
+          "distance": 1.613392949104309,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum2.mp4",
+      "seconds": 0.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6615855693817139,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 103,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.5,
+          "distance": 1.6908560991287231,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.6912801265716553,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.610970377922058,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6178218126296997,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 129,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 84.5,
+          "distance": 1.6215317249298096,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum2.mp4",
+      "seconds": 1.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6760612726211548,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.7024734020233154,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 102,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.0,
+          "distance": 1.7040297985076904,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6081621646881104,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.615852952003479,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.6199910640716553,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum2.mp4",
+      "seconds": 1.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6702992916107178,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6708574295043945,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 103,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.5,
+          "distance": 1.6831746101379395,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 129,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 84.5,
+          "distance": 1.6177667379379272,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 130,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 85.0,
+          "distance": 1.621410608291626,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.6223022937774658,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum2.mp4",
+      "seconds": 2.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6951322555541992,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.696149230003357,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 102,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.0,
+          "distance": 1.7032767534255981,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6242082118988037,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6271930932998657,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.6293736696243286,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum3.mp4",
+      "seconds": 0.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "G",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6959600448608398,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.6979737281799316,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.6995607614517212,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.625278353691101,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.62626314163208,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 129,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 84.5,
+          "distance": 1.6284538507461548,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum3.mp4",
+      "seconds": 0.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.7016454935073853,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 98,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "C",
+          "seconds": 139.0,
+          "distance": 1.7207669019699097,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.7219897508621216,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6256669759750366,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.6318073272705078,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6354535818099976,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum3.mp4",
+      "seconds": 1.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.7046586275100708,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.7082620859146118,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 102,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.0,
+          "distance": 1.7121953964233398,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6303552389144897,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6367136240005493,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.6438008546829224,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum3.mp4",
+      "seconds": 1.75,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.6994928121566772,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.7047898769378662,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 103,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.5,
+          "distance": 1.7086929082870483,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6304574012756348,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 132,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc131_gEzwpqmt2gc",
+          "chord": "G",
+          "seconds": 86.0,
+          "distance": 1.6346744298934937,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.637382984161377,
+          "is_added_justin": true
+        }
+      ]
+    },
+    {
+      "video": "data/recorded_strums/clips/D_strum3.mp4",
+      "seconds": 2.25,
+      "truth": "D",
+      "before_prediction": "D",
+      "after_prediction": "C",
+      "correct_before": true,
+      "correct_after": false,
+      "new_justin_neighbors": 3,
+      "before_neighbors": [
+        {
+          "sample_index": 104,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.0,
+          "distance": 1.692734718322754,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 105,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 214.5,
+          "distance": 1.7097697257995605,
+          "is_added_justin": false
+        },
+        {
+          "sample_index": 102,
+          "creator": "tony_valley",
+          "source_group": "tony_lesson3_original",
+          "chord": "D",
+          "seconds": 213.0,
+          "distance": 1.7103912830352783,
+          "is_added_justin": false
+        }
+      ],
+      "after_neighbors": [
+        {
+          "sample_index": 113,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.5,
+          "distance": 1.6138694286346436,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 112,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 84.0,
+          "distance": 1.6228291988372803,
+          "is_added_justin": true
+        },
+        {
+          "sample_index": 122,
+          "creator": "justin_sandercoe",
+          "source_group": "justin_bc132_RBYqdBqogo4",
+          "chord": "C",
+          "seconds": 89.0,
+          "distance": 1.6258249282836914,
+          "is_added_justin": true
+        }
+      ]
+    }
+  ],
+  "interpretation_limits": "Distances explain which stored feature examples win fixed k3 votes, not which visual cue causes similarity. New samples are pre-audited source-labeled Justin holds; this diagnostic does not re-label them or prove a physical/voicing mismatch. Frames are correlated development observations.",
+  "evidence_based_findings": [
+    "All120 validation top3 neighbor slots were Tony before the addition. Afterward84 are Justin and36 Tony; none are Andy.",
+    "Every C and D validation frame now has all3 nearest training examples from Justin.",
+    "C improves3/13 to10/13, fixing7 errors without losing any previously correct C frame.",
+    "D falls14/14 to0/14: all14 previously correct D frames are displaced into wrong C/G votes.",
+    "G remains0/13 and all13 predictions remainC; adding1 JustinC neighbor in3 cases does not change those votes.",
+    "No added JustinD example reaches a top3 list on any validation frame, despite the balanced class addition.",
+    "The median nearest-feature distance decreases, but closeness to these intensity/edge vectors is not reliable semantic chord similarity in this benchmark."
+  ]
+}

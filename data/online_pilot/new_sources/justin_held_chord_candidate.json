@@ -1,0 +1,37 @@
+{
+  "reviewed_date": "2026-11-01",
+  "status": "SUPERSEDED BY FROZEN VERIFIED CANDIDATE",
+  "instructor": "Justin Sandercoe / JustinGuitar",
+  "purpose": "Concrete next single-instructor acquisition option for manually audited held C/G/D chords rather than mapping sparse played-note tablature to chord shapes.",
+  "official_lessons": [
+    {
+      "chord": "C",
+      "lesson": "BC-132",
+      "url": "https://www.justinguitar.com/guitar-lessons/the-c-chord-bc-132",
+      "official_youtube": "https://www.youtube.com/watch?v=RBYqdBqogo4"
+    },
+    {
+      "chord": "G",
+      "lesson": "BC-131",
+      "url": "https://www.justinguitar.com/guitar-lessons/the-g-chord-bc-131",
+      "official_youtube": "https://www.youtube.com/watch?v=gEzwpqmt2gc"
+    },
+    {
+      "chord": "D",
+      "lesson": "BC-111",
+      "url": "https://www.justinguitar.com/guitar-lessons/the-d-chord-bc-111"
+    }
+  ],
+  "available_evidence": "Official lesson page titles resolve to the named chords. Official JustinGuitar C/G uploads are publicly indexed. These are source identity leads only, not verified interval labels.",
+  "next_bounded_action": "Review official lesson videos in their normal public player; locate at most one stable6-second no-capo hold per chord with explicit visible text/diagram plus visible held shape. Require consistent view and shared text-free crop per instructor. Audit12frames/chord at2fps before freezing data or scoring. If requirements fail, reject rather than using the title as every-frame truth.",
+  "unknowns": [
+    "Video-on-screen captions/diagrams during chosen holds",
+    "Exact intervals and fingering variants, especially G",
+    "Camera view and crop consistency across3lessons",
+    "Original-source and clip timing pins",
+    "Reuse terms; no open-license claim"
+  ],
+  "activity": "No media downloaded, no dataset samples created, no model scores viewed.",
+  "kirby_check": "Existing Archive metadata plus public course-title search returned only lesson1 intro of30lessons; complete C/D/G coverage cannot currently be substantiated. Do not claim a complete Kirby source.",
+  "superseded_by": "data/online_pilot/new_sources/justin_candidate_frozen.json"
+}

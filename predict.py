@@ -14,9 +14,9 @@ ROOT=Path(__file__).resolve().parent
 def load_model(path):
     with np.load(path,allow_pickle=False) as m:
         x,y,w,k=m['x'],m['y'],float(m['edge_weight']),int(m['k'])
-    if x.ndim!=2 or x.shape[1]!=512 or len(x)!=len(y) or not len(x) or not np.isfinite(x).all():
+    if x.ndim!=2 or x.shape[1]!=512 or y.ndim!=1 or y.dtype.kind not in 'US' or len(x)!=len(y) or not len(x) or not np.isfinite(x).all():
         raise ValueError('Invalid appearance model dimensions or values')
-    if set(y.tolist())!=set(CHORDS) or not np.isfinite(w) or w<0 or k<1:
+    if len(set(y.tolist()))<2 or not set(y.tolist()).issubset(CHORDS) or not np.isfinite(w) or w<0 or k<1:
         raise ValueError('Invalid model classes or settings')
     return x,y,w,k
 
@@ -34,6 +34,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
     output=Path(output)
     if output.exists():raise FileExistsError(f'{output} exists; choose a new output directory')
     x,y,weight,k=load_model(model)
+    supported=[chord for chord in CHORDS if chord in y]
     smooth=VoteFilter(window)
     if not 0<=min_vote<=1:raise ValueError('min_vote must be in [0,1]')
     crop_roi(np.zeros((100,100,3),np.uint8),roi)
@@ -71,7 +72,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
             px=(960-ww)//2;py=(640-hh)//2
             canvas[py:py+hh,px:px+ww]=cv2.resize(frame,(ww,hh))
             cv2.putText(canvas,f'Chord estimate: {label}  |  {t:.1f}s',(22,677),0,.8,(120,240,190),2)
-            cv2.putText(canvas,'Experimental | supported chords: G C D Em Am',(22,711),0,.58,(235,235,235),1)
+            cv2.putText(canvas,'Experimental | supported chords: '+' '.join(supported),(22,711),0,.58,(235,235,235),1)
             cv2.putText(canvas,'Reference fingering; exact played notes are not inferred.',(22,745),0,.53,(205,205,205),1)
             cv2.putText(canvas,f'Neighbor agreement: {vote:.0%} (not calibrated confidence)',(22,777),0,.48,(180,180,180),1)
             thumb=cv2.cvtColor(cv2.resize(edge_map,(112,112),interpolation=cv2.INTER_NEAREST),cv2.COLOR_GRAY2BGR)
@@ -91,7 +92,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
     (output/'reference_tabs.txt').write_text('Reference fingerings, not recovered note-level tablature. Standard tuning; no capo.\n\n'+'\n\n'.join(f'{e["start_seconds"]:.2f}s {e["chord"]}\n{e["reference_tab"]}' for e in events)+'\n')
     stats={'source':str(video),'frames':count,'fps':fps,'accepted_frames':accepted,
            'elapsed_seconds':elapsed,'processing_fps_including_encoding':count/elapsed,
-           'edge_weight':weight,'window_frames':window,'roi':roi,'min_neighbor_agreement':min_vote,
+           'edge_weight':weight,'window_frames':window,'roi':roi,'min_neighbor_agreement':min_vote,'supported_chords':supported,
            'chord_accuracy':None,'note':'Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate.'}
     (output/'summary.json').write_text(json.dumps(stats,indent=2)+'\n');print(json.dumps(stats,indent=2))
     return stats

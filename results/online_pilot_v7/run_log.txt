@@ -1,0 +1,26 @@
+{
+  "broad_gray": {
+    "n": 40,
+    "accuracy": 0.325,
+    "macro_f1": 0.1699346405228758,
+    "source_majority_accuracy": 0.3333333333333333
+  },
+  "tight_gray": {
+    "n": 40,
+    "accuracy": 0.325,
+    "macro_f1": 0.16352201257861634,
+    "source_majority_accuracy": 0.3333333333333333
+  },
+  "tight_edges": {
+    "n": 40,
+    "accuracy": 0.25,
+    "macro_f1": 0.14814814814814814,
+    "source_majority_accuracy": 0.3333333333333333
+  },
+  "background_control": {
+    "n": 40,
+    "accuracy": 0.375,
+    "macro_f1": 0.2867177522349936,
+    "source_majority_accuracy": 0.3333333333333333
+  }
+}

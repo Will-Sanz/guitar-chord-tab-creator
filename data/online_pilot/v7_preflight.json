@@ -1,0 +1,395 @@
+{
+  "status": "V5 preflight complete; no new instructor files, crops, or scores inspected",
+  "baseline_files": {
+    "data/online_pilot/protocol_v5.json": "3daf85e7dfdc5cc8cdac1ac66af21995a234ffb0442d215b942758b5f6de9cd2",
+    "results/online_pilot_v5/metrics.json": "bddb40de4b12f0ae9c3f16021e8b146aecf769f7c9fe802de07e5a5b48c18ea7",
+    "results/online_pilot_v5/sample_manifest.json": "cc02786f1cfc72e9ae3d1d93136f87d35afb8ede22ed693aa23d301006233710"
+  },
+  "shared_code_sha256": {
+    "online_experiment.py": "d962d8acb11bf27ead04d7b5ee2de1c7b6abc18a6fc9536ad263ff790084c192",
+    "core.py": "f35fa9fe7175ed69f87fadb5e3c09b25a79e39da474fc7877ba7d59da4c1356a",
+    "predict.py": "91cde28559de7c8e87fce602f315f85c3a690cfa9668f64a6a882e79960a0612"
+  },
+  "runtime": {
+    "numpy": "2.5.4"
+  },
+  "source_sha256": {
+    "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+    "data/recorded_strums/clips/G_strum2.mp4": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+    "data/recorded_strums/clips/G_strum3.mp4": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+    "data/recorded_strums/clips/C_strum3.mp4": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+    "data/recorded_strums/clips/C_strum1.mp4": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+    "data/recorded_strums/clips/G_strum1.mp4": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4": "658e3fdc677542fdbc3990dc740f15b6f2e9d1b7ecf13e87379bae711a08b0f9",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4": "02570ef06b230a8542df145d044d1fd55e185892b05fb225fbc455dc309ba78f",
+    "data/recorded_strums/clips/C_strum2.mp4": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+    "data/recorded_strums/clips/D_strum1.mp4": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+    "data/recorded_strums/clips/D_strum2.mp4": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+    "data/recorded_strums/clips/D_strum3.mp4": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4": "d1afa88bdbe25f050c74ec2a6b6a091abde838fecb82bd0b6ccad9911ba54374"
+  },
+  "old_controls_reproduced_exactly": true,
+  "old_counts": {
+    "train": 72,
+    "valid": 40
+  },
+  "validation_chord_counts": {
+    "G": 13,
+    "C": 13,
+    "D": 14
+  },
+  "validation_creator_groups": [
+    "will_sanz"
+  ],
+  "validation_source_groups": [
+    "will_original_C",
+    "will_original_D",
+    "will_original_G"
+  ],
+  "primary_variant": "tight_edges",
+  "primary_metric": "macro_f1",
+  "baseline_primary_score": {
+    "n": 40,
+    "accuracy": 0.425,
+    "macro_f1": 0.31457955232909857,
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ],
+    "prediction_columns": [
+      "G",
+      "C",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "G": 0.0,
+      "C": 0.20689655172413793,
+      "D": 0.7368421052631579
+    },
+    "sources": [
+      {
+        "source_group": "will_original_G",
+        "truth": "G",
+        "majority_prediction": "C"
+      },
+      {
+        "source_group": "will_original_C",
+        "truth": "C",
+        "majority_prediction": "D"
+      },
+      {
+        "source_group": "will_original_D",
+        "truth": "D",
+        "majority_prediction": "D"
+      }
+    ],
+    "source_majority_accuracy": 0.3333333333333333
+  },
+  "baseline_recalls": {
+    "G": 0.0,
+    "C": 0.23076923076923078,
+    "D": 1.0
+  },
+  "fixed_method": {
+    "sample_hz": 2,
+    "k": 3,
+    "edge_weight": 1,
+    "features": "512D normalized16x16 grayscale intensity plus16x16 Canny density from128x128 tight ROI; existing core.appearance_features unchanged",
+    "distance": "Existing Euclidean3-NN with stable nearest-order tie handling",
+    "smoothing": false,
+    "vote_rejection": false,
+    "hog": false,
+    "alignment": false,
+    "audio_input": false
+  },
+  "existing_feature_hashes": {
+    "broad_gray": {
+      "train": {
+        "sha256": "3da3b8e9243aced716b9828001f9e712059e9d936bb6d4f13c4a08ab0c81f236",
+        "shape": [
+          72,
+          512
+        ],
+        "dtype": "float32"
+      },
+      "valid": {
+        "sha256": "63553d6896e3f626089864776f0e67600e0ae7c1fbea3404334586549a35f88b",
+        "shape": [
+          40,
+          512
+        ],
+        "dtype": "float32"
+      }
+    },
+    "tight_gray": {
+      "train": {
+        "sha256": "993cd095fd1fb1c7ccceb3974e338e9dfb523cde080eb3354c1db9af7dbc2459",
+        "shape": [
+          72,
+          512
+        ],
+        "dtype": "float32"
+      },
+      "valid": {
+        "sha256": "0079ab50841b6fa886c26561a58304aa602d1e2d7b0f7e87327a121f691bc7f3",
+        "shape": [
+          40,
+          512
+        ],
+        "dtype": "float32"
+      }
+    },
+    "tight_edges": {
+      "train": {
+        "sha256": "50e635f4c0821a40ae7cab4181af7d2436ef5c71c8d886d41633ee7d2a01caa9",
+        "shape": [
+          72,
+          512
+        ],
+        "dtype": "float32"
+      },
+      "valid": {
+        "sha256": "afd65e315933786f7bbf8bb3f884bcfc5810afc42415a7e176ffadec22712829",
+        "shape": [
+          40,
+          512
+        ],
+        "dtype": "float32"
+      }
+    },
+    "background_control": {
+      "train": {
+        "sha256": "fb4d6a38f7245d8a3f1138a87d57c7716aff8332e6560fee7805ad858d0b22e2",
+        "shape": [
+          72,
+          512
+        ],
+        "dtype": "float32"
+      },
+      "valid": {
+        "sha256": "cc85be5b4f076adec1b1d00c1dcdca7d93974f4f0e37b5b330bc4a6b3a48adaf",
+        "shape": [
+          40,
+          512
+        ],
+        "dtype": "float32"
+      }
+    }
+  },
+  "existing_validation_predictions": {
+    "broad_gray": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "G",
+      "G",
+      "C",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G"
+    ],
+    "tight_gray": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C"
+    ],
+    "tight_edges": [
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "C",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "C",
+      "C",
+      "C",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D",
+      "D"
+    ],
+    "background_control": [
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G",
+      "G"
+    ]
+  },
+  "new_run_acceptance_invariants": [
+    "Freeze and independently review the new teacher labels, crop and every selected training frame before any model score.",
+    "All15 original V5 interval records remain unchanged and in their original order; append only new training intervals.",
+    "All40 validation sample records, timestamp ordering, labels, broad/tight/background ROIs, original source groups and video bytes remain exactly unchanged.",
+    "All72 original training sample records, ordering, labels, crops and video bytes remain unchanged; new samples are train-only from a new instructor with no source/byte overlap.",
+    "Shared extraction/classifier code and fixed runtime should remain unchanged. Recomputed original training and validation feature-array hashes must match the V5 hashes here for all4 variants.",
+    "All3 chords must be represented by the new instructor with equal selected frame counts; use one shared ROI for each crop type across that instructor's classes.",
+    "Verify new source SHA256s and timestamp-label evidence, full-frame and model-visible crop audits; no visible chord titles/diagrams in classifier inputs.",
+    "No HOG, alignment, smoothing, vote filtering, new classifier, crop/grid/weight tuning, reserved footage, or production default/model replacement in this controlled data-only comparison.",
+    "Save to a new output directory. Keep the baseline and all predictions unchanged. Record new source provenance and aggregate counts by instructor/class and independent recording."
+  ],
+  "proposed_reporting": [
+    "Compare tight_edges macroF1 with baseline0.31457955232909857 as primary; report accuracy versus17/40=42.5% alongside it.",
+    "Report G recall versus0/13, C recall versus3/13, D recall versus14/14, every class F1, original-recording majority accuracy versus1/3, and the full confusion matrix.",
+    "Report per-frame errors fixed and new errors on the identical40 validation records.",
+    "Report all4 fixed variants and background control as diagnostics; do not choose a new primary method after seeing scores.",
+    "Classify the result as development evidence only. Greater aggregate accuracy without G recovery is not evidence that all3 chords are recognized; no statistical significance or broad-generalization claim."
+  ],
+  "not_yet_performed": [
+    "No new-source score",
+    "No new protocol reviewed or frozen by this agent",
+    "No main-code edits",
+    "No MB/GuiFiR/reserved/test access"
+  ]
+}

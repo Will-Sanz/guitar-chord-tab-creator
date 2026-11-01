@@ -5,3 +5,14 @@ __pycache__/
 models/*.task
 scratch/
 data/images/
+data/online_pilot/videos/
+results/online_pilot_v5/crop_audit.jpg
+results/online_pilot_v6/crop_audit.jpg
+results/landmark_context_diagnostic/hand_selection_audit.jpg
+results/online_pilot_v7/crop_audit.jpg
+# Downloaded source metadata and frame audits stay local.
+data/online_pilot/**/*.metadata.json
+data/online_pilot/new_sources/guitar_transcription_dataset_metadata.json
+results/online_pilot_v*/*.jpg
+report/online_pilot_review.pdf
+results/online_transfer_demo/[GCD]_annotated.mp4

@@ -1,0 +1,228 @@
+{
+  "broad_control": {
+    "classification_skipped": true,
+    "missing_training_classes": [
+      "C"
+    ]
+  },
+  "full_frame_roi_selected": {
+    "n": 40,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ],
+    "prediction_columns": [
+      "G",
+      "C",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        2,
+        0,
+        11
+      ],
+      [
+        1,
+        0,
+        0,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        14
+      ]
+    ],
+    "per_class_f1": {
+      "G": 0.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "per_class_recall": {
+      "G": 0.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "sources": {
+      "will_original_G": {
+        "truth": "G",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "C",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "C"
+        ],
+        "majority_prediction": "unknown"
+      },
+      "will_original_C": {
+        "truth": "C",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "G",
+          "unknown"
+        ],
+        "majority_prediction": "unknown"
+      },
+      "will_original_D": {
+        "truth": "D",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "majority_prediction": "unknown"
+      }
+    },
+    "source_majority_accuracy": 0.0,
+    "classification_skipped": false,
+    "detected_training_frames": 50,
+    "validation_misses": 37
+  },
+  "padded_broad_roi_selected": {
+    "n": 40,
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ],
+    "prediction_columns": [
+      "G",
+      "C",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        14
+      ]
+    ],
+    "per_class_f1": {
+      "G": 0.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "per_class_recall": {
+      "G": 0.0,
+      "C": 0.0,
+      "D": 0.0
+    },
+    "sources": {
+      "will_original_G": {
+        "truth": "G",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "majority_prediction": "unknown"
+      },
+      "will_original_C": {
+        "truth": "C",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "majority_prediction": "unknown"
+      },
+      "will_original_D": {
+        "truth": "D",
+        "predictions": [
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown",
+          "unknown"
+        ],
+        "majority_prediction": "unknown"
+      }
+    },
+    "source_majority_accuracy": 0.0,
+    "classification_skipped": false,
+    "detected_training_frames": 60,
+    "validation_misses": 40
+  }
+}

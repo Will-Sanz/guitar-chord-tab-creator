@@ -1,0 +1,28 @@
+{
+  "status": "Backup lead only; not acquired, labeled, extracted, scored or admitted to any protocol",
+  "checked_utc": "2026-11-01T18:43:40.582542+00:00",
+  "instructor": "Tom Godfrey",
+  "instructor_primary_bio": "https://www.godfreyguitarlessons.com/bio",
+  "primary_video_index": "https://www.godfreyguitarlessons.com/video",
+  "lesson_title": "Learn These Chords First (G, C, D, and E Minor)",
+  "video_url": "https://youtu.be/h-Riif23Q1M",
+  "documented_chord_coverage": [
+    "G",
+    "C",
+    "D",
+    "Em"
+  ],
+  "coverage_evidence": "The instructor's own video index explicitly names all four chords and links this video.",
+  "media_download_status": "Not attempted; primary Justin acquisition is running in a separate lane. No authentication or access bypass attempted.",
+  "framing_and_stable_holds": "Not visually reviewed; must verify one complete clear six-second hold per G/C/D in compatible framing before freezing any training addition.",
+  "label_evidence": "Lesson title supports topic coverage only; no frame timestamps or visual/spoken labels verified yet.",
+  "license": "No explicit reuse grant inspected. If acquired later, retain local-only audit/media until terms reviewed.",
+  "prohibited_sources_untouched": [
+    "MB reserved source",
+    "Billy ambiguous source",
+    "Phil invalid source",
+    "GuiFiR note data"
+  ],
+  "no_model_scoring": true,
+  "no_protocol_change": true
+}

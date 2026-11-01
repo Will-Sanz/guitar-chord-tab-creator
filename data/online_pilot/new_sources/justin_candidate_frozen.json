@@ -1,0 +1,234 @@
+{
+  "status": "FROZEN BEFORE FIRST NEW-DATA MODEL SCORING; all36fullframes and all broad/tight/background crops visually reviewed; root independently reviewed full+tight frames before freeze. Separate audit-agent review pending.",
+  "frozen_utc": "2026-11-01T18:48:10.240238+00:00",
+  "creator": "Justin Sandercoe / JustinGuitar",
+  "purpose": "One complete additional named TRAINING instructor covering C/G/D; no new evaluation instructor or model architecture.",
+  "source_type": "Public official YouTube video-only streams acquired locally; stable source URLs and IDs provided, no permanent direct-download URL claimed.",
+  "sources": [
+    {
+      "id": "RBYqdBqogo4",
+      "title": "C Chord - Guitar For Beginners - Stage 3 Guitar Lesson - JustinGuitar [BC-132]",
+      "uploader": "JustinGuitar",
+      "uploader_id": "@justinguitar",
+      "channel_id": "UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "channel_url": "https://www.youtube.com/channel/UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "license": null,
+      "license_note": "No explicit reuse license returned by source metadata. Public access is not an open-license claim. Local educational analysis only; do not redistribute source media or frames.",
+      "duration": 259,
+      "webpage_url": "https://www.youtube.com/watch?v=RBYqdBqogo4",
+      "format_id": "397",
+      "ext": "mp4",
+      "width": 854,
+      "height": 480,
+      "fps": 25,
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "local_path": "data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4",
+      "bytes": 7652046,
+      "sha256": "a75477e47b8a467ce48573ca88ea622a21663d75a39a5193e2e67e2595fe916a",
+      "decoded_frames": 6469,
+      "decoded_fps": 25.0,
+      "yt_dlp_version": "2026.10.26",
+      "acquisition_method": "yt_dlp.YoutubeDL public video-only download; js_runtimes node; no cookies, account authentication or DRM. Best available MP4 video at or below480p selected format397.",
+      "reproduction_command": "PYTHONPATH=scratch/new_source_review/download_tools .venv/bin/python -m yt_dlp --js-runtimes node:/opt/homebrew/bin/node -f 397 --no-playlist -o data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4 https://www.youtube.com/watch?v=RBYqdBqogo4",
+      "source_evidence_summary": "Official JustinGuitar upload teaches the openCchord. On-screen chord diagram and visible held shape are audited separately; this video-only stream contains no audio."
+    },
+    {
+      "id": "gEzwpqmt2gc",
+      "title": "G Chord - Guitar For Beginners - Stage 3 Guitar Lesson - JustinGuitar [BC-131]",
+      "uploader": "JustinGuitar",
+      "uploader_id": "@justinguitar",
+      "channel_id": "UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "channel_url": "https://www.youtube.com/channel/UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "license": null,
+      "license_note": "No explicit reuse license returned by source metadata. Public access is not an open-license claim. Local educational analysis only; do not redistribute source media or frames.",
+      "duration": 273,
+      "webpage_url": "https://www.youtube.com/watch?v=gEzwpqmt2gc",
+      "format_id": "397",
+      "ext": "mp4",
+      "width": 854,
+      "height": 480,
+      "fps": 25,
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "local_path": "data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4",
+      "bytes": 9392028,
+      "sha256": "5a671464b2ea1cd0ac9448a9c30d53dac2c1023f0b42731503b24535f2360198",
+      "decoded_frames": 6828,
+      "decoded_fps": 25.0,
+      "yt_dlp_version": "2026.10.26",
+      "acquisition_method": "yt_dlp.YoutubeDL public video-only download; js_runtimes node; no cookies, account authentication or DRM. Best available MP4 video at or below480p selected format397.",
+      "reproduction_command": "PYTHONPATH=scratch/new_source_review/download_tools .venv/bin/python -m yt_dlp --js-runtimes node:/opt/homebrew/bin/node -f 397 --no-playlist -o data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4 https://www.youtube.com/watch?v=gEzwpqmt2gc",
+      "source_evidence_summary": "Official JustinGuitar upload teaches the openGchord. On-screen chord diagram and visible held shape are audited separately; this video-only stream contains no audio."
+    },
+    {
+      "id": "yh6sPqDEZCY",
+      "title": "Super Easy First Guitar Lesson - Guitar Lessons For Beginners - Stage 1 - The D Chord",
+      "uploader": "JustinGuitar",
+      "uploader_id": "@justinguitar",
+      "channel_id": "UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "channel_url": "https://www.youtube.com/channel/UCBNkm8o5LiEVLxO8w0p2sfQ",
+      "license": null,
+      "license_note": "No explicit reuse license returned by source metadata. Public access is not an open-license claim. Local educational analysis only; do not redistribute source media or frames.",
+      "duration": 472,
+      "webpage_url": "https://www.youtube.com/watch?v=yh6sPqDEZCY",
+      "format_id": "397",
+      "ext": "mp4",
+      "width": 854,
+      "height": 480,
+      "fps": 25,
+      "vcodec": "av01.0.04M.08",
+      "acodec": "none",
+      "local_path": "data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4",
+      "bytes": 11156684,
+      "sha256": "c66c784f8b1a275e8e29fdaecb7444863831dd494ebbb20dd3924abd8ed3a985",
+      "decoded_frames": 11795,
+      "decoded_fps": 25.0,
+      "yt_dlp_version": "2026.10.26",
+      "acquisition_method": "yt_dlp.YoutubeDL public video-only download; js_runtimes node; no cookies, account authentication or DRM. Best available MP4 video at or below480p selected format397.",
+      "reproduction_command": "PYTHONPATH=scratch/new_source_review/download_tools .venv/bin/python -m yt_dlp --js-runtimes node:/opt/homebrew/bin/node -f 397 --no-playlist -o data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4 https://www.youtube.com/watch?v=yh6sPqDEZCY",
+      "source_evidence_summary": "Official JustinGuitar upload teaches the openDchord. On-screen chord diagram and visible held shape are audited separately; this video-only stream contains no audio."
+    }
+  ],
+  "intervals": [
+    {
+      "video": "data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "justin_sandercoe",
+      "source_group": "justin_bc132_RBYqdBqogo4",
+      "collection_group": "justin_classic_beginner_course_2009",
+      "source_url": "https://www.youtube.com/watch?v=RBYqdBqogo4",
+      "start": 84.0,
+      "end": 90.0,
+      "broad_roi": [
+        0.43,
+        0.02,
+        0.99,
+        0.98
+      ],
+      "tight_roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.08,
+        0.1
+      ],
+      "label_evidence": "Explicit on-screenCname and standard openCdiagram(x32010) throughout all12samples, plus visible completed held shape. No visible capo. Full frames, broad/tight crops and background crop reviewed without classifier predictions. No speech, acoustic tuning, exact sounded voicing or physical string pressure independently verified.",
+      "source_sha256": "a75477e47b8a467ce48573ca88ea622a21663d75a39a5193e2e67e2595fe916a"
+    },
+    {
+      "video": "data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "justin_sandercoe",
+      "source_group": "justin_bc131_gEzwpqmt2gc",
+      "collection_group": "justin_classic_beginner_course_2009",
+      "source_url": "https://www.youtube.com/watch?v=gEzwpqmt2gc",
+      "start": 82.0,
+      "end": 88.0,
+      "broad_roi": [
+        0.43,
+        0.02,
+        0.99,
+        0.98
+      ],
+      "tight_roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.08,
+        0.1
+      ],
+      "label_evidence": "Explicit on-screenGname and standard openGdiagram(320003) throughout all12samples, plus visible completed held shape. No visible capo. Full frames, broad/tight crops and background crop reviewed without classifier predictions. No speech, acoustic tuning, exact sounded voicing or physical string pressure independently verified.",
+      "source_sha256": "5a671464b2ea1cd0ac9448a9c30d53dac2c1023f0b42731503b24535f2360198"
+    },
+    {
+      "video": "data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "justin_sandercoe",
+      "source_group": "justin_bc111_yh6sPqDEZCY",
+      "collection_group": "justin_classic_beginner_course_2009",
+      "source_url": "https://www.youtube.com/watch?v=yh6sPqDEZCY",
+      "start": 120.0,
+      "end": 126.0,
+      "broad_roi": [
+        0.43,
+        0.02,
+        0.99,
+        0.98
+      ],
+      "tight_roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.08,
+        0.1
+      ],
+      "label_evidence": "Explicit on-screenDname and standard openDdiagram(xx0232) throughout all12samples, plus visible completed held shape. No visible capo. Full frames, broad/tight crops and background crop reviewed without classifier predictions. No speech, acoustic tuning, exact sounded voicing or physical string pressure independently verified.",
+      "source_sha256": "c66c784f8b1a275e8e29fdaecb7444863831dd494ebbb20dd3924abd8ed3a985"
+    }
+  ],
+  "sample_hz": 2,
+  "samples_per_chord": 12,
+  "total_training_frames": 36,
+  "shared_roi_across_all_chords": true,
+  "source_groups_all_stay_in_training": true,
+  "label_review_ledger": "data/online_pilot/new_sources/justin_label_review.csv",
+  "label_review_ledger_sha256": "03a8d1c48f1af3d03c5cb06ce5411944914f9d48fabca4f51b99628f7d2c88b7",
+  "audit_directory": "scratch/new_source_review/justin/final",
+  "decode_check": "scratch/new_source_review/justin/full_decode_check.json",
+  "label_scope": "Intended open chord from explicit diagram plus visible held fingering. Standard-tuning chord interpretation follows diagrams; actual acoustic tuning and exact sounded voicing are not verified because the acquired streams have no audio. No capo visible in all sampled full frames.",
+  "pre_score_confounds": [
+    "G82\u201388includes occasional nonfretting-hand pointing below the hand, without obscuring fretting fingertip sites.",
+    "Dclose-up framing differs slightly in vertical hand placement fromC/G. A commonROIwas applied to all3.",
+    "Background ROI shows dark jacket forC/G and light forearm/wall forD. Broad/tight views also retain some source context; background-only control and held-out instructor benchmark are needed to detect context shortcuts.",
+    "Three lessons from one instructor/course provide36correlated frames, not36independent examples or3independent instructors."
+  ],
+  "rejected_before_scoring": [
+    {
+      "chord": "C",
+      "interval": [
+        130,
+        136
+      ],
+      "reason": "Shape changes into an instructional flattened-finger example after134s."
+    },
+    {
+      "chord": "C",
+      "interval": [
+        82,
+        88
+      ],
+      "reason": "Early samples82\u201383s are still completing the shape; shifted to84\u201390."
+    },
+    {
+      "chord": "G",
+      "interval": [
+        52,
+        58
+      ],
+      "reason": "Some fingers lifted during step-by-step formation; chose verified complete hold82\u201388."
+    }
+  ],
+  "no_predictions_used": true,
+  "reserved_data_status": "MB remains reserved and unscored; GuiFiR not used. No official GuiFiR validation/test media or rows read.",
+  "terms": "No explicit reuse license returned by source metadata. Local educational analysis only; do not redistribute media/frames or imply open licensing.",
+  "acquisition_record": "data/online_pilot/new_sources/justin_acquisition.json"
+}

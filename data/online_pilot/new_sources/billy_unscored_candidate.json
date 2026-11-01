@@ -1,0 +1,37 @@
+{
+  "status": "UNSCORED candidate only; no intervals frozen for model training.",
+  "reason": "No consistent along-neck view like Will across all3 lessons. C/G mainly medium frontal shots with smaller hands and no explicit on-screen chord labels during holds; D includes explicit diagram close-up but a different framing. Source titles do not establish labels for later mixed-chord passages.",
+  "online_sources": [
+    {
+      "source_url": "https://archive.org/details/guitar-lesson-12-playing-songs-with-the-c-chord",
+      "title": "Guitar Lesson 12 Playing Songs With The C Chord",
+      "creator": "Billy M. Prewitt",
+      "video": "data/online_pilot/new_sources/Guitar_Lesson12-Playing_Songs_With_the_C_Chord.ia.mp4",
+      "sha256": "8d2195b67ee591c42a34350dedf0db7d76fa8851f7ebb2b05bad502b7f16c777",
+      "md5_from_archive": "f24eb51a0f02fa05484d571ead00333d",
+      "bytes": 50176340,
+      "license_as_listed": "No explicit license found in archive item metadata; local educational inspection only."
+    },
+    {
+      "source_url": "https://archive.org/details/lesson-4-the-d-chord",
+      "title": "Lesson 4 The D Chord",
+      "creator": "Billy M. Prewitt",
+      "video": "data/online_pilot/new_sources/Lesson4-The_D_Chord.ia.mp4",
+      "sha256": "dbe6e9eefc7042ba0d6ad86a89dd81466ec01a87f84dc425e7076dd9f3d96777",
+      "md5_from_archive": "2568d3f3d517c0426cc4410b09b37a9f",
+      "bytes": 49017469,
+      "license_as_listed": "No explicit license found in archive item metadata; local educational inspection only."
+    },
+    {
+      "source_url": "https://archive.org/details/lesson-8-the-g-chord-and-i-iv-v-i-progressions",
+      "title": "Lesson 8 The G Chord And I IV V I Progressions",
+      "creator": "Billy M. Prewitt",
+      "video": "data/online_pilot/new_sources/Lesson8-The_G_Chord_and_I-IV-V-I_Progressions.ia.mp4",
+      "sha256": "21ba79e8fc8fc65161067e8ca5e5b33936a00707eab0ac867492189b03a1d5de",
+      "md5_from_archive": "8c35ebb40f2a74f3d5221bcbb2b47ed4",
+      "bytes": 60170202,
+      "license_as_listed": "No explicit license found in archive item metadata; local educational inspection only."
+    }
+  ],
+  "review_kind": "AI visual contact-sheet inspection; no speech transcript verification or classifier scores."
+}

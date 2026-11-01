@@ -1,0 +1,7921 @@
+[
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        539,
+        295
+      ],
+      [
+        547,
+        282
+      ],
+      [
+        559,
+        267
+      ],
+      [
+        566,
+        255
+      ],
+      [
+        576,
+        247
+      ],
+      [
+        600,
+        312
+      ],
+      [
+        594,
+        292
+      ],
+      [
+        573,
+        271
+      ],
+      [
+        558,
+        256
+      ],
+      [
+        583,
+        330
+      ],
+      [
+        573,
+        301
+      ],
+      [
+        549,
+        272
+      ],
+      [
+        534,
+        258
+      ],
+      [
+        560,
+        340
+      ],
+      [
+        559,
+        327
+      ],
+      [
+        548,
+        307
+      ],
+      [
+        542,
+        299
+      ],
+      [
+        535,
+        344
+      ],
+      [
+        535,
+        341
+      ],
+      [
+        530,
+        326
+      ],
+      [
+        529,
+        318
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        540,
+        296
+      ],
+      [
+        547,
+        282
+      ],
+      [
+        560,
+        267
+      ],
+      [
+        567,
+        255
+      ],
+      [
+        576,
+        246
+      ],
+      [
+        600,
+        311
+      ],
+      [
+        595,
+        292
+      ],
+      [
+        575,
+        271
+      ],
+      [
+        559,
+        256
+      ],
+      [
+        582,
+        329
+      ],
+      [
+        573,
+        301
+      ],
+      [
+        548,
+        271
+      ],
+      [
+        532,
+        257
+      ],
+      [
+        558,
+        339
+      ],
+      [
+        559,
+        327
+      ],
+      [
+        548,
+        308
+      ],
+      [
+        541,
+        300
+      ],
+      [
+        534,
+        343
+      ],
+      [
+        533,
+        339
+      ],
+      [
+        528,
+        323
+      ],
+      [
+        527,
+        315
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        539,
+        300
+      ],
+      [
+        547,
+        286
+      ],
+      [
+        559,
+        271
+      ],
+      [
+        566,
+        257
+      ],
+      [
+        576,
+        246
+      ],
+      [
+        599,
+        312
+      ],
+      [
+        593,
+        291
+      ],
+      [
+        574,
+        270
+      ],
+      [
+        559,
+        256
+      ],
+      [
+        582,
+        329
+      ],
+      [
+        572,
+        300
+      ],
+      [
+        548,
+        271
+      ],
+      [
+        533,
+        258
+      ],
+      [
+        558,
+        339
+      ],
+      [
+        559,
+        327
+      ],
+      [
+        549,
+        308
+      ],
+      [
+        543,
+        301
+      ],
+      [
+        534,
+        343
+      ],
+      [
+        533,
+        340
+      ],
+      [
+        529,
+        326
+      ],
+      [
+        528,
+        319
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        535,
+        300
+      ],
+      [
+        547,
+        284
+      ],
+      [
+        558,
+        270
+      ],
+      [
+        564,
+        258
+      ],
+      [
+        571,
+        248
+      ],
+      [
+        598,
+        307
+      ],
+      [
+        594,
+        292
+      ],
+      [
+        577,
+        274
+      ],
+      [
+        564,
+        261
+      ],
+      [
+        584,
+        326
+      ],
+      [
+        570,
+        299
+      ],
+      [
+        547,
+        270
+      ],
+      [
+        534,
+        254
+      ],
+      [
+        562,
+        338
+      ],
+      [
+        557,
+        326
+      ],
+      [
+        550,
+        310
+      ],
+      [
+        546,
+        302
+      ],
+      [
+        537,
+        343
+      ],
+      [
+        531,
+        337
+      ],
+      [
+        526,
+        321
+      ],
+      [
+        526,
+        312
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        540,
+        299
+      ],
+      [
+        548,
+        286
+      ],
+      [
+        560,
+        271
+      ],
+      [
+        566,
+        256
+      ],
+      [
+        574,
+        244
+      ],
+      [
+        599,
+        311
+      ],
+      [
+        594,
+        291
+      ],
+      [
+        575,
+        270
+      ],
+      [
+        560,
+        255
+      ],
+      [
+        581,
+        329
+      ],
+      [
+        572,
+        301
+      ],
+      [
+        548,
+        271
+      ],
+      [
+        534,
+        257
+      ],
+      [
+        558,
+        338
+      ],
+      [
+        558,
+        327
+      ],
+      [
+        547,
+        308
+      ],
+      [
+        541,
+        298
+      ],
+      [
+        533,
+        342
+      ],
+      [
+        532,
+        339
+      ],
+      [
+        527,
+        324
+      ],
+      [
+        527,
+        316
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        534,
+        294
+      ],
+      [
+        546,
+        279
+      ],
+      [
+        558,
+        266
+      ],
+      [
+        564,
+        255
+      ],
+      [
+        571,
+        246
+      ],
+      [
+        598,
+        306
+      ],
+      [
+        593,
+        290
+      ],
+      [
+        575,
+        272
+      ],
+      [
+        562,
+        257
+      ],
+      [
+        583,
+        325
+      ],
+      [
+        570,
+        298
+      ],
+      [
+        548,
+        269
+      ],
+      [
+        535,
+        254
+      ],
+      [
+        560,
+        336
+      ],
+      [
+        558,
+        324
+      ],
+      [
+        549,
+        308
+      ],
+      [
+        544,
+        302
+      ],
+      [
+        536,
+        342
+      ],
+      [
+        531,
+        338
+      ],
+      [
+        528,
+        323
+      ],
+      [
+        528,
+        314
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        533,
+        295
+      ],
+      [
+        545,
+        280
+      ],
+      [
+        557,
+        267
+      ],
+      [
+        563,
+        255
+      ],
+      [
+        568,
+        246
+      ],
+      [
+        598,
+        307
+      ],
+      [
+        593,
+        292
+      ],
+      [
+        575,
+        272
+      ],
+      [
+        561,
+        258
+      ],
+      [
+        582,
+        326
+      ],
+      [
+        570,
+        299
+      ],
+      [
+        546,
+        269
+      ],
+      [
+        533,
+        256
+      ],
+      [
+        559,
+        337
+      ],
+      [
+        558,
+        325
+      ],
+      [
+        548,
+        308
+      ],
+      [
+        543,
+        303
+      ],
+      [
+        535,
+        342
+      ],
+      [
+        532,
+        338
+      ],
+      [
+        528,
+        323
+      ],
+      [
+        528,
+        315
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        534,
+        295
+      ],
+      [
+        547,
+        279
+      ],
+      [
+        559,
+        267
+      ],
+      [
+        565,
+        255
+      ],
+      [
+        572,
+        245
+      ],
+      [
+        598,
+        307
+      ],
+      [
+        595,
+        291
+      ],
+      [
+        577,
+        274
+      ],
+      [
+        563,
+        260
+      ],
+      [
+        583,
+        326
+      ],
+      [
+        570,
+        299
+      ],
+      [
+        547,
+        269
+      ],
+      [
+        534,
+        252
+      ],
+      [
+        561,
+        338
+      ],
+      [
+        557,
+        325
+      ],
+      [
+        548,
+        309
+      ],
+      [
+        543,
+        302
+      ],
+      [
+        536,
+        343
+      ],
+      [
+        529,
+        337
+      ],
+      [
+        526,
+        322
+      ],
+      [
+        525,
+        313
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        541,
+        300
+      ],
+      [
+        548,
+        288
+      ],
+      [
+        560,
+        270
+      ],
+      [
+        566,
+        255
+      ],
+      [
+        571,
+        245
+      ],
+      [
+        599,
+        316
+      ],
+      [
+        590,
+        294
+      ],
+      [
+        571,
+        272
+      ],
+      [
+        557,
+        256
+      ],
+      [
+        580,
+        332
+      ],
+      [
+        570,
+        301
+      ],
+      [
+        549,
+        272
+      ],
+      [
+        536,
+        258
+      ],
+      [
+        555,
+        339
+      ],
+      [
+        555,
+        326
+      ],
+      [
+        547,
+        308
+      ],
+      [
+        542,
+        301
+      ],
+      [
+        530,
+        342
+      ],
+      [
+        530,
+        337
+      ],
+      [
+        528,
+        323
+      ],
+      [
+        527,
+        316
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        547,
+        305
+      ],
+      [
+        556,
+        291
+      ],
+      [
+        570,
+        276
+      ],
+      [
+        572,
+        259
+      ],
+      [
+        569,
+        251
+      ],
+      [
+        596,
+        315
+      ],
+      [
+        587,
+        293
+      ],
+      [
+        571,
+        270
+      ],
+      [
+        560,
+        257
+      ],
+      [
+        578,
+        331
+      ],
+      [
+        568,
+        297
+      ],
+      [
+        546,
+        267
+      ],
+      [
+        531,
+        255
+      ],
+      [
+        557,
+        339
+      ],
+      [
+        552,
+        321
+      ],
+      [
+        542,
+        300
+      ],
+      [
+        538,
+        296
+      ],
+      [
+        533,
+        342
+      ],
+      [
+        528,
+        332
+      ],
+      [
+        524,
+        315
+      ],
+      [
+        525,
+        312
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        540,
+        297
+      ],
+      [
+        549,
+        284
+      ],
+      [
+        563,
+        268
+      ],
+      [
+        567,
+        253
+      ],
+      [
+        568,
+        245
+      ],
+      [
+        597,
+        313
+      ],
+      [
+        589,
+        290
+      ],
+      [
+        573,
+        268
+      ],
+      [
+        561,
+        254
+      ],
+      [
+        578,
+        330
+      ],
+      [
+        566,
+        295
+      ],
+      [
+        545,
+        264
+      ],
+      [
+        532,
+        252
+      ],
+      [
+        554,
+        337
+      ],
+      [
+        549,
+        317
+      ],
+      [
+        540,
+        300
+      ],
+      [
+        537,
+        297
+      ],
+      [
+        530,
+        339
+      ],
+      [
+        527,
+        329
+      ],
+      [
+        524,
+        314
+      ],
+      [
+        525,
+        310
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_G_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        539,
+        294
+      ],
+      [
+        547,
+        281
+      ],
+      [
+        558,
+        266
+      ],
+      [
+        563,
+        252
+      ],
+      [
+        570,
+        243
+      ],
+      [
+        597,
+        309
+      ],
+      [
+        589,
+        287
+      ],
+      [
+        571,
+        265
+      ],
+      [
+        556,
+        251
+      ],
+      [
+        579,
+        327
+      ],
+      [
+        567,
+        296
+      ],
+      [
+        545,
+        265
+      ],
+      [
+        531,
+        253
+      ],
+      [
+        554,
+        335
+      ],
+      [
+        552,
+        321
+      ],
+      [
+        542,
+        300
+      ],
+      [
+        537,
+        294
+      ],
+      [
+        529,
+        337
+      ],
+      [
+        526,
+        331
+      ],
+      [
+        522,
+        315
+      ],
+      [
+        523,
+        308
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_C_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        529,
+        301
+      ],
+      [
+        541,
+        285
+      ],
+      [
+        560,
+        269
+      ],
+      [
+        573,
+        259
+      ],
+      [
+        583,
+        253
+      ],
+      [
+        606,
+        305
+      ],
+      [
+        617,
+        306
+      ],
+      [
+        593,
+        293
+      ],
+      [
+        577,
+        286
+      ],
+      [
+        595,
+        331
+      ],
+      [
+        609,
+        333
+      ],
+      [
+        580,
+        309
+      ],
+      [
+        566,
+        299
+      ],
+      [
+        577,
+        346
+      ],
+      [
+        573,
+        337
+      ],
+      [
+        551,
+        309
+      ],
+      [
+        544,
+        297
+      ],
+      [
+        555,
+        356
+      ],
+      [
+        555,
+        350
+      ],
+      [
+        546,
+        333
+      ],
+      [
+        544,
+        326
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 35.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        531,
+        301
+      ],
+      [
+        544,
+        284
+      ],
+      [
+        561,
+        268
+      ],
+      [
+        573,
+        258
+      ],
+      [
+        584,
+        256
+      ],
+      [
+        606,
+        304
+      ],
+      [
+        617,
+        306
+      ],
+      [
+        593,
+        294
+      ],
+      [
+        577,
+        287
+      ],
+      [
+        595,
+        330
+      ],
+      [
+        608,
+        332
+      ],
+      [
+        577,
+        308
+      ],
+      [
+        564,
+        299
+      ],
+      [
+        577,
+        345
+      ],
+      [
+        573,
+        338
+      ],
+      [
+        550,
+        310
+      ],
+      [
+        544,
+        299
+      ],
+      [
+        555,
+        356
+      ],
+      [
+        554,
+        349
+      ],
+      [
+        543,
+        332
+      ],
+      [
+        542,
+        325
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        532,
+        304
+      ],
+      [
+        546,
+        287
+      ],
+      [
+        562,
+        271
+      ],
+      [
+        573,
+        260
+      ],
+      [
+        582,
+        254
+      ],
+      [
+        606,
+        306
+      ],
+      [
+        616,
+        306
+      ],
+      [
+        591,
+        293
+      ],
+      [
+        576,
+        287
+      ],
+      [
+        595,
+        331
+      ],
+      [
+        607,
+        331
+      ],
+      [
+        578,
+        307
+      ],
+      [
+        565,
+        298
+      ],
+      [
+        577,
+        346
+      ],
+      [
+        573,
+        337
+      ],
+      [
+        550,
+        310
+      ],
+      [
+        543,
+        299
+      ],
+      [
+        555,
+        356
+      ],
+      [
+        554,
+        349
+      ],
+      [
+        543,
+        332
+      ],
+      [
+        541,
+        325
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 36.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        533,
+        301
+      ],
+      [
+        544,
+        284
+      ],
+      [
+        559,
+        268
+      ],
+      [
+        570,
+        259
+      ],
+      [
+        581,
+        254
+      ],
+      [
+        605,
+        302
+      ],
+      [
+        615,
+        302
+      ],
+      [
+        592,
+        290
+      ],
+      [
+        576,
+        284
+      ],
+      [
+        594,
+        328
+      ],
+      [
+        606,
+        328
+      ],
+      [
+        578,
+        305
+      ],
+      [
+        565,
+        297
+      ],
+      [
+        576,
+        344
+      ],
+      [
+        572,
+        335
+      ],
+      [
+        550,
+        308
+      ],
+      [
+        542,
+        295
+      ],
+      [
+        555,
+        354
+      ],
+      [
+        555,
+        348
+      ],
+      [
+        544,
+        332
+      ],
+      [
+        542,
+        324
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        532,
+        304
+      ],
+      [
+        545,
+        287
+      ],
+      [
+        562,
+        270
+      ],
+      [
+        573,
+        260
+      ],
+      [
+        582,
+        254
+      ],
+      [
+        607,
+        307
+      ],
+      [
+        617,
+        305
+      ],
+      [
+        593,
+        293
+      ],
+      [
+        578,
+        285
+      ],
+      [
+        596,
+        331
+      ],
+      [
+        607,
+        330
+      ],
+      [
+        579,
+        307
+      ],
+      [
+        566,
+        297
+      ],
+      [
+        579,
+        346
+      ],
+      [
+        573,
+        335
+      ],
+      [
+        551,
+        308
+      ],
+      [
+        543,
+        295
+      ],
+      [
+        558,
+        356
+      ],
+      [
+        555,
+        347
+      ],
+      [
+        544,
+        329
+      ],
+      [
+        542,
+        323
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 37.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        533,
+        305
+      ],
+      [
+        548,
+        287
+      ],
+      [
+        564,
+        268
+      ],
+      [
+        575,
+        258
+      ],
+      [
+        581,
+        253
+      ],
+      [
+        608,
+        307
+      ],
+      [
+        619,
+        306
+      ],
+      [
+        595,
+        293
+      ],
+      [
+        580,
+        286
+      ],
+      [
+        596,
+        331
+      ],
+      [
+        607,
+        330
+      ],
+      [
+        579,
+        308
+      ],
+      [
+        567,
+        298
+      ],
+      [
+        579,
+        346
+      ],
+      [
+        574,
+        336
+      ],
+      [
+        551,
+        309
+      ],
+      [
+        543,
+        296
+      ],
+      [
+        558,
+        357
+      ],
+      [
+        557,
+        350
+      ],
+      [
+        545,
+        333
+      ],
+      [
+        543,
+        325
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        530,
+        302
+      ],
+      [
+        540,
+        284
+      ],
+      [
+        558,
+        268
+      ],
+      [
+        569,
+        259
+      ],
+      [
+        580,
+        253
+      ],
+      [
+        601,
+        302
+      ],
+      [
+        616,
+        302
+      ],
+      [
+        592,
+        289
+      ],
+      [
+        576,
+        282
+      ],
+      [
+        590,
+        325
+      ],
+      [
+        607,
+        327
+      ],
+      [
+        579,
+        305
+      ],
+      [
+        565,
+        297
+      ],
+      [
+        573,
+        340
+      ],
+      [
+        572,
+        334
+      ],
+      [
+        550,
+        308
+      ],
+      [
+        542,
+        296
+      ],
+      [
+        552,
+        351
+      ],
+      [
+        556,
+        347
+      ],
+      [
+        547,
+        332
+      ],
+      [
+        544,
+        324
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 38.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        531,
+        303
+      ],
+      [
+        541,
+        287
+      ],
+      [
+        557,
+        269
+      ],
+      [
+        569,
+        259
+      ],
+      [
+        582,
+        255
+      ],
+      [
+        605,
+        303
+      ],
+      [
+        614,
+        302
+      ],
+      [
+        590,
+        289
+      ],
+      [
+        575,
+        283
+      ],
+      [
+        595,
+        329
+      ],
+      [
+        607,
+        328
+      ],
+      [
+        577,
+        304
+      ],
+      [
+        563,
+        294
+      ],
+      [
+        577,
+        345
+      ],
+      [
+        572,
+        334
+      ],
+      [
+        549,
+        306
+      ],
+      [
+        541,
+        294
+      ],
+      [
+        556,
+        355
+      ],
+      [
+        553,
+        347
+      ],
+      [
+        542,
+        329
+      ],
+      [
+        539,
+        321
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        532,
+        300
+      ],
+      [
+        543,
+        283
+      ],
+      [
+        557,
+        267
+      ],
+      [
+        569,
+        258
+      ],
+      [
+        581,
+        253
+      ],
+      [
+        604,
+        301
+      ],
+      [
+        615,
+        301
+      ],
+      [
+        592,
+        290
+      ],
+      [
+        576,
+        283
+      ],
+      [
+        594,
+        326
+      ],
+      [
+        606,
+        327
+      ],
+      [
+        577,
+        304
+      ],
+      [
+        564,
+        295
+      ],
+      [
+        576,
+        342
+      ],
+      [
+        572,
+        334
+      ],
+      [
+        549,
+        307
+      ],
+      [
+        541,
+        295
+      ],
+      [
+        555,
+        351
+      ],
+      [
+        554,
+        346
+      ],
+      [
+        543,
+        329
+      ],
+      [
+        541,
+        321
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 39.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        533,
+        305
+      ],
+      [
+        545,
+        287
+      ],
+      [
+        560,
+        270
+      ],
+      [
+        571,
+        261
+      ],
+      [
+        583,
+        257
+      ],
+      [
+        605,
+        306
+      ],
+      [
+        616,
+        306
+      ],
+      [
+        592,
+        294
+      ],
+      [
+        577,
+        288
+      ],
+      [
+        594,
+        330
+      ],
+      [
+        606,
+        332
+      ],
+      [
+        578,
+        310
+      ],
+      [
+        565,
+        301
+      ],
+      [
+        576,
+        345
+      ],
+      [
+        573,
+        339
+      ],
+      [
+        551,
+        312
+      ],
+      [
+        542,
+        300
+      ],
+      [
+        555,
+        355
+      ],
+      [
+        555,
+        351
+      ],
+      [
+        545,
+        334
+      ],
+      [
+        542,
+        325
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        533,
+        304
+      ],
+      [
+        547,
+        287
+      ],
+      [
+        563,
+        271
+      ],
+      [
+        574,
+        260
+      ],
+      [
+        580,
+        256
+      ],
+      [
+        604,
+        306
+      ],
+      [
+        616,
+        307
+      ],
+      [
+        593,
+        295
+      ],
+      [
+        578,
+        289
+      ],
+      [
+        593,
+        330
+      ],
+      [
+        606,
+        331
+      ],
+      [
+        577,
+        308
+      ],
+      [
+        565,
+        300
+      ],
+      [
+        574,
+        346
+      ],
+      [
+        572,
+        338
+      ],
+      [
+        550,
+        310
+      ],
+      [
+        543,
+        299
+      ],
+      [
+        553,
+        356
+      ],
+      [
+        554,
+        350
+      ],
+      [
+        544,
+        333
+      ],
+      [
+        541,
+        326
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "andy_stocks",
+    "source_group": "andy_D_lesson",
+    "start": 35.0,
+    "end": 41.0,
+    "broad_roi": [
+      0.6,
+      0.5,
+      1.0,
+      0.9
+    ],
+    "tight_roi": [
+      0.72,
+      0.44,
+      0.995,
+      0.84
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.3,
+      0.1
+    ],
+    "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+    "seconds": 40.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        531,
+        303
+      ],
+      [
+        546,
+        285
+      ],
+      [
+        561,
+        269
+      ],
+      [
+        573,
+        258
+      ],
+      [
+        582,
+        256
+      ],
+      [
+        603,
+        306
+      ],
+      [
+        615,
+        308
+      ],
+      [
+        592,
+        295
+      ],
+      [
+        578,
+        287
+      ],
+      [
+        591,
+        330
+      ],
+      [
+        606,
+        332
+      ],
+      [
+        576,
+        307
+      ],
+      [
+        564,
+        298
+      ],
+      [
+        573,
+        345
+      ],
+      [
+        571,
+        338
+      ],
+      [
+        549,
+        310
+      ],
+      [
+        543,
+        299
+      ],
+      [
+        552,
+        353
+      ],
+      [
+        551,
+        349
+      ],
+      [
+        541,
+        331
+      ],
+      [
+        539,
+        324
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum1.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.166,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum1.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.166,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum1.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.166,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum1.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.166,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum2.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.267,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum2.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.267,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum2.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.267,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum2.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.267,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum2.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 2.267,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 2.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum3.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 1.8,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum3.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 1.8,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum3.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 1.8,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/G_strum3.mp4",
+    "chord": "G",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_G",
+    "start": 0.25,
+    "end": 1.8,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum1.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.067,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum1.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.067,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum1.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.067,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1100,
+        491
+      ],
+      [
+        1190,
+        421
+      ],
+      [
+        1295,
+        391
+      ],
+      [
+        1379,
+        369
+      ],
+      [
+        1424,
+        321
+      ],
+      [
+        1351,
+        515
+      ],
+      [
+        1444,
+        559
+      ],
+      [
+        1440,
+        537
+      ],
+      [
+        1414,
+        525
+      ],
+      [
+        1334,
+        553
+      ],
+      [
+        1440,
+        565
+      ],
+      [
+        1399,
+        509
+      ],
+      [
+        1343,
+        487
+      ],
+      [
+        1304,
+        590
+      ],
+      [
+        1380,
+        576
+      ],
+      [
+        1328,
+        507
+      ],
+      [
+        1272,
+        484
+      ],
+      [
+        1267,
+        629
+      ],
+      [
+        1344,
+        626
+      ],
+      [
+        1315,
+        576
+      ],
+      [
+        1268,
+        559
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum1.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.067,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum2.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum2.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum2.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum2.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1098,
+        533
+      ],
+      [
+        1217,
+        428
+      ],
+      [
+        1313,
+        396
+      ],
+      [
+        1399,
+        370
+      ],
+      [
+        1455,
+        324
+      ],
+      [
+        1359,
+        517
+      ],
+      [
+        1456,
+        549
+      ],
+      [
+        1454,
+        517
+      ],
+      [
+        1430,
+        499
+      ],
+      [
+        1342,
+        552
+      ],
+      [
+        1457,
+        571
+      ],
+      [
+        1436,
+        515
+      ],
+      [
+        1395,
+        496
+      ],
+      [
+        1312,
+        584
+      ],
+      [
+        1396,
+        575
+      ],
+      [
+        1346,
+        502
+      ],
+      [
+        1293,
+        482
+      ],
+      [
+        1281,
+        623
+      ],
+      [
+        1360,
+        620
+      ],
+      [
+        1334,
+        571
+      ],
+      [
+        1292,
+        559
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum2.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 2.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum3.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 1.866,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum3.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 1.866,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum3.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 1.866,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/C_strum3.mp4",
+    "chord": "C",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_C",
+    "start": 0.25,
+    "end": 1.866,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum1.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.2,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1156,
+        569
+      ],
+      [
+        1225,
+        533
+      ],
+      [
+        1315,
+        527
+      ],
+      [
+        1373,
+        535
+      ],
+      [
+        1415,
+        547
+      ],
+      [
+        1370,
+        575
+      ],
+      [
+        1467,
+        589
+      ],
+      [
+        1440,
+        534
+      ],
+      [
+        1401,
+        510
+      ],
+      [
+        1352,
+        596
+      ],
+      [
+        1450,
+        598
+      ],
+      [
+        1402,
+        530
+      ],
+      [
+        1353,
+        511
+      ],
+      [
+        1327,
+        619
+      ],
+      [
+        1392,
+        597
+      ],
+      [
+        1333,
+        533
+      ],
+      [
+        1282,
+        518
+      ],
+      [
+        1296,
+        647
+      ],
+      [
+        1358,
+        650
+      ],
+      [
+        1332,
+        609
+      ],
+      [
+        1295,
+        594
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum1.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.2,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum1.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.2,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1130,
+        568
+      ],
+      [
+        1215,
+        528
+      ],
+      [
+        1303,
+        525
+      ],
+      [
+        1361,
+        532
+      ],
+      [
+        1406,
+        539
+      ],
+      [
+        1363,
+        580
+      ],
+      [
+        1454,
+        582
+      ],
+      [
+        1420,
+        526
+      ],
+      [
+        1382,
+        502
+      ],
+      [
+        1345,
+        601
+      ],
+      [
+        1434,
+        589
+      ],
+      [
+        1382,
+        522
+      ],
+      [
+        1333,
+        504
+      ],
+      [
+        1319,
+        622
+      ],
+      [
+        1375,
+        587
+      ],
+      [
+        1314,
+        524
+      ],
+      [
+        1263,
+        511
+      ],
+      [
+        1288,
+        643
+      ],
+      [
+        1344,
+        638
+      ],
+      [
+        1316,
+        598
+      ],
+      [
+        1279,
+        587
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum1.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.2,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1122,
+        574
+      ],
+      [
+        1214,
+        532
+      ],
+      [
+        1300,
+        525
+      ],
+      [
+        1356,
+        528
+      ],
+      [
+        1402,
+        535
+      ],
+      [
+        1368,
+        586
+      ],
+      [
+        1453,
+        584
+      ],
+      [
+        1420,
+        529
+      ],
+      [
+        1382,
+        507
+      ],
+      [
+        1350,
+        606
+      ],
+      [
+        1435,
+        593
+      ],
+      [
+        1383,
+        527
+      ],
+      [
+        1334,
+        511
+      ],
+      [
+        1325,
+        628
+      ],
+      [
+        1376,
+        589
+      ],
+      [
+        1313,
+        528
+      ],
+      [
+        1261,
+        517
+      ],
+      [
+        1296,
+        651
+      ],
+      [
+        1342,
+        631
+      ],
+      [
+        1309,
+        593
+      ],
+      [
+        1272,
+        589
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum2.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1113,
+        533
+      ],
+      [
+        1179,
+        495
+      ],
+      [
+        1262,
+        486
+      ],
+      [
+        1315,
+        488
+      ],
+      [
+        1350,
+        495
+      ],
+      [
+        1346,
+        543
+      ],
+      [
+        1445,
+        555
+      ],
+      [
+        1407,
+        503
+      ],
+      [
+        1363,
+        484
+      ],
+      [
+        1330,
+        566
+      ],
+      [
+        1430,
+        571
+      ],
+      [
+        1367,
+        505
+      ],
+      [
+        1313,
+        491
+      ],
+      [
+        1306,
+        592
+      ],
+      [
+        1376,
+        578
+      ],
+      [
+        1310,
+        511
+      ],
+      [
+        1257,
+        495
+      ],
+      [
+        1274,
+        621
+      ],
+      [
+        1335,
+        628
+      ],
+      [
+        1312,
+        578
+      ],
+      [
+        1278,
+        559
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum2.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum2.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1126,
+        527
+      ],
+      [
+        1204,
+        491
+      ],
+      [
+        1295,
+        487
+      ],
+      [
+        1353,
+        494
+      ],
+      [
+        1390,
+        506
+      ],
+      [
+        1355,
+        534
+      ],
+      [
+        1452,
+        547
+      ],
+      [
+        1419,
+        498
+      ],
+      [
+        1379,
+        478
+      ],
+      [
+        1337,
+        558
+      ],
+      [
+        1434,
+        559
+      ],
+      [
+        1374,
+        500
+      ],
+      [
+        1320,
+        488
+      ],
+      [
+        1314,
+        584
+      ],
+      [
+        1378,
+        567
+      ],
+      [
+        1314,
+        503
+      ],
+      [
+        1260,
+        487
+      ],
+      [
+        1284,
+        615
+      ],
+      [
+        1346,
+        619
+      ],
+      [
+        1320,
+        574
+      ],
+      [
+        1284,
+        558
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum2.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1121,
+        550
+      ],
+      [
+        1200,
+        509
+      ],
+      [
+        1294,
+        498
+      ],
+      [
+        1352,
+        499
+      ],
+      [
+        1392,
+        510
+      ],
+      [
+        1364,
+        564
+      ],
+      [
+        1458,
+        572
+      ],
+      [
+        1425,
+        515
+      ],
+      [
+        1385,
+        491
+      ],
+      [
+        1344,
+        587
+      ],
+      [
+        1432,
+        581
+      ],
+      [
+        1375,
+        514
+      ],
+      [
+        1325,
+        499
+      ],
+      [
+        1318,
+        610
+      ],
+      [
+        1378,
+        581
+      ],
+      [
+        1314,
+        515
+      ],
+      [
+        1262,
+        500
+      ],
+      [
+        1287,
+        635
+      ],
+      [
+        1342,
+        633
+      ],
+      [
+        1316,
+        588
+      ],
+      [
+        1282,
+        572
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum2.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 2.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1129,
+        532
+      ],
+      [
+        1206,
+        496
+      ],
+      [
+        1299,
+        489
+      ],
+      [
+        1354,
+        493
+      ],
+      [
+        1388,
+        505
+      ],
+      [
+        1362,
+        550
+      ],
+      [
+        1460,
+        562
+      ],
+      [
+        1429,
+        512
+      ],
+      [
+        1388,
+        491
+      ],
+      [
+        1343,
+        572
+      ],
+      [
+        1442,
+        580
+      ],
+      [
+        1388,
+        518
+      ],
+      [
+        1335,
+        502
+      ],
+      [
+        1316,
+        597
+      ],
+      [
+        1385,
+        580
+      ],
+      [
+        1320,
+        515
+      ],
+      [
+        1266,
+        500
+      ],
+      [
+        1282,
+        625
+      ],
+      [
+        1349,
+        635
+      ],
+      [
+        1324,
+        589
+      ],
+      [
+        1287,
+        573
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum3.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1118,
+        535
+      ],
+      [
+        1199,
+        493
+      ],
+      [
+        1296,
+        487
+      ],
+      [
+        1354,
+        496
+      ],
+      [
+        1390,
+        510
+      ],
+      [
+        1357,
+        545
+      ],
+      [
+        1454,
+        555
+      ],
+      [
+        1414,
+        499
+      ],
+      [
+        1370,
+        478
+      ],
+      [
+        1338,
+        567
+      ],
+      [
+        1434,
+        568
+      ],
+      [
+        1370,
+        502
+      ],
+      [
+        1316,
+        488
+      ],
+      [
+        1311,
+        592
+      ],
+      [
+        1381,
+        576
+      ],
+      [
+        1313,
+        508
+      ],
+      [
+        1260,
+        492
+      ],
+      [
+        1277,
+        620
+      ],
+      [
+        1343,
+        629
+      ],
+      [
+        1319,
+        582
+      ],
+      [
+        1284,
+        566
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum3.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 0.75,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1121,
+        517
+      ],
+      [
+        1199,
+        479
+      ],
+      [
+        1293,
+        475
+      ],
+      [
+        1352,
+        486
+      ],
+      [
+        1380,
+        505
+      ],
+      [
+        1355,
+        534
+      ],
+      [
+        1456,
+        544
+      ],
+      [
+        1420,
+        490
+      ],
+      [
+        1377,
+        470
+      ],
+      [
+        1337,
+        556
+      ],
+      [
+        1436,
+        561
+      ],
+      [
+        1378,
+        498
+      ],
+      [
+        1326,
+        484
+      ],
+      [
+        1311,
+        582
+      ],
+      [
+        1380,
+        563
+      ],
+      [
+        1314,
+        498
+      ],
+      [
+        1260,
+        486
+      ],
+      [
+        1278,
+        612
+      ],
+      [
+        1344,
+        620
+      ],
+      [
+        1318,
+        572
+      ],
+      [
+        1280,
+        556
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum3.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1128,
+        536
+      ],
+      [
+        1209,
+        496
+      ],
+      [
+        1306,
+        496
+      ],
+      [
+        1363,
+        511
+      ],
+      [
+        1395,
+        531
+      ],
+      [
+        1361,
+        547
+      ],
+      [
+        1457,
+        556
+      ],
+      [
+        1424,
+        505
+      ],
+      [
+        1384,
+        483
+      ],
+      [
+        1342,
+        570
+      ],
+      [
+        1434,
+        567
+      ],
+      [
+        1373,
+        506
+      ],
+      [
+        1321,
+        494
+      ],
+      [
+        1317,
+        595
+      ],
+      [
+        1385,
+        574
+      ],
+      [
+        1319,
+        510
+      ],
+      [
+        1266,
+        496
+      ],
+      [
+        1286,
+        622
+      ],
+      [
+        1350,
+        624
+      ],
+      [
+        1321,
+        580
+      ],
+      [
+        1284,
+        566
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum3.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 1.75,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1123,
+        536
+      ],
+      [
+        1199,
+        492
+      ],
+      [
+        1291,
+        480
+      ],
+      [
+        1348,
+        482
+      ],
+      [
+        1386,
+        495
+      ],
+      [
+        1364,
+        545
+      ],
+      [
+        1462,
+        557
+      ],
+      [
+        1430,
+        503
+      ],
+      [
+        1390,
+        480
+      ],
+      [
+        1345,
+        570
+      ],
+      [
+        1435,
+        568
+      ],
+      [
+        1373,
+        504
+      ],
+      [
+        1321,
+        491
+      ],
+      [
+        1320,
+        597
+      ],
+      [
+        1381,
+        573
+      ],
+      [
+        1314,
+        510
+      ],
+      [
+        1261,
+        496
+      ],
+      [
+        1290,
+        626
+      ],
+      [
+        1347,
+        625
+      ],
+      [
+        1320,
+        578
+      ],
+      [
+        1285,
+        563
+      ]
+    ]
+  },
+  {
+    "video": "data/recorded_strums/clips/D_strum3.mp4",
+    "chord": "D",
+    "split": "valid",
+    "creator_group": "will_sanz",
+    "source_group": "will_original_D",
+    "start": 0.25,
+    "end": 2.3,
+    "broad_roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "tight_roi": [
+      0.45,
+      0.1,
+      0.83,
+      0.73
+    ],
+    "background_roi": [
+      0.0,
+      0.0,
+      0.35,
+      0.25
+    ],
+    "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only.",
+    "seconds": 2.25,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        1114,
+        539
+      ],
+      [
+        1195,
+        495
+      ],
+      [
+        1287,
+        485
+      ],
+      [
+        1345,
+        488
+      ],
+      [
+        1382,
+        499
+      ],
+      [
+        1364,
+        539
+      ],
+      [
+        1460,
+        544
+      ],
+      [
+        1423,
+        493
+      ],
+      [
+        1381,
+        475
+      ],
+      [
+        1347,
+        563
+      ],
+      [
+        1436,
+        559
+      ],
+      [
+        1372,
+        499
+      ],
+      [
+        1319,
+        489
+      ],
+      [
+        1322,
+        590
+      ],
+      [
+        1378,
+        567
+      ],
+      [
+        1312,
+        507
+      ],
+      [
+        1262,
+        494
+      ],
+      [
+        1291,
+        620
+      ],
+      [
+        1340,
+        615
+      ],
+      [
+        1312,
+        570
+      ],
+      [
+        1280,
+        558
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 65.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 65.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 66.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 66.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 67.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 67.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        453,
+        282
+      ],
+      [
+        463,
+        238
+      ],
+      [
+        459,
+        185
+      ],
+      [
+        444,
+        147
+      ],
+      [
+        431,
+        119
+      ],
+      [
+        493,
+        190
+      ],
+      [
+        470,
+        136
+      ],
+      [
+        437,
+        111
+      ],
+      [
+        407,
+        97
+      ],
+      [
+        479,
+        209
+      ],
+      [
+        450,
+        148
+      ],
+      [
+        410,
+        117
+      ],
+      [
+        382,
+        102
+      ],
+      [
+        453,
+        232
+      ],
+      [
+        433,
+        174
+      ],
+      [
+        411,
+        155
+      ],
+      [
+        400,
+        149
+      ],
+      [
+        421,
+        254
+      ],
+      [
+        401,
+        219
+      ],
+      [
+        390,
+        202
+      ],
+      [
+        387,
+        194
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 68.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 68.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 69.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        436,
+        276
+      ],
+      [
+        459,
+        248
+      ],
+      [
+        465,
+        198
+      ],
+      [
+        454,
+        159
+      ],
+      [
+        439,
+        132
+      ],
+      [
+        491,
+        199
+      ],
+      [
+        470,
+        144
+      ],
+      [
+        441,
+        120
+      ],
+      [
+        417,
+        110
+      ],
+      [
+        470,
+        213
+      ],
+      [
+        438,
+        151
+      ],
+      [
+        405,
+        122
+      ],
+      [
+        383,
+        107
+      ],
+      [
+        441,
+        232
+      ],
+      [
+        416,
+        173
+      ],
+      [
+        409,
+        170
+      ],
+      [
+        412,
+        176
+      ],
+      [
+        407,
+        250
+      ],
+      [
+        385,
+        217
+      ],
+      [
+        385,
+        215
+      ],
+      [
+        393,
+        219
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 69.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        423,
+        296
+      ],
+      [
+        448,
+        265
+      ],
+      [
+        454,
+        215
+      ],
+      [
+        440,
+        176
+      ],
+      [
+        422,
+        150
+      ],
+      [
+        483,
+        216
+      ],
+      [
+        466,
+        157
+      ],
+      [
+        438,
+        135
+      ],
+      [
+        416,
+        129
+      ],
+      [
+        463,
+        232
+      ],
+      [
+        433,
+        168
+      ],
+      [
+        400,
+        141
+      ],
+      [
+        379,
+        129
+      ],
+      [
+        434,
+        251
+      ],
+      [
+        415,
+        194
+      ],
+      [
+        401,
+        182
+      ],
+      [
+        398,
+        180
+      ],
+      [
+        401,
+        270
+      ],
+      [
+        385,
+        235
+      ],
+      [
+        379,
+        226
+      ],
+      [
+        382,
+        226
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 70.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        424,
+        295
+      ],
+      [
+        449,
+        258
+      ],
+      [
+        453,
+        205
+      ],
+      [
+        437,
+        162
+      ],
+      [
+        415,
+        138
+      ],
+      [
+        477,
+        207
+      ],
+      [
+        462,
+        144
+      ],
+      [
+        429,
+        121
+      ],
+      [
+        402,
+        115
+      ],
+      [
+        460,
+        225
+      ],
+      [
+        432,
+        159
+      ],
+      [
+        393,
+        130
+      ],
+      [
+        367,
+        121
+      ],
+      [
+        432,
+        245
+      ],
+      [
+        414,
+        186
+      ],
+      [
+        394,
+        174
+      ],
+      [
+        386,
+        174
+      ],
+      [
+        399,
+        263
+      ],
+      [
+        382,
+        225
+      ],
+      [
+        375,
+        215
+      ],
+      [
+        376,
+        214
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "G",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 65.0,
+    "end": 71.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 70.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        437,
+        294
+      ],
+      [
+        459,
+        255
+      ],
+      [
+        463,
+        202
+      ],
+      [
+        452,
+        160
+      ],
+      [
+        436,
+        132
+      ],
+      [
+        483,
+        194
+      ],
+      [
+        462,
+        133
+      ],
+      [
+        429,
+        112
+      ],
+      [
+        402,
+        108
+      ],
+      [
+        466,
+        214
+      ],
+      [
+        430,
+        144
+      ],
+      [
+        392,
+        121
+      ],
+      [
+        369,
+        115
+      ],
+      [
+        438,
+        235
+      ],
+      [
+        411,
+        174
+      ],
+      [
+        392,
+        164
+      ],
+      [
+        386,
+        168
+      ],
+      [
+        405,
+        255
+      ],
+      [
+        380,
+        219
+      ],
+      [
+        374,
+        207
+      ],
+      [
+        377,
+        205
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 134.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 134.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 135.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 135.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 136.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 136.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 137.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 137.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 138.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 138.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 139.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "C",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 134.0,
+    "end": 140.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 139.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 212.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        416,
+        312
+      ],
+      [
+        436,
+        269
+      ],
+      [
+        437,
+        217
+      ],
+      [
+        408,
+        184
+      ],
+      [
+        376,
+        180
+      ],
+      [
+        475,
+        206
+      ],
+      [
+        428,
+        147
+      ],
+      [
+        406,
+        157
+      ],
+      [
+        408,
+        176
+      ],
+      [
+        455,
+        226
+      ],
+      [
+        410,
+        168
+      ],
+      [
+        388,
+        176
+      ],
+      [
+        391,
+        193
+      ],
+      [
+        426,
+        247
+      ],
+      [
+        385,
+        190
+      ],
+      [
+        360,
+        193
+      ],
+      [
+        358,
+        205
+      ],
+      [
+        394,
+        267
+      ],
+      [
+        361,
+        222
+      ],
+      [
+        347,
+        221
+      ],
+      [
+        350,
+        233
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 212.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        441,
+        292
+      ],
+      [
+        459,
+        253
+      ],
+      [
+        454,
+        200
+      ],
+      [
+        427,
+        164
+      ],
+      [
+        399,
+        150
+      ],
+      [
+        470,
+        182
+      ],
+      [
+        419,
+        130
+      ],
+      [
+        398,
+        140
+      ],
+      [
+        397,
+        159
+      ],
+      [
+        452,
+        203
+      ],
+      [
+        403,
+        146
+      ],
+      [
+        378,
+        155
+      ],
+      [
+        375,
+        168
+      ],
+      [
+        428,
+        227
+      ],
+      [
+        381,
+        175
+      ],
+      [
+        354,
+        176
+      ],
+      [
+        350,
+        182
+      ],
+      [
+        400,
+        252
+      ],
+      [
+        363,
+        214
+      ],
+      [
+        347,
+        212
+      ],
+      [
+        345,
+        217
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 213.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 213.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 214.0,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 214.5,
+    "raw_hand_count": 0,
+    "usable_landmark": false,
+    "selected_landmark_pixels": null
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 215.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        437,
+        281
+      ],
+      [
+        458,
+        245
+      ],
+      [
+        457,
+        196
+      ],
+      [
+        430,
+        160
+      ],
+      [
+        403,
+        143
+      ],
+      [
+        476,
+        187
+      ],
+      [
+        431,
+        133
+      ],
+      [
+        405,
+        134
+      ],
+      [
+        397,
+        150
+      ],
+      [
+        457,
+        209
+      ],
+      [
+        414,
+        153
+      ],
+      [
+        386,
+        151
+      ],
+      [
+        377,
+        159
+      ],
+      [
+        430,
+        233
+      ],
+      [
+        386,
+        182
+      ],
+      [
+        358,
+        170
+      ],
+      [
+        347,
+        167
+      ],
+      [
+        397,
+        255
+      ],
+      [
+        365,
+        220
+      ],
+      [
+        350,
+        209
+      ],
+      [
+        345,
+        205
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 215.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        429,
+        283
+      ],
+      [
+        452,
+        247
+      ],
+      [
+        453,
+        199
+      ],
+      [
+        427,
+        165
+      ],
+      [
+        401,
+        150
+      ],
+      [
+        473,
+        198
+      ],
+      [
+        432,
+        142
+      ],
+      [
+        405,
+        135
+      ],
+      [
+        396,
+        149
+      ],
+      [
+        454,
+        220
+      ],
+      [
+        416,
+        162
+      ],
+      [
+        384,
+        153
+      ],
+      [
+        372,
+        161
+      ],
+      [
+        427,
+        244
+      ],
+      [
+        391,
+        193
+      ],
+      [
+        359,
+        176
+      ],
+      [
+        345,
+        173
+      ],
+      [
+        394,
+        267
+      ],
+      [
+        367,
+        232
+      ],
+      [
+        347,
+        216
+      ],
+      [
+        336,
+        212
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 216.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        418,
+        290
+      ],
+      [
+        445,
+        254
+      ],
+      [
+        449,
+        199
+      ],
+      [
+        422,
+        160
+      ],
+      [
+        394,
+        142
+      ],
+      [
+        472,
+        190
+      ],
+      [
+        426,
+        134
+      ],
+      [
+        402,
+        135
+      ],
+      [
+        397,
+        153
+      ],
+      [
+        451,
+        211
+      ],
+      [
+        411,
+        151
+      ],
+      [
+        384,
+        150
+      ],
+      [
+        377,
+        163
+      ],
+      [
+        420,
+        234
+      ],
+      [
+        384,
+        181
+      ],
+      [
+        355,
+        169
+      ],
+      [
+        345,
+        169
+      ],
+      [
+        383,
+        257
+      ],
+      [
+        356,
+        219
+      ],
+      [
+        339,
+        207
+      ],
+      [
+        332,
+        204
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 216.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        439,
+        288
+      ],
+      [
+        460,
+        251
+      ],
+      [
+        454,
+        197
+      ],
+      [
+        425,
+        159
+      ],
+      [
+        399,
+        144
+      ],
+      [
+        473,
+        182
+      ],
+      [
+        425,
+        130
+      ],
+      [
+        404,
+        142
+      ],
+      [
+        404,
+        161
+      ],
+      [
+        457,
+        204
+      ],
+      [
+        407,
+        150
+      ],
+      [
+        384,
+        161
+      ],
+      [
+        386,
+        172
+      ],
+      [
+        434,
+        227
+      ],
+      [
+        385,
+        179
+      ],
+      [
+        360,
+        181
+      ],
+      [
+        360,
+        186
+      ],
+      [
+        407,
+        248
+      ],
+      [
+        367,
+        212
+      ],
+      [
+        349,
+        210
+      ],
+      [
+        347,
+        212
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 217.0,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        447,
+        276
+      ],
+      [
+        464,
+        243
+      ],
+      [
+        460,
+        195
+      ],
+      [
+        433,
+        161
+      ],
+      [
+        405,
+        146
+      ],
+      [
+        476,
+        180
+      ],
+      [
+        428,
+        130
+      ],
+      [
+        410,
+        141
+      ],
+      [
+        410,
+        161
+      ],
+      [
+        459,
+        198
+      ],
+      [
+        408,
+        147
+      ],
+      [
+        391,
+        160
+      ],
+      [
+        395,
+        174
+      ],
+      [
+        436,
+        218
+      ],
+      [
+        387,
+        172
+      ],
+      [
+        371,
+        180
+      ],
+      [
+        374,
+        190
+      ],
+      [
+        409,
+        238
+      ],
+      [
+        370,
+        204
+      ],
+      [
+        359,
+        205
+      ],
+      [
+        360,
+        212
+      ]
+    ]
+  },
+  {
+    "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+    "chord": "D",
+    "split": "train",
+    "creator_group": "tony_valley",
+    "source_group": "tony_lesson3_original",
+    "start": 212.0,
+    "end": 218.0,
+    "broad_roi": [
+      0.25,
+      0.02,
+      0.76,
+      0.98
+    ],
+    "tight_roi": [
+      0.4,
+      0.1,
+      0.76,
+      0.98
+    ],
+    "background_roi": [
+      0.02,
+      0.02,
+      0.25,
+      0.15
+    ],
+    "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+    "seconds": 217.5,
+    "raw_hand_count": 1,
+    "usable_landmark": true,
+    "selected_landmark_pixels": [
+      [
+        438,
+        281
+      ],
+      [
+        457,
+        246
+      ],
+      [
+        455,
+        194
+      ],
+      [
+        428,
+        156
+      ],
+      [
+        401,
+        141
+      ],
+      [
+        474,
+        183
+      ],
+      [
+        427,
+        132
+      ],
+      [
+        401,
+        136
+      ],
+      [
+        395,
+        152
+      ],
+      [
+        456,
+        204
+      ],
+      [
+        408,
+        150
+      ],
+      [
+        381,
+        155
+      ],
+      [
+        376,
+        165
+      ],
+      [
+        430,
+        226
+      ],
+      [
+        384,
+        178
+      ],
+      [
+        356,
+        172
+      ],
+      [
+        346,
+        173
+      ],
+      [
+        398,
+        248
+      ],
+      [
+        366,
+        212
+      ],
+      [
+        347,
+        203
+      ],
+      [
+        339,
+        201
+      ]
+    ]
+  }
+]

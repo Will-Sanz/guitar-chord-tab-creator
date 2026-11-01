@@ -7,7 +7,42 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
-## Submission and working demo
+## Current TA check-in package (November 1)
+
+The [third-instructor follow-up](results/online_pilot_v7/README.md) adds 36 verified
+JustinGuitar C/G/D frames with the same model and benchmark. Accuracy **falls from
+42.5% to 25.0%** (macro F1 .315 to .148): C improves, D collapses, G remains zero.
+The new data is retained as an experimental training revision; V5 remains the
+better checkpoint. The earlier PDF/bundle below records the check-in before V7;
+read this follow-up alongside it for the current experiment outcome.
+
+Read the [check-in brief and concrete next steps](TA_CHECKIN.md), its
+[three-page PDF](report/ta_checkin_brief.pdf), or the compact
+[runnable review bundle](report/ta_checkin_review_bundle.zip). The controlled
+[tutorial-training pilot](data/online_pilot/README.md) uses C/D/G and keeps
+instructors/original recordings in one split. Adding a balanced second training
+instructor improves the fixed edge model from 12/40 to **17/40 (42.5%)**, macro F1
+0.315. G recall is still zero; only 1/3 original recording majorities is correct.
+The 40 frames are correlated development evidence from one validation guitarist.
+
+Further tests of [detector context](results/landmark_context_diagnostic/README.md)
+and [frozen pretrained features](results/pretrained_visual_diagnostic/README.md)
+are rejected. A pretrained background control scores higher than its hand model,
+so it is not promoted as chord recognition. Earlier [alignment](results/online_pilot_v3/README.md)
+and [HOG/classifier](results/online_pilot_v6/README.md) failures remain documented.
+No blind test has been scored. The newly catalogued MB instructor is reserved.
+
+The current [tutorial-only model](results/online_transfer_demo/tutorial_edges.npz)
+and [transfer demo](results/online_transfer_demo/tutorial_transfer_demo.mp4) run the
+whole pipeline on Will's G/C/D clips, including mistakes. The montage is a runtime
+illustration, not an extra accuracy result or a continuous progression.
+Rebuild with `python scripts/build_online_demo.py --output scratch/new_demo`.
+
+The [course requirements](COURSE_REQUIREMENTS.md) explain the November 20 midterm,
+December 6 in-person demo, and December 10 final materials. This package is ready
+for a candid progress discussion; the model needs further data and evaluation.
+
+## Original proposal and matched-recording demo
 
 The finalized **three-page proposal** is [report/group26_project_proposal.pdf](report/group26_project_proposal.pdf).
 An editable [Word version](report/group26_project_proposal.docx) is also included.

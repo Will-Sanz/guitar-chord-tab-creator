@@ -1,0 +1,43 @@
+{
+  "reviewed_date": "2026-11-01",
+  "purpose": "Next acquisition avenues for annotated guitar views; no classifier scores inspected. GuiFiR archive has now been acquired and audited separately; other large corpora not downloaded.",
+  "priority_order": [
+    {
+      "name": "GuiFiR",
+      "primary_source": "https://github.com/kmu-ee-ailab/guifir_dataset",
+      "terms_source": "https://github.com/kmu-ee-ailab/guifir_dataset/blob/main/DATASET_TERMS.md",
+      "readme_blob_sha": "7ed5f60a8fcff16931e4c0a4cc2cc308930a26ac",
+      "data_terms_blob_sha": "fb08b6b699d187d91ca806d2db302e7a56e05885",
+      "available_content": "Official real-video dataset:900training,30validation,100test ten-second clips. Per-string frame_tab, capo, hand/neck boxes; validation/test add human pose coordinates. Some training tablature derives from audio transcription rather than independent human ground truth.",
+      "availability_checked": "Official 769,433,600-byte archive downloaded and pinned. TRAIN annotations and metadata audited, one TRAIN first-frame preview viewed. See guifir_access.json; source mappings are TODO placeholders and string order is undocumented.",
+      "archive_url": "https://drive.google.com/uc?export=download&id=1Ri42XQnpwWQzjNLOPgZCR2XCx9YGrqxc",
+      "terms": "Noncommercial research/education permitted. No redistribution or mirroring of dataset assets; third-party source rights still apply.",
+      "next_small_step": "Resolve missing source/instructor mappings and tablature semantics before any class-label conversion. Exact no-capo G/C/D literal arrays, both orders, occur zero times; sparse played-note tabs are not whole held chord labels. Run only the bounded data-only audit described in guifir_access.json."
+    },
+    {
+      "name": "Guitar Transcription Dataset",
+      "primary_source": "https://www.kaggle.com/datasets/jacksonlightfoot/guitar-transcription-dataset/versions/1",
+      "metadata_api": "https://www.kaggle.com/api/v1/datasets/view/jacksonlightfoot/guitar-transcription-dataset",
+      "available_content": "355fretboard polygon frames and1995tablature-labeled frames with per-finger press/fret/string arrays, audio and timestamps. Created and annotated by Dhiren Wijesinghe and Jackson Lightfoot. Fretboard test frames use a different player or guitar; tablature has no predefined split.",
+      "availability_checked": "Public metadata API accessible; reports4,403,870,760bytes and CC BY-NC-SA4.0. No corpus download or individual media-view inspection.",
+      "terms": "CC BY-NC-SA4.0 as listed by dataset authors.",
+      "next_small_step": "Obtain a few sample frames/annotation arrays, check actual camera view and source grouping, and resolve a documentation typo that calls both press-class0and1 not pressed. It supplies tablature/fretboard labels, not a ready-made five-chord video benchmark; chord mapping and source-disjoint splitting require verification."
+    },
+    {
+      "name": "GAPS",
+      "primary_source": "https://aim-qmul.github.io/GAPS/",
+      "data_record": "https://zenodo.org/records/13962272",
+      "available_content": "Audio-score alignments, note-level MIDI and performance-video references from over200performers; better suited to a longer-term transcription direction.",
+      "availability_checked": "Zenodo API accessible; record lists7,022,261byte gaps_v1_no_audio.zip. Project source page provides example aligned score/audio/MIDI links. No media downloaded.",
+      "terms": "Zenodo metadata lists CC BY-NC-SA4.0; project website additionally gives noncommercial individual/research-group terms and bars redistribution without permission. Review both before use.",
+      "next_small_step": "Inspect the small metadata archive and video references to see whether any clear fretting views and usable chord intervals exist. Classical pieces and MIDI note alignments do not automatically imply open C/D/G labels or along-neck visibility."
+    }
+  ],
+  "rejected_shortcuts": [
+    "No tutorial title-only labels for later mixed-chord sections.",
+    "No audio-template estimates promoted to ground truth.",
+    "Guitar-TECHS and GuitarSet audio datasets do not supply the needed visual view."
+  ],
+  "mb_reserved_status": "Frozen candidate and36-rowAI label ledger ready, unscored. Labels derive from explicit on-screen titles plus held shape; spoken transcript and exact voicing not independently verified.",
+  "billy_status": "Source files and hashes preserved as unscored candidates; not a consistent oblique-view training set, no reliable12frame/chord intervals frozen."
+}

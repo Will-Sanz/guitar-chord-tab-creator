@@ -1,0 +1,6498 @@
+[
+  {
+    "start_seconds": 0,
+    "end_seconds": 1,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.592631421983242,
+    "margin": 0.00877833366394043,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 1,
+    "end_seconds": 2,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.593319945037365,
+    "margin": 0.011404603719711304,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 2,
+    "end_seconds": 3,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.5933889821171761,
+    "margin": 0.011431097984313965,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 3,
+    "end_seconds": 4,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.5930953770875931,
+    "margin": 0.010686494410037994,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 4,
+    "end_seconds": 5,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.5930205211043358,
+    "margin": 0.010657280683517456,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 5,
+    "end_seconds": 6,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6439522206783295,
+    "margin": 0.028193920850753784,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "D",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 6,
+    "end_seconds": 7,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6141863912343979,
+    "margin": 0.009190291166305542,
+    "strongest_pitch_classes": [
+      "A#",
+      "D",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 7,
+    "end_seconds": 8,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G7",
+    "cosine_score": 0.6387699991464615,
+    "margin": 0.020497918128967285,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "D",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 8,
+    "end_seconds": 9,
+    "estimate": "unknown",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.6499030217856234,
+    "margin": 0.010973776765006105,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "E",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 9,
+    "end_seconds": 10,
+    "estimate": "G7",
+    "best_candidate": "G7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6059679910540581,
+    "margin": 0.03360961377620697,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 10,
+    "end_seconds": 11,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6493294313549995,
+    "margin": 0.01726759970188141,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "E",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 11,
+    "end_seconds": 12,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6878976915998047,
+    "margin": 0.021541664473492483,
+    "strongest_pitch_classes": [
+      "A#",
+      "A",
+      "G",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 12,
+    "end_seconds": 13,
+    "estimate": "D#",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.7017615420904517,
+    "margin": 0.049684995987689495,
+    "strongest_pitch_classes": [
+      "A#",
+      "E",
+      "D#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 13,
+    "end_seconds": 14,
+    "estimate": "G7",
+    "best_candidate": "G7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6398698836565018,
+    "margin": 0.033258043229579926,
+    "strongest_pitch_classes": [
+      "F",
+      "G",
+      "E",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 14,
+    "end_seconds": 15,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6397914439439774,
+    "margin": 0.005898624658584595,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "D",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 15,
+    "end_seconds": 16,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6466680763070369,
+    "margin": 0.027755398095109518,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "G",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 16,
+    "end_seconds": 17,
+    "estimate": "F#7",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.64682287722826,
+    "margin": 0.03367055207490921,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "A#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 17,
+    "end_seconds": 18,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "C7",
+    "cosine_score": 0.6421834573419245,
+    "margin": 0.016617086556688143,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 18,
+    "end_seconds": 19,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6922154501080513,
+    "margin": 0.0524471253156662,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 19,
+    "end_seconds": 20,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6186773031949997,
+    "margin": 0.005798742175102234,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 20,
+    "end_seconds": 21,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "E7",
+    "cosine_score": 0.6298084259033203,
+    "margin": 0.009717069566249847,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "D#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 21,
+    "end_seconds": 22,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.6662072241306305,
+    "margin": 0.022383568724542613,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 22,
+    "end_seconds": 23,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "C7",
+    "cosine_score": 0.6151051335036755,
+    "margin": 0.02037927880883217,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 23,
+    "end_seconds": 24,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "B7",
+    "cosine_score": 0.6037713263640114,
+    "margin": 0.007674650521011017,
+    "strongest_pitch_classes": [
+      "D#",
+      "A",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 24,
+    "end_seconds": 25,
+    "estimate": "unknown",
+    "best_candidate": "F#m",
+    "runner_up": "D7",
+    "cosine_score": 0.6754995836981305,
+    "margin": 0.019096779740668146,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "A",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 25,
+    "end_seconds": 26,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "C#m",
+    "cosine_score": 0.6395749598741531,
+    "margin": 0.013350272664176988,
+    "strongest_pitch_classes": [
+      "E",
+      "G",
+      "G#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 26,
+    "end_seconds": 27,
+    "estimate": "E7",
+    "best_candidate": "E7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6428384110331535,
+    "margin": 0.03853984177112579,
+    "strongest_pitch_classes": [
+      "E",
+      "D#",
+      "A#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 27,
+    "end_seconds": 28,
+    "estimate": "unknown",
+    "best_candidate": "C#m",
+    "runner_up": "C#",
+    "cosine_score": 0.7211597899264122,
+    "margin": 0.001965536275515989,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "F",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 28,
+    "end_seconds": 29,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "D#",
+    "cosine_score": 0.6269524581730366,
+    "margin": 0.07174561993028561,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 29,
+    "end_seconds": 30,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "G7",
+    "cosine_score": 0.5936673449548092,
+    "margin": 0.03235011903663543,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "E",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 30,
+    "end_seconds": 31,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "C7",
+    "cosine_score": 0.6482186689972878,
+    "margin": 0.008473336696624756,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 31,
+    "end_seconds": 32,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6137241572141647,
+    "margin": 0.009223103523254395,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 32,
+    "end_seconds": 33,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "F7",
+    "cosine_score": 0.6492672339081764,
+    "margin": 0.02407541126012802,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 33,
+    "end_seconds": 34,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "G7",
+    "cosine_score": 0.6846160292625427,
+    "margin": 0.059711724519729614,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 34,
+    "end_seconds": 35,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#m",
+    "cosine_score": 0.6659961393236561,
+    "margin": 0.017997584073404682,
+    "strongest_pitch_classes": [
+      "A#",
+      "A",
+      "D#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 35,
+    "end_seconds": 36,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6276499778032303,
+    "margin": 0.004275999963283539,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "A",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 36,
+    "end_seconds": 37,
+    "estimate": "unknown",
+    "best_candidate": "E",
+    "runner_up": "E7",
+    "cosine_score": 0.629722167617102,
+    "margin": 0.004948881334085775,
+    "strongest_pitch_classes": [
+      "B",
+      "A#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 37,
+    "end_seconds": 38,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6269146203994751,
+    "margin": 0.0104483962059021,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 38,
+    "end_seconds": 39,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "G7",
+    "cosine_score": 0.6222757622599602,
+    "margin": 0.058125074952840805,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "F",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 39,
+    "end_seconds": 40,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6691014468669891,
+    "margin": 0.0191468745470047,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 40,
+    "end_seconds": 41,
+    "estimate": "D#",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.7548884220092402,
+    "margin": 0.07961116467107399,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 41,
+    "end_seconds": 42,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6248294711112976,
+    "margin": 0.05114787071943283,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "D#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 42,
+    "end_seconds": 43,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "D#m",
+    "cosine_score": 0.6154824048280716,
+    "margin": 0.01650822549146924,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "D#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 43,
+    "end_seconds": 44,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A#",
+    "cosine_score": 0.6714877188205719,
+    "margin": 0.04147891013815763,
+    "strongest_pitch_classes": [
+      "D",
+      "D#",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 44,
+    "end_seconds": 45,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "C7",
+    "cosine_score": 0.6429779604077339,
+    "margin": 0.026631679385900497,
+    "strongest_pitch_classes": [
+      "E",
+      "D#",
+      "A#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 45,
+    "end_seconds": 46,
+    "estimate": "unknown",
+    "best_candidate": "C#m",
+    "runner_up": "C#",
+    "cosine_score": 0.6576258382349256,
+    "margin": 0.008824153743736352,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 46,
+    "end_seconds": 47,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6625279933214188,
+    "margin": 0.025318652391433716,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "G#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 47,
+    "end_seconds": 48,
+    "estimate": "C#",
+    "best_candidate": "C#",
+    "runner_up": "A#7",
+    "cosine_score": 0.6665221383251927,
+    "margin": 0.03733091106794095,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "F",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 48,
+    "end_seconds": 49,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6072070747613907,
+    "margin": 0.01140766590833664,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "F",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 49,
+    "end_seconds": 50,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "C#m",
+    "cosine_score": 0.585389994084835,
+    "margin": 0.051279776509109976,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 50,
+    "end_seconds": 51,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "C#m",
+    "cosine_score": 0.773830580360944,
+    "margin": 0.024034403379631475,
+    "strongest_pitch_classes": [
+      "C#",
+      "C",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 51,
+    "end_seconds": 52,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "A7",
+    "cosine_score": 0.5879926048219204,
+    "margin": 0.016674142330884933,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 52,
+    "end_seconds": 53,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.7892082824758366,
+    "margin": 0.058680181150801536,
+    "strongest_pitch_classes": [
+      "A",
+      "C#",
+      "G#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 53,
+    "end_seconds": 54,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.8024227298158133,
+    "margin": 0.0807206514584744,
+    "strongest_pitch_classes": [
+      "C#",
+      "A",
+      "E",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 54,
+    "end_seconds": 55,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.8020610585808754,
+    "margin": 0.07453376425465508,
+    "strongest_pitch_classes": [
+      "C#",
+      "A",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 55,
+    "end_seconds": 56,
+    "estimate": "B7",
+    "best_candidate": "B7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6593015640974045,
+    "margin": 0.1016906127333641,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "B",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 56,
+    "end_seconds": 57,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "B7",
+    "cosine_score": 0.6471757888793945,
+    "margin": 0.054624103009700775,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "G#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 57,
+    "end_seconds": 58,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.6951036751270294,
+    "margin": 0.04879560788473403,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 58,
+    "end_seconds": 59,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.8064720446023234,
+    "margin": 0.06449980595883209,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "C#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 59,
+    "end_seconds": 60,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "Dm",
+    "cosine_score": 0.6338778883218765,
+    "margin": 0.00020323481525974518,
+    "strongest_pitch_classes": [
+      "F",
+      "A",
+      "E",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 60,
+    "end_seconds": 61,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.6731331043825814,
+    "margin": 0.017193212448186612,
+    "strongest_pitch_classes": [
+      "E",
+      "A",
+      "G#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 61,
+    "end_seconds": 62,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "Dm",
+    "cosine_score": 0.6453433036804199,
+    "margin": 0.0014420302993261025,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "F",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 62,
+    "end_seconds": 63,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "D7",
+    "cosine_score": 0.6102034598588943,
+    "margin": 0.017252489924430847,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 63,
+    "end_seconds": 64,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "E7",
+    "cosine_score": 0.6259972080588341,
+    "margin": 0.006429538130760193,
+    "strongest_pitch_classes": [
+      "E",
+      "D#",
+      "A#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 64,
+    "end_seconds": 65,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "Am",
+    "cosine_score": 0.6492872089147568,
+    "margin": 0.016096648273980163,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "C",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 65,
+    "end_seconds": 66,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.8216500494842479,
+    "margin": 0.07407391706752275,
+    "strongest_pitch_classes": [
+      "A",
+      "C#",
+      "G#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 66,
+    "end_seconds": 67,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.8129670052534852,
+    "margin": 0.06511399625517988,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "G#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 67,
+    "end_seconds": 68,
+    "estimate": "Am",
+    "best_candidate": "Am",
+    "runner_up": "F7",
+    "cosine_score": 0.7014087683080178,
+    "margin": 0.04655178101048285,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "A#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 68,
+    "end_seconds": 69,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6110807284712791,
+    "margin": 0.018294990062713623,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 69,
+    "end_seconds": 70,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6165395826101303,
+    "margin": 0.025196433067321777,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 70,
+    "end_seconds": 71,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "D#",
+    "cosine_score": 0.6363952904939651,
+    "margin": 0.05608077518105781,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 71,
+    "end_seconds": 72,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.7696792855858803,
+    "margin": 0.0002879853817709943,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "C#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 72,
+    "end_seconds": 73,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "C7",
+    "cosine_score": 0.6312615424394608,
+    "margin": 0.07091782987117767,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 73,
+    "end_seconds": 74,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.8095815813886397,
+    "margin": 0.06170447485675068,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "G#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 74,
+    "end_seconds": 75,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "A7",
+    "cosine_score": 0.6240113340318203,
+    "margin": 0.019225846976041794,
+    "strongest_pitch_classes": [
+      "A",
+      "D#",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 75,
+    "end_seconds": 76,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6173016577959061,
+    "margin": 0.024373028427362442,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 76,
+    "end_seconds": 77,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "E",
+    "cosine_score": 0.6149331834167242,
+    "margin": 0.028416568623922833,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 77,
+    "end_seconds": 78,
+    "estimate": "unknown",
+    "best_candidate": "C#",
+    "runner_up": "A#7",
+    "cosine_score": 0.6480121095751928,
+    "margin": 0.0016735573386358338,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 78,
+    "end_seconds": 79,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.7163940789531675,
+    "margin": 0.041079600376984216,
+    "strongest_pitch_classes": [
+      "A",
+      "C#",
+      "A#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 79,
+    "end_seconds": 80,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.7139940385956658,
+    "margin": 0.03972002224728821,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 80,
+    "end_seconds": 81,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.668808401502529,
+    "margin": 0.027913887925306136,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "C#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 81,
+    "end_seconds": 82,
+    "estimate": "unknown",
+    "best_candidate": "Cm",
+    "runner_up": "G#",
+    "cosine_score": 0.6375002509552801,
+    "margin": 0.0035142824360757663,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "D#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 82,
+    "end_seconds": 83,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.731440523862382,
+    "margin": 0.0472192524368964,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 83,
+    "end_seconds": 84,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.7856121320891782,
+    "margin": 0.06871830246541444,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 84,
+    "end_seconds": 85,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "Am",
+    "cosine_score": 0.6568118388641473,
+    "margin": 0.009084752954654496,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 85,
+    "end_seconds": 86,
+    "estimate": "B7",
+    "best_candidate": "B7",
+    "runner_up": "F7",
+    "cosine_score": 0.6538016870617867,
+    "margin": 0.04132042080163956,
+    "strongest_pitch_classes": [
+      "A",
+      "F#",
+      "F",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 86,
+    "end_seconds": 87,
+    "estimate": "C#m",
+    "best_candidate": "C#m",
+    "runner_up": "A7",
+    "cosine_score": 0.695486392929137,
+    "margin": 0.04112162078815729,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "G",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 87,
+    "end_seconds": 88,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "A",
+    "cosine_score": 0.6085382252931595,
+    "margin": 0.008333858694082208,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 88,
+    "end_seconds": 89,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6328277960419655,
+    "margin": 0.017779305577278137,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "C#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 89,
+    "end_seconds": 90,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "Gm",
+    "cosine_score": 0.6669515445828438,
+    "margin": 0.06771838773653005,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "G",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 90,
+    "end_seconds": 91,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "Dm",
+    "cosine_score": 0.6617731228470802,
+    "margin": 0.003957687523573172,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "D",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 91,
+    "end_seconds": 92,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6447725370526314,
+    "margin": 0.006250835955142975,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "F#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 92,
+    "end_seconds": 93,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "F",
+    "cosine_score": 0.5667601674795151,
+    "margin": 0.006239173540769083,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 93,
+    "end_seconds": 94,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "G#",
+    "cosine_score": 0.6999440938234329,
+    "margin": 0.02241797723675243,
+    "strongest_pitch_classes": [
+      "G#",
+      "D#",
+      "C",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 94,
+    "end_seconds": 95,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#m",
+    "cosine_score": 0.734489984576933,
+    "margin": 0.02186579742089223,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "B",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 95,
+    "end_seconds": 96,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6699244529008865,
+    "margin": 0.05790087580680847,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "C#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 96,
+    "end_seconds": 97,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "F#m",
+    "cosine_score": 0.567638210952282,
+    "margin": 0.02222667598370487,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 97,
+    "end_seconds": 98,
+    "estimate": "unknown",
+    "best_candidate": "G#m",
+    "runner_up": "B7",
+    "cosine_score": 0.6174672512002424,
+    "margin": 0.018083382923169466,
+    "strongest_pitch_classes": [
+      "B",
+      "G#",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 98,
+    "end_seconds": 99,
+    "estimate": "G7",
+    "best_candidate": "G7",
+    "runner_up": "C7",
+    "cosine_score": 0.7292985841631889,
+    "margin": 0.06236230581998825,
+    "strongest_pitch_classes": [
+      "G",
+      "F",
+      "E",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 99,
+    "end_seconds": 100,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6407948508858681,
+    "margin": 0.057377174496650696,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 100,
+    "end_seconds": 101,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "D#",
+    "cosine_score": 0.7169984206557274,
+    "margin": 0.029353353110242564,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "F#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 101,
+    "end_seconds": 102,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.6256814450025558,
+    "margin": 0.0313014290420337,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 102,
+    "end_seconds": 103,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.7927654907107353,
+    "margin": 0.015786435528130638,
+    "strongest_pitch_classes": [
+      "A",
+      "C#",
+      "G#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 103,
+    "end_seconds": 104,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.6737706661224365,
+    "margin": 0.05645892617426762,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 104,
+    "end_seconds": 105,
+    "estimate": "unknown",
+    "best_candidate": "Am",
+    "runner_up": "A7",
+    "cosine_score": 0.617333265128114,
+    "margin": 0.012049643429496104,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 105,
+    "end_seconds": 106,
+    "estimate": "unknown",
+    "best_candidate": "Dm",
+    "runner_up": "A",
+    "cosine_score": 0.6403104870830428,
+    "margin": 0.006392724649611936,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "D",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 106,
+    "end_seconds": 107,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6177941560745239,
+    "margin": 0.04945463687181473,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 107,
+    "end_seconds": 108,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "Am",
+    "cosine_score": 0.6759639382362366,
+    "margin": 0.02140425090334941,
+    "strongest_pitch_classes": [
+      "E",
+      "A",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 108,
+    "end_seconds": 109,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "D#",
+    "cosine_score": 0.6810200922191143,
+    "margin": 0.11587636371220278,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 109,
+    "end_seconds": 110,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6592223718762398,
+    "margin": 0.020484119653701782,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "D#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 110,
+    "end_seconds": 111,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.7433463142491245,
+    "margin": 0.0046108992076777655,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "A",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 111,
+    "end_seconds": 112,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "A",
+    "cosine_score": 0.6694520860910416,
+    "margin": 0.00027309360077643063,
+    "strongest_pitch_classes": [
+      "E",
+      "A",
+      "G#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 112,
+    "end_seconds": 113,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.5687545724213123,
+    "margin": 0.0068907663226127625,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "D#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 113,
+    "end_seconds": 114,
+    "estimate": "Cm",
+    "best_candidate": "Cm",
+    "runner_up": "G#7",
+    "cosine_score": 0.7372353999739618,
+    "margin": 0.030232074750039084,
+    "strongest_pitch_classes": [
+      "G",
+      "D#",
+      "F#",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 114,
+    "end_seconds": 115,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "D7",
+    "cosine_score": 0.6465007737278938,
+    "margin": 0.029564492404460907,
+    "strongest_pitch_classes": [
+      "F",
+      "G",
+      "F#",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 115,
+    "end_seconds": 116,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "D#m",
+    "cosine_score": 0.6406381949782372,
+    "margin": 0.028223923849379884,
+    "strongest_pitch_classes": [
+      "A",
+      "D#",
+      "F#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 116,
+    "end_seconds": 117,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6457757204771042,
+    "margin": 0.012090340256690979,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "D",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 117,
+    "end_seconds": 118,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6844101306700877,
+    "margin": 0.010703532090204138,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 118,
+    "end_seconds": 119,
+    "estimate": "unknown",
+    "best_candidate": "C#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6742743626236916,
+    "margin": 0.0048644766211509705,
+    "strongest_pitch_classes": [
+      "G#",
+      "F",
+      "D",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 119,
+    "end_seconds": 120,
+    "estimate": "C#",
+    "best_candidate": "C#",
+    "runner_up": "C#7",
+    "cosine_score": 0.7800176844816678,
+    "margin": 0.0522840128164761,
+    "strongest_pitch_classes": [
+      "C#",
+      "G#",
+      "D",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 120,
+    "end_seconds": 121,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.6930236518383026,
+    "margin": 0.07834130467455669,
+    "strongest_pitch_classes": [
+      "C",
+      "E",
+      "C#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 121,
+    "end_seconds": 122,
+    "estimate": "unknown",
+    "best_candidate": "C#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6167172938585281,
+    "margin": 0.001297779381275177,
+    "strongest_pitch_classes": [
+      "C#",
+      "D",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 122,
+    "end_seconds": 123,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "D#",
+    "cosine_score": 0.7119316533207893,
+    "margin": 0.015010059125143638,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "D#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 123,
+    "end_seconds": 124,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.67353256046772,
+    "margin": 0.014711238443851471,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "G",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 124,
+    "end_seconds": 125,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "A#m",
+    "cosine_score": 0.6949808076024055,
+    "margin": 0.03928923304943066,
+    "strongest_pitch_classes": [
+      "A#",
+      "C#",
+      "D",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 125,
+    "end_seconds": 126,
+    "estimate": "unknown",
+    "best_candidate": "C#",
+    "runner_up": "A#7",
+    "cosine_score": 0.6996641361274061,
+    "margin": 0.01349384869711967,
+    "strongest_pitch_classes": [
+      "G#",
+      "C#",
+      "F",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 126,
+    "end_seconds": 127,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "G7",
+    "cosine_score": 0.6069338768720627,
+    "margin": 0.00801832228899002,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 127,
+    "end_seconds": 128,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6294784173369408,
+    "margin": 0.03783556818962097,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 128,
+    "end_seconds": 129,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "C7",
+    "cosine_score": 0.6428453661501408,
+    "margin": 0.055260010063648224,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 129,
+    "end_seconds": 130,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6284608691930771,
+    "margin": 0.022434033453464508,
+    "strongest_pitch_classes": [
+      "A",
+      "C#",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 130,
+    "end_seconds": 131,
+    "estimate": "unknown",
+    "best_candidate": "G#",
+    "runner_up": "G#7",
+    "cosine_score": 0.6525446741149792,
+    "margin": 0.00991160108307687,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "C",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 131,
+    "end_seconds": 132,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6798692047595978,
+    "margin": 0.027147799730300903,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "G",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 132,
+    "end_seconds": 133,
+    "estimate": "unknown",
+    "best_candidate": "D#m",
+    "runner_up": "B7",
+    "cosine_score": 0.6589688563267292,
+    "margin": 0.02906480222144736,
+    "strongest_pitch_classes": [
+      "D#",
+      "A#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 133,
+    "end_seconds": 134,
+    "estimate": "unknown",
+    "best_candidate": "C#",
+    "runner_up": "C#7",
+    "cosine_score": 0.6313316350886338,
+    "margin": 0.015591134698104137,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 134,
+    "end_seconds": 135,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#m",
+    "cosine_score": 0.6380035057663918,
+    "margin": 0.01223229267108672,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "F",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 135,
+    "end_seconds": 136,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6162024065852165,
+    "margin": 0.019725162535905838,
+    "strongest_pitch_classes": [
+      "A#",
+      "A",
+      "G",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 136,
+    "end_seconds": 137,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.713109854405546,
+    "margin": 0.017776246910714888,
+    "strongest_pitch_classes": [
+      "E",
+      "A",
+      "G#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 137,
+    "end_seconds": 138,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "F7",
+    "cosine_score": 0.6365565583109856,
+    "margin": 0.03400484472513199,
+    "strongest_pitch_classes": [
+      "C",
+      "B",
+      "A#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 138,
+    "end_seconds": 139,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6725414395332336,
+    "margin": 0.06698869168758392,
+    "strongest_pitch_classes": [
+      "G#",
+      "A#",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 139,
+    "end_seconds": 140,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6780495047569275,
+    "margin": 0.07557079195976257,
+    "strongest_pitch_classes": [
+      "D",
+      "G#",
+      "A",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 140,
+    "end_seconds": 141,
+    "estimate": "E",
+    "best_candidate": "E",
+    "runner_up": "Em",
+    "cosine_score": 0.6891915768767936,
+    "margin": 0.04768837372282286,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "B",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 141,
+    "end_seconds": 142,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6740637943148613,
+    "margin": 0.062350496649742126,
+    "strongest_pitch_classes": [
+      "G#",
+      "A#",
+      "A",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 142,
+    "end_seconds": 143,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "F7",
+    "cosine_score": 0.6383042186498642,
+    "margin": 0.012193966656923294,
+    "strongest_pitch_classes": [
+      "F",
+      "D#",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 143,
+    "end_seconds": 144,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6533998772501945,
+    "margin": 0.04126804322004318,
+    "strongest_pitch_classes": [
+      "G#",
+      "A#",
+      "G",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 144,
+    "end_seconds": 145,
+    "estimate": "F7",
+    "best_candidate": "F7",
+    "runner_up": "G#",
+    "cosine_score": 0.659275621175766,
+    "margin": 0.03216476243891253,
+    "strongest_pitch_classes": [
+      "D#",
+      "C",
+      "G#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 145,
+    "end_seconds": 146,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6255380474030972,
+    "margin": 0.038351330906152725,
+    "strongest_pitch_classes": [
+      "G#",
+      "F#",
+      "G",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 146,
+    "end_seconds": 147,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6283697634935379,
+    "margin": 0.012783944606781006,
+    "strongest_pitch_classes": [
+      "G#",
+      "D#",
+      "G",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 147,
+    "end_seconds": 148,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6396517157554626,
+    "margin": 0.040923357009887695,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "A#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 148,
+    "end_seconds": 149,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "B7",
+    "cosine_score": 0.6737867146730423,
+    "margin": 0.044141948223114014,
+    "strongest_pitch_classes": [
+      "F#",
+      "G#",
+      "C",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 149,
+    "end_seconds": 150,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6396765783429146,
+    "margin": 0.06262382119894028,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 150,
+    "end_seconds": 151,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.6646361127495766,
+    "margin": 0.06330253452232326,
+    "strongest_pitch_classes": [
+      "C",
+      "B",
+      "G",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 151,
+    "end_seconds": 152,
+    "estimate": "Em",
+    "best_candidate": "Em",
+    "runner_up": "C",
+    "cosine_score": 0.7938188693405319,
+    "margin": 0.06811177761084575,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "B",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 152,
+    "end_seconds": 153,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "Em",
+    "cosine_score": 0.7723887460353875,
+    "margin": 0.007764258012769587,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "E",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 153,
+    "end_seconds": 154,
+    "estimate": "C",
+    "best_candidate": "C",
+    "runner_up": "C7",
+    "cosine_score": 0.8172127480609812,
+    "margin": 0.043833727668086464,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "C",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 154,
+    "end_seconds": 155,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "Em",
+    "cosine_score": 0.8165718964806008,
+    "margin": 0.022510038657906684,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "C",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 155,
+    "end_seconds": 156,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "A7",
+    "cosine_score": 0.672048382461071,
+    "margin": 0.001683935523033142,
+    "strongest_pitch_classes": [
+      "E",
+      "G",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 156,
+    "end_seconds": 157,
+    "estimate": "E7",
+    "best_candidate": "E7",
+    "runner_up": "B7",
+    "cosine_score": 0.6460700780153275,
+    "margin": 0.03947532922029495,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 157,
+    "end_seconds": 158,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.8204122053831834,
+    "margin": 0.08835468985140504,
+    "strongest_pitch_classes": [
+      "C#",
+      "A",
+      "G#",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 158,
+    "end_seconds": 159,
+    "estimate": "A",
+    "best_candidate": "A",
+    "runner_up": "C#m",
+    "cosine_score": 0.8308213591277227,
+    "margin": 0.06828138088720004,
+    "strongest_pitch_classes": [
+      "C#",
+      "E",
+      "A",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 159,
+    "end_seconds": 160,
+    "estimate": "unknown",
+    "best_candidate": "A",
+    "runner_up": "A7",
+    "cosine_score": 0.7628212767252012,
+    "margin": 0.017229166866211454,
+    "strongest_pitch_classes": [
+      "C#",
+      "A",
+      "C",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 160,
+    "end_seconds": 161,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "C7",
+    "cosine_score": 0.6317748799920082,
+    "margin": 0.007500782608985901,
+    "strongest_pitch_classes": [
+      "C",
+      "F",
+      "E",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 161,
+    "end_seconds": 162,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "F7",
+    "cosine_score": 0.6757420897483826,
+    "margin": 0.008441917598247528,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 162,
+    "end_seconds": 163,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "Dm",
+    "cosine_score": 0.6140640303492546,
+    "margin": 0.007940471551384443,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 163,
+    "end_seconds": 164,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.7260654866695404,
+    "margin": 0.0053588783493587755,
+    "strongest_pitch_classes": [
+      "G",
+      "C",
+      "E",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 164,
+    "end_seconds": 165,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "Em",
+    "cosine_score": 0.7601612135704727,
+    "margin": 0.0026698277747276844,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "F#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 165,
+    "end_seconds": 166,
+    "estimate": "C",
+    "best_candidate": "C",
+    "runner_up": "C7",
+    "cosine_score": 0.8411987154841415,
+    "margin": 0.07706388003230014,
+    "strongest_pitch_classes": [
+      "G",
+      "C",
+      "E",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 166,
+    "end_seconds": 167,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "Em",
+    "cosine_score": 0.8126873327716083,
+    "margin": 0.02152470676969942,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "F#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 167,
+    "end_seconds": 168,
+    "estimate": "C",
+    "best_candidate": "C",
+    "runner_up": "Cm",
+    "cosine_score": 0.6930723551824384,
+    "margin": 0.03425057037895529,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "C",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 168,
+    "end_seconds": 169,
+    "estimate": "Em",
+    "best_candidate": "Em",
+    "runner_up": "D#",
+    "cosine_score": 0.669967165086385,
+    "margin": 0.04469411967482173,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 169,
+    "end_seconds": 170,
+    "estimate": "unknown",
+    "best_candidate": "D#m",
+    "runner_up": "F#",
+    "cosine_score": 0.6179204457112573,
+    "margin": 0.0075155527112336085,
+    "strongest_pitch_classes": [
+      "A#",
+      "F#",
+      "B",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 170,
+    "end_seconds": 171,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "C",
+    "cosine_score": 0.6417877235330894,
+    "margin": 0.020995477270533303,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 171,
+    "end_seconds": 172,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A#",
+    "cosine_score": 0.6695001050829887,
+    "margin": 0.042213904742433694,
+    "strongest_pitch_classes": [
+      "A#",
+      "F",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 172,
+    "end_seconds": 173,
+    "estimate": "D#m",
+    "best_candidate": "D#m",
+    "runner_up": "D#7",
+    "cosine_score": 0.727029298706267,
+    "margin": 0.04785337792179356,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 173,
+    "end_seconds": 174,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6622504442930222,
+    "margin": 0.06284286081790924,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "F",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 174,
+    "end_seconds": 175,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "C7",
+    "cosine_score": 0.631714329123497,
+    "margin": 0.019344918429851532,
+    "strongest_pitch_classes": [
+      "E",
+      "D#",
+      "F",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 175,
+    "end_seconds": 176,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "E7",
+    "cosine_score": 0.6366956755518913,
+    "margin": 0.006198197603225708,
+    "strongest_pitch_classes": [
+      "B",
+      "E",
+      "C",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 176,
+    "end_seconds": 177,
+    "estimate": "unknown",
+    "best_candidate": "Am",
+    "runner_up": "A#7",
+    "cosine_score": 0.6061131231290958,
+    "margin": 0.0005903564197681233,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 177,
+    "end_seconds": 178,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6324699372053146,
+    "margin": 0.0029349401593208313,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 178,
+    "end_seconds": 179,
+    "estimate": "unknown",
+    "best_candidate": "D7",
+    "runner_up": "A#m",
+    "cosine_score": 0.6481016576290131,
+    "margin": 0.012634779097877136,
+    "strongest_pitch_classes": [
+      "C#",
+      "D",
+      "A#",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 179,
+    "end_seconds": 180,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "Cm",
+    "cosine_score": 0.6170361023621331,
+    "margin": 0.017903017815228517,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "G",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 180,
+    "end_seconds": 181,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "D#",
+    "cosine_score": 0.6515213362872601,
+    "margin": 0.05500159527490334,
+    "strongest_pitch_classes": [
+      "A#",
+      "G#",
+      "A",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 181,
+    "end_seconds": 182,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "Am",
+    "cosine_score": 0.6192873120307922,
+    "margin": 0.03456145972030744,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 182,
+    "end_seconds": 183,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6511812284588814,
+    "margin": 0.043801166117191315,
+    "strongest_pitch_classes": [
+      "A#",
+      "A",
+      "F",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 183,
+    "end_seconds": 184,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "C7",
+    "cosine_score": 0.6146203353743597,
+    "margin": 0.00871952620554406,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 184,
+    "end_seconds": 185,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.703842468559742,
+    "margin": 0.12372583520683367,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "A#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 185,
+    "end_seconds": 186,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6303754523396492,
+    "margin": 0.03847558796405792,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 186,
+    "end_seconds": 187,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6667101085186005,
+    "margin": 0.0022060349583625793,
+    "strongest_pitch_classes": [
+      "A#",
+      "C",
+      "B",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 187,
+    "end_seconds": 188,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "C#",
+    "cosine_score": 0.653086744248867,
+    "margin": 0.023141332469336695,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 188,
+    "end_seconds": 189,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#m",
+    "cosine_score": 0.7265963345951887,
+    "margin": 0.02424454488456329,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "D#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 189,
+    "end_seconds": 190,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "B7",
+    "cosine_score": 0.6575253754854202,
+    "margin": 0.06715132296085358,
+    "strongest_pitch_classes": [
+      "D#",
+      "G#",
+      "F#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 190,
+    "end_seconds": 191,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6337437331676483,
+    "margin": 0.0035451725125312805,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 191,
+    "end_seconds": 192,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6834881096528702,
+    "margin": 0.02991470092999271,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 192,
+    "end_seconds": 193,
+    "estimate": "unknown",
+    "best_candidate": "Dm",
+    "runner_up": "A7",
+    "cosine_score": 0.6307254887743999,
+    "margin": 0.007854238860230622,
+    "strongest_pitch_classes": [
+      "A",
+      "D",
+      "G#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 193,
+    "end_seconds": 194,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.6951283819551398,
+    "margin": 0.0071537477306992114,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 194,
+    "end_seconds": 195,
+    "estimate": "unknown",
+    "best_candidate": "Dm",
+    "runner_up": "D",
+    "cosine_score": 0.7244032267529628,
+    "margin": 0.00040437571261420224,
+    "strongest_pitch_classes": [
+      "D",
+      "A",
+      "C#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 195,
+    "end_seconds": 196,
+    "estimate": "D",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.7239333807688129,
+    "margin": 0.03303786479739501,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 196,
+    "end_seconds": 197,
+    "estimate": "D",
+    "best_candidate": "D",
+    "runner_up": "D7",
+    "cosine_score": 0.7195353615084676,
+    "margin": 0.03986290795598313,
+    "strongest_pitch_classes": [
+      "D",
+      "A",
+      "C#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 197,
+    "end_seconds": 198,
+    "estimate": "unknown",
+    "best_candidate": "Dm",
+    "runner_up": "D",
+    "cosine_score": 0.699280169330909,
+    "margin": 0.005182531199364071,
+    "strongest_pitch_classes": [
+      "D",
+      "A",
+      "C#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 198,
+    "end_seconds": 199,
+    "estimate": "D",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.6742467098251378,
+    "margin": 0.030522455669683812,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 199,
+    "end_seconds": 200,
+    "estimate": "Gm",
+    "best_candidate": "Gm",
+    "runner_up": "G",
+    "cosine_score": 0.7296294234402612,
+    "margin": 0.08626473958688796,
+    "strongest_pitch_classes": [
+      "G",
+      "D",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 200,
+    "end_seconds": 201,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "A#7",
+    "cosine_score": 0.6698931088318016,
+    "margin": 0.01589518837825321,
+    "strongest_pitch_classes": [
+      "A#",
+      "D",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 201,
+    "end_seconds": 202,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.6754964413831924,
+    "margin": 0.0035601438881111003,
+    "strongest_pitch_classes": [
+      "A",
+      "D",
+      "G#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 202,
+    "end_seconds": 203,
+    "estimate": "D",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.7064138028047291,
+    "margin": 0.032461838249343344,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 203,
+    "end_seconds": 204,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.6865727186978232,
+    "margin": 0.004349163898389463,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 204,
+    "end_seconds": 205,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6141933128237724,
+    "margin": 0.07524438761174679,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 205,
+    "end_seconds": 206,
+    "estimate": "Dm",
+    "best_candidate": "Dm",
+    "runner_up": "D",
+    "cosine_score": 0.7096046053183681,
+    "margin": 0.06101012864451616,
+    "strongest_pitch_classes": [
+      "D",
+      "A",
+      "C#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 206,
+    "end_seconds": 207,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6399269197136164,
+    "margin": 0.03473288379609585,
+    "strongest_pitch_classes": [
+      "E",
+      "A#",
+      "B",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 207,
+    "end_seconds": 208,
+    "estimate": "F7",
+    "best_candidate": "F7",
+    "runner_up": "C7",
+    "cosine_score": 0.6574001833796501,
+    "margin": 0.03393468260765076,
+    "strongest_pitch_classes": [
+      "C",
+      "D#",
+      "B",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 208,
+    "end_seconds": 209,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6693800389766693,
+    "margin": 0.04189777374267578,
+    "strongest_pitch_classes": [
+      "F",
+      "D",
+      "G#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 209,
+    "end_seconds": 210,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E",
+    "cosine_score": 0.5956526473164558,
+    "margin": 0.017341513709351775,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 210,
+    "end_seconds": 211,
+    "estimate": "unknown",
+    "best_candidate": "F",
+    "runner_up": "D7",
+    "cosine_score": 0.5876720575455389,
+    "margin": 0.015616438335534055,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G#",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 211,
+    "end_seconds": 212,
+    "estimate": "unknown",
+    "best_candidate": "D7",
+    "runner_up": "F7",
+    "cosine_score": 0.6443160176277161,
+    "margin": 0.01968759298324585,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "F#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 212,
+    "end_seconds": 213,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "F#m",
+    "cosine_score": 0.6562135472618599,
+    "margin": 0.02317750850637268,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 213,
+    "end_seconds": 214,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "Em",
+    "cosine_score": 0.6087372507615898,
+    "margin": 0.019822755011832616,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "G",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 214,
+    "end_seconds": 215,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6435728892683983,
+    "margin": 0.04050781577825546,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 215,
+    "end_seconds": 216,
+    "estimate": "unknown",
+    "best_candidate": "D#m",
+    "runner_up": "D#",
+    "cosine_score": 0.6173169276713931,
+    "margin": 0.029828487997784148,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 216,
+    "end_seconds": 217,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "E7",
+    "cosine_score": 0.6058860048651695,
+    "margin": 0.005062535405158997,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "E",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 217,
+    "end_seconds": 218,
+    "estimate": "D#",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6903619203536178,
+    "margin": 0.04789323693200598,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 218,
+    "end_seconds": 219,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6512012556195259,
+    "margin": 0.0838952511548996,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 219,
+    "end_seconds": 220,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "F7",
+    "cosine_score": 0.6681020855903625,
+    "margin": 0.024677544832229614,
+    "strongest_pitch_classes": [
+      "C",
+      "F",
+      "E",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 220,
+    "end_seconds": 221,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "D#",
+    "cosine_score": 0.702030599117279,
+    "margin": 0.001424637430595621,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "G#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 221,
+    "end_seconds": 222,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "G7",
+    "cosine_score": 0.6279647648334503,
+    "margin": 0.046689920127391815,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "C",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 222,
+    "end_seconds": 223,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6587742120027542,
+    "margin": 0.015037767589092255,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "G",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 223,
+    "end_seconds": 224,
+    "estimate": "unknown",
+    "best_candidate": "E",
+    "runner_up": "G#m",
+    "cosine_score": 0.739691180395758,
+    "margin": 0.02050497933016504,
+    "strongest_pitch_classes": [
+      "B",
+      "G#",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 224,
+    "end_seconds": 225,
+    "estimate": "E",
+    "best_candidate": "E",
+    "runner_up": "G#m",
+    "cosine_score": 0.8128524107703241,
+    "margin": 0.05439044755623834,
+    "strongest_pitch_classes": [
+      "B",
+      "E",
+      "G#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 225,
+    "end_seconds": 226,
+    "estimate": "unknown",
+    "best_candidate": "E",
+    "runner_up": "G#m",
+    "cosine_score": 0.7884349417782881,
+    "margin": 0.009898502832939582,
+    "strongest_pitch_classes": [
+      "B",
+      "E",
+      "G#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 226,
+    "end_seconds": 227,
+    "estimate": "G#m",
+    "best_candidate": "G#m",
+    "runner_up": "E",
+    "cosine_score": 0.7786852225032905,
+    "margin": 0.05715959054970554,
+    "strongest_pitch_classes": [
+      "D#",
+      "B",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 227,
+    "end_seconds": 228,
+    "estimate": "unknown",
+    "best_candidate": "G#m",
+    "runner_up": "E",
+    "cosine_score": 0.7601456073848529,
+    "margin": 0.008271742950660355,
+    "strongest_pitch_classes": [
+      "B",
+      "G#",
+      "D#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 228,
+    "end_seconds": 229,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "D#",
+    "cosine_score": 0.6630313770090089,
+    "margin": 0.02930201582082903,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 229,
+    "end_seconds": 230,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "E",
+    "cosine_score": 0.7079813899501326,
+    "margin": 0.01705883415434717,
+    "strongest_pitch_classes": [
+      "B",
+      "A#",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 230,
+    "end_seconds": 231,
+    "estimate": "unknown",
+    "best_candidate": "E",
+    "runner_up": "G#m",
+    "cosine_score": 0.7823494069119337,
+    "margin": 0.025948372137725162,
+    "strongest_pitch_classes": [
+      "E",
+      "B",
+      "G#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 231,
+    "end_seconds": 232,
+    "estimate": "unknown",
+    "best_candidate": "G#m",
+    "runner_up": "E",
+    "cosine_score": 0.7631727428228422,
+    "margin": 0.02889018114298214,
+    "strongest_pitch_classes": [
+      "B",
+      "D#",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 232,
+    "end_seconds": 233,
+    "estimate": "E",
+    "best_candidate": "E",
+    "runner_up": "Em",
+    "cosine_score": 0.7551141352870341,
+    "margin": 0.04577741608102848,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 233,
+    "end_seconds": 234,
+    "estimate": "unknown",
+    "best_candidate": "G#m",
+    "runner_up": "E",
+    "cosine_score": 0.5796572316407222,
+    "margin": 0.010694530141005854,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 234,
+    "end_seconds": 235,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6089389696717262,
+    "margin": 0.005514852702617645,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "E",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 235,
+    "end_seconds": 236,
+    "estimate": "unknown",
+    "best_candidate": "C#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6188499927520752,
+    "margin": 0.009457051753997803,
+    "strongest_pitch_classes": [
+      "C#",
+      "A#",
+      "B",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 236,
+    "end_seconds": 237,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "G7",
+    "cosine_score": 0.5999435931444168,
+    "margin": 0.0033073797821998596,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 237,
+    "end_seconds": 238,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.6400493010878563,
+    "margin": 0.004776562129318984,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 238,
+    "end_seconds": 239,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "C7",
+    "cosine_score": 0.6392757445573807,
+    "margin": 0.0045891329646110535,
+    "strongest_pitch_classes": [
+      "E",
+      "C",
+      "B",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 239,
+    "end_seconds": 240,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6599056422710419,
+    "margin": 0.023927703499794006,
+    "strongest_pitch_classes": [
+      "B",
+      "C",
+      "C#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 240,
+    "end_seconds": 241,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "C7",
+    "cosine_score": 0.6057974845170975,
+    "margin": 0.015194572508335114,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 241,
+    "end_seconds": 242,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "E7",
+    "cosine_score": 0.6547684437243213,
+    "margin": 0.003786942979501662,
+    "strongest_pitch_classes": [
+      "B",
+      "G",
+      "E",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 242,
+    "end_seconds": 243,
+    "estimate": "unknown",
+    "best_candidate": "G#m",
+    "runner_up": "E",
+    "cosine_score": 0.7654281893756527,
+    "margin": 0.027065823205955075,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "B",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 243,
+    "end_seconds": 244,
+    "estimate": "E",
+    "best_candidate": "E",
+    "runner_up": "Em",
+    "cosine_score": 0.7783627233444486,
+    "margin": 0.04272462593216941,
+    "strongest_pitch_classes": [
+      "E",
+      "G#",
+      "D#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 244,
+    "end_seconds": 245,
+    "estimate": "unknown",
+    "best_candidate": "E",
+    "runner_up": "G#m",
+    "cosine_score": 0.7520152664556066,
+    "margin": 0.0007315636096933975,
+    "strongest_pitch_classes": [
+      "B",
+      "E",
+      "D#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 245,
+    "end_seconds": 246,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "E",
+    "cosine_score": 0.6676299882340226,
+    "margin": 0.00837523931946127,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 246,
+    "end_seconds": 247,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "G#",
+    "cosine_score": 0.6377570778131485,
+    "margin": 0.03558259804178021,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "D#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 247,
+    "end_seconds": 248,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "C7",
+    "cosine_score": 0.6446966296403849,
+    "margin": 0.007893218693062032,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "F",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 248,
+    "end_seconds": 249,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "D7",
+    "cosine_score": 0.642790213227272,
+    "margin": 0.004108890891075134,
+    "strongest_pitch_classes": [
+      "F#",
+      "A#",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 249,
+    "end_seconds": 250,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "D#m",
+    "cosine_score": 0.6780426129698753,
+    "margin": 0.01448914280732938,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "A",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 250,
+    "end_seconds": 251,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6784087605774403,
+    "margin": 0.006181728094816208,
+    "strongest_pitch_classes": [
+      "G#",
+      "D#",
+      "D",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 251,
+    "end_seconds": 252,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A#",
+    "cosine_score": 0.7257012575864792,
+    "margin": 0.06435992552117076,
+    "strongest_pitch_classes": [
+      "F",
+      "A#",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 252,
+    "end_seconds": 253,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "A#7",
+    "cosine_score": 0.5888168923556805,
+    "margin": 0.006562002003192902,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "F#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 253,
+    "end_seconds": 254,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6444833502173424,
+    "margin": 0.006126604974269867,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 254,
+    "end_seconds": 255,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6854421645402908,
+    "margin": 0.037667468190193176,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "A#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 255,
+    "end_seconds": 256,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6631072163581848,
+    "margin": 0.09147296845912933,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 256,
+    "end_seconds": 257,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "B7",
+    "cosine_score": 0.6050765936606115,
+    "margin": 0.002116513752240534,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 257,
+    "end_seconds": 258,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.6250184178352356,
+    "margin": 0.015866390105015116,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "F#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 258,
+    "end_seconds": 259,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "D#m",
+    "cosine_score": 0.7112039066851139,
+    "margin": 0.04817045630745309,
+    "strongest_pitch_classes": [
+      "D#",
+      "A#",
+      "D",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 259,
+    "end_seconds": 260,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "E7",
+    "cosine_score": 0.6504477262496948,
+    "margin": 0.04616576433181763,
+    "strongest_pitch_classes": [
+      "C",
+      "E",
+      "B",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 260,
+    "end_seconds": 261,
+    "estimate": "D#",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.6980420047610384,
+    "margin": 0.06556504538351116,
+    "strongest_pitch_classes": [
+      "G",
+      "D#",
+      "G#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 261,
+    "end_seconds": 262,
+    "estimate": "unknown",
+    "best_candidate": "C#m",
+    "runner_up": "C#",
+    "cosine_score": 0.7163328672603979,
+    "margin": 0.0019793357913562293,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "C#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 262,
+    "end_seconds": 263,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6057285703718662,
+    "margin": 0.012679874897003174,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 263,
+    "end_seconds": 264,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6441388502717018,
+    "margin": 0.012156646698713303,
+    "strongest_pitch_classes": [
+      "E",
+      "A#",
+      "F",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 264,
+    "end_seconds": 265,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "C7",
+    "cosine_score": 0.6568217873573303,
+    "margin": 0.026864558458328247,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "C",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 265,
+    "end_seconds": 266,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "D#",
+    "cosine_score": 0.6634370759129524,
+    "margin": 0.02679266163863181,
+    "strongest_pitch_classes": [
+      "D#",
+      "G#",
+      "D",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 266,
+    "end_seconds": 267,
+    "estimate": "B7",
+    "best_candidate": "B7",
+    "runner_up": "G#m",
+    "cosine_score": 0.6697057336568832,
+    "margin": 0.03890259249471961,
+    "strongest_pitch_classes": [
+      "B",
+      "G#",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 267,
+    "end_seconds": 268,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "D#m",
+    "cosine_score": 0.6619459390640259,
+    "margin": 0.0077430345998452665,
+    "strongest_pitch_classes": [
+      "D#",
+      "A#",
+      "G#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 268,
+    "end_seconds": 269,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G7",
+    "cosine_score": 0.6230932176113129,
+    "margin": 0.011274226009845734,
+    "strongest_pitch_classes": [
+      "F#",
+      "F",
+      "D#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 269,
+    "end_seconds": 270,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "A#m",
+    "cosine_score": 0.6898657977581024,
+    "margin": 0.003981200864963563,
+    "strongest_pitch_classes": [
+      "A#",
+      "F",
+      "C#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 270,
+    "end_seconds": 271,
+    "estimate": "Fm",
+    "best_candidate": "Fm",
+    "runner_up": "F",
+    "cosine_score": 0.741009275047793,
+    "margin": 0.038100652504726495,
+    "strongest_pitch_classes": [
+      "C",
+      "F",
+      "G#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 271,
+    "end_seconds": 272,
+    "estimate": "unknown",
+    "best_candidate": "F",
+    "runner_up": "C",
+    "cosine_score": 0.7013689613505414,
+    "margin": 0.007336627879135804,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "C",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 272,
+    "end_seconds": 273,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "C7",
+    "cosine_score": 0.665042114441772,
+    "margin": 0.013575402086158261,
+    "strongest_pitch_classes": [
+      "F",
+      "C",
+      "B",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 273,
+    "end_seconds": 274,
+    "estimate": "Am",
+    "best_candidate": "Am",
+    "runner_up": "F7",
+    "cosine_score": 0.7238169882190617,
+    "margin": 0.04846662019614301,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 274,
+    "end_seconds": 275,
+    "estimate": "unknown",
+    "best_candidate": "Am",
+    "runner_up": "F",
+    "cosine_score": 0.7455515181756842,
+    "margin": 0.027786374733182795,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "E",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 275,
+    "end_seconds": 276,
+    "estimate": "unknown",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.8067742918532553,
+    "margin": 0.01325806551036901,
+    "strongest_pitch_classes": [
+      "C",
+      "F",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 276,
+    "end_seconds": 277,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "A#m",
+    "cosine_score": 0.6837470312418503,
+    "margin": 0.044411264012857,
+    "strongest_pitch_classes": [
+      "F",
+      "A#",
+      "A",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 277,
+    "end_seconds": 278,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.68903449177742,
+    "margin": 0.014340441911672164,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "A",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 278,
+    "end_seconds": 279,
+    "estimate": "unknown",
+    "best_candidate": "F7",
+    "runner_up": "B7",
+    "cosine_score": 0.6409977078437805,
+    "margin": 0.014228254556655884,
+    "strongest_pitch_classes": [
+      "D#",
+      "A#",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 279,
+    "end_seconds": 280,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.7725522066344912,
+    "margin": 0.03387350118958099,
+    "strongest_pitch_classes": [
+      "C",
+      "F",
+      "E",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 280,
+    "end_seconds": 281,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "D#",
+    "cosine_score": 0.6676284968852997,
+    "margin": 0.07861991880677155,
+    "strongest_pitch_classes": [
+      "G",
+      "A#",
+      "F",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 281,
+    "end_seconds": 282,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.654997244477272,
+    "margin": 0.018452532565215174,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "F",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 282,
+    "end_seconds": 283,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.638705674558878,
+    "margin": 0.05078757181763649,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "D#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 283,
+    "end_seconds": 284,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "D",
+    "cosine_score": 0.6870280640061946,
+    "margin": 0.02688211069894153,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 284,
+    "end_seconds": 285,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "G7",
+    "cosine_score": 0.526115445420146,
+    "margin": 0.0008103717118501663,
+    "strongest_pitch_classes": [
+      "F#",
+      "G",
+      "G#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 285,
+    "end_seconds": 286,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.7002414092421532,
+    "margin": 0.09599251300096512,
+    "strongest_pitch_classes": [
+      "A#",
+      "G#",
+      "B",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 286,
+    "end_seconds": 287,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6407771930098534,
+    "margin": 0.0026055648922920227,
+    "strongest_pitch_classes": [
+      "D",
+      "D#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 287,
+    "end_seconds": 288,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6514303758740425,
+    "margin": 0.0007440969347953796,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "D#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 288,
+    "end_seconds": 289,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6218530535697937,
+    "margin": 0.014492802321910858,
+    "strongest_pitch_classes": [
+      "E",
+      "G#",
+      "D#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 289,
+    "end_seconds": 290,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6161877140402794,
+    "margin": 0.007344923913478851,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "C",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 290,
+    "end_seconds": 291,
+    "estimate": "D#",
+    "best_candidate": "D#",
+    "runner_up": "D#7",
+    "cosine_score": 0.7388894835858596,
+    "margin": 0.06843856148412353,
+    "strongest_pitch_classes": [
+      "G",
+      "D#",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 291,
+    "end_seconds": 292,
+    "estimate": "unknown",
+    "best_candidate": "C#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6225446611642838,
+    "margin": 0.0029288530349731445,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "G#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 292,
+    "end_seconds": 293,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G7",
+    "cosine_score": 0.641677625477314,
+    "margin": 0.02387411892414093,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "G#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 293,
+    "end_seconds": 294,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6757618635892868,
+    "margin": 0.06179084628820419,
+    "strongest_pitch_classes": [
+      "A#",
+      "A",
+      "C",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 294,
+    "end_seconds": 295,
+    "estimate": "unknown",
+    "best_candidate": "D#",
+    "runner_up": "A#7",
+    "cosine_score": 0.6501033814641775,
+    "margin": 0.0034649210068524727,
+    "strongest_pitch_classes": [
+      "A#",
+      "G#",
+      "B",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 295,
+    "end_seconds": 296,
+    "estimate": "unknown",
+    "best_candidate": "C",
+    "runner_up": "C7",
+    "cosine_score": 0.6671085317165033,
+    "margin": 0.0008786354691163734,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "G",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 296,
+    "end_seconds": 297,
+    "estimate": "unknown",
+    "best_candidate": "D#m",
+    "runner_up": "A#7",
+    "cosine_score": 0.6266377435407217,
+    "margin": 0.0031378508886868994,
+    "strongest_pitch_classes": [
+      "A#",
+      "D#",
+      "B",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 297,
+    "end_seconds": 298,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6253679618239403,
+    "margin": 0.01654672622680664,
+    "strongest_pitch_classes": [
+      "A#",
+      "G#",
+      "A",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 298,
+    "end_seconds": 299,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6635111570358276,
+    "margin": 0.09107043594121933,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "G",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 299,
+    "end_seconds": 300,
+    "estimate": "F7",
+    "best_candidate": "F7",
+    "runner_up": "Fm",
+    "cosine_score": 0.6814793646335602,
+    "margin": 0.03853903309864948,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 300,
+    "end_seconds": 301,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.735077513589248,
+    "margin": 0.034151083096427226,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "C",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 301,
+    "end_seconds": 302,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "F7",
+    "cosine_score": 0.7069828091502088,
+    "margin": 0.037714782202233677,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "A",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 302,
+    "end_seconds": 303,
+    "estimate": "unknown",
+    "best_candidate": "Fm",
+    "runner_up": "A#7",
+    "cosine_score": 0.6478251708721443,
+    "margin": 0.008669842598371114,
+    "strongest_pitch_classes": [
+      "F",
+      "G#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 303,
+    "end_seconds": 304,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "F7",
+    "cosine_score": 0.679189414214454,
+    "margin": 0.055333644580207175,
+    "strongest_pitch_classes": [
+      "F",
+      "A",
+      "E",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 304,
+    "end_seconds": 305,
+    "estimate": "F#7",
+    "best_candidate": "F#7",
+    "runner_up": "A7",
+    "cosine_score": 0.6073410883545876,
+    "margin": 0.059901222586631775,
+    "strongest_pitch_classes": [
+      "F",
+      "F#",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 305,
+    "end_seconds": 306,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "F7",
+    "cosine_score": 0.6866686184503605,
+    "margin": 0.042508086989121674,
+    "strongest_pitch_classes": [
+      "F",
+      "A",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 306,
+    "end_seconds": 307,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6119043231010437,
+    "margin": 0.0002356506884098053,
+    "strongest_pitch_classes": [
+      "A#",
+      "E",
+      "B",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 307,
+    "end_seconds": 308,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6343857496976852,
+    "margin": 0.004558444023132324,
+    "strongest_pitch_classes": [
+      "A#",
+      "G#",
+      "B",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 308,
+    "end_seconds": 309,
+    "estimate": "unknown",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.7806185828503514,
+    "margin": 0.027172003769856956,
+    "strongest_pitch_classes": [
+      "F",
+      "C",
+      "E",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 309,
+    "end_seconds": 310,
+    "estimate": "C",
+    "best_candidate": "C",
+    "runner_up": "F",
+    "cosine_score": 0.737750679401473,
+    "margin": 0.034601313808684475,
+    "strongest_pitch_classes": [
+      "F",
+      "C",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 310,
+    "end_seconds": 311,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "C7",
+    "cosine_score": 0.6609029024839401,
+    "margin": 0.03502388298511505,
+    "strongest_pitch_classes": [
+      "A",
+      "G",
+      "G#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 311,
+    "end_seconds": 312,
+    "estimate": "F7",
+    "best_candidate": "F7",
+    "runner_up": "Dm",
+    "cosine_score": 0.6762896627187729,
+    "margin": 0.04192805313963899,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "D",
+      "C"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 312,
+    "end_seconds": 313,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "F7",
+    "cosine_score": 0.7612263142310424,
+    "margin": 0.0705320528887553,
+    "strongest_pitch_classes": [
+      "F",
+      "A",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 313,
+    "end_seconds": 314,
+    "estimate": "unknown",
+    "best_candidate": "Fm",
+    "runner_up": "F",
+    "cosine_score": 0.6601832567366065,
+    "margin": 0.023868103728017176,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 314,
+    "end_seconds": 315,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.6688689765592809,
+    "margin": 0.039360245468661126,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "A",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 315,
+    "end_seconds": 316,
+    "estimate": "unknown",
+    "best_candidate": "Dm",
+    "runner_up": "F",
+    "cosine_score": 0.6895624388649966,
+    "margin": 0.00512143564965184,
+    "strongest_pitch_classes": [
+      "A",
+      "F",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 316,
+    "end_seconds": 317,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "Fm",
+    "cosine_score": 0.7390006884123865,
+    "margin": 0.06256677253296927,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 317,
+    "end_seconds": 318,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C7",
+    "cosine_score": 0.6460762098431587,
+    "margin": 0.038095295429229736,
+    "strongest_pitch_classes": [
+      "A#",
+      "B",
+      "A",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 318,
+    "end_seconds": 319,
+    "estimate": "unknown",
+    "best_candidate": "A#",
+    "runner_up": "F7",
+    "cosine_score": 0.6171914114392552,
+    "margin": 0.010528899613693632,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 319,
+    "end_seconds": 320,
+    "estimate": "unknown",
+    "best_candidate": "E7",
+    "runner_up": "F7",
+    "cosine_score": 0.6274004727602005,
+    "margin": 0.019889406859874725,
+    "strongest_pitch_classes": [
+      "E",
+      "D#",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 320,
+    "end_seconds": 321,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6438267454504967,
+    "margin": 0.002175629138946533,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 321,
+    "end_seconds": 322,
+    "estimate": "F",
+    "best_candidate": "F",
+    "runner_up": "A#7",
+    "cosine_score": 0.680558663430819,
+    "margin": 0.04568956290484383,
+    "strongest_pitch_classes": [
+      "F",
+      "A#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 322,
+    "end_seconds": 323,
+    "estimate": "unknown",
+    "best_candidate": "Fm",
+    "runner_up": "F",
+    "cosine_score": 0.6421529590354076,
+    "margin": 0.021788927923366397,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "G#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 323,
+    "end_seconds": 324,
+    "estimate": "F7",
+    "best_candidate": "F7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6247473359107971,
+    "margin": 0.033113256096839905,
+    "strongest_pitch_classes": [
+      "F",
+      "E",
+      "D#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 324,
+    "end_seconds": 325,
+    "estimate": "unknown",
+    "best_candidate": "G7",
+    "runner_up": "C7",
+    "cosine_score": 0.6143562495708466,
+    "margin": 0.009665332734584808,
+    "strongest_pitch_classes": [
+      "F",
+      "G",
+      "F#",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 325,
+    "end_seconds": 326,
+    "estimate": "Gm",
+    "best_candidate": "Gm",
+    "runner_up": "D#7",
+    "cosine_score": 0.6890986452246084,
+    "margin": 0.03604446001294992,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 326,
+    "end_seconds": 327,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "C",
+    "cosine_score": 0.7057545259594917,
+    "margin": 0.05063036616195271,
+    "strongest_pitch_classes": [
+      "G",
+      "C",
+      "F#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 327,
+    "end_seconds": 328,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6681731417775154,
+    "margin": 0.017073646187782288,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "C#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 328,
+    "end_seconds": 329,
+    "estimate": "G7",
+    "best_candidate": "G7",
+    "runner_up": "A7",
+    "cosine_score": 0.6637230068445206,
+    "margin": 0.05200023204088211,
+    "strongest_pitch_classes": [
+      "D",
+      "F",
+      "G",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 329,
+    "end_seconds": 330,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A",
+    "cosine_score": 0.6495238766074181,
+    "margin": 0.022486618156108307,
+    "strongest_pitch_classes": [
+      "A",
+      "E",
+      "G#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 330,
+    "end_seconds": 331,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "G",
+    "cosine_score": 0.6454683701447002,
+    "margin": 0.02481679893405153,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "D",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 331,
+    "end_seconds": 332,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "F7",
+    "cosine_score": 0.6103878989815712,
+    "margin": 0.012881316244602203,
+    "strongest_pitch_classes": [
+      "E",
+      "F",
+      "D#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 332,
+    "end_seconds": 333,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6274464204907417,
+    "margin": 0.01451282948255539,
+    "strongest_pitch_classes": [
+      "D",
+      "D#",
+      "C#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 333,
+    "end_seconds": 334,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.669624388217926,
+    "margin": 0.028348848223686218,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "C#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 334,
+    "end_seconds": 335,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.5927537754178047,
+    "margin": 0.007649907567108594,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "G#",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 335,
+    "end_seconds": 336,
+    "estimate": "F#7",
+    "best_candidate": "F#7",
+    "runner_up": "G7",
+    "cosine_score": 0.6265195608139038,
+    "margin": 0.1007610522210598,
+    "strongest_pitch_classes": [
+      "F#",
+      "F",
+      "E",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 336,
+    "end_seconds": 337,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6536225527524948,
+    "margin": 0.05468790978193283,
+    "strongest_pitch_classes": [
+      "D#",
+      "E",
+      "F",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 337,
+    "end_seconds": 338,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "A#",
+    "cosine_score": 0.7011682242155075,
+    "margin": 0.06876781490441886,
+    "strongest_pitch_classes": [
+      "A#",
+      "D",
+      "A",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 338,
+    "end_seconds": 339,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "G#7",
+    "cosine_score": 0.6459990218281746,
+    "margin": 0.00588206946849823,
+    "strongest_pitch_classes": [
+      "G#",
+      "D",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 339,
+    "end_seconds": 340,
+    "estimate": "unknown",
+    "best_candidate": "G#",
+    "runner_up": "G#7",
+    "cosine_score": 0.6800210759331249,
+    "margin": 0.014310492603924141,
+    "strongest_pitch_classes": [
+      "C",
+      "G#",
+      "D",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 340,
+    "end_seconds": 341,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#7",
+    "cosine_score": 0.6725560426712036,
+    "margin": 0.04108605533838272,
+    "strongest_pitch_classes": [
+      "G#",
+      "F",
+      "F#",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 341,
+    "end_seconds": 342,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "E7",
+    "cosine_score": 0.635049618780613,
+    "margin": 0.04047022759914398,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 342,
+    "end_seconds": 343,
+    "estimate": "unknown",
+    "best_candidate": "C7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6303751319646835,
+    "margin": 0.01190880686044693,
+    "strongest_pitch_classes": [
+      "A#",
+      "E",
+      "F",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 343,
+    "end_seconds": 344,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#m",
+    "cosine_score": 0.6357881799340248,
+    "margin": 0.002267850439340746,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "E",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 344,
+    "end_seconds": 345,
+    "estimate": "G#",
+    "best_candidate": "G#",
+    "runner_up": "G#7",
+    "cosine_score": 0.7005417818935616,
+    "margin": 0.03160115208346681,
+    "strongest_pitch_classes": [
+      "D#",
+      "G#",
+      "A",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 345,
+    "end_seconds": 346,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "G#7",
+    "cosine_score": 0.6385313346048573,
+    "margin": 0.02716064443790711,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "D#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 346,
+    "end_seconds": 347,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "Fm",
+    "cosine_score": 0.6780571490526199,
+    "margin": 0.06845240428839783,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "F",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 347,
+    "end_seconds": 348,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6811174303293228,
+    "margin": 0.03802900016307831,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 348,
+    "end_seconds": 349,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6386394575238228,
+    "margin": 0.024367153644561768,
+    "strongest_pitch_classes": [
+      "C#",
+      "F",
+      "F#",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 349,
+    "end_seconds": 350,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "C#",
+    "cosine_score": 0.643583819270134,
+    "margin": 0.03560301254205911,
+    "strongest_pitch_classes": [
+      "G#",
+      "F",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 350,
+    "end_seconds": 351,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "G#",
+    "cosine_score": 0.6467451453208923,
+    "margin": 0.07207702367325286,
+    "strongest_pitch_classes": [
+      "C#",
+      "D",
+      "D#",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 351,
+    "end_seconds": 352,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "G#",
+    "cosine_score": 0.6292283982038498,
+    "margin": 0.07002807987396675,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 352,
+    "end_seconds": 353,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.678646519780159,
+    "margin": 0.031334370374679565,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 353,
+    "end_seconds": 354,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "E7",
+    "cosine_score": 0.6349339857697487,
+    "margin": 0.00234849750995636,
+    "strongest_pitch_classes": [
+      "D",
+      "D#",
+      "G#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 354,
+    "end_seconds": 355,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "F#7",
+    "cosine_score": 0.6828310324572315,
+    "margin": 0.01952133912074472,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "D",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 355,
+    "end_seconds": 356,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Bm",
+    "cosine_score": 0.7304852945339781,
+    "margin": 0.007079771055617856,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 356,
+    "end_seconds": 357,
+    "estimate": "unknown",
+    "best_candidate": "Bm",
+    "runner_up": "G",
+    "cosine_score": 0.7112968784881302,
+    "margin": 0.024095606469211717,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "F#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 357,
+    "end_seconds": 358,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Bm",
+    "cosine_score": 0.7276750196918629,
+    "margin": 0.02272928233725169,
+    "strongest_pitch_classes": [
+      "G",
+      "D",
+      "F#",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 358,
+    "end_seconds": 359,
+    "estimate": "G",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7522572225550377,
+    "margin": 0.03285246606525383,
+    "strongest_pitch_classes": [
+      "D",
+      "G",
+      "C#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 359,
+    "end_seconds": 360,
+    "estimate": "G",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.6935113845420624,
+    "margin": 0.03004785427257861,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 360,
+    "end_seconds": 361,
+    "estimate": "G7",
+    "best_candidate": "G7",
+    "runner_up": "A#7",
+    "cosine_score": 0.7096572518348694,
+    "margin": 0.04428622126579285,
+    "strongest_pitch_classes": [
+      "F",
+      "G",
+      "F#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 361,
+    "end_seconds": 362,
+    "estimate": "D",
+    "best_candidate": "D",
+    "runner_up": "D7",
+    "cosine_score": 0.7130085776596172,
+    "margin": 0.06855076616991596,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 362,
+    "end_seconds": 363,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "F#7",
+    "cosine_score": 0.5635113507419369,
+    "margin": 0.0029312461524746425,
+    "strongest_pitch_classes": [
+      "C#",
+      "D",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 363,
+    "end_seconds": 364,
+    "estimate": "unknown",
+    "best_candidate": "D#m",
+    "runner_up": "F#7",
+    "cosine_score": 0.6518025457886699,
+    "margin": 0.01407605633416209,
+    "strongest_pitch_classes": [
+      "F#",
+      "A#",
+      "E",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 364,
+    "end_seconds": 365,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F#",
+    "cosine_score": 0.6574631184339523,
+    "margin": 0.007112257622732043,
+    "strongest_pitch_classes": [
+      "A#",
+      "F#",
+      "C#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 365,
+    "end_seconds": 366,
+    "estimate": "unknown",
+    "best_candidate": "B7",
+    "runner_up": "D#7",
+    "cosine_score": 0.6151213198900223,
+    "margin": 0.022710159420967102,
+    "strongest_pitch_classes": [
+      "A",
+      "A#",
+      "G",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 366,
+    "end_seconds": 367,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6407741233706474,
+    "margin": 0.01144874095916748,
+    "strongest_pitch_classes": [
+      "A#",
+      "E",
+      "D#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 367,
+    "end_seconds": 368,
+    "estimate": "G#7",
+    "best_candidate": "G#7",
+    "runner_up": "G#m",
+    "cosine_score": 0.6604248732328415,
+    "margin": 0.03639338850017504,
+    "strongest_pitch_classes": [
+      "G#",
+      "A",
+      "D#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 368,
+    "end_seconds": 369,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.6594048365950584,
+    "margin": 0.0901146202770644,
+    "strongest_pitch_classes": [
+      "A",
+      "G#",
+      "A#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 369,
+    "end_seconds": 370,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6000479981303215,
+    "margin": 0.02776334062218666,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 370,
+    "end_seconds": 371,
+    "estimate": "unknown",
+    "best_candidate": "G#7",
+    "runner_up": "A#7",
+    "cosine_score": 0.6314212381839752,
+    "margin": 0.008348852396011353,
+    "strongest_pitch_classes": [
+      "G#",
+      "A#",
+      "A",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 371,
+    "end_seconds": 372,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "F#7",
+    "cosine_score": 0.6606318764388561,
+    "margin": 0.04430365189909935,
+    "strongest_pitch_classes": [
+      "A#",
+      "F",
+      "G#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 372,
+    "end_seconds": 373,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "Gm",
+    "cosine_score": 0.622356966137886,
+    "margin": 0.0008728513816502748,
+    "strongest_pitch_classes": [
+      "G",
+      "G#",
+      "A#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 373,
+    "end_seconds": 374,
+    "estimate": "G",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7473818123134156,
+    "margin": 0.03578851523518989,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 374,
+    "end_seconds": 375,
+    "estimate": "G",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7311958233455238,
+    "margin": 0.04357169166150843,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 375,
+    "end_seconds": 376,
+    "estimate": "Gm",
+    "best_candidate": "Gm",
+    "runner_up": "D",
+    "cosine_score": 0.7275718674506391,
+    "margin": 0.0494250565564045,
+    "strongest_pitch_classes": [
+      "A",
+      "D",
+      "A#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 376,
+    "end_seconds": 377,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "A#",
+    "cosine_score": 0.6586306735535626,
+    "margin": 0.01389052898105858,
+    "strongest_pitch_classes": [
+      "D",
+      "A#",
+      "C#",
+      "B"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 377,
+    "end_seconds": 378,
+    "estimate": "G",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7168991033788823,
+    "margin": 0.031305879305240314,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "D",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 378,
+    "end_seconds": 379,
+    "estimate": "unknown",
+    "best_candidate": "Fm",
+    "runner_up": "G#7",
+    "cosine_score": 0.6419490376364311,
+    "margin": 0.022531165356548644,
+    "strongest_pitch_classes": [
+      "F#",
+      "G#",
+      "F",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 379,
+    "end_seconds": 380,
+    "estimate": "E7",
+    "best_candidate": "E7",
+    "runner_up": "A7",
+    "cosine_score": 0.6916865184903145,
+    "margin": 0.057562731206417084,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "E",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 380,
+    "end_seconds": 381,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "G",
+    "cosine_score": 0.6462902543385878,
+    "margin": 3.257597676342705e-05,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 381,
+    "end_seconds": 382,
+    "estimate": "unknown",
+    "best_candidate": "A#7",
+    "runner_up": "C#",
+    "cosine_score": 0.6043429598212242,
+    "margin": 0.01295614831959313,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 382,
+    "end_seconds": 383,
+    "estimate": "unknown",
+    "best_candidate": "A7",
+    "runner_up": "E7",
+    "cosine_score": 0.6801237910985947,
+    "margin": 0.010738052427768707,
+    "strongest_pitch_classes": [
+      "D",
+      "E",
+      "G",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 383,
+    "end_seconds": 384,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "B7",
+    "cosine_score": 0.6608921885490417,
+    "margin": 0.021684646606445312,
+    "strongest_pitch_classes": [
+      "D#",
+      "D",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 384,
+    "end_seconds": 385,
+    "estimate": "A7",
+    "best_candidate": "A7",
+    "runner_up": "E7",
+    "cosine_score": 0.653316006064415,
+    "margin": 0.03876572102308273,
+    "strongest_pitch_classes": [
+      "G#",
+      "E",
+      "G",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 385,
+    "end_seconds": 386,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "D",
+    "cosine_score": 0.6286676230699586,
+    "margin": 0.01630619273055889,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 386,
+    "end_seconds": 387,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7072311402130048,
+    "margin": 0.027115097973395397,
+    "strongest_pitch_classes": [
+      "D",
+      "G",
+      "C#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 387,
+    "end_seconds": 388,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7340385322117771,
+    "margin": 0.024351904085416543,
+    "strongest_pitch_classes": [
+      "D",
+      "G",
+      "C#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 388,
+    "end_seconds": 389,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Bm",
+    "cosine_score": 0.6845906944097713,
+    "margin": 0.015563410561853175,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 389,
+    "end_seconds": 390,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7349440781212428,
+    "margin": 0.019140242486654246,
+    "strongest_pitch_classes": [
+      "D",
+      "G",
+      "C#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 390,
+    "end_seconds": 391,
+    "estimate": "unknown",
+    "best_candidate": "Em",
+    "runner_up": "C",
+    "cosine_score": 0.7075868304766544,
+    "margin": 0.019381239330464428,
+    "strongest_pitch_classes": [
+      "G",
+      "E",
+      "D",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 391,
+    "end_seconds": 392,
+    "estimate": "unknown",
+    "best_candidate": "Bm",
+    "runner_up": "G",
+    "cosine_score": 0.6523681968902734,
+    "margin": 0.00010039061741784483,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "F#",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 392,
+    "end_seconds": 393,
+    "estimate": "Gm",
+    "best_candidate": "Gm",
+    "runner_up": "D#7",
+    "cosine_score": 0.7402262987780868,
+    "margin": 0.06998447349551307,
+    "strongest_pitch_classes": [
+      "G",
+      "D",
+      "C#",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 393,
+    "end_seconds": 394,
+    "estimate": "D#7",
+    "best_candidate": "D#7",
+    "runner_up": "A7",
+    "cosine_score": 0.655482180416584,
+    "margin": 0.03670427203178406,
+    "strongest_pitch_classes": [
+      "G",
+      "F#",
+      "D#",
+      "D"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 394,
+    "end_seconds": 395,
+    "estimate": "A#7",
+    "best_candidate": "A#7",
+    "runner_up": "Fm",
+    "cosine_score": 0.686374843120575,
+    "margin": 0.03704279781080988,
+    "strongest_pitch_classes": [
+      "F",
+      "G#",
+      "F#",
+      "A"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 395,
+    "end_seconds": 396,
+    "estimate": "unknown",
+    "best_candidate": "C#",
+    "runner_up": "C#7",
+    "cosine_score": 0.6356618612162983,
+    "margin": 0.0013719483368312968,
+    "strongest_pitch_classes": [
+      "G#",
+      "G",
+      "A",
+      "F"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 396,
+    "end_seconds": 397,
+    "estimate": "unknown",
+    "best_candidate": "D#7",
+    "runner_up": "D7",
+    "cosine_score": 0.6244906410574913,
+    "margin": 0.008530199527740479,
+    "strongest_pitch_classes": [
+      "G",
+      "D",
+      "A",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 397,
+    "end_seconds": 398,
+    "estimate": "unknown",
+    "best_candidate": "G",
+    "runner_up": "Gm",
+    "cosine_score": 0.7123167263723165,
+    "margin": 0.012924278966999436,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "G",
+      "F#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 398,
+    "end_seconds": 399,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "G",
+    "cosine_score": 0.5893693678827101,
+    "margin": 0.01222370404562012,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "E",
+      "G"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 399,
+    "end_seconds": 400,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "Gm",
+    "cosine_score": 0.6771704951485464,
+    "margin": 0.00012285354501051504,
+    "strongest_pitch_classes": [
+      "D",
+      "G",
+      "A",
+      "C#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 400,
+    "end_seconds": 401,
+    "estimate": "unknown",
+    "best_candidate": "Gm",
+    "runner_up": "A#7",
+    "cosine_score": 0.7230365584934257,
+    "margin": 0.0245101238930725,
+    "strongest_pitch_classes": [
+      "A#",
+      "D",
+      "G",
+      "G#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 401,
+    "end_seconds": 402,
+    "estimate": "unknown",
+    "best_candidate": "D",
+    "runner_up": "Dm",
+    "cosine_score": 0.711318571430269,
+    "margin": 0.014739891761974433,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "A#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 402,
+    "end_seconds": 403,
+    "estimate": "C7",
+    "best_candidate": "C7",
+    "runner_up": "A7",
+    "cosine_score": 0.6950955241918564,
+    "margin": 0.07915737479925156,
+    "strongest_pitch_classes": [
+      "A#",
+      "G",
+      "F",
+      "E"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 403,
+    "end_seconds": 404,
+    "estimate": "unknown",
+    "best_candidate": "D7",
+    "runner_up": "E7",
+    "cosine_score": 0.6140732690691948,
+    "margin": 0.014894627034664154,
+    "strongest_pitch_classes": [
+      "D",
+      "C#",
+      "A",
+      "D#"
+    ],
+    "quiet": false
+  },
+  {
+    "start_seconds": 404,
+    "end_seconds": 405,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.5933889821171761,
+    "margin": 0.011431097984313965,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  },
+  {
+    "start_seconds": 405,
+    "end_seconds": 406,
+    "estimate": "unknown",
+    "best_candidate": "F#7",
+    "runner_up": "F7",
+    "cosine_score": 0.5930953770875931,
+    "margin": 0.010686494410037994,
+    "strongest_pitch_classes": [
+      "E",
+      "C#",
+      "D",
+      "D#"
+    ],
+    "quiet": true
+  }
+]

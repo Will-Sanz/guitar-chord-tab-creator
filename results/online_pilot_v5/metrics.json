@@ -1,0 +1,901 @@
+{
+  "protocol": {
+    "created_date": "2026-11-01",
+    "purpose": "Source-disjoint three-chord online-training development benchmark",
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ],
+    "status": "Development experiment; source labels use visible teaching captions and held shapes, not a verified exact voicing annotation. Tony source has no explicit metadata license; local analysis only, no media redistribution.",
+    "frozen_before_first_run": true,
+    "hypotheses": [
+      "Adding a balanced C/D/G instructor with a close-up neck view may reduce single-instructor coverage failure.",
+      "Compare Andy-only versus Andy plus Tony using the same four unaligned representations, 3-NN, and original validation frames.",
+      "Intervals and a shared text-free crop selected from source labels and visual review before any visual-model scoring. No alignment, weight search, smoothing, or classifier change."
+    ],
+    "fixed_settings": {
+      "sample_hz": 2,
+      "k": 3,
+      "smoothing": false,
+      "edge_weight_comparison": [
+        0,
+        1
+      ]
+    },
+    "scope": "C, D, G only; same standard-tuning open-chord task. Manual localization remains. No audio inputs or labels inside classifier crops.",
+    "split_rule": "All Andy lessons and all Tony Lesson3 intervals train only. All original Will recordings remain validation only. iPlayMusic footage remains unscored. No blind test performed.",
+    "online_sources": [
+      {
+        "video": "data/online_pilot/videos/09_G_Major_Guitar_Chord_512kb.mp4",
+        "source_url": "https://archive.org/details/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2",
+        "download_url": "https://archive.org/download/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2/09_G_Major_Guitar_Chord_512kb.mp4",
+        "title": "Beginner Guitar Lesson Series From iPlayMusic",
+        "creator": "iPlayMusic Inc.",
+        "license_as_listed": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+        "md5_from_archive": "252b6f5ff81dcf89fb0acc69addb6b97",
+        "sha256": "5aa7862fcb673779641a66f4eacb499e8d31fbfa9568b57f353e7526d2f6c902",
+        "bytes": 2343809,
+        "role": "reserved_not_scored",
+        "metadata_file": "data/online_pilot/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/10_D_Major_Guitar_Chord_512kb.mp4",
+        "source_url": "https://archive.org/details/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2",
+        "download_url": "https://archive.org/download/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2/10_D_Major_Guitar_Chord_512kb.mp4",
+        "title": "Beginner Guitar Lesson Series From iPlayMusic",
+        "creator": "iPlayMusic Inc.",
+        "license_as_listed": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+        "md5_from_archive": "93395369b5c6094f939ef575602bb089",
+        "sha256": "a9f3d91f31fdac1e3830cd14278ba2698327ebf1520827c899fbb63cc3665dc3",
+        "bytes": 2898475,
+        "role": "reserved_not_scored",
+        "metadata_file": "data/online_pilot/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/15_Guitar_Chord_Transitions_512kb.mp4",
+        "source_url": "https://archive.org/details/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2",
+        "download_url": "https://archive.org/download/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2/15_Guitar_Chord_Transitions_512kb.mp4",
+        "title": "Beginner Guitar Lesson Series From iPlayMusic",
+        "creator": "iPlayMusic Inc.",
+        "license_as_listed": "http://creativecommons.org/licenses/by-nc-sa/2.5/",
+        "md5_from_archive": "a3ae50cecda8dc9e049be95e75c3835e",
+        "sha256": "36f2edfc4bd75976ec5facdfc87a08b7225e0c85a316ad5b56ee8a4a89739450",
+        "bytes": 8084818,
+        "role": "reserved_not_scored",
+        "metadata_file": "data/online_pilot/iPlayMusicIncBeginnerGuitarLessonSeriesFromiPlayMusic_2.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/Rhythm-guitar-lesson.mp4",
+        "source_url": "https://archive.org/details/RhythmGuitarLesson",
+        "download_url": "https://archive.org/download/RhythmGuitarLesson/Rhythm-guitar-lesson.mp4",
+        "title": "Rhythm Guitar Lesson by Aaron Wolf",
+        "creator": "Aaron Wolf",
+        "license_as_listed": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "md5_from_archive": "b5b9dc16a80df9ebc3dce445d331f4b0",
+        "sha256": "caf7985669fbfb8a45c4684764501de9e12a185dd730e0752bed9d23538b6789",
+        "bytes": 22450663,
+        "role": "candidate_not_scored",
+        "metadata_file": "data/online_pilot/RhythmGuitarLesson.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+        "source_url": "https://archive.org/details/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463",
+        "download_url": "https://archive.org/download/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+        "title": "Beginners Guitar Lesson Part 2 D Major Chord",
+        "creator": "Andy Stocks Guitar School",
+        "license_as_listed": "http://creativecommons.org/licenses/publicdomain/",
+        "md5_from_archive": "64a61b4e5923170e6b79644b2bd6cce6",
+        "sha256": "02570ef06b230a8542df145d044d1fd55e185892b05fb225fbc455dc309ba78f",
+        "bytes": 7094588,
+        "role": "train",
+        "metadata_file": "data/online_pilot/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+        "source_url": "https://archive.org/details/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981",
+        "download_url": "https://archive.org/download/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+        "title": "Beginners Guitar Lesson Part 4 G Major Chord",
+        "creator": "Andy Stocks Guitar School",
+        "license_as_listed": "http://creativecommons.org/licenses/publicdomain/",
+        "md5_from_archive": "f6973e72a27ec619318fff2272072834",
+        "sha256": "d1afa88bdbe25f050c74ec2a6b6a091abde838fecb82bd0b6ccad9911ba54374",
+        "bytes": 6777135,
+        "role": "train",
+        "metadata_file": "data/online_pilot/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+        "source_url": "https://archive.org/details/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102",
+        "download_url": "https://archive.org/download/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+        "title": "Beginners Guitar Lesson Part 5 C Major Chord",
+        "creator": "Andy Stocks Guitar School",
+        "license_as_listed": "http://creativecommons.org/licenses/publicdomain/",
+        "md5_from_archive": "a4357d83b22e0a98eda8b41c48b69011",
+        "sha256": "658e3fdc677542fdbc3990dc740f15b6f2e9d1b7ecf13e87379bae711a08b0f9",
+        "bytes": 22282469,
+        "role": "train",
+        "metadata_file": "data/online_pilot/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/guitarmajorchords_512kb.mp4",
+        "source_url": "https://archive.org/details/guitarmajorchords",
+        "download_url": "https://archive.org/download/guitarmajorchords/guitarmajorchords_512kb.mp4",
+        "title": "Guitar Major Chords",
+        "creator": "Phil Shapiro",
+        "license_as_listed": "No explicit license in item metadata; excluded from training and scored evaluation",
+        "md5_from_archive": "fb2261f63b2c1c2c4a13d66d1363d007",
+        "sha256": "3f428ddb81b5840a151712e47f2a78ff3eea6032ecf2f001e39934c023003c90",
+        "bytes": 28531092,
+        "role": "candidate_not_scored",
+        "metadata_file": "data/online_pilot/guitarmajorchords.metadata.json"
+      },
+      {
+        "video": "data/online_pilot/videos/guitarminorchords_512kb.mp4",
+        "source_url": "https://archive.org/details/guitarminorchords",
+        "download_url": "https://archive.org/download/guitarminorchords/guitarminorchords_512kb.mp4",
+        "title": "Guitar Minor Chords",
+        "creator": "Phil Shapiro",
+        "license_as_listed": "http://creativecommons.org/licenses/publicdomain/",
+        "md5_from_archive": "f5c5cd916c422e2a4d958f2b98ab8517",
+        "sha256": "c3235b32c9f88f4dd4cfb9674242e0778433fee2f788a9484b6b32b977351ef4",
+        "bytes": 23575135,
+        "role": "candidate_not_scored",
+        "metadata_file": "data/online_pilot/guitarminorchords.metadata.json"
+      },
+      {
+        "creator": "Tony Valley; production M-Pact TV",
+        "title": "Guitar Lessons with Tony Valley - #3 More Chords & Strumming!",
+        "source_url": "https://archive.org/details/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming",
+        "original_youtube_url": "https://www.youtube.com/watch?v=PBv1Wf6PtsY",
+        "download_url": "https://archive.org/download/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+        "license_as_listed": "No explicit license in item metadata. Local educational analysis only; do not redistribute media or imply an open license.",
+        "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+        "bytes": 113498320,
+        "md5_from_archive": "27f3cb58878536c0903affa8a8ecda06",
+        "sha256": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+        "source_metadata_file": "data/online_pilot/new_sources/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.metadata.json",
+        "role": "train_local_only"
+      }
+    ],
+    "local_sources": [
+      {
+        "video": "data/recorded_strums/clips/G_strum1.mp4",
+        "sha256": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+        "original_source_sha256": "e2c7b9f2f05d22010843f5357a1854f3c607c9d6d6b227f50fbe6bd65b6b1fb7"
+      },
+      {
+        "video": "data/recorded_strums/clips/G_strum2.mp4",
+        "sha256": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+        "original_source_sha256": "e2c7b9f2f05d22010843f5357a1854f3c607c9d6d6b227f50fbe6bd65b6b1fb7"
+      },
+      {
+        "video": "data/recorded_strums/clips/G_strum3.mp4",
+        "sha256": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+        "original_source_sha256": "e2c7b9f2f05d22010843f5357a1854f3c607c9d6d6b227f50fbe6bd65b6b1fb7"
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum1.mp4",
+        "sha256": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+        "original_source_sha256": "5910645dbfbb67bc58bb6f845e1b6efc1d67d5a521b96662e6f8371528de5628"
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum2.mp4",
+        "sha256": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+        "original_source_sha256": "5910645dbfbb67bc58bb6f845e1b6efc1d67d5a521b96662e6f8371528de5628"
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum3.mp4",
+        "sha256": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+        "original_source_sha256": "5910645dbfbb67bc58bb6f845e1b6efc1d67d5a521b96662e6f8371528de5628"
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum1.mp4",
+        "sha256": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+        "original_source_sha256": "eb86097a38afde205bfa5fcf53df38d671272995f0a4c6e9cd2ba4986c1fa086"
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum2.mp4",
+        "sha256": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+        "original_source_sha256": "eb86097a38afde205bfa5fcf53df38d671272995f0a4c6e9cd2ba4986c1fa086"
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum3.mp4",
+        "sha256": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667",
+        "original_source_sha256": "eb86097a38afde205bfa5fcf53df38d671272995f0a4c6e9cd2ba4986c1fa086"
+      }
+    ],
+    "intervals": [
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+        "chord": "G",
+        "split": "train",
+        "creator_group": "andy_stocks",
+        "source_group": "andy_G_lesson",
+        "start": 35.0,
+        "end": 41.0,
+        "broad_roi": [
+          0.6,
+          0.5,
+          1.0,
+          0.9
+        ],
+        "tight_roi": [
+          0.72,
+          0.44,
+          0.995,
+          0.84
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.3,
+          0.1
+        ],
+        "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops."
+      },
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+        "chord": "C",
+        "split": "train",
+        "creator_group": "andy_stocks",
+        "source_group": "andy_C_lesson",
+        "start": 35.0,
+        "end": 41.0,
+        "broad_roi": [
+          0.6,
+          0.5,
+          1.0,
+          0.9
+        ],
+        "tight_roi": [
+          0.72,
+          0.44,
+          0.995,
+          0.84
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.3,
+          0.1
+        ],
+        "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops."
+      },
+      {
+        "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+        "chord": "D",
+        "split": "train",
+        "creator_group": "andy_stocks",
+        "source_group": "andy_D_lesson",
+        "start": 35.0,
+        "end": 41.0,
+        "broad_roi": [
+          0.6,
+          0.5,
+          1.0,
+          0.9
+        ],
+        "tight_roi": [
+          0.72,
+          0.44,
+          0.995,
+          0.84
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.3,
+          0.1
+        ],
+        "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops."
+      },
+      {
+        "video": "data/recorded_strums/clips/G_strum1.mp4",
+        "chord": "G",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_G",
+        "start": 0.25,
+        "end": 2.166,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/G_strum2.mp4",
+        "chord": "G",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_G",
+        "start": 0.25,
+        "end": 2.267,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/G_strum3.mp4",
+        "chord": "G",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_G",
+        "start": 0.25,
+        "end": 1.8,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum1.mp4",
+        "chord": "C",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_C",
+        "start": 0.25,
+        "end": 2.067,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum2.mp4",
+        "chord": "C",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_C",
+        "start": 0.25,
+        "end": 2.3,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/C_strum3.mp4",
+        "chord": "C",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_C",
+        "start": 0.25,
+        "end": 1.866,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum1.mp4",
+        "chord": "D",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_D",
+        "start": 0.25,
+        "end": 2.2,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum2.mp4",
+        "chord": "D",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_D",
+        "start": 0.25,
+        "end": 2.3,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/recorded_strums/clips/D_strum3.mp4",
+        "chord": "D",
+        "split": "valid",
+        "creator_group": "will_sanz",
+        "source_group": "will_original_D",
+        "start": 0.25,
+        "end": 2.3,
+        "broad_roi": [
+          0.45,
+          0.2,
+          0.92,
+          0.85
+        ],
+        "tight_roi": [
+          0.45,
+          0.1,
+          0.83,
+          0.73
+        ],
+        "background_roi": [
+          0.0,
+          0.0,
+          0.35,
+          0.25
+        ],
+        "label_evidence": "Original human-supplied filename label; all strum segments of one source kept in validation only."
+      },
+      {
+        "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+        "chord": "G",
+        "split": "train",
+        "creator_group": "tony_valley",
+        "source_group": "tony_lesson3_original",
+        "start": 65.0,
+        "end": 71.0,
+        "broad_roi": [
+          0.25,
+          0.02,
+          0.76,
+          0.98
+        ],
+        "tight_roi": [
+          0.4,
+          0.1,
+          0.76,
+          0.98
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.25,
+          0.15
+        ],
+        "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select."
+      },
+      {
+        "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+        "chord": "C",
+        "split": "train",
+        "creator_group": "tony_valley",
+        "source_group": "tony_lesson3_original",
+        "start": 134.0,
+        "end": 140.0,
+        "broad_roi": [
+          0.25,
+          0.02,
+          0.76,
+          0.98
+        ],
+        "tight_roi": [
+          0.4,
+          0.1,
+          0.76,
+          0.98
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.25,
+          0.15
+        ],
+        "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select."
+      },
+      {
+        "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+        "chord": "D",
+        "split": "train",
+        "creator_group": "tony_valley",
+        "source_group": "tony_lesson3_original",
+        "start": 212.0,
+        "end": 218.0,
+        "broad_roi": [
+          0.25,
+          0.02,
+          0.76,
+          0.98
+        ],
+        "tight_roi": [
+          0.4,
+          0.1,
+          0.76,
+          0.98
+        ],
+        "background_roi": [
+          0.02,
+          0.02,
+          0.25,
+          0.15
+        ],
+        "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select."
+      }
+    ],
+    "revision": "v5 balanced second training instructor with explicit on-screen chord labels; fixed visual features and validation",
+    "new_data_review": {
+      "ledger": "data/online_pilot/new_sources/tony_candidate.json",
+      "review": "All36 sampled full frames and common crops visually inspected by two AI agents; no independent human verification or spoken transcript. Explicit on-screen labels support chord identity; G caption appears partway through the same held close-up.",
+      "frames_per_instructor_per_chord": 12,
+      "frozen_before_first_scoring": true,
+      "invalid_attempt": "protocol_v4.json is excluded after failed Phil C interval audit."
+    }
+  },
+  "source_sha256": {
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4": "02570ef06b230a8542df145d044d1fd55e185892b05fb225fbc455dc309ba78f",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4": "d1afa88bdbe25f050c74ec2a6b6a091abde838fecb82bd0b6ccad9911ba54374",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4": "658e3fdc677542fdbc3990dc740f15b6f2e9d1b7ecf13e87379bae711a08b0f9",
+    "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+    "data/recorded_strums/clips/G_strum1.mp4": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+    "data/recorded_strums/clips/G_strum2.mp4": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+    "data/recorded_strums/clips/G_strum3.mp4": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+    "data/recorded_strums/clips/C_strum1.mp4": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+    "data/recorded_strums/clips/C_strum2.mp4": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+    "data/recorded_strums/clips/C_strum3.mp4": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+    "data/recorded_strums/clips/D_strum1.mp4": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+    "data/recorded_strums/clips/D_strum2.mp4": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+    "data/recorded_strums/clips/D_strum3.mp4": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667"
+  },
+  "sample_hz": 2,
+  "k": 3,
+  "counts": {
+    "train": 72,
+    "valid": 40
+  },
+  "opencv_version": "5.0.0",
+  "numpy_version": "2.5.4",
+  "results": {
+    "broad_gray": {
+      "n": 40,
+      "accuracy": 0.325,
+      "macro_f1": 0.21666666666666667,
+      "labels": [
+        "G",
+        "C",
+        "D"
+      ],
+      "prediction_columns": [
+        "G",
+        "C",
+        "D",
+        "unknown"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          13,
+          1,
+          0,
+          0
+        ]
+      ],
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.65,
+        "D": 0.0
+      },
+      "sources": [
+        {
+          "source_group": "will_original_G",
+          "truth": "G",
+          "majority_prediction": "C"
+        },
+        {
+          "source_group": "will_original_C",
+          "truth": "C",
+          "majority_prediction": "C"
+        },
+        {
+          "source_group": "will_original_D",
+          "truth": "D",
+          "majority_prediction": "G"
+        }
+      ],
+      "source_majority_accuracy": 0.3333333333333333
+    },
+    "tight_gray": {
+      "n": 40,
+      "accuracy": 0.325,
+      "macro_f1": 0.16352201257861634,
+      "labels": [
+        "G",
+        "C",
+        "D"
+      ],
+      "prediction_columns": [
+        "G",
+        "C",
+        "D",
+        "unknown"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          14,
+          0,
+          0
+        ]
+      ],
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.49056603773584906,
+        "D": 0.0
+      },
+      "sources": [
+        {
+          "source_group": "will_original_G",
+          "truth": "G",
+          "majority_prediction": "C"
+        },
+        {
+          "source_group": "will_original_C",
+          "truth": "C",
+          "majority_prediction": "C"
+        },
+        {
+          "source_group": "will_original_D",
+          "truth": "D",
+          "majority_prediction": "C"
+        }
+      ],
+      "source_majority_accuracy": 0.3333333333333333
+    },
+    "tight_edges": {
+      "n": 40,
+      "accuracy": 0.425,
+      "macro_f1": 0.31457955232909857,
+      "labels": [
+        "G",
+        "C",
+        "D"
+      ],
+      "prediction_columns": [
+        "G",
+        "C",
+        "D",
+        "unknown"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          14,
+          0
+        ]
+      ],
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.20689655172413793,
+        "D": 0.7368421052631579
+      },
+      "sources": [
+        {
+          "source_group": "will_original_G",
+          "truth": "G",
+          "majority_prediction": "C"
+        },
+        {
+          "source_group": "will_original_C",
+          "truth": "C",
+          "majority_prediction": "D"
+        },
+        {
+          "source_group": "will_original_D",
+          "truth": "D",
+          "majority_prediction": "D"
+        }
+      ],
+      "source_majority_accuracy": 0.3333333333333333
+    },
+    "background_control": {
+      "n": 40,
+      "accuracy": 0.325,
+      "macro_f1": 0.16352201257861634,
+      "labels": [
+        "G",
+        "C",
+        "D"
+      ],
+      "prediction_columns": [
+        "G",
+        "C",
+        "D",
+        "unknown"
+      ],
+      "confusion_matrix": [
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          0,
+          0,
+          0
+        ],
+        [
+          14,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class_f1": {
+        "G": 0.49056603773584906,
+        "C": 0.0,
+        "D": 0.0
+      },
+      "sources": [
+        {
+          "source_group": "will_original_G",
+          "truth": "G",
+          "majority_prediction": "G"
+        },
+        {
+          "source_group": "will_original_C",
+          "truth": "C",
+          "majority_prediction": "G"
+        },
+        {
+          "source_group": "will_original_D",
+          "truth": "D",
+          "majority_prediction": "G"
+        }
+      ],
+      "source_majority_accuracy": 0.3333333333333333
+    }
+  },
+  "test_evaluated": false
+}

@@ -1,0 +1,30 @@
+{
+  "status": "Declared before detection or scoring",
+  "protocol": "data/online_pilot/protocol_v5.json",
+  "protocol_sha256": "3daf85e7dfdc5cc8cdac1ac66af21995a234ffb0442d215b942758b5f6de9cd2",
+  "sample_manifest": "results/online_pilot_v5/sample_manifest.json",
+  "sample_manifest_sha256": "cc02786f1cfc72e9ae3d1d93136f87d35afb8ede22ed693aa23d301006233710",
+  "asset": "models/hand_landmarker.task",
+  "asset_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "sample_counts": {
+    "train": 72,
+    "valid": 40
+  },
+  "crop": "Each sample existing broad_roi only, unchanged",
+  "detector": "vision.make_detector(video=False); existing IMAGE mode, num_hands=2 and all default confidence parameters",
+  "extraction": "Existing vision.features; largest detected hand, isotropic coordinate adjustment and core.normalize_landmarks; use returned normalized 63D landmark vector only, no edge concatenation",
+  "coverage": "Record raw detector hand_found as well as usable feature return; None may include feature validation failure. Report both by split/class and creator/class.",
+  "classification": "Only if every G/C/D training class has at least one usable detection: existing core.knn, k=3, training only usable training landmark vectors, no parameter search.",
+  "missing_validation": "Keep every one of 40 validation samples; any missing/unusable feature returns unknown and counts as error. No dropping frames or conditional-only headline accuracy.",
+  "grouping": "Validation majority over original source_group, including unknown; report all 3 original recording predictions.",
+  "not_performed": [
+    "No downloads",
+    "No new crops",
+    "No threshold tuning",
+    "No tracking",
+    "No angles features",
+    "No alignment",
+    "No protocol changes",
+    "No deployment or model replacement"
+  ]
+}

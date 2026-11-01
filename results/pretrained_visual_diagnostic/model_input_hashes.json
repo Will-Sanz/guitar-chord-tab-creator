@@ -1,0 +1,1122 @@
+[
+  {
+    "sample": 0,
+    "kind": "hand",
+    "visible_rgb_sha256": "00681f9f999ea93794dcc24f8c04971d15632ffa0508ece6a8b6e66257545c83"
+  },
+  {
+    "sample": 0,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 1,
+    "kind": "hand",
+    "visible_rgb_sha256": "d9e6532b59dd7414202cc040fbab33489b1efffbf793b847d9835eb82f0778d4"
+  },
+  {
+    "sample": 1,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 2,
+    "kind": "hand",
+    "visible_rgb_sha256": "fd4b8fc99b64ccf351d01783c303829cfaca2d89b5d8f63904c7ebd1c13618b5"
+  },
+  {
+    "sample": 2,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 3,
+    "kind": "hand",
+    "visible_rgb_sha256": "17146ebc469e6d98bfc42a433459b552f0887ffda3652f2dc6f2ef7bd3304773"
+  },
+  {
+    "sample": 3,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 4,
+    "kind": "hand",
+    "visible_rgb_sha256": "33cbb1a5a32b1ead79348d5486056ca69854e7e5f619371c792c72bb8bf0dffe"
+  },
+  {
+    "sample": 4,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 5,
+    "kind": "hand",
+    "visible_rgb_sha256": "4278e02232545e13279d75a5be60a2f7daf92ed06ea2d36ef72b956e798cd078"
+  },
+  {
+    "sample": 5,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 6,
+    "kind": "hand",
+    "visible_rgb_sha256": "d3a9fac977a93c78bbc04198a63e375563b30087f4be9baad98d6e6746ea5382"
+  },
+  {
+    "sample": 6,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 7,
+    "kind": "hand",
+    "visible_rgb_sha256": "8c70b19bccd44b70185fb3f50ad26f2f09ab73d7c628c50bfbb8e223411c3ee7"
+  },
+  {
+    "sample": 7,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 8,
+    "kind": "hand",
+    "visible_rgb_sha256": "8c5dd2b5432feea8b86c70d04bb45e26750a4700c55a1bd27a74357805b3980b"
+  },
+  {
+    "sample": 8,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 9,
+    "kind": "hand",
+    "visible_rgb_sha256": "9746c565af99ea7d01a2a74c36ab2bf3156b392d090f23a6d5c75ebd19a80115"
+  },
+  {
+    "sample": 9,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 10,
+    "kind": "hand",
+    "visible_rgb_sha256": "cb84c690406a7872f078a1b64c67ebf6c8fee3a6601ec5025caf84ce1a9ff145"
+  },
+  {
+    "sample": 10,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 11,
+    "kind": "hand",
+    "visible_rgb_sha256": "945a785806023eede52b62fcf5501c2647656360c93ec27a8f708bae2044aab6"
+  },
+  {
+    "sample": 11,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 12,
+    "kind": "hand",
+    "visible_rgb_sha256": "5c7f428393a58583fe2e01ffad59903a32ecb09f18bcb0846c40766a6ccbe2f6"
+  },
+  {
+    "sample": 12,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 13,
+    "kind": "hand",
+    "visible_rgb_sha256": "7fdf8468f3ea2b639a4aaa14cf810f32154dbd7c1f926728b2d6369338cbce12"
+  },
+  {
+    "sample": 13,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 14,
+    "kind": "hand",
+    "visible_rgb_sha256": "558b12668f5e853618f80abb4c9aa0c7bec4cf0810562519fcc30daa855626e9"
+  },
+  {
+    "sample": 14,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 15,
+    "kind": "hand",
+    "visible_rgb_sha256": "0919da46ffc230a8786c6dce4664249512bc090d59a8e60a638c0b710ec15d04"
+  },
+  {
+    "sample": 15,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 16,
+    "kind": "hand",
+    "visible_rgb_sha256": "541209c575d50a0466fd0526304fc5bff195daf3e38063095af63e970bd8ae78"
+  },
+  {
+    "sample": 16,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 17,
+    "kind": "hand",
+    "visible_rgb_sha256": "dbf07048bcba9cd4d8f78d89756dd20aebd19e6f8ad877fc49c1c562bba37653"
+  },
+  {
+    "sample": 17,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 18,
+    "kind": "hand",
+    "visible_rgb_sha256": "b71a43c2b150596c0373548c8631e8cb8b07e33f2fb4493a330ebec8f36a4205"
+  },
+  {
+    "sample": 18,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 19,
+    "kind": "hand",
+    "visible_rgb_sha256": "4cfe92fc6973f5f662a663419325ede680d616051e0bb8615fcc40a7e03e62c6"
+  },
+  {
+    "sample": 19,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 20,
+    "kind": "hand",
+    "visible_rgb_sha256": "8c28c5f9887444ff8686712ae389166bc87cb9f62d481c22095b1a1939787d3a"
+  },
+  {
+    "sample": 20,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 21,
+    "kind": "hand",
+    "visible_rgb_sha256": "5263d8917ed133c00380d05f08694ea20c2d1742329db68ec0e6a9c72feaf8b1"
+  },
+  {
+    "sample": 21,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 22,
+    "kind": "hand",
+    "visible_rgb_sha256": "8305ae8faedfcb3d4c19e64b483147c472338b08f325e0ae67d01f487217524c"
+  },
+  {
+    "sample": 22,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 23,
+    "kind": "hand",
+    "visible_rgb_sha256": "af08c80d6b5f1a405fe57dee8b5539427b424fec26762f40451e4825241eddd6"
+  },
+  {
+    "sample": 23,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 24,
+    "kind": "hand",
+    "visible_rgb_sha256": "51cc64ddf7ea421a1ca8d562365290c28b255bebb2f4e4deec703bffb190351a"
+  },
+  {
+    "sample": 24,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 25,
+    "kind": "hand",
+    "visible_rgb_sha256": "e301a4337429ad7a445c00afaae02f569133dc9b82a429563f55ea4499155fb9"
+  },
+  {
+    "sample": 25,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 26,
+    "kind": "hand",
+    "visible_rgb_sha256": "a4a8575396f749004ac8da724ca246ba15e40b0577584fdb7f3d15e0226d0170"
+  },
+  {
+    "sample": 26,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 27,
+    "kind": "hand",
+    "visible_rgb_sha256": "7fae96ebdd732b5e1fca726ca6313ff306a85b35bd9dccc44abd11963c21fb10"
+  },
+  {
+    "sample": 27,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 28,
+    "kind": "hand",
+    "visible_rgb_sha256": "1a91a59f01eee80b6d47e8980a7839dc35faefddfd22232a83e724b977a8fca0"
+  },
+  {
+    "sample": 28,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 29,
+    "kind": "hand",
+    "visible_rgb_sha256": "01023474362ae1ceaef02d86e82e4f1712d17fe735fa396221529d0e82802618"
+  },
+  {
+    "sample": 29,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 30,
+    "kind": "hand",
+    "visible_rgb_sha256": "415c27b45ca39181cae3b76d2c1faa0f7f825aaea19635a20059569ad9e5fc61"
+  },
+  {
+    "sample": 30,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 31,
+    "kind": "hand",
+    "visible_rgb_sha256": "c697356c88859aec52e36826b0ea49cb2c23d7a90fae70485cbacdec92f29b34"
+  },
+  {
+    "sample": 31,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 32,
+    "kind": "hand",
+    "visible_rgb_sha256": "aed67c8485ae9b4274688bb4fb07c63142fb2f8fac3bcaf35da2ade11129d24c"
+  },
+  {
+    "sample": 32,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 33,
+    "kind": "hand",
+    "visible_rgb_sha256": "5f92121f35a7752f4ff0c21b946f3eb1bd3bfc28a4da27337292e786bff892e6"
+  },
+  {
+    "sample": 33,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 34,
+    "kind": "hand",
+    "visible_rgb_sha256": "2d7d6bcd0b05f3f9c76bcba1c0be8bfaa6877cf58a4414c73c7c801031af84a0"
+  },
+  {
+    "sample": 34,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 35,
+    "kind": "hand",
+    "visible_rgb_sha256": "369c95c05ef0c673d6a8db3ea6f5ac98921c58443d7cc222c650146e8b7ed54a"
+  },
+  {
+    "sample": 35,
+    "kind": "background",
+    "visible_rgb_sha256": "0a3f0ee9e3cbab26f89ed53b7b20e22cb985b650fd4c52ef57e4aeb27560d773"
+  },
+  {
+    "sample": 36,
+    "kind": "hand",
+    "visible_rgb_sha256": "9cd8409f629a8073badcb345118cbc58e9d63033cbdcda5919b9c6d80b3a3432"
+  },
+  {
+    "sample": 36,
+    "kind": "background",
+    "visible_rgb_sha256": "ece9f6697eedbf984c8b9e5ef6715bb4d74cd2fb37d47fff3943df62c154e8e6"
+  },
+  {
+    "sample": 37,
+    "kind": "hand",
+    "visible_rgb_sha256": "09e2c25ea35e5a00d2e9f69e8774cf5b0bcc7605249fb7c3581070bd02f0af4f"
+  },
+  {
+    "sample": 37,
+    "kind": "background",
+    "visible_rgb_sha256": "1eea9fa466794ee6304eb9a147ed18c07bb86db5acd9ff7a4ff54a4db4fc350e"
+  },
+  {
+    "sample": 38,
+    "kind": "hand",
+    "visible_rgb_sha256": "9ab9a3e6bd9bf130d64c8c4f32223f9bd1584fd1bbb7a74931db8b96a351b9ee"
+  },
+  {
+    "sample": 38,
+    "kind": "background",
+    "visible_rgb_sha256": "58b1d2aff0d5f15f406be23c1005736ca70c05fef46d2dea5e6a0581e468e06d"
+  },
+  {
+    "sample": 39,
+    "kind": "hand",
+    "visible_rgb_sha256": "7efa40200c5eaadf0dff7b6f62023037201c96728602e59c4874a0a8b79c40c3"
+  },
+  {
+    "sample": 39,
+    "kind": "background",
+    "visible_rgb_sha256": "0d7a3809501f6fcd73e3be48bf2fbd9868a9d08be13d6e70b8396727aed1330e"
+  },
+  {
+    "sample": 40,
+    "kind": "hand",
+    "visible_rgb_sha256": "18c9822d7d1628e5745514a31e86f76a188e9b27ef4151255e9c4585d0ee8d3a"
+  },
+  {
+    "sample": 40,
+    "kind": "background",
+    "visible_rgb_sha256": "d2340e397a9ecce4e046d01cc8a47178fa201868b9e8d4ef9d51334d77067dd0"
+  },
+  {
+    "sample": 41,
+    "kind": "hand",
+    "visible_rgb_sha256": "78f6b68eaf6c0a93af3f5e090e3f89c90682ee9e0fc643e959ae2b2f6c492565"
+  },
+  {
+    "sample": 41,
+    "kind": "background",
+    "visible_rgb_sha256": "aa0de3a2d58a8d6d9293ac3cfbd59a43288cf402c31e354f0d381bf40c999526"
+  },
+  {
+    "sample": 42,
+    "kind": "hand",
+    "visible_rgb_sha256": "60be9ac5c30945d7484f012f163f2be6b18b954f85ce3b207a6287e90c476218"
+  },
+  {
+    "sample": 42,
+    "kind": "background",
+    "visible_rgb_sha256": "124b84e3e89549b318039aea831ced3b4e403370c3b07d2479d3d6f278ccc898"
+  },
+  {
+    "sample": 43,
+    "kind": "hand",
+    "visible_rgb_sha256": "8e70f3274af55ea5a6d5576abb636b049011f76fa9a8f7f653b6ae222a564e71"
+  },
+  {
+    "sample": 43,
+    "kind": "background",
+    "visible_rgb_sha256": "04928b340d50bdffaa7f0e1d7294b5d407a72745c7ccc7e0261256825d211159"
+  },
+  {
+    "sample": 44,
+    "kind": "hand",
+    "visible_rgb_sha256": "4d923345003630b2328c874dbb517fa2e8ac88343cb41d748fbc24bc16607d5e"
+  },
+  {
+    "sample": 44,
+    "kind": "background",
+    "visible_rgb_sha256": "de8a4d5dd45718860c8bea575db31dba8db8b0bc010093e5db3e6554b714d3a3"
+  },
+  {
+    "sample": 45,
+    "kind": "hand",
+    "visible_rgb_sha256": "c0486586bd86fa3f24a0e73d3874f33b51eb76311d0d99997dc96879c95972d6"
+  },
+  {
+    "sample": 45,
+    "kind": "background",
+    "visible_rgb_sha256": "94559df47f1a4be997c2284c8e66c78b18307d6fe04e708584db3a75a53b659f"
+  },
+  {
+    "sample": 46,
+    "kind": "hand",
+    "visible_rgb_sha256": "0511f9c59f26428a66857db867d11a4ba87c8a5cd51eaa37fae956126293e763"
+  },
+  {
+    "sample": 46,
+    "kind": "background",
+    "visible_rgb_sha256": "879e673993882b19b71a6d18c84afee83ac3ec5bb47439755ba186887e06af00"
+  },
+  {
+    "sample": 47,
+    "kind": "hand",
+    "visible_rgb_sha256": "346c093eefc12f85dbce24af7da25529ad01ea80fc887f85aba3359a91f528c2"
+  },
+  {
+    "sample": 47,
+    "kind": "background",
+    "visible_rgb_sha256": "5d8bcd7976191c90b1349e7a78c480440055e8898e3230cdcbc2c7689843ef0a"
+  },
+  {
+    "sample": 48,
+    "kind": "hand",
+    "visible_rgb_sha256": "ef4a83ea994edc2098de905fb22b4932c1ad6dadae67c32857e0725bb4999915"
+  },
+  {
+    "sample": 48,
+    "kind": "background",
+    "visible_rgb_sha256": "97c5ea77ba0832136751d293c553dfad168138080ad6b2c402d4923f0a614c47"
+  },
+  {
+    "sample": 49,
+    "kind": "hand",
+    "visible_rgb_sha256": "43ad3a3f01685f6863be010b32688aa7a668bbed788667af2715e81096c480cb"
+  },
+  {
+    "sample": 49,
+    "kind": "background",
+    "visible_rgb_sha256": "992ac90d4d185bedba6d7c9127b29fee235493d319ce62840afb7dc73ed17457"
+  },
+  {
+    "sample": 50,
+    "kind": "hand",
+    "visible_rgb_sha256": "5b497b73667ee2448dfdf4e2e20e141ea6481b9019b5ba4f68d66ad12bdacf59"
+  },
+  {
+    "sample": 50,
+    "kind": "background",
+    "visible_rgb_sha256": "d87344e8c4054c032f68ab203ff9a231e4d4703f54069025a6a43e6ebb96520a"
+  },
+  {
+    "sample": 51,
+    "kind": "hand",
+    "visible_rgb_sha256": "4b7fcda510740e83c6741643691b0ab6686c6435aa2e85254960d3810995a60e"
+  },
+  {
+    "sample": 51,
+    "kind": "background",
+    "visible_rgb_sha256": "e8bd1dc6e712f64d280a9120055edebcb975d12722c66cc29f921f6bc0dc4fa4"
+  },
+  {
+    "sample": 52,
+    "kind": "hand",
+    "visible_rgb_sha256": "7518e0dabcb54a396946b2d80cfc1d2b08ba0d49d2c7310a950a1b95f0fe7734"
+  },
+  {
+    "sample": 52,
+    "kind": "background",
+    "visible_rgb_sha256": "b28378da4e0250e602e0be19c1f79693c43c3d4d77aa40a665400d803167a1ed"
+  },
+  {
+    "sample": 53,
+    "kind": "hand",
+    "visible_rgb_sha256": "52b15df10e531be01943c6bd75f6cf883c7f7783a35a122e8d380ecef0c233d7"
+  },
+  {
+    "sample": 53,
+    "kind": "background",
+    "visible_rgb_sha256": "d7f95ded0ba39060ec0ba1c65f1e519550a8993aa0517f01d3a3ad0f2ffcea59"
+  },
+  {
+    "sample": 54,
+    "kind": "hand",
+    "visible_rgb_sha256": "fe6f4d97e5bfd33613d9c7f770481510f385000875fa93090f499cf60cb7552c"
+  },
+  {
+    "sample": 54,
+    "kind": "background",
+    "visible_rgb_sha256": "e8ba51fd2b069428d561eaa7daa9601a99da2bc8582ea82302a78e942f25e7da"
+  },
+  {
+    "sample": 55,
+    "kind": "hand",
+    "visible_rgb_sha256": "d3eb1e34a784b3a96c7012526f4aadfc7fbab3b008080c90a40952bf43531408"
+  },
+  {
+    "sample": 55,
+    "kind": "background",
+    "visible_rgb_sha256": "65eb60c3b83267fd19dd1682ec61f0a5ad38117eaabde8fbf527987cf459cf46"
+  },
+  {
+    "sample": 56,
+    "kind": "hand",
+    "visible_rgb_sha256": "8fc8cdffd356c1887ff3cc3c5a0281080d37386f40747f9d54bbe88520d3947a"
+  },
+  {
+    "sample": 56,
+    "kind": "background",
+    "visible_rgb_sha256": "1fb94334ee25286fbcc7686ebd5650a5e86cc1d5d6843be8bf1999f4c011460a"
+  },
+  {
+    "sample": 57,
+    "kind": "hand",
+    "visible_rgb_sha256": "dc94befd6a6a2f4163369363941a5b655c707b167357d39cc6b93a2553374a59"
+  },
+  {
+    "sample": 57,
+    "kind": "background",
+    "visible_rgb_sha256": "0196475eb58afe918df13b671df853994776583ceee7eee27650b5db4773d2e6"
+  },
+  {
+    "sample": 58,
+    "kind": "hand",
+    "visible_rgb_sha256": "635b240e5706273629d1825914c33e13be1ac8c8ce9c7a5263110dd111d5a2b9"
+  },
+  {
+    "sample": 58,
+    "kind": "background",
+    "visible_rgb_sha256": "ed686cbdb3bff12ed222458dbdb334d16f9180cff72e3ed654807ffacb8321f4"
+  },
+  {
+    "sample": 59,
+    "kind": "hand",
+    "visible_rgb_sha256": "60a1df3568fefcdc9ecd8f5d6cd603541a76d41f7150fa66fb08e95a37b4f921"
+  },
+  {
+    "sample": 59,
+    "kind": "background",
+    "visible_rgb_sha256": "1028a5c3219f0abe4913eccfc058788e8c62ba403c72e905478cfbb2b8c6914f"
+  },
+  {
+    "sample": 60,
+    "kind": "hand",
+    "visible_rgb_sha256": "4ddf0a430897418d069e8de583e2e40922371c483d6da56eef33e240d85afb9a"
+  },
+  {
+    "sample": 60,
+    "kind": "background",
+    "visible_rgb_sha256": "9ca58b3a1246b007ca83b081814fef3a51cd8c6ac2b62d8bae970c252163e5b6"
+  },
+  {
+    "sample": 61,
+    "kind": "hand",
+    "visible_rgb_sha256": "68e4befa2359f4999d5e319afd26e0d21d5866fb1920296000de996241ffdd79"
+  },
+  {
+    "sample": 61,
+    "kind": "background",
+    "visible_rgb_sha256": "9d1489097be9ccbde54b1419659bd470b251e9b4c9e97826bae77704d2c6c7a8"
+  },
+  {
+    "sample": 62,
+    "kind": "hand",
+    "visible_rgb_sha256": "dc01dc5caf622f960f277637a23f99b69919cff7c68e69a2bf4734d057ac18eb"
+  },
+  {
+    "sample": 62,
+    "kind": "background",
+    "visible_rgb_sha256": "835934fe256c0db784c5426af41f2537d7d4c3316b851c8f1b132241e4a79a2c"
+  },
+  {
+    "sample": 63,
+    "kind": "hand",
+    "visible_rgb_sha256": "2a817cba8eb71f6f7e1927a3b5f1f09ef65cfa0e59831a85709d0de34058d1f9"
+  },
+  {
+    "sample": 63,
+    "kind": "background",
+    "visible_rgb_sha256": "5955d0a8748bc6dabd9bbd40ac22ff2f235b30322f93053d75358053326fd6c4"
+  },
+  {
+    "sample": 64,
+    "kind": "hand",
+    "visible_rgb_sha256": "69eb91c0a0119f54f31b170d58e6f152a1c435b6748f79c88ef627d1b2880440"
+  },
+  {
+    "sample": 64,
+    "kind": "background",
+    "visible_rgb_sha256": "9400e7b22411f29f870befd9d2c00f273c5215d7d3463d16c3fc10809fdd6398"
+  },
+  {
+    "sample": 65,
+    "kind": "hand",
+    "visible_rgb_sha256": "26c0058c9b7743139a15273c03d4cc1a0168300710afa893e414c982d3da24a5"
+  },
+  {
+    "sample": 65,
+    "kind": "background",
+    "visible_rgb_sha256": "6e19bd3f8cdc507daa0f22f3a4f3ad43c7d2507843a6fc5a7ee18be505f1337b"
+  },
+  {
+    "sample": 66,
+    "kind": "hand",
+    "visible_rgb_sha256": "493d347c430e7be557c5222880ee08e70d3740d80053b56b4ee4a00a3324a33e"
+  },
+  {
+    "sample": 66,
+    "kind": "background",
+    "visible_rgb_sha256": "4417c8c75c3759e5b5b3ce87eeb0b148d898cc076a336a53c52bff38e32624e6"
+  },
+  {
+    "sample": 67,
+    "kind": "hand",
+    "visible_rgb_sha256": "1f6f3d1be668468f6a3c7211660b6f16adc50969154f2322debea420efb4d4ac"
+  },
+  {
+    "sample": 67,
+    "kind": "background",
+    "visible_rgb_sha256": "1980f76cb44f6a55c303d04f54c1c8d297fa16ab4b638a375b89a080d071f528"
+  },
+  {
+    "sample": 68,
+    "kind": "hand",
+    "visible_rgb_sha256": "54518372da1d0293f69f0a62e8c22803f264595ca36cd835a049f429e158207f"
+  },
+  {
+    "sample": 68,
+    "kind": "background",
+    "visible_rgb_sha256": "4e2f12a6baebd72d640f3da7458775b4051b4e0bd2834286b8b4513b9be8ce3f"
+  },
+  {
+    "sample": 69,
+    "kind": "hand",
+    "visible_rgb_sha256": "482b0ab486e79d07957be8f209ecee3f309fd890268521a4931e572f93cf24bd"
+  },
+  {
+    "sample": 69,
+    "kind": "background",
+    "visible_rgb_sha256": "6bbb66734eaa67f0e751a3fe5d0aadb396dd632679b948e408af8b717d83ca34"
+  },
+  {
+    "sample": 70,
+    "kind": "hand",
+    "visible_rgb_sha256": "3a144d94c62d40c2468977acf9f1bdbfe0ef5eece08429a27b52293624ef44b1"
+  },
+  {
+    "sample": 70,
+    "kind": "background",
+    "visible_rgb_sha256": "f227e1529217ea3940c22b4e98a1fcd0b3322920068d37f6bafd8cb5c4f1c33d"
+  },
+  {
+    "sample": 71,
+    "kind": "hand",
+    "visible_rgb_sha256": "adcf841f1577c9def2a27e115768610bed17bf2c39ad1e2c5cf683f0cbb732b8"
+  },
+  {
+    "sample": 71,
+    "kind": "background",
+    "visible_rgb_sha256": "348e1566e05d18177fc0346c0ee28d2f63b6d6c96c1e417f468ccbe437fa6022"
+  },
+  {
+    "sample": 72,
+    "kind": "hand",
+    "visible_rgb_sha256": "faf553013ffe37ceae886b719bd473e1b29b8067ac43a247bf6cfaf012f40132"
+  },
+  {
+    "sample": 72,
+    "kind": "background",
+    "visible_rgb_sha256": "695c11cab90621826d2f0ae3ff838dc74594b7c52d4e504355a870773faec213"
+  },
+  {
+    "sample": 73,
+    "kind": "hand",
+    "visible_rgb_sha256": "64f09e501fdb1b1210d82f0e9669ffa3133a7aff1ee7adea7787f43a1d476d30"
+  },
+  {
+    "sample": 73,
+    "kind": "background",
+    "visible_rgb_sha256": "a0ea937b4e888b153e82462f815b64dcedc52c2927a00b175a1b44f9741616bd"
+  },
+  {
+    "sample": 74,
+    "kind": "hand",
+    "visible_rgb_sha256": "bc2fdc7028a33ef14740d5b93baa58cdc218a7d50a53ad951cf310004e5b2691"
+  },
+  {
+    "sample": 74,
+    "kind": "background",
+    "visible_rgb_sha256": "0f346ab28a87d2973e4bb25825991a6cd3c0b54f3e8b2644d37093134bbd2a65"
+  },
+  {
+    "sample": 75,
+    "kind": "hand",
+    "visible_rgb_sha256": "41650a6cc2ed9f62db4f4b136afa3c95a7c58f8c51467f3e22a97413e5852cfc"
+  },
+  {
+    "sample": 75,
+    "kind": "background",
+    "visible_rgb_sha256": "dfe1693b702642dc448b334e56fe84b0df82f00df01efcc5426d162073420ba3"
+  },
+  {
+    "sample": 76,
+    "kind": "hand",
+    "visible_rgb_sha256": "0bd55593f954674f0cbb054fee93d07575311029404b68274ac7f98b0d906ed1"
+  },
+  {
+    "sample": 76,
+    "kind": "background",
+    "visible_rgb_sha256": "7ef12bad8c0ab726f9ccadf9f20d7f634820609c6b67558b6bc778cc439ac377"
+  },
+  {
+    "sample": 77,
+    "kind": "hand",
+    "visible_rgb_sha256": "8a028741842332b8d5c756b3f66fb7af86fba9cd161b8c00c166183416f5412f"
+  },
+  {
+    "sample": 77,
+    "kind": "background",
+    "visible_rgb_sha256": "a28203356faced224b6fb656e11948946d0f1e35bc82600562c1a72b71ef4016"
+  },
+  {
+    "sample": 78,
+    "kind": "hand",
+    "visible_rgb_sha256": "cfd84a9efcbbcdf1661f54509db74395e99485702aa522b262170034bfac4bf6"
+  },
+  {
+    "sample": 78,
+    "kind": "background",
+    "visible_rgb_sha256": "6d8f4e1bc6f1efeb815dad01edc584267a277e75112eae5df78ce42c462204f4"
+  },
+  {
+    "sample": 79,
+    "kind": "hand",
+    "visible_rgb_sha256": "06c7546c80ab27cb24acd0da5546b1f3346aa5f49fb7d76cbb7de6b4d79c66fa"
+  },
+  {
+    "sample": 79,
+    "kind": "background",
+    "visible_rgb_sha256": "ed746ecf666520daa64a1690d4b0ccb9d2463bb2b2223b620a82a6e5e508dbf0"
+  },
+  {
+    "sample": 80,
+    "kind": "hand",
+    "visible_rgb_sha256": "5c649752e5b0411791c24042b1c854ea3073ae905c6a7b32dcdd90898bbfb76f"
+  },
+  {
+    "sample": 80,
+    "kind": "background",
+    "visible_rgb_sha256": "a0483113e2415eeeed7e78064a257f5a1bb8ede931d21c516f389fbb0f7e7cb7"
+  },
+  {
+    "sample": 81,
+    "kind": "hand",
+    "visible_rgb_sha256": "2f17f7b239822b8a605cd3b147ee1cb00197416ff8cb5ef6bce64c7281a24fb2"
+  },
+  {
+    "sample": 81,
+    "kind": "background",
+    "visible_rgb_sha256": "269d010a47fa7bab4280b46799f9a83249e4919a42a801b11d3acc0ee7fe4593"
+  },
+  {
+    "sample": 82,
+    "kind": "hand",
+    "visible_rgb_sha256": "24c8b10352a9e7360c54cad2a91618948ae19aa3abb678b6f6d002294916ef86"
+  },
+  {
+    "sample": 82,
+    "kind": "background",
+    "visible_rgb_sha256": "30e29bdd81fdd4754ff7dc12da824eaf06aac063668b524c1a813179b65676aa"
+  },
+  {
+    "sample": 83,
+    "kind": "hand",
+    "visible_rgb_sha256": "b76dcd0835f544f3fe5799bd4a4aec2587cbecc3ce5f890ec17fa3284a5f20a3"
+  },
+  {
+    "sample": 83,
+    "kind": "background",
+    "visible_rgb_sha256": "6f3c6afd23d7a897dcc497cdeb6f9131860da53ba799fb1bd1593b4478b01b20"
+  },
+  {
+    "sample": 84,
+    "kind": "hand",
+    "visible_rgb_sha256": "7348595398f8cd9ced81b5e6160de245fde765c5e51853c5f4420dae94090032"
+  },
+  {
+    "sample": 84,
+    "kind": "background",
+    "visible_rgb_sha256": "47288eb6dfe7abf472358cd3b6892364115a80fa2f4647ca129ad15bf7f92616"
+  },
+  {
+    "sample": 85,
+    "kind": "hand",
+    "visible_rgb_sha256": "d4cd187fddda6737873b0582ed14659d89df9e80714dfe51a536c5dfc3455346"
+  },
+  {
+    "sample": 85,
+    "kind": "background",
+    "visible_rgb_sha256": "cd21c1beecedeca8630ab22e311edc97ec0716ba1a3c7f2f0f9cd14783a9f7d4"
+  },
+  {
+    "sample": 86,
+    "kind": "hand",
+    "visible_rgb_sha256": "2de0715a90991893666dc805e727d343294028b7cbae001d9ca521a152c198a7"
+  },
+  {
+    "sample": 86,
+    "kind": "background",
+    "visible_rgb_sha256": "0e4b93522e682c3485a28b96437c3769d1b3958d23b12549d0f9aa2742ae87eb"
+  },
+  {
+    "sample": 87,
+    "kind": "hand",
+    "visible_rgb_sha256": "53b1a7792bc2b9b84cd9ec585c9697ce7d35a37f276d1c3b3c4f2397f6e33e16"
+  },
+  {
+    "sample": 87,
+    "kind": "background",
+    "visible_rgb_sha256": "ffe017880ceb4298e9a0b48b4c90bd0fc26112c327d14a5511bc7131f6922a15"
+  },
+  {
+    "sample": 88,
+    "kind": "hand",
+    "visible_rgb_sha256": "7deecfe4a4628ecdbd73782e0243e14991ff4a0885432ed4e1065d50e61810ea"
+  },
+  {
+    "sample": 88,
+    "kind": "background",
+    "visible_rgb_sha256": "83e08421c55d1080d6d24a17f706e88399073746db81410a2eb3cee7b8dc9ad8"
+  },
+  {
+    "sample": 89,
+    "kind": "hand",
+    "visible_rgb_sha256": "38b77931f379dde2c246c92a2f8ce60d0586330e7196b9aa780b9349546cb5c6"
+  },
+  {
+    "sample": 89,
+    "kind": "background",
+    "visible_rgb_sha256": "d5a27f787e6168e8f85de1c969d60ed6003dbe739a3cd4fc5433dd4dcabe9a4d"
+  },
+  {
+    "sample": 90,
+    "kind": "hand",
+    "visible_rgb_sha256": "a576cecdf21847fb3eb36c593a2be7f0851189277beccf7a4961063787814ab3"
+  },
+  {
+    "sample": 90,
+    "kind": "background",
+    "visible_rgb_sha256": "4f186c4b0b9ce9b178597e49e8b95ac792bfbd603cd28de7e30bee6ba13f3c1c"
+  },
+  {
+    "sample": 91,
+    "kind": "hand",
+    "visible_rgb_sha256": "ca3aef31901a505a08a78e24d8898d6e478bc4a3da7172b39beec4069098a3c9"
+  },
+  {
+    "sample": 91,
+    "kind": "background",
+    "visible_rgb_sha256": "a519576df0a408d1c12f27631633fa1069fa0e2b046d2aa9084f1ee46881abdd"
+  },
+  {
+    "sample": 92,
+    "kind": "hand",
+    "visible_rgb_sha256": "67c05f5b299fdfa5d1612578e304a10c7c94782ae6d163f56455372db09c876c"
+  },
+  {
+    "sample": 92,
+    "kind": "background",
+    "visible_rgb_sha256": "2edef1817f3f1051192efd7f7c05fe20ce88a283a17f1a164bf5fce53c2a99e4"
+  },
+  {
+    "sample": 93,
+    "kind": "hand",
+    "visible_rgb_sha256": "e88fdc8167c8e14d87094c89e3f5d89fd09dbfc4ce8976b2743c10af3a4203fd"
+  },
+  {
+    "sample": 93,
+    "kind": "background",
+    "visible_rgb_sha256": "81ddbabc2ceb998aaacb2b6267789ab0406835a60daabb4cd321dd01d653174d"
+  },
+  {
+    "sample": 94,
+    "kind": "hand",
+    "visible_rgb_sha256": "4cb75060989aa7b2d1ba771490d88875f1c05d2bffd8151500493d7d485df174"
+  },
+  {
+    "sample": 94,
+    "kind": "background",
+    "visible_rgb_sha256": "97ed99b370adcb4f531ba745daa8b0be04e0d82137c486e6be7879ce48b5eec2"
+  },
+  {
+    "sample": 95,
+    "kind": "hand",
+    "visible_rgb_sha256": "109ab4355706e4335e0e78639b79b759321bc392790f53562a8b35517c16c544"
+  },
+  {
+    "sample": 95,
+    "kind": "background",
+    "visible_rgb_sha256": "bd2f7593dd64355615cff204a85c2dde9376b53cdbb0f8aa05f77664ebf90e51"
+  },
+  {
+    "sample": 96,
+    "kind": "hand",
+    "visible_rgb_sha256": "01fe2815c7ba14b173e85a2b1c7d2fb5265a25d487551a2cb049252ee8e1bc13"
+  },
+  {
+    "sample": 96,
+    "kind": "background",
+    "visible_rgb_sha256": "a0c49b22b92c92dfdd3359e4421a6628af2df38dbe3b85e6acd0610ff1815939"
+  },
+  {
+    "sample": 97,
+    "kind": "hand",
+    "visible_rgb_sha256": "fb847853f7fde319e30641fff487ef0ae41bef3ff47210a5461def6688d2d7f9"
+  },
+  {
+    "sample": 97,
+    "kind": "background",
+    "visible_rgb_sha256": "52ada3b873be72e3cd986d20f06767c23bc4ea1fbb8da674697d2726ee72acaf"
+  },
+  {
+    "sample": 98,
+    "kind": "hand",
+    "visible_rgb_sha256": "fb124b3bd84a52bc12987151646994d7afc28119594c80ca3d903ece524bc674"
+  },
+  {
+    "sample": 98,
+    "kind": "background",
+    "visible_rgb_sha256": "37c163868a5bcdd8d52b3afad0d764a9d3143d582d8395528a6efbe60bc8871b"
+  },
+  {
+    "sample": 99,
+    "kind": "hand",
+    "visible_rgb_sha256": "c24aa6c043d10b4d6e8028e2ef5df677c6edacffe28ffb57b16c49e1bc7ec07e"
+  },
+  {
+    "sample": 99,
+    "kind": "background",
+    "visible_rgb_sha256": "4f13aa1572b17690828de199a6b3387198f2684272807866306595b267ee64e3"
+  },
+  {
+    "sample": 100,
+    "kind": "hand",
+    "visible_rgb_sha256": "c7f6785e783afbe68dc04cff262fa95843ad60deb2a1d976a33fc95410a88ef3"
+  },
+  {
+    "sample": 100,
+    "kind": "background",
+    "visible_rgb_sha256": "d03d478d92e5b96ac23521d15018e94e2533cefff5da8966ea572a1fc4caa3c0"
+  },
+  {
+    "sample": 101,
+    "kind": "hand",
+    "visible_rgb_sha256": "a26191cca39c7e86949d4d864f619005c0721466607494b78efea139ee37fd34"
+  },
+  {
+    "sample": 101,
+    "kind": "background",
+    "visible_rgb_sha256": "63e491358c3790da3e7bd725ed4b77bc6c0236d718ea7cb9e0d0c452e3c383a2"
+  },
+  {
+    "sample": 102,
+    "kind": "hand",
+    "visible_rgb_sha256": "44308bcaf948129a9ab0e3f460765c176e941f378239469bce405dd82d3e1876"
+  },
+  {
+    "sample": 102,
+    "kind": "background",
+    "visible_rgb_sha256": "05d9f3f196cee4c0b0ec8c0a438a2236e105dc14333d617e89bd5ca69cf82f46"
+  },
+  {
+    "sample": 103,
+    "kind": "hand",
+    "visible_rgb_sha256": "1dc2ba19dd100e52a11fefe7aed043eacf744634560541d74f65988dd8b94c65"
+  },
+  {
+    "sample": 103,
+    "kind": "background",
+    "visible_rgb_sha256": "70e634ea4ef7f32b2c562a47a76f354a0fa4b3168f5c12b61ccdf0a689ed10d9"
+  },
+  {
+    "sample": 104,
+    "kind": "hand",
+    "visible_rgb_sha256": "aa3ce4d9124a5d5e145ff96a9c1309121012e4321704b0c7e1eb8c0ae53ec207"
+  },
+  {
+    "sample": 104,
+    "kind": "background",
+    "visible_rgb_sha256": "dcc37bd2ea5562ad240e424988a7376240eb2234f9daf51f724137045487ab77"
+  },
+  {
+    "sample": 105,
+    "kind": "hand",
+    "visible_rgb_sha256": "1cedc7e010723022a4adef82a69ebe7d7fe6416a32935ff34cfbbf1a36a48ad9"
+  },
+  {
+    "sample": 105,
+    "kind": "background",
+    "visible_rgb_sha256": "9a699db4d207e0ec641244e275158e6c66f45706084619dabc5dc5cc22967a0b"
+  },
+  {
+    "sample": 106,
+    "kind": "hand",
+    "visible_rgb_sha256": "ac8caacfe165b7fbb5fef4c86e570353ecdeea29f4c497a559efd4718989239a"
+  },
+  {
+    "sample": 106,
+    "kind": "background",
+    "visible_rgb_sha256": "1853fc90598eae658114e4c2ffc303966d1260b9a15fdcc9f7d19005b6f48c97"
+  },
+  {
+    "sample": 107,
+    "kind": "hand",
+    "visible_rgb_sha256": "26cb6ed00dd629787ffe951c3c7b561d0a6d85d75e2109cca2daa314de6144b0"
+  },
+  {
+    "sample": 107,
+    "kind": "background",
+    "visible_rgb_sha256": "14139c50eff0478576548abad8e68f991069ad757683f20751faa728de46cf4c"
+  },
+  {
+    "sample": 108,
+    "kind": "hand",
+    "visible_rgb_sha256": "2988b27e3def984a1345df115cfaf00d30ca69b595e6704244b71bf7bde509b3"
+  },
+  {
+    "sample": 108,
+    "kind": "background",
+    "visible_rgb_sha256": "e946f9713dba9bf54be74e7c2f4ce6528e36517f10deebe4a4387c2af2026a14"
+  },
+  {
+    "sample": 109,
+    "kind": "hand",
+    "visible_rgb_sha256": "71d25af8818c101f16e7557a8c5b48a3947b002e6c7f6efbfaf9d19c20e4fb8f"
+  },
+  {
+    "sample": 109,
+    "kind": "background",
+    "visible_rgb_sha256": "7d6d20e8b1331c6aa696195f6a65fab2da02310b4560c0549b805464cc41fb37"
+  },
+  {
+    "sample": 110,
+    "kind": "hand",
+    "visible_rgb_sha256": "28f4e13671034282789ae426282ab83434ecb9927bf0351d8f42b82ecadb9dec"
+  },
+  {
+    "sample": 110,
+    "kind": "background",
+    "visible_rgb_sha256": "430fd5eb70a03e556b42a9fc56cce50fcb0867e4ba520e3302a5e2666475afc5"
+  },
+  {
+    "sample": 111,
+    "kind": "hand",
+    "visible_rgb_sha256": "78e78c3cf0e852658302d7f99316714becdaa7142056d2ba0fd48994d41ee34f"
+  },
+  {
+    "sample": 111,
+    "kind": "background",
+    "visible_rgb_sha256": "299a62fc73f15672e27df5304b9c1d6d96dea8084fc68f56a86883be19898bb6"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "same_intervals": true,
+  "same_hashes": true,
+  "same_counts": true,
+  "unchanged_controls": [
+    "broad_gray",
+    "tight_gray",
+    "tight_edges",
+    "background_control"
+  ],
+  "paired_comparisons": [
+    {
+      "before": "tight_gray",
+      "after": "aligned_gray",
+      "new_correct_frames": 2,
+      "new_errors": 10
+    },
+    {
+      "before": "tight_edges",
+      "after": "aligned_edges",
+      "new_correct_frames": 1,
+      "new_errors": 12
+    }
+  ]
+}

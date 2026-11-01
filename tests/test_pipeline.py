@@ -27,6 +27,22 @@ class PipelineTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             p=Path(tmp)/'bad.npz';np.savez(p,x=np.ones((5,3)),y=np.array(CHORDS),edge_weight=1,k=3)
             with self.assertRaises(ValueError):load_model(p)
+    def test_model_supports_declared_subset_and_rejects_unknown_classes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)/'pilot.npz'
+            np.savez(p,x=np.ones((3,512)),y=np.array(['G','C','D']),edge_weight=1,k=3)
+            self.assertEqual(load_model(p)[1].tolist(),['G','C','D'])
+            for labels in (['G','C','H'],['G','G','G'],[['G'],['C'],['D']]):
+                np.savez(p,x=np.ones((3,512)),y=np.array(labels),edge_weight=1,k=3)
+                with self.assertRaises(ValueError):load_model(p)
+    def test_online_demo_rejects_invalid_protocol_before_writing(self):
+        from scripts.build_online_demo import main
+        with tempfile.TemporaryDirectory() as tmp:
+            output=Path(tmp)/'demo'
+            with patch.object(sys,'argv',['build_online_demo','--output',str(output)]), \
+                 patch.object(Path,'read_text',return_value='{"valid_for_evaluation":false}'):
+                with self.assertRaisesRegex(ValueError,'invalid for evaluation'):main()
+            self.assertFalse(output.exists())
     def test_duplicate_video_split_rejected(self):
         with self.assertRaises(ValueError):validate_rows([])
         with tempfile.TemporaryDirectory() as tmp:
@@ -51,9 +67,10 @@ class PipelineTests(unittest.TestCase):
             for _ in range(6):out.write(np.zeros((64,64,3),np.uint8))
             out.release()
             model=root/'model.npz'
-            np.savez(model,x=np.zeros((5,512),np.float32),y=np.array(CHORDS),edge_weight=1.,k=3)
+            np.savez(model,x=np.zeros((3,512),np.float32),y=np.array(['G','C','D']),edge_weight=1.,k=3)
             stats=run(video,root/'out',model,(0,0,1,1))
             self.assertEqual(stats['frames'],6);self.assertEqual(stats['accepted_frames'],0)
+            self.assertEqual(stats['supported_chords'],['G','C','D'])
             with (root/'out/predictions.csv').open() as f:
                 rows=list(csv.DictReader(f))
             self.assertEqual(len(rows),6);self.assertEqual({r['smoothed_chord'] for r in rows},{'unknown'})

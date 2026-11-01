@@ -1,0 +1,118 @@
+{
+  "validation_frames": 40,
+  "validation_original_recordings": 3,
+  "validation_instructors": 1,
+  "training_counts_by_instructor_chord": {
+    "andy_stocks/G": 12,
+    "andy_stocks/C": 12,
+    "andy_stocks/D": 12,
+    "tony_valley/G": 12,
+    "tony_valley/C": 12,
+    "tony_valley/D": 12
+  },
+  "same_v2_validation": true,
+  "v5_v6_identical_samples_and_sources": true,
+  "v5_v6_identical_controls": true,
+  "invalid_v4_excluded": true,
+  "experiments": [
+    {
+      "name": "Original edges",
+      "variant": "tight_edges",
+      "n": 40,
+      "accuracy": 0.3,
+      "macro_f1": 0.264516129032258,
+      "source_majority_accuracy": 0.3333333333333333,
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.1935483870967742,
+        "D": 0.6
+      },
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          3,
+          3,
+          7,
+          0
+        ],
+        [
+          3,
+          2,
+          9,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Second instructor plus edges",
+      "variant": "tight_edges",
+      "n": 40,
+      "accuracy": 0.425,
+      "macro_f1": 0.31457955232909857,
+      "source_majority_accuracy": 0.3333333333333333,
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.20689655172413793,
+        "D": 0.7368421052631579
+      },
+      "confusion_matrix": [
+        [
+          0,
+          13,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          14,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Same expanded data plus HOG/3-NN",
+      "variant": "tight_hog",
+      "n": 40,
+      "accuracy": 0.075,
+      "macro_f1": 0.049999999999999996,
+      "source_majority_accuracy": 0.0,
+      "per_class_f1": {
+        "G": 0.0,
+        "C": 0.0,
+        "D": 0.15
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          13,
+          0
+        ],
+        [
+          3,
+          0,
+          10,
+          0
+        ],
+        [
+          11,
+          0,
+          3,
+          0
+        ]
+      ]
+    }
+  ]
+}

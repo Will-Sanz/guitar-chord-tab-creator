@@ -1,0 +1,18 @@
+{
+  "review_type": "AI visual review of representative landmark overlays before classifier scoring; not verified human ground truth",
+  "image": "hand_selection_audit.jpg",
+  "columns": [
+    "broad_control",
+    "full_frame_roi_selected",
+    "padded_broad_roi_selected"
+  ],
+  "observations": [
+    "For representative Andy and Tony detections, selected landmarks are located on the intended fretting hand rather than an unrelated strumming hand.",
+    "The full-frame Will G representative has a tiny21-point hand-shaped cluster on the visible thumb, not a plausible full-hand pose. Treat this as a suspected false-positive hand detection, even though palm-center ROI eligibility passes.",
+    "The original broad Will C and D examples have landmarks on the actual fretting hand, but occluded fingertip positions remain unverified.",
+    "Padded Will images have no usable landmarks; full-frame Will D likewise has none. Added context has not restored validation coverage.",
+    "Coverage counts are detector/extractor outputs, not verified hand-detection accuracy."
+  ],
+  "action": "No frames, labels, crops, thresholds, or landmark vectors changed after viewing these overlays. Keep all40 validation frames and score conditionally as predeclared.",
+  "production_promotion": "Not recommended from coverage evidence"
+}
