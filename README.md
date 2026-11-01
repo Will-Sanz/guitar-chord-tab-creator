@@ -7,6 +7,12 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+Read the [full model and pipeline audit](MODEL_AUDIT.md) for the current diagnosis:
+source-linked appearance and correlated frames explain the weak transfer; four
+separate runtime/reproducibility bugs are fixed. The [bounded audit diagnostics](results/model_audit_diagnostics/README.md)
+include source/instructor exclusions and feature-block tests. Software repairs
+do not improve the recorded 42.5%/25.0% V5/V7 recognition results.
+
 ## Current TA check-in package (November 1)
 
 The [third-instructor follow-up](results/online_pilot_v7/README.md) adds 36 verified

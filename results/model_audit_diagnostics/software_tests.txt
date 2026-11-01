@@ -1,0 +1,131 @@
+/Users/willsanz/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/matplotlib-7ugjqkcg because there was an issue with the default path (/Users/willsanz/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+Matplotlib is building the font cache; this may take a moment.
+test_audio_silence_unknown (test_audio.AudioTests.test_audio_silence_unknown) ... ok
+test_c_major_audio_evidence (test_audio.AudioTests.test_c_major_audio_evidence) ... ok
+test_tuner_all_six_strings (test_audio.AudioTests.test_tuner_all_six_strings) ... ok
+test_tuner_flat_and_sharp (test_audio.AudioTests.test_tuner_flat_and_sharp) ... ok
+test_tuner_in_tune (test_audio.AudioTests.test_tuner_in_tune) ... ok
+test_tuner_silence_and_short_audio (test_audio.AudioTests.test_tuner_silence_and_short_audio) ... ok
+test_published_standard_tuning_reference (test_audio.ReferenceAudioTests.test_published_standard_tuning_reference) ... ok
+test_changed_inputs_require_refresh_before_extraction_or_writes (test_cache_identity.CacheIdentityTests.test_changed_inputs_require_refresh_before_extraction_or_writes) ... ok
+test_each_feature_source_change_invalidates_cache (test_cache_identity.CacheIdentityTests.test_each_feature_source_change_invalidates_cache) ... ok
+test_hand_model_content_change_invalidates_cache (test_cache_identity.CacheIdentityTests.test_hand_model_content_change_invalidates_cache) ... ok
+test_image_content_change_invalidates_cache_without_manifest_hash (test_cache_identity.CacheIdentityTests.test_image_content_change_invalidates_cache_without_manifest_hash) ... ok
+test_legacy_cache_requires_refresh_before_extraction_or_writes (test_cache_identity.CacheIdentityTests.test_legacy_cache_requires_refresh_before_extraction_or_writes) ... ok
+test_row_metadata_is_canonical_and_still_part_of_identity (test_cache_identity.CacheIdentityTests.test_row_metadata_is_canonical_and_still_part_of_identity) ... ok
+test_augmentations_have_same_source (test_core.CoreTests.test_augmentations_have_same_source) ... ok
+test_bad_landmarks (test_core.CoreTests.test_bad_landmarks) ... ok
+test_edges_blank_and_step (test_core.CoreTests.test_edges_blank_and_step) ... ok
+test_filter_is_causal_and_clears_missing (test_core.CoreTests.test_filter_is_causal_and_clears_missing) ... ok
+test_filter_tie_uses_recent (test_core.CoreTests.test_filter_tie_uses_recent) ... ok
+test_knn_rejects_invalid (test_core.CoreTests.test_knn_rejects_invalid) ... ok
+test_knn_votes_and_distance_tie (test_core.CoreTests.test_knn_votes_and_distance_tie) ... ok
+test_metric_invalid_inputs (test_core.CoreTests.test_metric_invalid_inputs) ... ok
+test_metrics_count_missing_as_error (test_core.CoreTests.test_metrics_count_missing_as_error) ... ok
+test_reference_tab_order (test_core.CoreTests.test_reference_tab_order) ... ok
+test_translation_and_scale_invariant (test_core.CoreTests.test_translation_and_scale_invariant) ... ok
+test_alignment_maps_fretboard_corners_and_preserves_identity_view (test_online_experiment.OnlineExperimentTests.test_alignment_maps_fretboard_corners_and_preserves_identity_view) ... ok
+test_alignment_rejects_bad_geometry_and_missing_source_anchors (test_online_experiment.OnlineExperimentTests.test_alignment_rejects_bad_geometry_and_missing_source_anchors) ... ok
+test_download_rejects_bad_partial_and_valid_retry_succeeds (test_online_experiment.OnlineExperimentTests.test_download_rejects_bad_partial_and_valid_retry_succeeds) ... ok
+test_existing_corrupt_source_is_preserved_and_not_downloaded_over (test_online_experiment.OnlineExperimentTests.test_existing_corrupt_source_is_preserved_and_not_downloaded_over) ... ok
+test_hog_distinguishes_edge_direction_but_ignores_contrast_sign (test_online_experiment.OnlineExperimentTests.test_hog_distinguishes_edge_direction_but_ignores_contrast_sign) ... ok
+test_hog_flat_image_is_finite_and_zero (test_online_experiment.OnlineExperimentTests.test_hog_flat_image_is_finite_and_zero) ... ok
+test_hog_rejects_invalid_input_and_non_boolean_setting (test_online_experiment.OnlineExperimentTests.test_hog_rejects_invalid_input_and_non_boolean_setting) ... ok
+test_invalidated_protocol_is_rejected_before_extraction_or_output (test_online_experiment.OnlineExperimentTests.test_invalidated_protocol_is_rejected_before_extraction_or_output) ... ok
+test_multi_chord_recording_keeps_frame_scores_without_false_source_truth (test_online_experiment.OnlineExperimentTests.test_multi_chord_recording_keeps_frame_scores_without_false_source_truth) ... ok
+test_protocol_keeps_instructors_and_originals_in_one_split (test_online_experiment.OnlineExperimentTests.test_protocol_keeps_instructors_and_originals_in_one_split) ... ok
+test_reencoded_pixel_copy_is_rejected_and_sources_are_hashed (test_online_experiment.OnlineExperimentTests.test_reencoded_pixel_copy_is_rejected_and_sources_are_hashed) ... ok
+test_rejects_class_dependent_crop_and_invalid_interval (test_online_experiment.OnlineExperimentTests.test_rejects_class_dependent_crop_and_invalid_interval) ... ok
+test_single_chord_source_scores_keep_existing_schema (test_online_experiment.OnlineExperimentTests.test_single_chord_source_scores_keep_existing_schema) ... ok
+test_appearance_is_finite_on_blank (test_pipeline.PipelineTests.test_appearance_is_finite_on_blank) ... ok
+test_duplicate_video_split_rejected (test_pipeline.PipelineTests.test_duplicate_video_split_rejected) ... ok
+test_exact_pixel_leakage_removed (test_pipeline.PipelineTests.test_exact_pixel_leakage_removed) ... ok
+test_flat_colored_frames_rejected_but_spatial_structure_accepted (test_pipeline.PipelineTests.test_flat_colored_frames_rejected_but_spatial_structure_accepted) ... ok
+test_model_rejects_wrong_dimensions (test_pipeline.PipelineTests.test_model_rejects_wrong_dimensions) ... ok
+test_model_supports_declared_subset_and_rejects_unknown_classes (test_pipeline.PipelineTests.test_model_supports_declared_subset_and_rejects_unknown_classes) ... ok
+test_online_demo_rejects_invalid_protocol_before_writing (test_pipeline.PipelineTests.test_online_demo_rejects_invalid_protocol_before_writing) ... ok
+test_recordings_to_model_to_video_cli (test_pipeline.PipelineTests.test_recordings_to_model_to_video_cli) ... ok
+test_roi_boundaries (test_pipeline.PipelineTests.test_roi_boundaries) ... ok
+test_video_roundtrip_frame_count_unknown_and_outputs (test_pipeline.PipelineTests.test_video_roundtrip_frame_count_unknown_and_outputs) ... ok
+test_export_preserves_audio_timing_source_and_group (test_recordings.RecordingTests.test_export_preserves_audio_timing_source_and_group) ... {
+  "source": "/var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/tmpi26sljd2/flat_red.avi",
+  "frames": 3,
+  "fps": 10.0,
+  "accepted_frames": 0,
+  "elapsed_seconds": 0.04271966696251184,
+  "processing_fps_including_encoding": 70.22526656475614,
+  "edge_weight": 1.0,
+  "window_frames": 1,
+  "roi": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "min_neighbor_agreement": 0.0,
+  "supported_chords": [
+    "G",
+    "C",
+    "D"
+  ],
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
+}
+{
+  "source": "/var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/tmpi26sljd2/structured.avi",
+  "frames": 3,
+  "fps": 10.0,
+  "accepted_frames": 3,
+  "elapsed_seconds": 0.01701866602525115,
+  "processing_fps_including_encoding": 176.27703578816354,
+  "edge_weight": 1.0,
+  "window_frames": 1,
+  "roi": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "min_neighbor_agreement": 0.0,
+  "supported_chords": [
+    "G",
+    "C",
+    "D"
+  ],
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
+}
+{
+  "source": "/var/folders/z7/wj_630p57kd8kk2_31dk4qmm0000gn/T/tmp05_cxpf_/blank.avi",
+  "frames": 6,
+  "fps": 10.0,
+  "accepted_frames": 0,
+  "elapsed_seconds": 0.03463300003204495,
+  "processing_fps_including_encoding": 173.2451706305653,
+  "edge_weight": 1.0,
+  "window_frames": 5,
+  "roi": [
+    0,
+    0,
+    1,
+    1
+  ],
+  "min_neighbor_agreement": 0.6666666666666666,
+  "supported_chords": [
+    "G",
+    "C",
+    "D"
+  ],
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
+}
+C_strum1.mp4: 0.60s
+ok
+test_export_rejects_parent_path (test_recordings.RecordingTests.test_export_rejects_parent_path) ... ok
+test_recorded_intervals_do_not_overlap_and_retain_parent_groups (test_recordings.RecordingTests.test_recorded_intervals_do_not_overlap_and_retain_parent_groups) ... ok
+
+----------------------------------------------------------------------
+Ran 50 tests in 4.672s
+
+OK

@@ -1,0 +1,60 @@
+{
+  "created_utc": "2026-11-01T19:54:41.016762+00:00",
+  "phase": "Post-run provenance capture; not a clean-working-tree attestation or a start-of-run code snapshot.",
+  "base_checkpoint": "c1cc0df429ab880101e3666bd5301b9afdb6976f",
+  "base_checkpoint_role": "Root pushed this prior-evidence checkpoint while these additional diagnostics were being prepared. Audit runner/results are subsequent additions.",
+  "procedure_sha256": "fdfa478b041332e7dee1e3b23c8cd052b878e6861056b455d61a79d579cb08f6",
+  "diagnostic_runner_sha256": "5e39955aead7681b4f2ae787b2a6305b3595537b981b8e18cf6df82f2177dfb8",
+  "checkpoint_function_source_sha256": {
+    "core.py": {
+      "knn": "1863966c0615d5daa053e5695998a8378ceab4ac9484eefcad2ef85a8c55ba15",
+      "appearance_features": "1a6eff229938d1e14b0cf067c8ba4e1816d2e026c802a913acb5ededbc06d07f"
+    },
+    "predict.py": {
+      "crop_roi": "030196b595a15646e7bf3a38e45ccf292147018eb64f03f5ec6be350a4dd9131"
+    },
+    "online_experiment.py": {
+      "validate_protocol": "860519b43a8276de20d84e8cbdaad46f1694decdd5be32194d38cc48036c13ba",
+      "extract": "b60892fe009334a7d60db92123355cf072fa39a7dd9dbf87d4adddc81fd796a5",
+      "evaluate": "aa70da19ba9e7a62b6ddf368b38bbcb43bd68e714cca81d3b82c8ec59ab2b543"
+    }
+  },
+  "post_run_function_source_sha256": {
+    "core.py": {
+      "knn": "1863966c0615d5daa053e5695998a8378ceab4ac9484eefcad2ef85a8c55ba15",
+      "appearance_features": "1a6eff229938d1e14b0cf067c8ba4e1816d2e026c802a913acb5ededbc06d07f"
+    },
+    "predict.py": {
+      "crop_roi": "030196b595a15646e7bf3a38e45ccf292147018eb64f03f5ec6be350a4dd9131"
+    },
+    "online_experiment.py": {
+      "validate_protocol": "860519b43a8276de20d84e8cbdaad46f1694decdd5be32194d38cc48036c13ba",
+      "extract": "b60892fe009334a7d60db92123355cf072fa39a7dd9dbf87d4adddc81fd796a5",
+      "evaluate": "0c847a835f501d1c77882bc8c28cdc45222bcdf9d16f2063aa7bf542da68c2e3"
+    }
+  },
+  "protocol_sha256": {
+    "v5": "3daf85e7dfdc5cc8cdac1ac66af21995a234ffb0442d215b942758b5f6de9cd2",
+    "v7": "385f4167fe82e2bc896746bafd7c918e114285273348e691a2fdf67fb9b2a11a"
+  },
+  "video_sha256_verified_during_run": {
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4": "02570ef06b230a8542df145d044d1fd55e185892b05fb225fbc455dc309ba78f",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4": "d1afa88bdbe25f050c74ec2a6b6a091abde838fecb82bd0b6ccad9911ba54374",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4": "658e3fdc677542fdbc3990dc740f15b6f2e9d1b7ecf13e87379bae711a08b0f9",
+    "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+    "data/recorded_strums/clips/G_strum1.mp4": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+    "data/recorded_strums/clips/G_strum2.mp4": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+    "data/recorded_strums/clips/G_strum3.mp4": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+    "data/recorded_strums/clips/C_strum1.mp4": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+    "data/recorded_strums/clips/C_strum2.mp4": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+    "data/recorded_strums/clips/C_strum3.mp4": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+    "data/recorded_strums/clips/D_strum1.mp4": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+    "data/recorded_strums/clips/D_strum2.mp4": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+    "data/recorded_strums/clips/D_strum3.mp4": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667",
+    "data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4": "a75477e47b8a467ce48573ca88ea622a21663d75a39a5193e2e67e2595fe916a",
+    "data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4": "5a671464b2ea1cd0ac9448a9c30d53dac2c1023f0b42731503b24535f2360198",
+    "data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4": "c66c784f8b1a275e8e29fdaecb7444863831dd494ebbb20dd3924abd8ed3a985"
+  },
+  "reproduction_contract": "Verify pinned protocol/video hashes, identical sample rows and unchanged numerical feature/control outputs. Whole online_experiment.py/predict.py file hashes are informational provenance, not required invariants, because unrelated I/O/metric repairs may change those files.",
+  "images": "Only ignored scratch/model_audit_diagnostics; no images copied into audit results."
+}
