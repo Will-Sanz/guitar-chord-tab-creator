@@ -79,6 +79,23 @@ class PipelineTests(unittest.TestCase):
             cap=cv2.VideoCapture(str(root/'out/annotated.mp4'));self.assertEqual(int(cap.get(cv2.CAP_PROP_FRAME_COUNT)),6);cap.release()
             with self.assertRaises(FileExistsError):run(video,root/'out',model,(0,0,1,1))
 
+    def test_flat_colored_frames_rejected_but_spatial_structure_accepted(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);model=root/'model.npz'
+            np.savez(model,x=np.zeros((3,512),np.float32),y=np.array(['G','C','D']),edge_weight=1.,k=3)
+            for name,structured in [('flat_red',False),('structured',True)]:
+                frame=np.full((64,64,3),(0,0,255),np.uint8)
+                if structured:frame[:,32:]=(255,255,255)
+                video=root/f'{name}.avi'
+                writer=cv2.VideoWriter(str(video),cv2.VideoWriter_fourcc(*'MJPG'),10,(64,64))
+                self.assertTrue(writer.isOpened())
+                for _ in range(3):writer.write(frame)
+                writer.release()
+                stats=run(video,root/name,model,(0,0,1,1),window=1,min_vote=0.)
+                self.assertEqual(stats['accepted_frames'],3 if structured else 0)
+                with (root/name/'predictions.csv').open() as stream:rows=list(csv.DictReader(stream))
+                self.assertEqual({r['raw_chord'] for r in rows},{'G'} if structured else {'unknown'})
+
     def test_recordings_to_model_to_video_cli(self):
         # End-to-end plumbing fixture; its synthetic scores are not research results.
         repo=Path(__file__).resolve().parents[1]

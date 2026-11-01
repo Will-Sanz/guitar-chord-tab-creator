@@ -2,4 +2,7 @@
 *.csv text eol=lf
 # Preserve the byte hashes in frozen research evidence.
 data/online_pilot/**/*.csv -text -eol whitespace=cr-at-eol
-results/**/*.csv -text -eol whitespace=cr-at-eol
+results/online_pilot_v*/*.csv -text -eol whitespace=cr-at-eol
+results/*diagnostic/*.csv -text -eol whitespace=cr-at-eol
+results/model_audit_diagnostics/*.csv -text -eol whitespace=cr-at-eol
+results/online_transfer_demo/**/*.csv -text -eol whitespace=cr-at-eol

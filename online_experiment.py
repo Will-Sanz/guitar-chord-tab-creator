@@ -9,6 +9,7 @@ import csv
 import hashlib
 import json
 from pathlib import Path
+import tempfile
 import urllib.request
 
 import cv2
@@ -88,12 +89,15 @@ def download_sources(sources):
         dest.parent.mkdir(parents=True, exist_ok=True)
         if not dest.exists():
             # Partial downloads never become a usable source file.
-            partial = dest.with_suffix('.partial')
+            with tempfile.NamedTemporaryFile(dir=dest.parent, prefix=dest.name + '.',
+                                             suffix='.partial', delete=False) as stream:
+                partial = Path(stream.name)
             try:
                 with urllib.request.urlopen(source['download_url'], timeout=60) as response:
                     with partial.open('wb') as stream:
                         while chunk := response.read(1024 * 1024):
                             stream.write(chunk)
+                check_source(partial, source)
                 partial.replace(dest)
             finally:
                 partial.unlink(missing_ok=True)
@@ -169,13 +173,24 @@ def evaluate(samples, features):
     grouped = {}
     for i, pred in zip(valid, predictions):
         key = samples[i]['source_group']
-        grouped.setdefault(key, {'truth': y[i], 'predictions': []})['predictions'].append(pred)
-    sources = [{'source_group': key, 'truth': str(v['truth']),
-                'majority_prediction': Counter(v['predictions']).most_common(1)[0][0]}
-               for key, v in grouped.items()]
-    return {**metrics(y[valid].tolist(), predictions, labels=LABELS),
-            'sources': sources,
-            'source_majority_accuracy': sum(r['truth'] == r['majority_prediction'] for r in sources) / len(sources)}, predictions
+        group = grouped.setdefault(key, {'truths': [], 'predictions': []})
+        group['truths'].append(str(y[i]))
+        group['predictions'].append(pred)
+    sources = []
+    for key, group in grouped.items():
+        truths = list(dict.fromkeys(group['truths']))
+        source = {'source_group': key, 'truth': truths[0] if len(truths) == 1 else None,
+                  'majority_prediction': Counter(group['predictions']).most_common(1)[0][0]}
+        if len(truths) > 1:
+            source['truth_labels'] = truths
+        sources.append(source)
+    mixed = any(source['truth'] is None for source in sources)
+    result = {**metrics(y[valid].tolist(), predictions, labels=LABELS), 'sources': sources,
+              'source_majority_accuracy': None if mixed else
+              sum(r['truth'] == r['majority_prediction'] for r in sources) / len(sources)}
+    if mixed:
+        result['source_majority_note'] = 'Not applicable: a recording contains multiple chord labels; use frame metrics.'
+    return result, predictions
 
 
 def main():

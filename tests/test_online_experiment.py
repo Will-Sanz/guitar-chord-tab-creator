@@ -1,4 +1,6 @@
 import copy
+import hashlib
+import io
 import json
 from pathlib import Path
 import shutil
@@ -66,6 +68,64 @@ class OnlineExperimentTests(unittest.TestCase):
                     online.extract(rows)
             with self.assertRaisesRegex(ValueError, 'hash mismatch'):
                 online.check_source(video, {'sha256': '0' * 64})
+
+    def test_download_rejects_bad_partial_and_valid_retry_succeeds(self):
+        payload = b'verified source fixture'
+        source = {'video': 'fixture.mp4', 'download_url': 'https://example.test/fixture',
+                  'sha256': hashlib.sha256(payload).hexdigest()}
+        with tempfile.TemporaryDirectory() as tmp, patch.object(online, 'ROOT', Path(tmp)):
+            dest = Path(tmp) / source['video']
+            existing_partial = Path(tmp) / 'fixture.partial'
+            existing_partial.write_bytes(b'keep existing file')
+            with patch.object(online.urllib.request, 'urlopen', return_value=io.BytesIO(b'wrong bytes')):
+                with self.assertRaisesRegex(ValueError, 'hash mismatch'):
+                    online.download_sources([source])
+            self.assertFalse(dest.exists())
+            self.assertEqual(list(Path(tmp).glob('fixture.mp4.*.partial')), [])
+            self.assertEqual(existing_partial.read_bytes(), b'keep existing file')
+            with patch.object(online.urllib.request, 'urlopen', return_value=io.BytesIO(payload)):
+                online.download_sources([source])
+            self.assertEqual(dest.read_bytes(), payload)
+            self.assertEqual(list(Path(tmp).glob('fixture.mp4.*.partial')), [])
+
+    def test_existing_corrupt_source_is_preserved_and_not_downloaded_over(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(online, 'ROOT', Path(tmp)):
+            dest = Path(tmp) / 'fixture.mp4'
+            dest.write_bytes(b'existing user file')
+            source = {'video': dest.name, 'download_url': 'https://example.test/fixture',
+                      'sha256': hashlib.sha256(b'expected bytes').hexdigest()}
+            with patch.object(online.urllib.request, 'urlopen') as request:
+                with self.assertRaisesRegex(ValueError, 'hash mismatch'):
+                    online.download_sources([source])
+            request.assert_not_called()
+            self.assertEqual(dest.read_bytes(), b'existing user file')
+
+    def test_single_chord_source_scores_keep_existing_schema(self):
+        samples = [{'split': split, 'chord': chord, 'source_group': chord}
+                   for split in ('train', 'valid') for chord in online.LABELS]
+        features = np.tile(np.eye(3, dtype=np.float32), (2, 1))
+        result, predictions = online.evaluate(samples, features)
+        self.assertEqual(predictions, list(online.LABELS))
+        self.assertEqual(result, {'n': 3, 'accuracy': 1., 'macro_f1': 1.,
+            'labels': ['G', 'C', 'D'], 'prediction_columns': ['G', 'C', 'D', 'unknown'],
+            'confusion_matrix': [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0]],
+            'per_class_f1': {'G': 1., 'C': 1., 'D': 1.},
+            'sources': [{'source_group': c, 'truth': c, 'majority_prediction': c} for c in online.LABELS],
+            'source_majority_accuracy': 1.})
+
+    def test_multi_chord_recording_keeps_frame_scores_without_false_source_truth(self):
+        truth = ['G'] + ['C'] * 10 + ['D']
+        samples = [{'split': 'train', 'chord': c, 'source_group': 'training'} for c in online.LABELS]
+        samples += [{'split': 'valid', 'chord': c, 'source_group': 'progression'} for c in truth]
+        features = np.eye(3, dtype=np.float32)[[online.LABELS.index(r['chord']) for r in samples]]
+        result, predictions = online.evaluate(samples, features)
+        self.assertEqual(predictions, truth)
+        self.assertEqual(result['accuracy'], 1.)
+        self.assertEqual(result['macro_f1'], 1.)
+        self.assertIsNone(result['source_majority_accuracy'])
+        self.assertIn('Not applicable', result['source_majority_note'])
+        self.assertEqual(result['sources'], [{'source_group': 'progression', 'truth': None,
+            'truth_labels': ['G', 'C', 'D'], 'majority_prediction': 'C'}])
 
     def test_alignment_maps_fretboard_corners_and_preserves_identity_view(self):
         shape = (192, 256, 3)

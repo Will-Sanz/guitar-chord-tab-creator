@@ -15,4 +15,4 @@ data/online_pilot/**/*.metadata.json
 data/online_pilot/new_sources/guitar_transcription_dataset_metadata.json
 results/online_pilot_v*/*.jpg
 report/online_pilot_review.pdf
-results/online_transfer_demo/[GCD]_annotated.mp4
+results/online_transfer_demo/*_annotated.mp4

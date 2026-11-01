@@ -7,6 +7,7 @@ from pathlib import Path
 import time
 import cv2
 import numpy as np
+import vision
 from core import CHORDS, UNKNOWN, knn, metrics
 from vision import make_detector, features
 
@@ -36,6 +37,19 @@ def remove_overlap(rows):
     return kept,removed
 
 
+def cache_key(rows):
+    def digest(path):
+        with path.open('rb') as stream:
+            return hashlib.file_digest(stream,'sha256').hexdigest()
+    identity={
+        'rows':rows,
+        'images':[digest(ROOT/row['path']) for row in rows],
+        'hand_model':digest(vision.MODEL),
+        'feature_code':{name:digest(ROOT/name) for name in ('core.py','vision.py')},
+    }
+    return hashlib.sha256(json.dumps(identity,sort_keys=True).encode()).hexdigest()
+
+
 def score(rows,landmarks,edges,train_ids,eval_ids,weight):
     train=np.concatenate([landmarks[train_ids],edges[train_ids]*weight],axis=1)
     labels=np.array([rows[i]['chord'] for i in train_ids])
@@ -54,12 +68,13 @@ def main():
     rows=json.loads((ROOT/'data/image_manifest.json').read_text())
     rows,removed=remove_overlap(rows)
     cache=ROOT/'results/image_features.npz'
-    key=hashlib.sha256(json.dumps(rows,sort_keys=True).encode()).hexdigest()
+    key=cache_key(rows)
     started=time.perf_counter()
     if cache.exists() and not args.refresh:
-        z=np.load(cache,allow_pickle=False)
-        if str(z['key']) != key:raise ValueError('Dataset changed; run with --refresh')
-        land,edge=z['landmarks'],z['edges']; extract_seconds=float(z['seconds'])
+        with np.load(cache,allow_pickle=False) as z:
+            if str(z['key']) != key:
+                raise ValueError('Image data, hand model, or feature code changed, or cache is from an older version; run with --refresh')
+            land,edge=z['landmarks'],z['edges']; extract_seconds=float(z['seconds'])
     else:
         land=np.full((len(rows),63),np.nan,dtype=np.float32)
         edge=np.full((len(rows),64),np.nan,dtype=np.float32)

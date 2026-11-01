@@ -59,7 +59,7 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
             crop,box=crop_roi(frame,roi)
             intensity,edges,edge_map=appearance_features(crop)
             raw,vote,distance=knn(x,y,np.r_[intensity,weight*edges],k)
-            if vote<min_vote or np.std(crop)<2:raw=UNKNOWN
+            if vote<min_vote or cv2.cvtColor(crop,cv2.COLOR_BGR2GRAY).std()<2:raw=UNKNOWN
             else:accepted+=1
             label=smooth.update(raw);t=ms/1000
             rows.append([round(t,3),raw,label,round(vote,4),distance])
