@@ -1,0 +1,21 @@
+{
+  "status": "APPROVED final v5 framing correction proposal and amended plan; supersedes v3 and v4 approvals",
+  "plan_sha256": "4c710131a6e525b8f7a6e29ddca444768aebf7d9f4db5a6280e6f611afb5603f",
+  "proposal_protocol_sha256": "7315c9041b3e658f057c3991ea8a2828ff62b92fc58d050227596647939ea2c2",
+  "proposal_path": "scratch/supervised_crop_candidate/v5/protocol_candidate.json",
+  "candidate_hashes_sha256": "1083ff2f70ac09d884c71f6544def1efc34e1e0b88543da5dcc33e4d7552967a",
+  "checks": [
+    "All81 holds pass canonical geometry guards",
+    "All148 changed hand inputs match visually reviewed v3 (Tony wide14 remain original); v5 changes only six Dave closeup contexts versus v3",
+    "All six old/new Dave closeup contexts visually inspected: revised contexts exclude thumb and text, retaining shirt/panel field",
+    "Dave closeup complete visible thumb restored with margin; visible finger contacts remain source-occluded where diagram overlaps",
+    "Seven of eight hand setups change, six context inputs change; all other labels/timestamps/splits/sources/counts remain fixed",
+    "Amended plan explicitly identifies two related ROI repairs, abandons pure hand-scale causal attribution and exact context-prediction invariance",
+    "Allcontrols rerun from same seed/folds/grids; exposed-dev results cannot promote"
+  ],
+  "limits": [
+    "Original context admitted a blurred thumb sliver; original report must retain this limitation",
+    "Source graphic occlusion, low-resolution Tony wide, provisional intended labels and tiny correlated dataset remain",
+    "Canonical extraction hash/byte invariance approval still required before fit"
+  ]
+}

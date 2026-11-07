@@ -51,3 +51,12 @@ It further prevents promotion and limits interpretation; neither labels nor save
 inputs are retroactively changed. The bounded framing correction must repair this
 setup for every chord and rerun the matched ladder. See the independent
 `review/initial_results_and_correction_recommendation.json`.
+
+Canonical correction preflight then exposed a second original limitation: Dave's
+close-up G thumb crosses the original hand top boundary, and a blurred sliver
+enters the original context crop. Thus the initial context field was not entirely
+free of fretting-hand pixels. The first AI review missed this too. Initial inputs
+and predictions remain untouched. The final framing correction repairs both
+Dave close-up ROIs, repeats all controls, and explicitly abandons a pure hand-crop
+causal claim. The source graphic still obscures some D contacts that cropping
+cannot recover. See `CORRECTION_PLAN.md` and `review/correction_v5_plan_approval.json`.

@@ -1,0 +1,24 @@
+{
+  "status": "APPROVED correction plan and v3 proposed ROI freeze before corrected fitting; canonical extraction approval still required",
+  "plan_sha256": "18532639287588bea7884262466988c5c8a75692b608ef2b542e5b0a874d43ce",
+  "proposal_protocol_sha256": "0f3ec15dd378034551f7814d873823f2638d8b1a3107047bda191d6b057261f2",
+  "proposal_path": "scratch/supervised_crop_candidate/v3/protocol_candidate.json",
+  "candidate_input_hashes_sha256": "4e1cae7ae37317ee8b045fbed4aa92c7d48784c4265f0c89781716b170a2c57c",
+  "checks": [
+    "All 162 exact proposed inputs visually inspected across all eight setup sheets; v3 only changes six Dave closeup frames, separately re-inspected",
+    "All 81 hold metadata records identical to original except hand_roi; same source metadata; one shared ROI per setup",
+    "No instructional text or diagrams seen in admitted model fields",
+    "Dave practice thumb restored, Dave closeup top .14 gives visible thumb margin",
+    "Megan and Hal expanded proposed top margins retain visible thumb across paired frames",
+    "Tony wide remains unchanged due low-resolution and nearby graphics constraints",
+    "Correction plan fixes every factor except shared setup hand ROI, repeats identical CV and all controls, keeps old Will/context inputs unchanged",
+    "Plan explicitly forbids promotion from exposed corrected development even if numeric gates pass and closes experiment after this bounded comparison"
+  ],
+  "remaining_limits": [
+    "Dave D closeup source graphic itself obscures the right boundary of the hand/neck; revised ROI cannot recover those hidden source pixels and must not include diagram",
+    "Tony wide remains very low resolution",
+    "Original complete-hand acceptance missed Dave practice thumb clipping; preserved original results remain valid measurements of imperfect initial inputs, with this limitation disclosed",
+    "Labels remain intended teaching chords, not verified hidden contacts or sounded voicing",
+    "Canonical actual arrays, metadata and byte-level context/secondary invariance must be verified before fitting"
+  ]
+}

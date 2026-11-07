@@ -1,0 +1,131 @@
+{
+  "status": "Awaiting independent approval; no model trained/scored",
+  "hypothesis": "Increase visible finger/first-fret detail at224pixels and repair demonstrated thumb clipping; not a test isolating background as physical cause.",
+  "changes": [
+    {
+      "setup_id": "tom_godfrey_fixed",
+      "original_roi": [
+        0.27,
+        0.4,
+        0.59,
+        0.95
+      ],
+      "candidate_roi": [
+        0.34,
+        0.43,
+        0.56,
+        0.81
+      ]
+    },
+    {
+      "setup_id": "jo_bywater_fixed",
+      "original_roi": [
+        0.6,
+        0.22,
+        0.99,
+        0.83
+      ],
+      "candidate_roi": [
+        0.71,
+        0.32,
+        0.965,
+        0.7
+      ]
+    },
+    {
+      "setup_id": "megan_lesle_fixed",
+      "original_roi": [
+        0.52,
+        0.47,
+        0.91,
+        0.99
+      ],
+      "candidate_roi": [
+        0.62,
+        0.49,
+        0.84,
+        0.92
+      ]
+    },
+    {
+      "setup_id": "hal_closeup",
+      "original_roi": [
+        0.57,
+        0.18,
+        0.96,
+        0.89
+      ],
+      "candidate_roi": [
+        0.59,
+        0.25,
+        0.9,
+        0.87
+      ]
+    },
+    {
+      "setup_id": "tony_wide",
+      "original_roi": [
+        0.615,
+        0.49,
+        0.695,
+        0.695
+      ],
+      "candidate_roi": [
+        0.615,
+        0.49,
+        0.695,
+        0.695
+      ]
+    },
+    {
+      "setup_id": "tony_medium",
+      "original_roi": [
+        0.58,
+        0.2,
+        0.86,
+        0.59
+      ],
+      "candidate_roi": [
+        0.66,
+        0.23,
+        0.84,
+        0.56
+      ]
+    },
+    {
+      "setup_id": "dave_closeup",
+      "original_roi": [
+        0.08,
+        0.2,
+        0.65,
+        0.95
+      ],
+      "candidate_roi": [
+        0.18,
+        0.14,
+        0.65,
+        0.95
+      ]
+    },
+    {
+      "setup_id": "dave_practice",
+      "original_roi": [
+        0.55,
+        0.5,
+        0.96,
+        0.98
+      ],
+      "candidate_roi": [
+        0.66,
+        0.44,
+        0.9,
+        0.86
+      ]
+    }
+  ],
+  "unchanged": "All81hold IDs/labels/intervals; source bytes; contexts; oldWill40; architecture,preprocessing,weights,trainingbudget and seed.",
+  "initial_limitations": "Dave practiceG554 top=.50 omitted visible thumb; missed in original full-hand acceptance and disclosed now without rewriting oldevidence. Dave closeupG100 also gains topmargin; rightmost neck/contacts can be occluded by original source graphic atx=.65 and are not recovered. Low-resolution Tonywide remains unchanged.",
+  "review_scope": "Inspected every162 exact candidate model input across8setups; comparison sheets include each old/candidate pair. Only AI review, no human annotation or score-guided per-example selection.",
+  "v1_to_v2": "Before any correction fit/score, enlarged Megan and Hal upper margin after thumbnail review to preserve visible thumb for every timestamp. v1draft retained.",
+  "v2_to_v3": "Independent reviewer requested Davecloseup top=.14 instead of.16 for additional thumb margin atf0156. Allsix Davecloseup frames reviewed; no otherchanges."
+}

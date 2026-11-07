@@ -1,0 +1,43 @@
+{
+  "status": "APPROVED final corrected v5 canonical data freeze before fitting",
+  "protocol_sha256": "7315c9041b3e658f057c3991ea8a2828ff62b92fc58d050227596647939ea2c2",
+  "manifest_sha256": "5bda3ae96e9bc8ddea01e8ea5561be1ed660b1425c068538c3ad660b33b68561",
+  "extraction_sha256": "0eb5aaa28e23fbd2d60d05ae5413cbdc7c9e5804ab9eb4a8ecfbe0393ed0200e",
+  "inputs_sha256": "34756ec1f2466a978b79c7b94987b02559bf47e2639ba0c1adffa70089dea306",
+  "plan_sha256": "4c710131a6e525b8f7a6e29ddca444768aebf7d9f4db5a6280e6f611afb5603f",
+  "counts": {
+    "train": 102,
+    "external": 60,
+    "secondary": 40
+  },
+  "changed_tensor_rows": {
+    "hand": 148,
+    "context": 6,
+    "appearance_hand": 148,
+    "appearance_context": 6
+  },
+  "changed_manifest_fields": {
+    "hand_roi": 148,
+    "hand_crop_sha256": 148,
+    "hand_input_sha256": 148,
+    "hand_pixel_box": 148,
+    "context_roi": 6,
+    "context_crop_sha256": 6,
+    "context_input_sha256": 6,
+    "context_pixel_box": 6
+  },
+  "checks": [
+    "All202 frame identities, original raw hashes, source metadata, labels, times, splits and counts unchanged",
+    "All148 changed hand inputs plus14 unchanged Tony wide inputs match standalone independently reconstructed hashes",
+    "Six revised context crop/input hashes match standalone independent reconstruction",
+    "All other196 context tensors byte-identical; all40 secondary inputs byte-identical for allfour array types",
+    "Changed appearance rows exactly match changed corresponding RGB input rows",
+    "Canonical tracked/local manifest and extraction copies byte-identical",
+    "Exact protocol equals approved v5 proposal; all prior geometry guards passed"
+  ],
+  "limits": [
+    "Exposed-development correction cannot promote regardless of score",
+    "Framing intervention includes hand and six context training input repairs, not isolated causal hand-scale test",
+    "Source occlusion, low resolution, intended-label uncertainty and correlated holds remain"
+  ]
+}

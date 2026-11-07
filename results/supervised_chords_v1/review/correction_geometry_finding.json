@@ -1,0 +1,11 @@
+{
+  "status": "v3 proposal approval superseded; correction plan rationale remains acceptable pending feasible final ROI freeze",
+  "finding": "Canonical extractor correctly rejects Dave closeup expanded hand ROI because it overlaps frozen context [.31,.02,.58,.17]. Reviewer missed this geometry constraint when approving v3.",
+  "independent_source_check": "f0156 exact99.9s visible blurred thumb tip starts around y57/360=.158; hand top .17/y61 clips a few tip pixels. A complete-thumb margin and frozen disjoint context cannot both be achieved with rectangular setup ROI. Original context may include a few blurred boundary pixels of that thumb tip; it is not evidence of perfectly hand-free context.",
+  "recommendation": "Retain Dave closeup original hand ROI unchanged, like already constrained Tony wide. Preserve all context bytes, labels, samples and disjointness guard. Disclose initial and retained visibility limit; describe intervention as feasible setup-level framing/visibility revision, not universally complete hand crops.",
+  "not_authorized": [
+    "Do not disable overlap validation silently",
+    "Do not alter fixed context inputs as another factor",
+    "Do not exclude or relabel troublesome holds"
+  ]
+}
