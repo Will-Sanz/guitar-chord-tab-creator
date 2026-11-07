@@ -1,0 +1,686 @@
+[
+  {
+    "id": "f003",
+    "hand_bbox": [
+      337,
+      115,
+      576,
+      356
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        500,
+        129
+      ],
+      "8": [
+        485,
+        177
+      ],
+      "12": [
+        422,
+        159
+      ],
+      "16": null,
+      "20": [
+        418,
+        298
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center occluded by guitar. Ring fingertip is partly overlapped by the adjacent long digit and not sufficiently clear to label; null. Other visible tips traced anatomically, with source-blur uncertainty."
+  },
+  {
+    "id": "f009",
+    "hand_bbox": [
+      337,
+      110,
+      576,
+      347
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        499,
+        125
+      ],
+      "8": [
+        483,
+        171
+      ],
+      "12": [
+        418,
+        154
+      ],
+      "16": null,
+      "20": [
+        410,
+        287
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center is occluded/unclear. Ring fingertip remains partly covered by neighboring digit, so null. Visible thumb/index/middle and curled little tip retained; no inferred hidden contact points."
+  },
+  {
+    "id": "f015",
+    "hand_bbox": [
+      334,
+      107,
+      636,
+      331
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        503,
+        121
+      ],
+      "8": [
+        572,
+        212
+      ],
+      "12": [
+        505,
+        189
+      ],
+      "16": [
+        440,
+        175
+      ],
+      "20": [
+        459,
+        271
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center is behind the neck/palm overlap and not unambiguously visible. Thumb protrudes above neck; fingertips assigned by visible tracing toward palm, including ring-bearing digit. Low source resolution limits precision."
+  },
+  {
+    "id": "f021",
+    "hand_bbox": [
+      335,
+      110,
+      632,
+      330
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        502,
+        124
+      ],
+      "8": [
+        572,
+        214
+      ],
+      "12": [
+        505,
+        192
+      ],
+      "16": [
+        441,
+        178
+      ],
+      "20": [
+        460,
+        274
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center is occluded/ambiguous behind neck. Visible thumb and four fingertips traced from the hand; source blur limits exact pad-center placement."
+  },
+  {
+    "id": "f027",
+    "hand_bbox": [
+      339,
+      125,
+      607,
+      368
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        521,
+        140
+      ],
+      "8": [
+        516,
+        224
+      ],
+      "12": [
+        503,
+        260
+      ],
+      "16": [
+        444,
+        239
+      ],
+      "20": [
+        455,
+        315
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center is obscured by neck. The upper right pressing digit is index, the lower right digit is middle, and the ring-bearing digit runs to the leftmost pressing tip; little fingertip is curled below. Pixel precision limited by blur."
+  },
+  {
+    "id": "f033",
+    "hand_bbox": [
+      339,
+      133,
+      607,
+      375
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        521,
+        148
+      ],
+      "8": [
+        517,
+        235
+      ],
+      "12": [
+        502,
+        269
+      ],
+      "16": [
+        446,
+        247
+      ],
+      "20": [
+        454,
+        321
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center hidden by neck. Finger identities traced from visible bases/ring rather than chord name. Thumb and curled little tip visible; soft image makes pad-center coordinates approximate."
+  },
+  {
+    "id": "f039",
+    "hand_bbox": [
+      106,
+      216,
+      341,
+      391
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        224,
+        269
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Thumb nail and distal end above the neck are identifiable; point4 has approximately 5-pixel uncertainty.",
+      "The wrist center is hidden behind the neck. A rightward projecting digit and several curved fingers are visible, but their digit identities cannot be established independently of the chord label; they remain null."
+    ]
+  },
+  {
+    "id": "f045",
+    "hand_bbox": [
+      118,
+      208,
+      347,
+      375
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        231,
+        254
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Thumb nail/distal end is clearly visible (roughly 5-pixel uncertainty). Wrist center is not directly visible behind the neck.",
+      "The outer projecting digit and curled fingers have ambiguous anatomical identities/endpoints. No positions assigned from the filename chord label."
+    ]
+  },
+  {
+    "id": "f052",
+    "hand_bbox": [
+      209,
+      192,
+      416,
+      387
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        396,
+        203
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Thumb tip is clearly visible above the neck; point4 marks the distal end, with approximately 5-pixel uncertainty.",
+      "Wrist center lies behind the neck/cuff and is not directly visible. Curled fretting fingers overlap, and their hidden endpoints/digit identities are not established; no tip positions inferred from the chord label."
+    ]
+  },
+  {
+    "id": "f058",
+    "hand_bbox": [
+      219,
+      176,
+      427,
+      369
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        405,
+        187
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Thumb distal end is visible above the neck (roughly 5-pixel uncertainty). Wrist center is occluded by the neck/cuff.",
+      "Visible curled finger surfaces cannot be assigned to index/middle/ring/little endpoints with enough certainty; tips are null."
+    ]
+  },
+  {
+    "id": "f065",
+    "hand_bbox": [
+      204,
+      168,
+      419,
+      383
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        375,
+        180
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Thumb tip is clearly exposed above the neck (roughly 5-pixel uncertainty).",
+      "Wrist center is concealed at the sleeve/neck intersection. Fretting fingers overlap and turn toward/behind the neck; endpoint identities are ambiguous, so all four finger tips are null."
+    ]
+  },
+  {
+    "id": "f072",
+    "hand_bbox": [
+      202,
+      151,
+      419,
+      368
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        367,
+        162
+      ],
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Visible thumb distal end is marked with roughly 5-pixel uncertainty. The wrist center is concealed by the neck/cuff.",
+      "Curled finger surfaces are visible but anatomical fingertip identities/endpoints are not sufficiently certain. All four finger tips are null."
+    ]
+  },
+  {
+    "id": "f079",
+    "hand_bbox": [
+      373,
+      201,
+      577,
+      497
+    ],
+    "points": {
+      "0": [
+        424,
+        436
+      ],
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Wrist estimate uses the visible transition from forearm to hand, with roughly 10-pixel uncertainty.",
+      "Several overlapping bent fingers and a small pink contour above the neck are visible, but their terminal endpoints/digit identities are ambiguous. No thumb or finger tip inferred from the displayed chord."
+    ]
+  },
+  {
+    "id": "f085",
+    "hand_bbox": [
+      355,
+      230,
+      549,
+      518
+    ],
+    "points": {
+      "0": [
+        400,
+        466
+      ],
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Wrist center is approximate at the visible hand/forearm transition, with roughly 10-pixel uncertainty.",
+      "Overlapping bent fingers make tip identity ambiguous, and the thumb endpoint is not identifiable. All tips left null."
+    ]
+  },
+  {
+    "id": "f091",
+    "hand_bbox": [
+      283,
+      112,
+      588,
+      506
+    ],
+    "points": {
+      "0": null,
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": [
+        322,
+        150
+      ],
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Wrist location is approximate at the visible hand/forearm junction (roughly 10-pixel uncertainty). The long outer finger can be traced to the visible distal ring-finger end; point16 is the visible fingertip surface, not a verified string-contact location.",
+      "Thumb is behind the neck. Other fingertip endpoints overlap or are hidden; visible upper finger arches/knuckles were not treated as tips. The curled outer digit endpoint is not sufficiently distinct for point20."
+    ],
+    "independent_review_change": "Wrist reference excluded before inference because independent review found its center ambiguous."
+  },
+  {
+    "id": "f097",
+    "hand_bbox": [
+      294,
+      181,
+      604,
+      556
+    ],
+    "points": {
+      "0": [
+        337,
+        506
+      ],
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": [
+        347,
+        204
+      ],
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Wrist center is approximate at the visible junction (roughly 10-pixel uncertainty); the lower wrist approaches the image boundary. Point16 marks the visibly traceable distal ring-finger surface.",
+      "Thumb is hidden behind the neck. Other digit tips are occluded or overlap, and the curled digit endpoint is ambiguous. No points inferred from the chord diagram."
+    ]
+  },
+  {
+    "id": "f103",
+    "hand_bbox": [
+      202,
+      228,
+      528,
+      556
+    ],
+    "points": {
+      "0": [
+        237,
+        521
+      ],
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Visible wrist/forearm junction gives an approximate wrist center (roughly 10-15-pixel uncertainty); the lower wrist is clipped near the image boundary.",
+      "Several distal finger surfaces are visible, but overlap prevents sufficiently certain assignment to index/middle/ring/little identities. Thumb is behind the neck. All tips left null rather than using the chord diagram to assign them."
+    ]
+  },
+  {
+    "id": "f109",
+    "hand_bbox": [
+      204,
+      238,
+      533,
+      556
+    ],
+    "points": {
+      "0": [
+        246,
+        534
+      ],
+      "4": null,
+      "8": null,
+      "12": null,
+      "16": null,
+      "20": null
+    },
+    "notes": [
+      "Provisional AI visual reference, pending independent review; no model output consulted.",
+      "Wrist estimate is near the lower crop boundary and has roughly 15-pixel uncertainty. Box includes visible palm and wrist, not the full forearm.",
+      "Fingers overlap and curve away from view. Visible finger surfaces cannot be assigned to all digit identities with sufficient confidence; thumb is hidden. All tip references are null."
+    ]
+  },
+  {
+    "id": "f115",
+    "hand_bbox": [
+      180,
+      140,
+      555,
+      501
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        447,
+        154
+      ],
+      "8": [
+        465,
+        302
+      ],
+      "12": [
+        348,
+        268
+      ],
+      "16": [
+        247,
+        254
+      ],
+      "20": [
+        294,
+        384
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center cannot be located confidently at the partially obscured left palm/forearm transition; null. Visible nails and finger continuity identify the four fingertip pads. Thumb tip protrudes above neck."
+  },
+  {
+    "id": "f121",
+    "hand_bbox": [
+      180,
+      144,
+      555,
+      501
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        445,
+        158
+      ],
+      "8": [
+        465,
+        306
+      ],
+      "12": [
+        350,
+        271
+      ],
+      "16": [
+        249,
+        258
+      ],
+      "20": [
+        296,
+        387
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist center is ambiguous near the left overlay/forearm transition and is null. Visible nails and finger tracing support the five tips. Small frame motion relative to the other image was annotated separately."
+  },
+  {
+    "id": "f127",
+    "hand_bbox": [
+      212,
+      156,
+      488,
+      514
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        376,
+        172
+      ],
+      "8": [
+        367,
+        231
+      ],
+      "12": [
+        284,
+        216
+      ],
+      "16": [
+        307,
+        347
+      ],
+      "20": [
+        269,
+        425
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist reference approximates the center of the visible palm/forearm crease; independent review especially needed there. Visible fingernails and digit continuity distinguish middle/index pressing tips from the curled ring/little tips. No chord template used.",
+    "independent_review_change": "Wrist reference excluded before inference because independent review found its center ambiguous."
+  },
+  {
+    "id": "f133",
+    "hand_bbox": [
+      215,
+      146,
+      489,
+      521
+    ],
+    "points": {
+      "0": null,
+      "4": [
+        358,
+        160
+      ],
+      "8": [
+        365,
+        223
+      ],
+      "12": [
+        278,
+        207
+      ],
+      "16": [
+        297,
+        325
+      ],
+      "20": [
+        277,
+        412
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Wrist reference approximates visible palm/forearm crease center and requires independent review. Five tip identities follow visible digit/nail continuity; curled fingers annotated at visible distal ends, not at inferred string contacts.",
+    "independent_review_change": "Wrist reference excluded before inference because independent review found its center ambiguous."
+  },
+  {
+    "id": "f139",
+    "hand_bbox": [
+      174,
+      67,
+      487,
+      474
+    ],
+    "points": {
+      "0": null,
+      "4": null,
+      "8": [
+        344,
+        203
+      ],
+      "12": null,
+      "16": [
+        222,
+        247
+      ],
+      "20": [
+        237,
+        371
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Thumb distal tip is clipped by top source-image boundary, so null. Wrist center near left overlay/forearm is uncertain. Middle fingertip is partly hidden at the overlap underneath index, and cannot be localized confidently; null. Index, ring and curled little tips are visible."
+  },
+  {
+    "id": "f145",
+    "hand_bbox": [
+      174,
+      67,
+      488,
+      455
+    ],
+    "points": {
+      "0": null,
+      "4": null,
+      "8": [
+        344,
+        197
+      ],
+      "12": null,
+      "16": [
+        279,
+        239
+      ],
+      "20": [
+        242,
+        337
+      ]
+    },
+    "notes": "Provisional AI references from raw image only. Thumb tip is clipped at image top and wrist transition is ambiguous; both null. Middle fingertip is partly occluded under index; null. Ring and little have moved relative to the paired frame; only directly visible pad endpoints labeled."
+  }
+]
