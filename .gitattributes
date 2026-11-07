@@ -6,3 +6,7 @@ results/online_pilot_v*/*.csv -text -eol whitespace=cr-at-eol
 results/*diagnostic/*.csv -text -eol whitespace=cr-at-eol
 results/model_audit_diagnostics/*.csv -text -eol whitespace=cr-at-eol
 results/online_transfer_demo/**/*.csv -text -eol whitespace=cr-at-eol
+# Supervised experiment hashes refer to exact bytes, including CSV newlines.
+results/supervised_chords_v1/** -text -eol whitespace=cr-at-eol
+# Keep code identities stable across checkout platforms.
+*.py text eol=lf
