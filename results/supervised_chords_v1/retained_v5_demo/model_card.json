@@ -1,0 +1,2171 @@
+{
+  "protocol": "data/online_pilot/protocol_v5.json",
+  "source_sha256": {
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4": "02570ef06b230a8542df145d044d1fd55e185892b05fb225fbc455dc309ba78f",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4": "d1afa88bdbe25f050c74ec2a6b6a091abde838fecb82bd0b6ccad9911ba54374",
+    "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4": "658e3fdc677542fdbc3990dc740f15b6f2e9d1b7ecf13e87379bae711a08b0f9",
+    "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+    "data/recorded_strums/clips/G_strum1.mp4": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+    "data/recorded_strums/clips/G_strum2.mp4": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+    "data/recorded_strums/clips/G_strum3.mp4": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+    "data/recorded_strums/clips/C_strum1.mp4": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+    "data/recorded_strums/clips/C_strum2.mp4": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+    "data/recorded_strums/clips/C_strum3.mp4": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+    "data/recorded_strums/clips/D_strum1.mp4": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+    "data/recorded_strums/clips/D_strum2.mp4": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+    "data/recorded_strums/clips/D_strum3.mp4": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667"
+  },
+  "training_rows": [
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart4GMajorChord981.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_G_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart5CMajorChord102.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_C_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 35.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 36.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 37.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 38.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 39.5
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.0
+    },
+    {
+      "video": "data/online_pilot/videos/Theguitarschool-BeginnersGuitarLessonPart2DMajorChord463.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "andy_stocks",
+      "source_group": "andy_D_lesson",
+      "start": 35.0,
+      "end": 41.0,
+      "broad_roi": [
+        0.6,
+        0.5,
+        1.0,
+        0.9
+      ],
+      "tight_roi": [
+        0.72,
+        0.44,
+        0.995,
+        0.84
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.3,
+        0.1
+      ],
+      "label_evidence": "Single-chord lesson title and visible chord diagram; stable color-shot hand shape reviewed before scoring. Diagram and text lie outside model crops.",
+      "seconds": 40.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 65.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 65.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 66.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 66.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 67.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 67.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 68.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 68.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 69.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 69.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 70.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "G",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 65.0,
+      "end": 71.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 70.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 134.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 134.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 135.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 135.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 136.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 136.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 137.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 137.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 138.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 138.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 139.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "C",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 134.0,
+      "end": 140.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 139.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 212.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 212.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 213.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 213.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 214.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 214.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 215.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 215.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 216.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 216.5
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 217.0
+    },
+    {
+      "video": "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4",
+      "chord": "D",
+      "split": "train",
+      "creator_group": "tony_valley",
+      "source_group": "tony_lesson3_original",
+      "start": 212.0,
+      "end": 218.0,
+      "broad_roi": [
+        0.25,
+        0.02,
+        0.76,
+        0.98
+      ],
+      "tight_roi": [
+        0.4,
+        0.1,
+        0.76,
+        0.98
+      ],
+      "background_roi": [
+        0.02,
+        0.02,
+        0.25,
+        0.15
+      ],
+      "label_evidence": "Tony Valley Lesson3: on-screen chord name and chord diagram corroborate held fingering in same continuous close-up section. All12 sampled full frames and shared classifier crops visually reviewed before scoring. No audio estimates or model predictions used to label or select.",
+      "seconds": 217.5
+    }
+  ],
+  "benchmark": {
+    "n": 40,
+    "accuracy": 0.425,
+    "macro_f1": 0.31457955232909857,
+    "labels": [
+      "G",
+      "C",
+      "D"
+    ],
+    "prediction_columns": [
+      "G",
+      "C",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        13,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "G": 0.0,
+      "C": 0.20689655172413793,
+      "D": 0.7368421052631579
+    },
+    "sources": [
+      {
+        "source_group": "will_original_G",
+        "truth": "G",
+        "majority_prediction": "C"
+      },
+      {
+        "source_group": "will_original_C",
+        "truth": "C",
+        "majority_prediction": "D"
+      },
+      {
+        "source_group": "will_original_D",
+        "truth": "D",
+        "majority_prediction": "D"
+      }
+    ],
+    "source_majority_accuracy": 0.3333333333333333
+  },
+  "feature": "512D normalized intensity + Canny density, tight ROI, edge_weight1, 3NN",
+  "demo": "Edited G/C/D third-strum clips. Full-frame-rate runtime illustration, not an additional accuracy estimate or a continuous progression.",
+  "limitations": "Development benchmark only; G fails. Manual ROI, standard tuning/no capo, closed vocabulary, no calibrated confidence. Tutorial videos excluded from demo.",
+  "default_model_replaced": false
+}

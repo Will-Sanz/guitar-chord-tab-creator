@@ -1,0 +1,22 @@
+[
+  {
+    "epoch": 1,
+    "weighted_cross_entropy": 1.2994035505780988
+  },
+  {
+    "epoch": 2,
+    "weighted_cross_entropy": 0.5975181822683296
+  },
+  {
+    "epoch": 3,
+    "weighted_cross_entropy": 0.34162973656373863
+  },
+  {
+    "epoch": 4,
+    "weighted_cross_entropy": 0.18483212648653516
+  },
+  {
+    "epoch": 5,
+    "weighted_cross_entropy": 0.05730037128224092
+  }
+]

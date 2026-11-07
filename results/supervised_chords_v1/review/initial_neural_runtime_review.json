@@ -1,0 +1,20 @@
+{
+  "status": "PASS runtime mechanics; not accuracy validation",
+  "decoded_frames": 74,
+  "csv_frames": 74,
+  "timeline_changes": 14,
+  "prediction_counts": {
+    "D": 12,
+    "G": 62
+  },
+  "model_sha256": "438a505b317ec1659e82fef4d6cea2934817ec48833381f2a99b4385de597a13",
+  "checks": [
+    "All frames fully decoded",
+    "CSV monotonic timestamps and bounded explicitly uncalibrated softmax",
+    "Unsmoothed output matches raw labels",
+    "Timeline exactly equals CSV changes",
+    "Checkpoint digest matches initial fine-tuned hand checkpoint",
+    "Reference export explicitly says stock reference fingerings, not recovered note-level tablature"
+  ],
+  "limitation": "This D clip is mostly predicted G. Functional export does not establish chord accuracy, sound recovery, or exact fingering recognition. Output is silent."
+}

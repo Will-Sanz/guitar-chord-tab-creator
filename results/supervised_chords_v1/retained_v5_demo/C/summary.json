@@ -1,0 +1,24 @@
+{
+  "source": "/Users/willsanz/.codex/.chatgpt-projects/g-p-6a9d99500cc08191a08725b25e647b4d/guitar-chord-tab-creator/data/recorded_strums/clips/C_strum3.mp4",
+  "frames": 61,
+  "fps": 30.0,
+  "accepted_frames": 61,
+  "elapsed_seconds": 0.6212840409716591,
+  "processing_fps_including_encoding": 98.18375489671175,
+  "edge_weight": 1.0,
+  "window_frames": 1,
+  "roi": [
+    0.45,
+    0.1,
+    0.83,
+    0.73
+  ],
+  "min_neighbor_agreement": 0.0,
+  "supported_chords": [
+    "G",
+    "C",
+    "D"
+  ],
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "epoch": 1,
+    "weighted_cross_entropy": 1.229183099208734
+  },
+  {
+    "epoch": 2,
+    "weighted_cross_entropy": 1.0934152114085662
+  },
+  {
+    "epoch": 3,
+    "weighted_cross_entropy": 1.002478770720653
+  },
+  {
+    "epoch": 4,
+    "weighted_cross_entropy": 0.893427543151073
+  },
+  {
+    "epoch": 5,
+    "weighted_cross_entropy": 0.7849600498492901
+  },
+  {
+    "epoch": 6,
+    "weighted_cross_entropy": 0.7559321599128919
+  },
+  {
+    "epoch": 7,
+    "weighted_cross_entropy": 0.6944773380572979
+  },
+  {
+    "epoch": 8,
+    "weighted_cross_entropy": 0.6424833933512369
+  },
+  {
+    "epoch": 9,
+    "weighted_cross_entropy": 0.5992246529994867
+  },
+  {
+    "epoch": 10,
+    "weighted_cross_entropy": 0.5580746210538424
+  },
+  {
+    "epoch": 11,
+    "weighted_cross_entropy": 0.518660245797573
+  },
+  {
+    "epoch": 12,
+    "weighted_cross_entropy": 0.48781292866437864
+  },
+  {
+    "epoch": 13,
+    "weighted_cross_entropy": 0.46320177958561826
+  },
+  {
+    "epoch": 14,
+    "weighted_cross_entropy": 0.4334749625279353
+  },
+  {
+    "epoch": 15,
+    "weighted_cross_entropy": 0.4131672626886612
+  },
+  {
+    "epoch": 16,
+    "weighted_cross_entropy": 0.3888352345197629
+  },
+  {
+    "epoch": 17,
+    "weighted_cross_entropy": 0.37649083137512207
+  },
+  {
+    "epoch": 18,
+    "weighted_cross_entropy": 0.35823072836949277
+  },
+  {
+    "epoch": 19,
+    "weighted_cross_entropy": 0.3380579887292324
+  },
+  {
+    "epoch": 20,
+    "weighted_cross_entropy": 0.31994009017944336
+  },
+  {
+    "epoch": 21,
+    "weighted_cross_entropy": 0.30640496351780033
+  },
+  {
+    "epoch": 22,
+    "weighted_cross_entropy": 0.29546474799131733
+  },
+  {
+    "epoch": 23,
+    "weighted_cross_entropy": 0.2804133341862605
+  },
+  {
+    "epoch": 24,
+    "weighted_cross_entropy": 0.2738277086844811
+  },
+  {
+    "epoch": 25,
+    "weighted_cross_entropy": 0.25858003970904225
+  },
+  {
+    "epoch": 26,
+    "weighted_cross_entropy": 0.2487031863285945
+  },
+  {
+    "epoch": 27,
+    "weighted_cross_entropy": 0.2373652030260135
+  },
+  {
+    "epoch": 28,
+    "weighted_cross_entropy": 0.23239777638362005
+  },
+  {
+    "epoch": 29,
+    "weighted_cross_entropy": 0.22021171985528407
+  },
+  {
+    "epoch": 30,
+    "weighted_cross_entropy": 0.21721481359921968
+  }
+]

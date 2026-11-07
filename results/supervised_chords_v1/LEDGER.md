@@ -9,8 +9,8 @@ remains outstanding. No reserved MB or GuiFiR evaluation material is used.
 | Source acquisition/review | protocol.json, DATA_AMENDMENT.md, review/*.json | 51train holds /4instructors;30external /2instructors; two frames/hold |
 | Exact input freeze | manifest.json, extraction.json, data_freeze_approval.json;81cdb79 | Independent202raw/404prepared input reconstruction passed |
 | Implementation | supervised_{prepare,model,train}.py; optional .pt inference |60core tests (3Torch-only skipped),8Torch checks passed before real fitting |
-| Initial ladder | initial_fit/; seed581; leave-one-instructor-out selection | Running; external scores remain sealed until fit finishes |
-| External decision | initial_external/ and verdict | Pending |
+| Initial ladder | initial_fit/; seed581; leave-one-instructor-out selection | Completed; hand10+5, context30+15 epochs;23.43CPU minutes |
+| External decision | initial_external/ and initial_verdict.json | Gate failed:17/30,F1.452,C0/10; frozen19/30,.556; now exposed development |
 | Bounded correction | Justified from initial error analysis; freeze before fit | Pending if initial gate fails |
 | Runtime, independent result audit, TA deck | Full exports and final report | Pending |
 

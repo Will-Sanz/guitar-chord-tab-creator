@@ -1,0 +1,45 @@
+{
+  "status": "Initial method fails preregistered promotion gate; recommend one bounded exploratory crop correction",
+  "metrics_audits": [
+    "initial_external_independent_audit.json",
+    "initial_secondary_independent_audit.json"
+  ],
+  "initial_external": {
+    "hand_finetuned_hold_f1": 0.4521072796934866,
+    "hand_frozen_hold_f1": 0.5555555555555556,
+    "hand_finetuned_recall": {
+      "C": 0,
+      "G": 0.7,
+      "D": 1
+    }
+  },
+  "reviewed_representative_holds": [
+    "jo_bywater_C01",
+    "jo_bywater_G01",
+    "jo_bywater_D01",
+    "megan_lesle_C01",
+    "megan_lesle_G01",
+    "megan_lesle_D01"
+  ],
+  "observations": [
+    "Jo C01 is assigned D with approximately .99 softmax for both exact inputs; Megan C01 is confused with G. D01 is assigned D for both instructors. These are classifier errors against frozen intended-label annotations, not grounds to infer hidden contacts or relabel.",
+    "Original Jo/Megan crops include substantial room, forearm and headstock; hand contacts occupy a minority of the 224-pixel field. A complete-hand/first-frets crop is a plausible resolution/context intervention.",
+    "Fine-tuned pooled training-instructor CV improves from .5262 to .6901 while external F1 falls from .5556 frozen to .4521 fine-tuned. This supports investigating domain dependence, but does not prove its cause.",
+    "Dave original practice G554 ROI top=.50 clips visible thumb above neck. This limitation was missed in prior complete-hand data acceptance and is now explicitly recorded; original arrays and results must remain unchanged."
+  ],
+  "recommended_single_factor": "Revise hand/neck ROI per existing setup, chord-independent and fixed across all that setup\u2019s holds, to preserve every visible finger/thumb and first frets while reducing unused context. Preserve image preprocessing, original videos, timestamps, labels, splits, counts, architecture, seed, optimizer, CV checkpoint search and metrics. Context inputs remain byte-identical; appearance hand is recomputed from the revised hand ROI.",
+  "approval_conditions": [
+    "Freeze exact ROI map and plan before corrected fitting; reviewer verifies all paired inputs and no label/text leakage",
+    "No hold exclusion, frame replacement, class relabeling or threshold tuning driven by predictions",
+    "Preserve original experiment artifacts; use a separate correction folder",
+    "Repeat train-instructor CV and all original controls, report changed and unchanged controls clearly",
+    "All corrected external metrics are exploratory because both instructors are now exposed; regardless of numerical gates, no corrected promotion or MB access"
+  ],
+  "why_not_brightness_first": "The viewed samples show no common severe exposure defect across both dev instructors. Crop occupancy and surrounding context provide a more direct visible basis for this first bounded test. Lighting remains a possible untested factor.",
+  "remaining_limits": [
+    "Small source-derived intended-label dataset; tuning, hidden contacts and exact voicing are not human-verified",
+    "Context controls measure the supplied regions and cannot exclude every residual source cue",
+    "Secondary 40 frames and nine strum groups remain correlated exposed evidence, not independent held-out performers",
+    "Candidate D runtime mechanically valid but predicts G on 62/74 frames and D on 12/74; no accuracy claim"
+  ]
+}
