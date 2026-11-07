@@ -97,7 +97,7 @@ Promotion requires macro F1 ≥ .60 and every class recall ≥ .50 both aggregat
 - Ordinary CI: 60 tests, three Torch-only skips; separate CPU Torch suite: eight tests. The gate self-check also runs in CI. These test software behavior; they cannot establish label truth or useful model accuracy.
 - Assignment guard: all 25,221 paths/sizes/mtimes and six critical hashes match baseline. No assignment notebook cells/helpers/checkpoints were used; its packages were not modified. Metadata checks are not full content hashes of every dataset image.
 - [REPRODUCE.md](REPRODUCE.md) records source downloads, exact hashes, environments and new-directory commands for extraction, fit, all scoring, gates and runtime. Full pretrained/backbone and each fitted checkpoint identity are saved. Fresh pinned-environment installation was not locally tested; CI compatibility is not bitwise numerical reproduction.
-- [Native TA deck](https://docs.google.com/presentation/d/1ytbJ5vNAJ8ksT4Nw1iVTQBi-fNrgWbCwiEgx6BhDUFA/edit) and [TA brief](../../TA_CHECKIN.md) present the current conclusions. The previous PDF/ZIP remain explicitly historical. The separate failed assignment-pose comparison is not this chord model.
+- [Native TA deck](https://docs.google.com/presentation/d/1ytbJ5vNAJ8ksT4Nw1iVTQBi-fNrgWbCwiEgx6BhDUFA/edit), [PDF snapshot](ta_deck.pdf) and [TA brief](../../TA_CHECKIN.md) present the current conclusions. The previous PDF/ZIP remain explicitly historical. The separate failed assignment-pose comparison is not this chord model.
 
 ## Evidence index and next hypothesis
 

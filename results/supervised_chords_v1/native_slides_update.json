@@ -1,0 +1,70 @@
+{
+  "status": "completed; native deck updated in place and all seven final slides visually inspected",
+  "presentation_id": "1ytbJ5vNAJ8ksT4Nw1iVTQBi-fNrgWbCwiEgx6BhDUFA",
+  "url": "https://docs.google.com/presentation/d/1ytbJ5vNAJ8ksT4Nw1iVTQBi-fNrgWbCwiEgx6BhDUFA",
+  "account": "willsanz23@gmail.com",
+  "final_revision": "QojGoQWkVMXx5w",
+  "slide_count": 7,
+  "slide_ids": [
+    "p",
+    "ta_demo",
+    "ta_iterations",
+    "ta_diagnosis",
+    "ta_pose_check",
+    "ta_next",
+    "ta_discussion"
+  ],
+  "native_object_ids_preserved": true,
+  "native_v5_video_and_link_identical": true,
+  "pose_slide_visible_elements_identical": true,
+  "all_expected_text_table_cells_and_notes_verified": true,
+  "local_issue_count": 0,
+  "visual_review": "All seven PNGs inspected at 120 dpi; no overflow, clipping, overlap or illegible content. Reviewer wording/notes repairs and one header-wrap repair completed; final render is clean.",
+  "pdf": {
+    "local_path": "scratch/supervised_slides/renders/final_v3/presentation.pdf",
+    "sha256": "7c43723b5532f1e45978216cc129455cbf7b23c79948ad29463716180e5136a8",
+    "bytes": 124110,
+    "tracked_path": "results/supervised_chords_v1/ta_deck.pdf"
+  },
+  "pngs": [
+    {
+      "slide": 1,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-1.png",
+      "sha256": "b695e5824d8ab74d9c364221e89814a9b4ef0e7799eede4939fb35fb180cb22f"
+    },
+    {
+      "slide": 2,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-2.png",
+      "sha256": "124105eab408c29e8e983f84acf95e505b1fe00f2f2795f29468130582b5d1d4"
+    },
+    {
+      "slide": 3,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-3.png",
+      "sha256": "b3aedc0fabff09d084d395a052f3f8224eb8f9c6aef79b4cbdf9defe64478885"
+    },
+    {
+      "slide": 4,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-4.png",
+      "sha256": "e0427c3577d9d67b87b7b675b20e8613bde6f96c023401e8485ed7013dafcc46"
+    },
+    {
+      "slide": 5,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-5.png",
+      "sha256": "c9949f8c6c3e829e0aaf9882dca3e630299ada55ef2fac4eb454b2d9de2c9ab4"
+    },
+    {
+      "slide": 6,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-6.png",
+      "sha256": "357da47ea6a787c8e1cc305df5e35667a5fea15684a5e8309fe124cf2a89dae1"
+    },
+    {
+      "slide": 7,
+      "local_path": "scratch/supervised_slides/renders/final_v3/slide-7.png",
+      "sha256": "3917d66e9fbc1c57435209bb579bc657d3a66b6ace6354b9f9d077d004126381"
+    }
+  ],
+  "raw_readback_sha256": "134adcb10b1aac78b28a29ae28ad2e8f3b8326e6331844b58356ef9d7d3a96f6",
+  "content_summary": "Initial/corrected matched F1 and corrected per-instructor scores; 51 training/30 development hold counts; C0/10/no-promotion result; seven hand setup and six Dave context repair caveat; exposed development and human-label-review limitations; proposed duties and direct AI-use disclosure. Speaker notes include full controls, gate details and repository sources.",
+  "unverified": "Native video preserved structurally and as PDF poster; interactive playback in Slides was not tested (background connector only). Existing retained demo independently decoded locally. No human chord/voicing validation performed.",
+  "external_changes": "Only existing deck content edited; no sharing changes, sends or course submission."
+}

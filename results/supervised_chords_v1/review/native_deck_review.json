@@ -1,0 +1,32 @@
+{
+  "status": "APPROVED final_v3 native seven-slide deck visual/content review",
+  "sha256": {
+    "scratch/supervised_slides/raw-output-v3.json": "134adcb10b1aac78b28a29ae28ad2e8f3b8326e6331844b58356ef9d7d3a96f6",
+    "scratch/supervised_slides/renders/final_v3/presentation.pdf": "7c43723b5532f1e45978216cc129455cbf7b23c79948ad29463716180e5136a8",
+    "results/supervised_chords_v1/native_slides_update.json": "5fd64fd566c59b1f078f40e1138e20537c6b03d3eb0125294df31d65b5a5c61a"
+  },
+  "checks": [
+    "Allseven original final renders visually inspected; three changed final_v3 pages re-inspected and other four pageElements structurally identical",
+    "No clipping/overlap; table header one line and footer legible",
+    "Displayed initial/corrected aggregate andperinstructor metrics match independently audited records",
+    "Reformedhold title correctly avoids statisticalindependence claim; correlation/provisionallabels/reservedtest caveats retained",
+    "FramingversusDavevisibilityrepair accurately distinguished",
+    "Notes include full controls, gates, seed policy and exposeddevelopment no-promotion",
+    "RetainedV5 demo nativevideo/link preserved; notes correctly attribute Andy+Tony andprotocol_v5, Justin rejectedV7 only",
+    "Correction chronology clarified as afterinitialexposure, no changesaftercorrectedscoring",
+    "Separatepose slide remains unchanged and explicitly notsupervisedchordmodel; no downstreamchord claim",
+    "AI use/directcopy/proposedresponsibility/courseguidance caveats retained"
+  ],
+  "resolved_findings": [
+    "Independentholds misleading title",
+    "Seven setups allhadthumbdefects implication",
+    "V5notes erroneouslyincludingJustin",
+    "Ambiguous no post-result crop tuning wording",
+    "Long CorrectedF1 header wrapping (RevisedF1 resolves)"
+  ],
+  "limits": [
+    "Did not change sharingpermissions, contactTA or submitcoursework",
+    "Known demo link preserved rather than relinked; playback artifact verified locally",
+    "Human label/voicing validation and recognitionquality remain unmet"
+  ]
+}

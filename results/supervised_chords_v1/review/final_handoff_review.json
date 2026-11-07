@@ -1,0 +1,58 @@
+{
+  "status": "APPROVED final reviewed handoff content; only root final commit/push/latest-CI verification remains",
+  "sha256": {
+    "README.md": "90890b08546ed780820e44a649c47be4068120b4151c7861ef37ad04327714c0",
+    "TA_CHECKIN.md": "11895f9458184e8877198c646a44c28f1c87529a552769a5fdd2b694f17c6668",
+    "results/supervised_chords_v1/README.md": "d8a38edc32aaaf4c40ae4c96011964c5cc096369c8d4f6873678b08a004a52fd",
+    "results/supervised_chords_v1/REPRODUCE.md": "8772658cc50ea50cb438330d88bdab8022e8fcdda368385ba10b4f5660ab56cd",
+    "results/supervised_chords_v1/LEDGER.md": "21916dd289405b2057de57c09f7a13f5dd972c659df58e5ab60932f45e1ab998",
+    "results/supervised_chords_v1/CROP_CHANGES.md": "4c0c274053f3d1b5396a26db28f19324396a8d293271546456292a2994eff297",
+    "results/supervised_chords_v1/CORRECTION_PLAN.md": "4c710131a6e525b8f7a6e29ddca444768aebf7d9f4db5a6280e6f611afb5603f",
+    "results/supervised_chords_v1/ta_deck.pdf": "7c43723b5532f1e45978216cc129455cbf7b23c79948ad29463716180e5136a8",
+    "results/supervised_chords_v1/native_slides_update.json": "5ab65b3973bfd983bacafe24d62bb75ea96e290646f59959f31d1feb62e3782f",
+    "results/supervised_chords_v1/checks/ci_91abeb4.json": "bd4d3f94822c1af6bc2c796eb97e0c4a3878f918a0843285045a7e773e1e0d5b",
+    "results/supervised_chords_v1/initial_verdict.json": "4e4100f53f49ef1a455c2a246113f348430095a248fcda4915e05076577b5544",
+    "results/supervised_chords_v1/crop_verdict.json": "33b99a86432963f3d128fa6ac78e99116f6fa08f12c7412c81cc25ddc7034ed3",
+    "results/supervised_chords_v1/assignment_after.json": "a047d04cf8d66b8177e834e584fe1c89014527b036e21941cef9b4981c07875b",
+    "results/supervised_chords_v1/review/assignment_integrity_review.json": "b560306361cd8b7a925d9a662dccfbb865b1bf9807bbfe14f9c1050238d96cad",
+    "results/supervised_chords_v1/review/corrected_results_verdict_review.json": "a68b9dc0e2a717f5d04138c41e705b9c75374ceaca81b65212f7cbbbbaa46cee",
+    "results/supervised_chords_v1/review/native_deck_review.json": "486c395c7fe4e15216958ff10e7892de9a94e958cb4054e19466395fa0aef5f1",
+    "results/supervised_chords_v1/review/correction_data_freeze_approval.json": "1902685b907f30d40e13241450b576dc9fcf63a8f2cd6bb84671364e6b49bcd3",
+    "results/supervised_chords_v1/review/initial_external_independent_audit.json": "a26ce6987a241e836b934a42a372a6122bd9471094c370c2a80127fc0448158f",
+    "results/supervised_chords_v1/review/crop_external_independent_audit.json": "f7f69e60b88675b7352c32cc1729346043b620cf8166a5d9432fb4681bca1dda",
+    "results/supervised_chords_v1/review/initial_secondary_independent_audit.json": "bcb1d9a893e3086d4ea12dc57679203bc81e98e61b74fefa5f2cb6da7e2f0481",
+    "results/supervised_chords_v1/review/crop_secondary_independent_audit.json": "4a7f207074a23fad2825d2cd39a85932e09b379f6715d92e082f8316a733f96a",
+    "results/supervised_chords_v1/review/initial_neural_runtime_review.json": "a007cb58ef44f14dda485e57a59e2823c395c838480faa5df4ad2ff00dd4e7bb",
+    "results/supervised_chords_v1/review/crop_neural_runtime_review.json": "5571d03caed9725686a92f95ab80a01b2ac947767b3f7337aa08118059c85b67",
+    "results/supervised_chords_v1/review/retained_v5_runtime_review.json": "aaa15907803d6ead363a713cf69054c34ee539d2d8dddecc59ef5f61711729a2"
+  },
+  "experiment_ci": {
+    "commit": "91abeb4aba69c45aed21a9b88e6b14082033dd22",
+    "url": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/42421132369",
+    "tests": "success",
+    "supervised": "success"
+  },
+  "resolved_material_findings": [
+    "Preregistered correction promotion and seed-confirmation ambiguities fixed before fit",
+    "Initial source label/reformation/camera-cut/crop issues addressed before initial freeze; later missed thumb/context defects transparently disclosed",
+    "Gate nonfinite/empty/missing score fail-open issue fixed and independently verified",
+    "Corrective geometry conflict preserved as unscored drafts, final hand/context repair reviewed and frozen before corrected fit",
+    "All nine methods metrics, each instructor/source frame/hold aggregation and all CV selections independently reproduced in both runs",
+    "Runtime artifacts fully decoded and matched CSV/timeline/model identities; no allD recognition-improvement claim",
+    "Finalprose/table counts checked against raw records; historical artifacts clearly labeled",
+    "Native seven-slide content/readback/render fixes verified; correct V5 source attribution and correction chronology",
+    "Official architecture/model attribution and preprocessing differences documented",
+    "Assignment fullmetadata inventory plus six critical hashes independently unchanged"
+  ],
+  "open_material_findings": [],
+  "outcome": "Both initial and corrected fine-tuned models score17/30 withC0/10 and fail gates. No neural promotion; V5 tutorial reference and legacydefault retained. Bounded experimentcomplete, research performanceobjective unmet.",
+  "explicit_limits": [
+    "Provisional AI intendedlabels, hiddencontacts/voicing not humanverified; same-lesson correlation and tiny instructor pool",
+    "Lowresolution/sourceocclusion and unsupported/transition/generalization limits remain",
+    "Correcteddev is exposed and cannotpromote; MB/GuiFiR official evaluation remainunused",
+    "Fresh pinned environment installation and native interactive Slides playback were not tested; exportedvideos andrendereddeck were checked",
+    "Metadata inventory does not hash every datasetfile content",
+    "Final documentation/deck-evidence commit/push and its own CI must be verified by root; this record only asserts observed successful CI91abeb4"
+  ],
+  "publication_check": "Current deliverables contain modelcheckpoints and permittedWillvideo/deckPDF; tutorialvideos/rawcrops remain ignored/local. NoTAcontact, submission orsharingchange performed by reviewer."
+}

@@ -13,6 +13,7 @@ remains unchanged. This is a working prototype with unresolved recognition quali
 
 Read the [complete supervised result](results/supervised_chords_v1/README.md),
 [updated native TA deck](https://docs.google.com/presentation/d/1ytbJ5vNAJ8ksT4Nw1iVTQBi-fNrgWbCwiEgx6BhDUFA/edit),
+[deck PDF snapshot](results/supervised_chords_v1/ta_deck.pdf),
 [supervised protocol](results/supervised_chords_v1/PLAN.md),
 [initial result](results/supervised_chords_v1/INITIAL_RESULT.md), and
 [reproduction guide](results/supervised_chords_v1/REPRODUCE.md). The older PDF and

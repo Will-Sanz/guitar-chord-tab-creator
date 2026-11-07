@@ -15,7 +15,7 @@ remains outstanding. No reserved MB or GuiFiR evaluation material is used.
 | Single framing correction | CORRECTION_PLAN.md; CROP_CHANGES.md; protocol_crop.json | Seven hand setups + six context frames repaired; same 81 holds; unscored preflight drafts preserved |
 | Corrected input freeze | manifest_crop.json; extraction_crop.json; correction_data_freeze_approval.json | All 202 identities fixed, 148 hand / 6 context inputs changed; committed/pushed 36e7060 BEFORE fit |
 | Corrected ladder / decision | crop_fit/; same seed/folds/grids | Completed in 20.06 elapsed minutes on CPU; hand 20+10/context 30+15; 17/30, F1 .450,C 0/10; numerical gates fail; no promotion |
-| Final documentation, native TA deck, assignment guard | README.md, REPRODUCE.md, TA_CHECKIN.md | Corrected metrics/runtime independently verified; assignment guard unchanged; native deck/final push review pending |
+| Final documentation, native TA deck, assignment guard | README.md, REPRODUCE.md, TA_CHECKIN.md | Complete: corrected metrics/runtime independently verified; assignment unchanged; seven-slide native deck updated/exported/reviewed; all experiment changes pushed in `91abeb4`, both CI jobs passed. Final deck evidence is included with this ledger. |
 
 Assignment baseline: 25,221-file inventory and six critical SHA256 hashes were
 recorded before any experiment. The existing assignment Python environment is
@@ -27,3 +27,5 @@ the six critical content hashes (assignment_after.json).
 The numerical performance target remains unmet after both scored ladders. A
 completed bounded experiment, reproducible code and honest negative evidence do
 not by themselves mean the classifier is ready for general use or earns a grade.
+
+Final native deck snapshot: [ta_deck.pdf](ta_deck.pdf); native revision and visual/readback hashes in native_slides_update.json. Interactive Slides playback was not tested because this task used background tools only. CI for the completed experiment is recorded in checks/ci_91abeb4.json.
