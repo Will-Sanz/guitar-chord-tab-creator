@@ -7,8 +7,17 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [completed supervised C/G/D pilot](results/supervised_chords_v1/README.md) uses
+51 reformed training holds from four instructors and 30 development holds from
+two other instructors. Initial fine-tuning gets **17/30 holds, macro F1 .452,
+and 0/10 C**, below the matched frozen-backbone head (19/30, .556). No model is
+promoted. The reviewed framing correction also gets **17/30, F1 .450, C 0/10**
+and fails the gates. The performance target remains unmet; all exposed results
+and input-review misses are preserved. See the [current TA brief](TA_CHECKIN.md)
+and [full reproduction guide](results/supervised_chords_v1/REPRODUCE.md).
+
 Read the [full model and pipeline audit](MODEL_AUDIT.md) for the current diagnosis:
-source-linked appearance and correlated frames explain the weak transfer; four
+source-linked appearance and correlated frames show strong source dependence and weak transfer; four
 separate runtime/reproducibility bugs are fixed. The [bounded audit diagnostics](results/model_audit_diagnostics/README.md)
 include source/instructor exclusions and feature-block tests. Software repairs
 do not improve the recorded 42.5%/25.0% V5/V7 recognition results.
@@ -19,17 +28,18 @@ rejects the frozen hand-pose U-Net: fingertip hits are 4/62 versus MediaPipe's
 output coverage does not give better joint placement. The assignment is unchanged;
 no chord-accuracy improvement or default-model change is claimed.
 
-## Current TA check-in package (November 7)
+## Earlier transfer experiments and TA package
 
-The [third-instructor follow-up](results/online_pilot_v7/README.md) adds 36 verified
-JustinGuitar C/G/D frames with the same model and benchmark. Accuracy **falls from
+The [third-instructor follow-up](results/online_pilot_v7/README.md) adds 36
+JustinGuitar C/G/D frames with AI-reviewed intended labels and the same model and benchmark. Accuracy **falls from
 42.5% to 25.0%** (macro F1 .315 to .148): C improves, D collapses, G remains zero.
 The new data is retained as an experimental training revision; V5 remains the
 better checkpoint. The earlier PDF/bundle below records the check-in before V7;
-read this follow-up alongside it for the current experiment outcome.
+read that follow-up for the historical V7 outcome and the supervised pilot above
+for the latest experiment.
 
-Read the [check-in brief and concrete next steps](TA_CHECKIN.md), its
-[three-page PDF](report/ta_checkin_brief.pdf), or the compact
+Read the [current check-in brief and concrete next steps](TA_CHECKIN.md), or the
+historical [three-page PDF](report/ta_checkin_brief.pdf) and
 [runnable review bundle](report/ta_checkin_review_bundle.zip). The controlled
 [tutorial-training pilot](data/online_pilot/README.md) uses C/D/G and keeps
 instructors/original recordings in one split. Adding a balanced second training
@@ -44,8 +54,8 @@ so it is not promoted as chord recognition. Earlier [alignment](results/online_p
 and [HOG/classifier](results/online_pilot_v6/README.md) failures remain documented.
 No blind test has been scored. The newly catalogued MB instructor is reserved.
 
-The current [tutorial-only model](results/online_transfer_demo/tutorial_edges.npz)
-and [transfer demo](results/online_transfer_demo/tutorial_transfer_demo.mp4) run the
+The retained [tutorial-only model](results/supervised_chords_v1/retained_v5_demo/tutorial_edges.npz)
+and [rebuilt transfer demo](results/supervised_chords_v1/retained_v5_demo/tutorial_transfer_demo.mp4) run the
 whole pipeline on Will's G/C/D clips, including mistakes. The montage is a runtime
 illustration, not an extra accuracy result or a continuous progression.
 Rebuild with `python scripts/build_online_demo.py --output scratch/new_demo`.
@@ -142,7 +152,11 @@ The appearance iteration selects edge weight from 0.25, 0.5, 1, 2 using validati
 macro F1; it uses fixed k=3. No chord labels or audio are inputs to video inference.
 See [data provenance](data/SOURCES.md) and [course connections](COURSE_CONNECTIONS.md).
 
-## Future evaluation on independent recordings
+## Recording workflow for a within-player pilot
+
+The workflow below separates takes from one player. It does not establish
+cross-instructor transfer. For that question, follow the supervised protocol's
+whole-instructor grouping, reformed holds, context controls and untouched reserve.
 
 1. Record **three separate takes per chord**, 5–10 seconds each. Release and reform
    the shape between takes. Keep the fretting hand visible and camera fixed. More
@@ -208,6 +222,10 @@ No submission to Gradescope has been made.
 
 OpenAI Codex generated the initial implementation, tests, experiment scripts, and
 proposal, helped locate external sources, and ran the recorded local checks.
+For the supervised pilot, Codex and subagents selected/reviewed source holds,
+implemented training and inference, recomputed evidence, ran experiments and
+updated the TA documents/deck. Generated code and text were used directly; human
+review of teaching labels, voicings, code and conclusions remains outstanding.
 The group should review the generated code and results and retain this disclosure
 in the submitted report. Will supplied the labeled recordings used in the new development test.
 The original supplied animation was treated as a design

@@ -1,0 +1,130 @@
+{
+  "status": "Corrected scores and no-promotion decision independently verified; conclude bounded pilot",
+  "metric_audits": [
+    "crop_external_independent_audit.json",
+    "crop_secondary_independent_audit.json"
+  ],
+  "gate_recomputation": {
+    "aggregate": {
+      "f1_floor": false,
+      "recall_floors": {
+        "C": false,
+        "G": true,
+        "D": true
+      },
+      "control_gains": {
+        "hand_frozen": -0.028581188001477797,
+        "appearance_hand": 0.009210482612017123,
+        "context_frozen": 0.18354978354978357,
+        "context_finetuned": 0.22950337721135686,
+        "appearance_context": 0.2963702963702964,
+        "constant_C": 0.28354978354978355,
+        "constant_G": 0.28354978354978355,
+        "constant_D": 0.28354978354978355
+      },
+      "control_gates": {
+        "hand_frozen": false,
+        "appearance_hand": false,
+        "context_frozen": true,
+        "context_finetuned": true,
+        "appearance_context": true,
+        "constant_C": true,
+        "constant_G": true,
+        "constant_D": true
+      }
+    },
+    "jo_bywater": {
+      "f1_floor": false,
+      "recall_floors": {
+        "C": false,
+        "G": false,
+        "D": true
+      },
+      "control_gains": {
+        "hand_frozen": -0.0704170557111734,
+        "appearance_hand": 0.17785917785917785,
+        "context_frozen": 0.20899470899470898,
+        "context_finetuned": 0.1592111592111592,
+        "appearance_context": 0.2353104984683932,
+        "constant_C": 0.20899470899470898,
+        "constant_G": 0.20899470899470898,
+        "constant_D": 0.20899470899470898
+      },
+      "control_gates": {
+        "hand_frozen": false,
+        "appearance_hand": true,
+        "context_frozen": true,
+        "context_finetuned": true,
+        "appearance_context": true,
+        "constant_C": true,
+        "constant_G": true,
+        "constant_D": true
+      }
+    },
+    "megan_lesle": {
+      "f1_floor": false,
+      "recall_floors": {
+        "C": false,
+        "G": true,
+        "D": true
+      },
+      "control_gains": {
+        "hand_frozen": 0.0,
+        "appearance_hand": -0.11111111111111116,
+        "context_frozen": 0.38888888888888884,
+        "context_finetuned": 0.38888888888888884,
+        "appearance_context": 0.38888888888888884,
+        "constant_C": 0.38888888888888884,
+        "constant_G": 0.38888888888888884,
+        "constant_D": 0.38888888888888884
+      },
+      "control_gates": {
+        "hand_frozen": false,
+        "appearance_hand": false,
+        "context_frozen": true,
+        "context_finetuned": true,
+        "appearance_context": true,
+        "constant_C": true,
+        "constant_G": true,
+        "constant_D": true
+      }
+    }
+  },
+  "passes_numeric_gate": false,
+  "exposed_development": true,
+  "promotion_allowed": false,
+  "fit_metadata_changes_only": {
+    "manifest_sha256": [
+      "00cf0a3657b173badba6ed1b145149ece0443af7524ef069e691882b1aeb5466",
+      "5bda3ae96e9bc8ddea01e8ea5561be1ed660b1425c068538c3ad660b33b68561"
+    ],
+    "inputs_sha256": [
+      "1cfb04a2f56ad16e36b2d265cc403e9108efb090d9a01352264fa080157370b7",
+      "34756ec1f2466a978b79c7b94987b02559bf47e2639ba0c1adffa70089dea306"
+    ]
+  },
+  "representative_exact_input_review": [
+    "jo_bywater_C01",
+    "jo_bywater_G01",
+    "jo_bywater_D01",
+    "megan_lesle_C01",
+    "megan_lesle_G01",
+    "megan_lesle_D01"
+  ],
+  "findings": [
+    "Framing correction leaves FT total17/30 and C0/10 unchanged; macroF1 .452107\u2192.450216. Exactlythree hold labels change: JoG03 D\u2192G, JoG04 G\u2192D, MeganC05 D\u2192G. No new C success.",
+    "C01 remains near-certainD for Jo and near-certainG for Megan after increased hand occupancy; visible D01 successes remain. Softmax magnitude is not calibrated confidence or proof of finger understanding.",
+    "Appearance improves9\u219213/30 andF1 .240\u2192.441, including3 C successes; corrected neural FT only .00921 above it andbelow frozen by .02858. This does not satisfy frozen superiority gates.",
+    "InternalCV improves to .742325 FT but external performance remains poor; stronger internal selection does not establish new-instructor transfer.",
+    "Secondary FT14/40 equals alwaysD; corrected D runtime74/74D is consistent with this collapse and cannot be advertised as recognition improvement.",
+    "Hand/context framing repair includes six changedcontexttrainingframes, so result does not isolate hand scale, background removal, lighting or occlusion as causal factor.",
+    "No further in-cycle model search or seed confirmation justified; retainV5 tutorial reference and legacydefault. Human verification and additional independent acquisition belong to a new experiment."
+  ],
+  "runtime_review": "crop_neural_runtime_review.json",
+  "remaining_limits": [
+    "All evaluation now exposed and highly correlated within six lessons",
+    "Intendedlabels/hiddencontacts/voicing not humanverified",
+    "Tonywide low resolution and Dave sourcegraphic occlusion persist",
+    "MB/GuiFiR official evaluation remains unopened"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "Runtime mechanics pass; all-D behavior is not recognition improvement",
+  "decoded_frames": 74,
+  "csv_frames": 74,
+  "timeline_changes": 1,
+  "prediction_counts": {
+    "D": 74
+  },
+  "model_sha256": "0f59e08b17187f2fc9d6f7fb161a73b7f59c5f29c23c6709b93f373b3285104d",
+  "checks": [
+    "Allframes decoded; CSV monotonic and raw equals unsmoothed",
+    "Timeline exactly equals only CSV labelrun",
+    "Checkpoint hash matches corrected fine-tuned hand checkpoint",
+    "Reference export disclaimers retained"
+  ],
+  "limit": "Correct D label throughout this known D clip is explained by the same checkpoint predicting D on every one of all40 secondary frames; not evidence of restored C/G/D recognition."
+}

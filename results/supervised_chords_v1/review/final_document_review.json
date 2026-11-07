@@ -1,0 +1,26 @@
+{
+  "status": "Final experiment prose and tables approved; native deck and final delivery status pending",
+  "sha256": {
+    "README.md": "90890b08546ed780820e44a649c47be4068120b4151c7861ef37ad04327714c0",
+    "TA_CHECKIN.md": "1333809fa61d9423705fe677f077fed0ff4d5106ac9f9b0c223991c5cb7c852a",
+    "results/supervised_chords_v1/README.md": "f3c70adf892a11518181bf0768180546658fed9bfb735fdb6fe1c9a93c689ed3",
+    "results/supervised_chords_v1/REPRODUCE.md": "c21c6aa22cc4e976c90d3256af263a3196543743034630d44b0177165b54849e",
+    "results/supervised_chords_v1/LEDGER.md": "cfd2edd6d5be00ee78cb330835b665d03249cd79d5030a8af956e3002f6c4856"
+  },
+  "checks": [
+    "All40rows across four final experiment result/CV tables programmatically matched independently audited saved metrics to displayed precision",
+    "Initial and corrected TA summary counts and F1 match",
+    "Exactthree changedholdlabels match raw prediction aggregation",
+    "Secondary allD and74frame runtime caveat accurate",
+    "No promotion; numericfailure distinct from exposeddevelopment policy",
+    "Inputframing intervention transparently includes sixcontext repairs and preserves early review/preflight misses",
+    "Assignmentguard accurately limits evidence to metadatainventory plus sixcontenthashes",
+    "Reproduction commands/hashes match approved data and unchanged code; freshenvironment installation untested caveat retained",
+    "RootREADME causal/historicalPDF/AI-reviewed label wording findings addressed"
+  ],
+  "remaining_delivery_checks": [
+    "Native deck text/readback and visual render",
+    "Final commit/push and currentCI status",
+    "No accidental tutorialmedia/rawcrop redistribution"
+  ]
+}

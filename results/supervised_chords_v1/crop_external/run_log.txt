@@ -1,0 +1,434 @@
+{
+  "hand_frozen": {
+    "n": 30,
+    "accuracy": 0.6,
+    "macro_f1": 0.47879763821792803,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        5,
+        5,
+        0
+      ],
+      [
+        0,
+        8,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.6956521739130435,
+      "D": 0.7407407407407407
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 0.8,
+      "D": 1.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "hand_finetuned": {
+    "n": 30,
+    "accuracy": 0.5666666666666667,
+    "macro_f1": 0.45021645021645024,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        5,
+        5,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.6363636363636364,
+      "D": 0.7142857142857143
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 0.7,
+      "D": 1.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "appearance_hand": {
+    "n": 30,
+    "accuracy": 0.43333333333333335,
+    "macro_f1": 0.4410059676044331,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        6,
+        1,
+        0
+      ],
+      [
+        4,
+        5,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        5,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.3,
+      "G": 0.43478260869565216,
+      "D": 0.5882352941176471
+    },
+    "recall": {
+      "C": 0.3,
+      "G": 0.5,
+      "D": 0.5
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "context_frozen": {
+    "n": 30,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.26666666666666666,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        5,
+        0,
+        5,
+        0
+      ],
+      [
+        5,
+        0,
+        5,
+        0
+      ],
+      [
+        5,
+        0,
+        5,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.4,
+      "G": 0.0,
+      "D": 0.4
+    },
+    "recall": {
+      "C": 0.5,
+      "G": 0.0,
+      "D": 0.5
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "context_finetuned": {
+    "n": 30,
+    "accuracy": 0.3,
+    "macro_f1": 0.22071307300509338,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        6,
+        4,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        0
+      ],
+      [
+        0,
+        8,
+        2,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.45161290322580644,
+      "D": 0.21052631578947367
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 0.7,
+      "D": 0.2
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "appearance_context": {
+    "n": 30,
+    "accuracy": 0.3,
+    "macro_f1": 0.15384615384615385,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        1,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.46153846153846156,
+      "D": 0.0
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 0.9,
+      "D": 0.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "constant_C": {
+    "n": 30,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.16666666666666666,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0
+      ],
+      [
+        10,
+        0,
+        0,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.5,
+      "G": 0.0,
+      "D": 0.0
+    },
+    "recall": {
+      "C": 1.0,
+      "G": 0.0,
+      "D": 0.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "constant_G": {
+    "n": 30,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.16666666666666666,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.5,
+      "D": 0.0
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 1.0,
+      "D": 0.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  },
+  "constant_D": {
+    "n": 30,
+    "accuracy": 0.3333333333333333,
+    "macro_f1": 0.16666666666666666,
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "prediction_columns": [
+      "C",
+      "G",
+      "D",
+      "unknown"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        10,
+        0
+      ]
+    ],
+    "per_class_f1": {
+      "C": 0.0,
+      "G": 0.0,
+      "D": 0.5
+    },
+    "recall": {
+      "C": 0.0,
+      "G": 0.0,
+      "D": 1.0
+    },
+    "unknown_count": 0,
+    "coverage": 1.0
+  }
+}

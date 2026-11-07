@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 1,
+    "weighted_cross_entropy": 1.052158236503601
+  },
+  {
+    "epoch": 2,
+    "weighted_cross_entropy": 0.7356591163537441
+  },
+  {
+    "epoch": 3,
+    "weighted_cross_entropy": 0.49472934771806765
+  },
+  {
+    "epoch": 4,
+    "weighted_cross_entropy": 0.16877841643798044
+  },
+  {
+    "epoch": 5,
+    "weighted_cross_entropy": 0.10046761387433761
+  },
+  {
+    "epoch": 6,
+    "weighted_cross_entropy": 0.02833952334446785
+  },
+  {
+    "epoch": 7,
+    "weighted_cross_entropy": 0.014891198621346401
+  },
+  {
+    "epoch": 8,
+    "weighted_cross_entropy": 0.01051147549580305
+  },
+  {
+    "epoch": 9,
+    "weighted_cross_entropy": 0.002591084163540449
+  },
+  {
+    "epoch": 10,
+    "weighted_cross_entropy": 0.004631033071722739
+  },
+  {
+    "epoch": 11,
+    "weighted_cross_entropy": 0.0017294608987867832
+  },
+  {
+    "epoch": 12,
+    "weighted_cross_entropy": 0.0009239938659354663
+  },
+  {
+    "epoch": 13,
+    "weighted_cross_entropy": 0.0008911662138043306
+  },
+  {
+    "epoch": 14,
+    "weighted_cross_entropy": 0.0007304481636637297
+  },
+  {
+    "epoch": 15,
+    "weighted_cross_entropy": 0.0005659228369880181
+  }
+]

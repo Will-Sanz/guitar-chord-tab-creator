@@ -1,0 +1,64 @@
+{
+  "architecture": "torchvision.mobilenet_v2.linear_3",
+  "labels": [
+    "C",
+    "G",
+    "D"
+  ],
+  "preprocessing": {
+    "size": 224,
+    "resize": "Pillow bilinear, fit, round, center pad",
+    "padding_rgb": [
+      124,
+      116,
+      104
+    ],
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "color": "RGB"
+  },
+  "seed": 581,
+  "weights_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "manifest_sha256": "5bda3ae96e9bc8ddea01e8ea5561be1ed660b1425c068538c3ad660b33b68561",
+  "inputs_sha256": "34756ec1f2466a978b79c7b94987b02559bf47e2639ba0c1adffa70089dea306",
+  "code_sha256": {
+    "supervised_model.py": "ddd431aab7d55eab10c050b247682501a929c48ee2e44b7700602427b673c737",
+    "supervised_train.py": "e596eede82d7bcdc3e913a6005dfa0f741b52b15dbbdf5156988511b3f146fdb",
+    "core.py": "f35fa9fe7175ed69f87fadb5e3c09b25a79e39da474fc7877ba7d59da4c1356a"
+  },
+  "torch": "2.14.1",
+  "torchvision": "0.29.2",
+  "selection": "leave-one-training-instructor-out pooled hold macro F1, earlier epoch on tie",
+  "train_instructors": [
+    "dave_ruchpaul",
+    "hal_stead",
+    "tom_godfrey",
+    "tony_valley"
+  ],
+  "train_frames": 102,
+  "train_holds": 51,
+  "batch_size": 16,
+  "frozen_epochs": [
+    10,
+    20,
+    30
+  ],
+  "finetuned_epochs": [
+    5,
+    10,
+    15
+  ],
+  "backbone_learning_rate": 0.0001,
+  "head_learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "batchnorm": "eval, pretrained running statistics",
+  "unfrozen_features_start": 14
+}

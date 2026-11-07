@@ -1,0 +1,46 @@
+{
+  "status": "Draft claims reviewed; corrected results and final delivery remain pending",
+  "sha256": {
+    "README.md": "a39a09b0c3955428ecff03d875d9cd250be0eb59a185bb567406ec004483a998",
+    "TA_CHECKIN.md": "1d0e82cd0f64b3915366ee1eda7cc33ad2bc7fd27921da2791bbb33dc36c7adf",
+    "COURSE_REQUIREMENTS.md": "1bc25f836a4db3cd74060be20f15ce36570e57f1401846e398782f8ba4d73f44",
+    "results/supervised_chords_v1/REPRODUCE.md": "c21c6aa22cc4e976c90d3256af263a3196543743034630d44b0177165b54849e"
+  },
+  "verified": [
+    "Initial aggregate/per-instructor metrics and class counts",
+    "Fixed promotion/confirmation criteria and correction no-promotion boundary",
+    "51/30 hold and102/60 frame support, secondary40 correlated frame interpretation",
+    "Runtime mechanics versus recognition distinction",
+    "Input-review misses and uncertainty disclosure",
+    "ReservedMB/GuiFiR not admitted; assignment environment distinguished from assignment checkpoint",
+    "AI-generated code/text disclosure and proposed rather than invented member contributions"
+  ],
+  "findings": [
+    {
+      "file": "README.md",
+      "line": 19,
+      "severity": "minor",
+      "issue": "Source-linked appearance and correlated frames explain weak transfer is stronger causal language than diagnostics justify. Prefer observed source dependence and failed transfer."
+    },
+    {
+      "file": "README.md",
+      "line": 39,
+      "severity": "minor",
+      "issue": "Calling historical PDF its three-page PDF may imply it matches revisedTAbrief. Explicitly mark PDFandZIP historical at links."
+    },
+    {
+      "file": "README.md",
+      "line": 32,
+      "severity": "minor",
+      "issue": "VerifiedJustinframes should specify AI-reviewed intended labels, not human/acoustic ground truth."
+    }
+  ],
+  "final_followup": [
+    "Replace in-progress correction text with final measured outcome and retained-model decision",
+    "Add final native deck link and actual corrected reproduction commands/provenance",
+    "Check latest core/TorchCI status and assignment untouched inventory",
+    "Preserve explanation that hand/context ROI repair is not isolated causal hand-scale comparison",
+    "Ensure cited literature/official model attribution supports backbone choice, beyond binary hash alone"
+  ],
+  "scope": "No documents edited; no course pages or reserved media opened"
+}

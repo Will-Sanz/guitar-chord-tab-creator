@@ -37,7 +37,7 @@ Hand: 10 frozen-head epochs then 5 fine-tuning epochs. Context: 30 then 15. Sele
 
 Primary evaluation uses 30 reformed holds from two instructors (five/class/person); 60 frame results are secondary detail. All intended inputs remain; no rejection or smoothing is used. Output coverage is 100% for these supported-class samples and says nothing about unsupported chords. Teaching labels plus independent AI review are provisional, not human/acoustic ground truth. The same-source performances remain correlated.
 
-On the previously exposed 40 Will frames, hand fine-tuning gets 6/40 (F1 .087), frozen 7/40 (.108), and matched appearance 3/40 (.053). Neural context controls get 27/40. The previously selected V5 gets 17/40 on its older training data. These are secondary regression figures, not a new selection target or clean old-versus-new causal comparison. The strong context result warns of nuisance correlations and does not isolate a physical cause.
+On the previously exposed 40 Will frames, hand fine-tuning gets 6/40 (F1 .087), frozen 7/40 (.109), and matched appearance 3/40 (.053). Neural context controls get 27/40. The previously selected V5 gets 17/40 on its older training data. These are secondary regression figures, not a new selection target or clean old-versus-new causal comparison. The strong context result warns of nuisance correlations and does not isolate a physical cause.
 
 This comparison rejects the initial recipe as a promotable model. It does not show supervised learning can never work. Independent result recomputation and bounded corrective planning are recorded separately under review/. No corrective scores existed when this initial report was written.
 

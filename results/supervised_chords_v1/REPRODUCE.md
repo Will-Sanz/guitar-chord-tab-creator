@@ -16,6 +16,27 @@ within each lesson remain correlated. Human label/voicing verification is pendin
 
 ## Environments
 
+### Backbone reference and experiment rationale
+
+Sandler et al., [MobileNetV2: Inverted Residuals and Linear Bottlenecks
+(CVPR 2018)](https://arxiv.org/abs/1801.04381), describe an efficient architecture
+using inverted residual blocks, depthwise convolutions and linear bottlenecks.
+We chose this existing backbone for a bounded CPU comparison: a frozen encoder
+tests fixed pretrained features, while adapting its final blocks tests whether
+direct chord supervision helps. This rationale is an experiment choice, not a
+claim that the paper establishes guitar recognition or that this is the best
+architecture. The earlier HOG, fixed pretrained-feature and pose comparisons
+remain separate evidence.
+
+The [official torchvision model reference](https://docs.pytorch.org/vision/stable/models/generated/torchvision.models.mobilenet_v2.html)
+documents the V1 weights and ImageNet normalization. We explicitly pin V1 rather
+than `DEFAULT` (currently V2). Our reviewed aspect-fit/pad preprocessing preserves
+the selected hand field and intentionally differs from the official V1 transform's
+256 resize plus 224 center crop. Every new neural arm uses our same preprocessing;
+none is claimed numerically equivalent to the older ONNX experiment.
+
+### Installed and reproducible environments
+
 Extraction and ordinary application checks use the project's Python 3.12 `.venv`
 with `requirements.txt` (OpenCV 5.0.0.93, NumPy 2.5.4, Pillow 12.3.0). FFmpeg is
 needed by the montage builder. On a fresh authorized clone:
@@ -196,3 +217,51 @@ runtime comparison; ordinary video mode can still reject spatially flat input.
 A known-input video proves execution, not generalization. Stored fingerings are
 reference examples, not recovered sounded notes. Audio restored by the legacy montage
 builder is playback only and never enters the vision classifier.
+
+## Reproduce the single framing correction
+
+Commit `36e7060` freezes the corrected protocol and independently reconstructed
+inputs before the corrective fit. Read `CORRECTION_PLAN.md` and
+`review/correction_data_freeze_approval.json` first. The same 81 primary holds
+remain; seven hand-ROI setups change and six Dave close-up context frames are
+repaired to exclude a thumb fragment. All other 196 context inputs and all 40
+secondary inputs are byte-identical. Preflight drafts were never fitted/scored.
+
+```sh
+.venv/bin/python -B supervised_prepare.py \
+  --protocol results/supervised_chords_v1/protocol_crop.json \
+  --secondary --output scratch/reproduction_crop_data
+"$TRAIN_PY" -B supervised_train.py fit \
+  --inputs scratch/reproduction_crop_data/inputs.npz \
+  --manifest scratch/reproduction_crop_data/manifest.json \
+  --weights scratch/supervised_models/mobilenet_v2-b0353104.pth \
+  --weights-sha256 b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889 \
+  --seed 581 --output scratch/reproduction_crop_fit
+"$TRAIN_PY" -B supervised_train.py score --fit scratch/reproduction_crop_fit \
+  --inputs scratch/reproduction_crop_data/inputs.npz \
+  --manifest scratch/reproduction_crop_data/manifest.json \
+  --split external --output scratch/reproduction_crop_external
+"$TRAIN_PY" -B supervised_train.py score --fit scratch/reproduction_crop_fit \
+  --inputs scratch/reproduction_crop_data/inputs.npz \
+  --manifest scratch/reproduction_crop_data/manifest.json \
+  --split secondary --output scratch/reproduction_crop_secondary
+"$TRAIN_PY" -B results/supervised_chords_v1/verdict.py \
+  --metrics scratch/reproduction_crop_external/metrics.json \
+  --exposed --output scratch/reproduction_crop_verdict.json
+"$TRAIN_PY" -B predict.py data/recorded_strums/clips/D_strum3.mp4 \
+  --model scratch/reproduction_crop_fit/hand_finetuned.pt \
+  --roi .45 .10 .83 .73 --window 1 --min-vote 0 \
+  --output scratch/reproduction_crop_neural_demo
+```
+
+Compare extraction with `manifest_crop.json` / `extraction_crop.json` before fit.
+The original corrected arrays SHA256 is
+`34756ec1f2466a978b79c7b94987b02559bf47e2639ba0c1adffa70089dea306`;
+manifest SHA256 is
+`5bda3ae96e9bc8ddea01e8ea5561be1ed660b1425c068538c3ad660b33b68561`.
+Local original corrected arrays live at `scratch/supervised_data_crop_v1/inputs.npz`.
+This repeats the unchanged code, preprocessing, seed, model and grouped selection
+grid. The context training inputs changed, so context predictions are not expected
+to match the first run. The comparison cannot isolate pure hand scale as the cause.
+The exposed-development flag prevents promotion even if numerical gates pass.
+No seed-582 correction is used to search for favorable outcomes.
