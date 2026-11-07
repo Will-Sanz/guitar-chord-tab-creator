@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-07",
+  "reviewer": "independent Codex reviewer",
+  "plan_sha256": "016d6c77252265bf64e0bb5b79600a2278b5a3d586d1b12f3d5cd61cff7ff58d",
+  "decision": "Plan approved; training remains conditional on separately approved data freeze",
+  "resolved_findings": {
+    "P1": "Explicitly bars corrective exposed-development runs from replacing V5/default; MB untouched",
+    "P2": "Explicit seed-582 frozen-hand and neural-context reruns using each arm seed-581 internally selected budgets"
+  },
+  "data_conditions": [
+    "Reviewer must verify each claimed independent hold using release/reform source evidence",
+    "At least five genuine holds per class per scored development instructor",
+    "Every model-visible hand/context crop must be reviewed before training; reject overlays, clipped anatomy or ambiguous stable holds",
+    "Record and review any training-target or external-instructor reduction before training",
+    "Freeze source/manifest/input hashes and annotation uncertainty"
+  ],
+  "implementation_review_pending": true,
+  "notes": [
+    "No candidate dataset approved by this plan decision",
+    "Nominal 48x76 crop dimensions are not themselves disqualifying, but must retain the relevant hand/neck and exclude text; do not sacrifice visibility to achieve target counts",
+    "Repeated camera cuts may show the same held performance: verify temporal continuity and avoid counting replayed close-ups as reformed holds"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "reviewer": "independent Codex review agent; did not author plan or implementation",
+  "review_date": "2026-11-07",
+  "reviewed_plan_sha256": "016d6c77252265bf64e0bb5b79600a2278b5a3d586d1b12f3d5cd61cff7ff58d",
+  "decision": "conditionally acceptable; two clarification findings pending; data freeze not approved",
+  "strengths": [
+    "Independent-hold target and per-instructor external support explicit",
+    "Whole-instructor training-pool validation and refit before external scores",
+    "Appearance/frozen/fine-tuned ladder with capacity-matched context arms",
+    "Aspect-preserving identical neural preprocessing and fixed BatchNorm",
+    "Exact absolute and relative promotion gates with confirmation seed",
+    "Bounded corrections, reserved MB, old Will secondary, assignment preservation"
+  ],
+  "findings": [
+    {
+      "id": "P1",
+      "severity": "material interpretation",
+      "status": "open",
+      "finding": "Correction-run results use already-exposed external development; wording requires untouched evaluation before broad claims but does not explicitly bar default/V5 promotion.",
+      "required_resolution": "State that corrective candidates remain provisional and cannot replace selected V5 during this task unless a genuinely untouched evaluation satisfying predeclared gates exists; MB is not consumed."
+    },
+    {
+      "id": "P2",
+      "severity": "reproducibility clarification",
+      "status": "open",
+      "finding": "Seed-582 confirmation says same budgets and all gates but does not define which control seed/budgets apply.",
+      "required_resolution": "Rerun neural hand/context controls at seed 582 with each arm\u2019s seed-581 internally selected budgets, compare against contemporaneous seed-582 controls, keep deterministic appearance/constants unchanged; no new external-selected checkpoint."
+    }
+  ],
+  "still_required_before_training": [
+    "Raw release/reform evidence review",
+    "Every selected exact model-visible hand/context crop review",
+    "Instructor/source identities, all-class counts and hold uniqueness checks",
+    "Frozen manifest/source/input hashes and tuning/capo/fingering uncertainty",
+    "Model artifact versions/hash and exact environment record"
+  ],
+  "not_reviewed": [
+    "No new source media reviewed yet",
+    "No new implementation authored or reviewed",
+    "No training/scoring performed",
+    "Reserved MB/GuiFiR evaluation unopened",
+    "Assignment code not executed"
+  ]
+}

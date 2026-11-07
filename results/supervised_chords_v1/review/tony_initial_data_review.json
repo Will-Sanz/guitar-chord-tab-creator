@@ -1,0 +1,69 @@
+{
+  "date": "2026-11-07",
+  "reviewer": "independent Codex reviewer",
+  "candidate_manifest_sha256": "3bd78b2f6209d31c79a76b31e243fce61cea13116083f462381076c0220d3d2c",
+  "status": "Not approved; fix clipped closeup inputs, release-reference inaccuracies and exact-input preview mismatches",
+  "source_sha256_verified": true,
+  "reviewed": [
+    "All15 three-panel evidence sheets (prior state plus two selected raw frames)",
+    "15 hand previews and15 context previews",
+    "Individual original-resolution G_1/C_1 raw and G_1/C_1/D_1/G_2 hand crops",
+    "Independently decoded source frames every2sec over395\u2013449 and467\u2013493 to check progression chronology"
+  ],
+  "findings": [
+    {
+      "id": "T1",
+      "severity": "material input completeness",
+      "holds": [
+        "tony_G_1",
+        "tony_C_1"
+      ],
+      "finding": "close hand_roi right boundary .76 (x486) truncates outer hand/fingers visible to approximately x514 and525 respectively; apparent crop completeness cannot be approved",
+      "resolution": "Replace with independently reformed complete/text-free holds or prepare a reviewed common input-policy correction before freeze; retain rejected candidates"
+    },
+    {
+      "id": "T2",
+      "severity": "evidence accuracy",
+      "holds": [
+        "tony_G_2",
+        "tony_G_3"
+      ],
+      "finding": "release_evidence_seconds399 and426 show already-G-like positions, not visibly different prior chord. Intervening source-labeled D213 andD413.5 do establish separation from earlier G holds",
+      "resolution": "Correct evidence fields to actual intervening different-chord/transition times; do not count camera cuts alone"
+    },
+    {
+      "id": "T3",
+      "severity": "exact input reproducibility",
+      "holds": "all15",
+      "finding": "All30 saved hand/context PNG previews differ pixelwise from corresponding *_1_raw.png crops under integer crop_roi bounds. Likely center-frame preview instead of center-.1 selected input",
+      "resolution": "Generate and hash both exact sampled crops from actual extraction; review all before training"
+    }
+  ],
+  "observations": [
+    "All12 non-initial pairs show stable source-labeled intended G/C/D and are separated from same-label previous hold by another labeled chord",
+    "Sequential395\u2013449 frames show no evident replay; not a proof of absence of editing",
+    "Wide crops51x74 contain hand without visible text, but resolution and occlusion limit finger/contact evidence",
+    "Context previews exclude visible hand/neck/chord text; medium context includes guitar body/clothing",
+    "Initial D_1 preview appears complete/text-free, subject to exact-sample verification",
+    "No visible capo; standard tuning not independently measured; hidden contacts and sounded voicing not verified"
+  ],
+  "hold_preview_disposition": {
+    "tony_G_1": "reject clipped preview",
+    "tony_G_2": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_G_3": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_G_4": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_G_5": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_C_1": "reject clipped preview",
+    "tony_C_2": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_C_3": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_C_4": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_C_5": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_D_1": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_D_2": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_D_3": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_D_4": "provisionally acceptable appearance, awaiting exact two-sample crop review",
+    "tony_D_5": "provisionally acceptable appearance, awaiting exact two-sample crop review"
+  },
+  "human_verification": false,
+  "scores_seen": false
+}
