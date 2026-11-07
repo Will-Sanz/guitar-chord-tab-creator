@@ -1,0 +1,40 @@
+{
+  "protocol_sha256": "1aadad2ee7b9c2aa70828d735f471c1ea814584291d4a3f71fcb4b354cc649dd",
+  "inputs_sha256": "1cfb04a2f56ad16e36b2d265cc403e9108efb090d9a01352264fa080157370b7",
+  "manifest_sha256": "00cf0a3657b173badba6ed1b145149ece0443af7524ef069e691882b1aeb5466",
+  "source_sha256": {
+    "scratch/supervised_sources/h-Riif23Q1M.mp4": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+    "scratch/supervised_sources/q1ymRFG8tOs.mp4": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "scratch/supervised_sources/0WDpX60wC9Y.mp4": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+    "scratch/supervised_sources/oY8i39b14SE.mp4": "812dcd641dd725fe64e1b1c8dc6348547c3a91d926120d35a978a28bf7f536b6",
+    "data/online_pilot/videos/Guitar_Lessons_with_Tony_Valley_-_3_More_Chords_Strumming.mp4": "751cad03a8fd664f8c9e3dac42249a296aecbda25dcb4d6d7e528279738a2548",
+    "scratch/supervised_sources/hNZ_nf7xSfI.mp4": "aef0c1aa5d34764a814111dfa6c11e44a44e8c7e1f9ac1dccae584616f89cf53",
+    "data/recorded_strums/clips/G_strum1.mp4": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+    "data/recorded_strums/clips/G_strum2.mp4": "755f025f0142400009cc2504595076be7e1d3bae02f7a7725de708bad210047a",
+    "data/recorded_strums/clips/G_strum3.mp4": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+    "data/recorded_strums/clips/C_strum1.mp4": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+    "data/recorded_strums/clips/C_strum2.mp4": "23c594ada4bb677969aaedf8b969ee0a847c4268bc1c95f3a95171024f0ff811",
+    "data/recorded_strums/clips/C_strum3.mp4": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+    "data/recorded_strums/clips/D_strum1.mp4": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+    "data/recorded_strums/clips/D_strum2.mp4": "34398e363a5dc2234d95aadc8f5a57cb23a24dd182e9d5dbbf1379802a2b997d",
+    "data/recorded_strums/clips/D_strum3.mp4": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667"
+  },
+  "frames": {
+    "train": 102,
+    "external": 60,
+    "secondary": 40
+  },
+  "holds": {
+    "train": 51,
+    "external": 30
+  },
+  "code_sha256": {
+    "supervised_prepare.py": "087db7a207ec0f93af1f59fda851ce92b8a2d77bf104ab472476b2e13241e47b",
+    "supervised_model.py": "ddd431aab7d55eab10c050b247682501a929c48ee2e44b7700602427b673c737",
+    "predict.py": "6d9389b3dd328cae525103b4b342cf1c8dd5ff7d1bb667f089cf86ee4a34fc01",
+    "core.py": "f35fa9fe7175ed69f87fadb5e3c09b25a79e39da474fc7877ba7d59da4c1356a"
+  },
+  "opencv": "5.0.0",
+  "numpy": "2.5.4",
+  "note": "Raw and model-visible images/arrays are local only; copy manifest/summary to tracked evidence after review."
+}

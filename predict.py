@@ -33,8 +33,13 @@ def crop_roi(frame,roi):
 def run(video,output,model,roi,window=5,min_vote=2/3):
     output=Path(output)
     if output.exists():raise FileExistsError(f'{output} exists; choose a new output directory')
-    x,y,weight,k=load_model(model)
-    supported=[chord for chord in CHORDS if chord in y]
+    neural=Path(model).suffix.lower()=='.pt'
+    if neural:
+        from supervised_model import ChordPredictor, prepare_rgb, sha256
+        predictor=ChordPredictor(model);supported=list(predictor.labels);weight=None
+    else:
+        x,y,weight,k=load_model(model)
+        supported=[chord for chord in CHORDS if chord in y]
     smooth=VoteFilter(window)
     if not 0<=min_vote<=1:raise ValueError('min_vote must be in [0,1]')
     crop_roi(np.zeros((100,100,3),np.uint8),roi)
@@ -57,12 +62,17 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
             if not np.isfinite(timestamp) or timestamp<=last_timestamp:timestamp=count*1000/fps
             ms=max(last_timestamp+1,int(round(timestamp)));last_timestamp=ms
             crop,box=crop_roi(frame,roi)
-            intensity,edges,edge_map=appearance_features(crop)
-            raw,vote,distance=knn(x,y,np.r_[intensity,weight*edges],k)
+            if neural:
+                raw,vote,_=predictor.predict_bgr(crop)
+                thumb=cv2.resize(prepare_rgb(crop)[...,::-1],(112,112),interpolation=cv2.INTER_AREA)
+            else:
+                intensity,edges,edge_map=appearance_features(crop)
+                raw,vote,distance=knn(x,y,np.r_[intensity,weight*edges],k)
+                thumb=cv2.cvtColor(cv2.resize(edge_map,(112,112),interpolation=cv2.INTER_NEAREST),cv2.COLOR_GRAY2BGR)
             if vote<min_vote or cv2.cvtColor(crop,cv2.COLOR_BGR2GRAY).std()<2:raw=UNKNOWN
             else:accepted+=1
             label=smooth.update(raw);t=ms/1000
-            rows.append([round(t,3),raw,label,round(vote,4),distance])
+            rows.append([round(t,3),raw,label,round(vote,4)]+([] if neural else [distance]))
             if label!=previous:
                 events.append({'start_seconds':round(t,3),'chord':label,'reference_tab':reference_tab(label)})
                 previous=label
@@ -74,12 +84,12 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
             cv2.putText(canvas,f'Chord estimate: {label}  |  {t:.1f}s',(22,677),0,.8,(120,240,190),2)
             cv2.putText(canvas,'Experimental | supported chords: '+' '.join(supported),(22,711),0,.58,(235,235,235),1)
             cv2.putText(canvas,'Reference fingering; exact played notes are not inferred.',(22,745),0,.53,(205,205,205),1)
-            cv2.putText(canvas,f'Neighbor agreement: {vote:.0%} (not calibrated confidence)',(22,777),0,.48,(180,180,180),1)
-            thumb=cv2.cvtColor(cv2.resize(edge_map,(112,112),interpolation=cv2.INTER_NEAREST),cv2.COLOR_GRAY2BGR)
+            score_name='Max softmax' if neural else 'Neighbor agreement'
+            cv2.putText(canvas,f'{score_name}: {vote:.0%} (not calibrated confidence)',(22,777),0,.48,(180,180,180),1)
             canvas[808:920,830:942]=thumb
             for line_index,line in enumerate(reference_tab(label).splitlines()):
                 cv2.putText(canvas,line,(28,806+23*line_index),cv2.FONT_HERSHEY_SIMPLEX,.60,(235,235,235),1)
-            cv2.putText(canvas,'Canny edges',(820,946),0,.42,(180,180,180),1)
+            cv2.putText(canvas,'Model input' if neural else 'Canny edges',(820,946),0,.42,(180,180,180),1)
             writer.write(canvas);count+=1
             if count%250==0:print(f'Processed {count} frames',flush=True)
     finally:
@@ -87,13 +97,17 @@ def run(video,output,model,roi,window=5,min_vote=2/3):
     if not count:raise ValueError('Video contains no decodable frames')
     elapsed=time.perf_counter()-started
     with (output/'predictions.csv').open('w',newline='') as f:
-        w=csv.writer(f);w.writerow(['seconds','raw_chord','smoothed_chord','neighbor_agreement','nearest_distance']);w.writerows(rows)
+        w=csv.writer(f);w.writerow(['seconds','raw_chord','smoothed_chord']+(['uncalibrated_max_softmax'] if neural else ['neighbor_agreement','nearest_distance']));w.writerows(rows)
     (output/'timeline.json').write_text(json.dumps(events,indent=2)+'\n')
     (output/'reference_tabs.txt').write_text('Reference fingerings, not recovered note-level tablature. Standard tuning; no capo.\n\n'+'\n\n'.join(f'{e["start_seconds"]:.2f}s {e["chord"]}\n{e["reference_tab"]}' for e in events)+'\n')
     stats={'source':str(video),'frames':count,'fps':fps,'accepted_frames':accepted,
            'elapsed_seconds':elapsed,'processing_fps_including_encoding':count/elapsed,
            'edge_weight':weight,'window_frames':window,'roi':roi,'min_neighbor_agreement':min_vote,'supported_chords':supported,
            'chord_accuracy':None,'note':'Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate.'}
+    if neural:
+        stats.pop('edge_weight');stats.pop('min_neighbor_agreement')
+        stats.update(model_type='supervised_mobilenet_v2',model_sha256=sha256(model),
+                     model_metadata=predictor.metadata,min_max_softmax=min_vote)
     (output/'summary.json').write_text(json.dumps(stats,indent=2)+'\n');print(json.dumps(stats,indent=2))
     return stats
 
@@ -103,7 +117,7 @@ def main():
     p.add_argument('video',type=Path);p.add_argument('--output',type=Path,required=True)
     p.add_argument('--model',type=Path,default=ROOT/'models/recorded.npz')
     p.add_argument('--roi',nargs=4,type=float,required=True,metavar=('X0','Y0','X1','Y1'),help='Normalized fixed hand/fretboard crop; match training framing.')
-    p.add_argument('--window',type=int,default=5);p.add_argument('--min-vote',type=float,default=2/3)
+    p.add_argument('--window',type=int,default=5);p.add_argument('--min-vote',type=float,default=2/3,help='Minimum neighbor agreement, or uncalibrated max-softmax for .pt models.')
     a=p.parse_args();run(a.video,a.output,a.model,a.roi,a.window,a.min_vote)
 
 if __name__=='__main__':main()

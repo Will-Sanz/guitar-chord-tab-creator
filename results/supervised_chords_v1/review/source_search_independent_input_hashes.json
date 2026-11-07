@@ -1,0 +1,2347 @@
+{
+  "candidate_sha256": "15ad2bdae432707dd6158bf7c44ee28148b24d6af7775efd7ec469adad2186c9",
+  "preprocess_code_sha256": "b67c6703f2db83c29fcedb325c7e466e12fe045ace7b89fe7ec8ecd05db020ce",
+  "pixel_hash_definition": "SHA256 of uint8 C-order bytes; crop BGR with listed shape; padded224x224x3 RGB",
+  "inputs": [
+    {
+      "hold_id": "tom_godfrey_C01",
+      "seconds": 67.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "73b194c4a398aa84c8953fc47dec7cb56aa26865a7d2ec5ccfc03b9eadf54ef8",
+      "prepared_rgb_bytes_sha256": "f859d733cec7cd8987bb35fea59df59716b2c7368f3365a9bbb1a0fd3ded4cdc"
+    },
+    {
+      "hold_id": "tom_godfrey_C01",
+      "seconds": 67.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "40663d28e77a145d88afbab213348e3946f336fc80d3b2f88635993cd3f24864",
+      "prepared_rgb_bytes_sha256": "ba5118b67e274bb67c165eed871017e9d9cad426401f1e2456aed56c5029b421"
+    },
+    {
+      "hold_id": "tom_godfrey_C01",
+      "seconds": 68.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "15f642f6a6a2c7143d5363f2e300703a2d02ee91b4a1a31803264dcd3d96327a",
+      "prepared_rgb_bytes_sha256": "122e8fb98710625a274c8f10ab85d5ed7ea915dd794157a57a338eb2c2afb406"
+    },
+    {
+      "hold_id": "tom_godfrey_C01",
+      "seconds": 68.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "78dd49291933128d512b8594925a9cc092feceffebd2075285f47d1f49e14411",
+      "prepared_rgb_bytes_sha256": "08d9283ed692879ea09dd1573a12fdb7de25e4d138928bcabed6b478c7672722"
+    },
+    {
+      "hold_id": "tom_godfrey_C02",
+      "seconds": 129.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "4ed3807299f056b1aa324b4973d2cbd12179019d31f149b5b23aeac74698c4a6",
+      "prepared_rgb_bytes_sha256": "b0170442e660e05c0242e735868631a5d12abd599cc5afae4a0f87f5eadcab4b"
+    },
+    {
+      "hold_id": "tom_godfrey_C02",
+      "seconds": 129.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "896058f1008c847d744918260fae85d175256b7e6bd4348d7ce618cc23c8df5b",
+      "prepared_rgb_bytes_sha256": "da2be8261e957aa482a7dcdc0f95b622aa40cacd6369211e190924245cc3aaf3"
+    },
+    {
+      "hold_id": "tom_godfrey_C02",
+      "seconds": 130.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "c31ce83573f107e35d58502a213271456c2755b2751827ee8fd94978c8b7b074",
+      "prepared_rgb_bytes_sha256": "06a472baf48e916495756861f73d8402e42cb915cc8b10bfa8e2396dd5cdbf41"
+    },
+    {
+      "hold_id": "tom_godfrey_C02",
+      "seconds": 130.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "806b5ad50d9e2181a38ebb8c22908e5433774eb42f54c94189c236fc76e7d6f6",
+      "prepared_rgb_bytes_sha256": "41fbc432bba07803f37d03e143e5f693c9c90e1b1280563517bd1d16dbc7eccc"
+    },
+    {
+      "hold_id": "tom_godfrey_C03",
+      "seconds": 137.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "2da46248d03bc39048fe874a2321015648f778939d67e73ab1c72d8c8a90fccd",
+      "prepared_rgb_bytes_sha256": "397329ecad766c33adffd52bce1dcf91cae6c79d99a6bdd8db26fee1a28ef24d"
+    },
+    {
+      "hold_id": "tom_godfrey_C03",
+      "seconds": 137.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "484d2becb57ad84b6ff36044a28999d155f7a6a464c5d449738025b4f2f8d061",
+      "prepared_rgb_bytes_sha256": "8a09c2d96e205f8b8e4cbc420d79d9da95950a6efb8567a4f61729d1fa480f1d"
+    },
+    {
+      "hold_id": "tom_godfrey_C03",
+      "seconds": 138.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "4470a3380ba24efc1348f445d92440a2137dcf9fefb9cad4e6c72c3d3fedd746",
+      "prepared_rgb_bytes_sha256": "f1a18dc828fa5547a6fc746151f867073ade69b5c3f050e17d62f2ddae350001"
+    },
+    {
+      "hold_id": "tom_godfrey_C03",
+      "seconds": 138.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "125002def996706b847795b688549c4dd08847a3b4efa1958543041087993e58",
+      "prepared_rgb_bytes_sha256": "92d5444f4b87998d2749e8a0407bd0382223e5e3d21c7aa3fcf6104a921946e9"
+    },
+    {
+      "hold_id": "tom_godfrey_C04",
+      "seconds": 151.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "adc2bc64d065ce7ad104efe2a31e361b91cce81b949a63f246f803570252d203",
+      "prepared_rgb_bytes_sha256": "7807683bc5a091ff5306d527b3a92f812439fcebc43f272f4af11a935a22b82e"
+    },
+    {
+      "hold_id": "tom_godfrey_C04",
+      "seconds": 151.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "0b5faca486cf030692225a0684f8197268e8756dc166f08bc70bc6b39147c43a",
+      "prepared_rgb_bytes_sha256": "fe6a983a882e6bdb3368be53bed2e2512fcae61adead959624bc400ccbfdca9b"
+    },
+    {
+      "hold_id": "tom_godfrey_C04",
+      "seconds": 152.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "76e3c689effe8d4eb78559989cdbf6522956d72c39cdea35433877d56cfc66ed",
+      "prepared_rgb_bytes_sha256": "e559ff6c506c690ff4d0fae997bbdaf31b0cfa88b66ff21c1b1c23a22d2c3fef"
+    },
+    {
+      "hold_id": "tom_godfrey_C04",
+      "seconds": 152.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "c85b44704cc313707e865a58cc2a632720cef85dce993e66d805862787b31bff",
+      "prepared_rgb_bytes_sha256": "fd6db93429e39917ceec8e8e1b620b6fd54a5e9ed689ac4cce8b6705e33b70e8"
+    },
+    {
+      "hold_id": "tom_godfrey_C05",
+      "seconds": 164.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "1eec9598915598c61a75cf528f0d6bb77f1bc38256bc891db6e1d737d8e92783",
+      "prepared_rgb_bytes_sha256": "0bcd530832c143cb420a52e2d887e954387259db8f0c37bb6186a766ed2975a3"
+    },
+    {
+      "hold_id": "tom_godfrey_C05",
+      "seconds": 164.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "00f3456696f4023a542becf9bfeb4fb04389042cf24ad96a450515e3e0a4ee40",
+      "prepared_rgb_bytes_sha256": "cbf03ac5d82e2ba8b408a84cdf0f6cbc8416b8123805f741aedb6fd5e93fa424"
+    },
+    {
+      "hold_id": "tom_godfrey_C05",
+      "seconds": 165.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "f681a72135bcd142b813a854eb9878a5fa03db1607556c3347856f42228ad45e",
+      "prepared_rgb_bytes_sha256": "7b8d62cca208e11b1cb1c9bd46e39fcfb461bc9c201a05636e196bfff1e4f55e"
+    },
+    {
+      "hold_id": "tom_godfrey_C05",
+      "seconds": 165.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "c153045d262dbe5cf619b09f1c47852ce35879b564235ad738a0a85f4665d6bb",
+      "prepared_rgb_bytes_sha256": "0ab6822abcad9af038d965cbd5ed40db19a4259a9052a8612552b58ccdc6299b"
+    },
+    {
+      "hold_id": "tom_godfrey_D01",
+      "seconds": 77.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "2c86384c012a941abfdc5b57f23c3ff78f09641f750222143c46de7c6985a74a",
+      "prepared_rgb_bytes_sha256": "09a5c3f2a67617ae962f77d06ac3cb3591c5b82776291dbec48483f0124cc97d"
+    },
+    {
+      "hold_id": "tom_godfrey_D01",
+      "seconds": 77.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "b9ba8ef51cd5f918a3ec6cb52993a1a7745b0a3db5845016fcff3357d930e604",
+      "prepared_rgb_bytes_sha256": "7a3d7203d207d11385082fc463671f1f8b9791601bbb8b8227d27af90c1aa0e7"
+    },
+    {
+      "hold_id": "tom_godfrey_D01",
+      "seconds": 78.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "597aa358027640f926689bf39d81e993e3226eff06d16163aa296412c822d9bf",
+      "prepared_rgb_bytes_sha256": "4e0884b666e0e8b43f69c62837507e3da2740876440a0bea56d6f1334dec504e"
+    },
+    {
+      "hold_id": "tom_godfrey_D01",
+      "seconds": 78.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "84abba5163640d95d15ab56763711d5a0e472c376ca2e929fb674293c9eef328",
+      "prepared_rgb_bytes_sha256": "afbdd3f8292bcfcb38bcab38567d753490b3eadcd5cdd5a4b88b498845a28c76"
+    },
+    {
+      "hold_id": "tom_godfrey_D02",
+      "seconds": 133.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "5f5cdabb491bbaafa8c89443b42d44e0bc5e4bf958bbf994a5a3bd23340119c6",
+      "prepared_rgb_bytes_sha256": "b2205aa8663f6b7d309dcf2d61dfa818415ba02028c5246db8f4045796ef9978"
+    },
+    {
+      "hold_id": "tom_godfrey_D02",
+      "seconds": 133.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "b21bd64a7a112c59d74ac8523dd8957090efbb7b029fdbc863a688452e639a50",
+      "prepared_rgb_bytes_sha256": "f473720288313b0443c4eb201fe3067965f972d89401d300eeff1e63f5f07a84"
+    },
+    {
+      "hold_id": "tom_godfrey_D02",
+      "seconds": 134.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "b6170aa2e2ce665d8bf882b26b6ba467534372f9adbeb0ebd24078ff49c6bced",
+      "prepared_rgb_bytes_sha256": "1ff8927dc74055dec8093dc08a75d3020bd6c2b2186311d8c10b6498cc5ac72c"
+    },
+    {
+      "hold_id": "tom_godfrey_D02",
+      "seconds": 134.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "dae9d2af2ef02f042aaa2ca72759b1dab65e4cb0c4cbfc49a9a6ca164d537454",
+      "prepared_rgb_bytes_sha256": "3af6bbb66d4285b7264b97019d2ddb60dff7bf5662a5fa299a327bc2c939146b"
+    },
+    {
+      "hold_id": "tom_godfrey_D03",
+      "seconds": 142.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "0fc6a286929fdf7f5a3632d6e5fa58717d1fb48ed7efe395f01217296ff02d7e",
+      "prepared_rgb_bytes_sha256": "c40c2aee4df96fdcffa6d3cd41994d6af2b4733c989e2abc1897750847028418"
+    },
+    {
+      "hold_id": "tom_godfrey_D03",
+      "seconds": 142.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "70ab9256b352e33d27b7f0d9607e4ce9b2afd22ce96462bde39b16156ffa7dae",
+      "prepared_rgb_bytes_sha256": "bcea46685327f6c5762dbf33d4abdec670171cbf265d6c59ee40be05fdf2e358"
+    },
+    {
+      "hold_id": "tom_godfrey_D03",
+      "seconds": 143.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "6a5d343785aced8e96aca4127d2a66861a9d7353dbdc1ae51f141479ff413157",
+      "prepared_rgb_bytes_sha256": "36bf5e8b1b61f0ba1a13b8564ecabfcd0c6f9d1d002905c269f6d76c54bfada1"
+    },
+    {
+      "hold_id": "tom_godfrey_D03",
+      "seconds": 143.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "390dfde6434998e6f0ddfb1f468bfe6a757ee46e6efbe1630e6e0b4030299e2b",
+      "prepared_rgb_bytes_sha256": "4e2b8d1063e6203e16cb81ed694dfe3fbb78b8f79464565012ecf859d2772921"
+    },
+    {
+      "hold_id": "tom_godfrey_D04",
+      "seconds": 154.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "7c4d066630a1dff832e61ce4c0d5b5ab7290335fc839b3eb4e41cbb138c42dfc",
+      "prepared_rgb_bytes_sha256": "c1960afb3c7262371e5741a8769c2448b9376d56cb0ac79dddd8ad3f14885b40"
+    },
+    {
+      "hold_id": "tom_godfrey_D04",
+      "seconds": 154.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "a260ab84eaf580e9d4ef9f11fa15c8aaa88e480ae99ed9c8067f660d5ca4e752",
+      "prepared_rgb_bytes_sha256": "edbb27584479a31ed4249b966d70405526503f1ed988d622886e9e9c49363ec9"
+    },
+    {
+      "hold_id": "tom_godfrey_D04",
+      "seconds": 155.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "1a3a298ce3c44359097ab5461f16b6b15e0c1dd65a095d0bca908f213b4fbb21",
+      "prepared_rgb_bytes_sha256": "8219bce203ce9dbd440e074296e4a434aa8b3dd2ff0d5ba1a886b4f473b9bb08"
+    },
+    {
+      "hold_id": "tom_godfrey_D04",
+      "seconds": 155.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "caa33234bd566d719a728871641a3fdb20d1f6f66cd26ddcb1a4745f134ea831",
+      "prepared_rgb_bytes_sha256": "bd77ccb17d155588fe3767bff69c9278d5843f31b8deb96a82868ae73eb3b147"
+    },
+    {
+      "hold_id": "tom_godfrey_D05",
+      "seconds": 166.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "e086b66e500cbc3d845bcce513e26700b456eec5de911590354a66fd4f73b4a8",
+      "prepared_rgb_bytes_sha256": "dfdcf7ec941377907de54f4f3af0fe488d6d8780b02e1d7d32a8218fc72f9aba"
+    },
+    {
+      "hold_id": "tom_godfrey_D05",
+      "seconds": 166.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "b40bfb144f4e435b63621e20ea47a52a517fc12cd4c78b5745502b6dc649d49a",
+      "prepared_rgb_bytes_sha256": "9decf2622d6081f08fc03842c5db84cb2342c1b59698e9ad07ef9f1fa0ba20fd"
+    },
+    {
+      "hold_id": "tom_godfrey_D05",
+      "seconds": 167.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "d1331c660ce7f732247327c55a4d6fa452045d80382937e7bbc387acfa64fcf1",
+      "prepared_rgb_bytes_sha256": "9d0d503e62a0152e3d73b5ac25534cbbb477e38576c5a19452fd592fff3701d6"
+    },
+    {
+      "hold_id": "tom_godfrey_D05",
+      "seconds": 167.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "0e11a3d0428a06aa4d239f773185c5674a7e280304922952532263cc960f5a78",
+      "prepared_rgb_bytes_sha256": "427bd6f5d4677bb116de5a4baa840cecd0b259249594f8142bfe7be90c10862d"
+    },
+    {
+      "hold_id": "tom_godfrey_G01",
+      "seconds": 193.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "83c30f84608fa414d3186a18d639b0ab93cc8c738dd2af9bd6c7a938e388290d",
+      "prepared_rgb_bytes_sha256": "b474f989ed8c9c9177e2e4ddefa39ba923b0e9742a218a6010e09c698bbeb9fa"
+    },
+    {
+      "hold_id": "tom_godfrey_G01",
+      "seconds": 193.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "7fe4d807ed79972d09f41a9c408a2a5179d240b991483ac4065bee01c064dfe3",
+      "prepared_rgb_bytes_sha256": "81e2c0b10d9ee9c87020c275e047b021d8a26de470748b057c7e8638b3b258f8"
+    },
+    {
+      "hold_id": "tom_godfrey_G01",
+      "seconds": 194.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "9338cd90e14c4e15cd8fdef0a46edb4dbf69acf2c62be6b6ff5dc72df2101849",
+      "prepared_rgb_bytes_sha256": "f1702ef178e814e07f0248cfbefaf52bef8103c1200009af5e7e99b6b5c50360"
+    },
+    {
+      "hold_id": "tom_godfrey_G01",
+      "seconds": 194.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "bdc2d142b577d964e2ecb082eeac7770d3a1f52a1646ebe023d8e74d6886bc99",
+      "prepared_rgb_bytes_sha256": "bc9fc9797e7dcf8308c3923e01048af77bee8b205c97c9a4a2eaabf937cb995a"
+    },
+    {
+      "hold_id": "tom_godfrey_G02",
+      "seconds": 202.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "ea401470d45f7435318d2bbced7dae741ace35c7646ae79368a3b947eaf1007c",
+      "prepared_rgb_bytes_sha256": "39bdd0ed8e9e78dc33404f66262f83595af85aa24e7bf0bb8a305e5f5457fc89"
+    },
+    {
+      "hold_id": "tom_godfrey_G02",
+      "seconds": 202.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "1ba0c501875f63d50b0f033c8831e43fed185c21f9d2dff7060c5a4bf1a1db66",
+      "prepared_rgb_bytes_sha256": "b8f66bda17430b6c9b6da6a03c07cfb34f76bafd0bdf7d7b4728e941ad9e438c"
+    },
+    {
+      "hold_id": "tom_godfrey_G02",
+      "seconds": 203.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "48020d1af3263355ed99c8188b1c1308b59096f6f70c15c854ccef752e9b67ad",
+      "prepared_rgb_bytes_sha256": "9a801c42c6a24952215e470864d6964ad1dfcdbf3c7774d86053f1bffb4b1503"
+    },
+    {
+      "hold_id": "tom_godfrey_G02",
+      "seconds": 203.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "b327b191351ee5fa5b35e94766c99fd64c02c80a9fbc9bc02a1ac90f878b077b",
+      "prepared_rgb_bytes_sha256": "fa9f2c5b38dfc834a6b8981e6b221d47a20ce2833d33b9e394b4ec117d384b34"
+    },
+    {
+      "hold_id": "tom_godfrey_G03",
+      "seconds": 209.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "592187e8af01506acbd8a88830a0793d9aee4cf19ac7b01130854dca104ecddc",
+      "prepared_rgb_bytes_sha256": "625e43b196835ed9dcb248201526019be167f93eb2081684d4ba701892635dc8"
+    },
+    {
+      "hold_id": "tom_godfrey_G03",
+      "seconds": 209.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "61e53e53731613eed568bf3aa21e5fe115ab2db7828013666a584f96ed82fb59",
+      "prepared_rgb_bytes_sha256": "8866480f652da18dd7f6644bd327e4bc97883853e4a41f4531cfa6be49f5b6bf"
+    },
+    {
+      "hold_id": "tom_godfrey_G03",
+      "seconds": 210.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "4b8d8eb39727fdf09809e9bb5feebeaa780c7a84a52b786b849a451d5b567002",
+      "prepared_rgb_bytes_sha256": "2ed295d4360965a98c54de1bb8f1367e12ac09a0b1d7ed79977fdbf605246787"
+    },
+    {
+      "hold_id": "tom_godfrey_G03",
+      "seconds": 210.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "76d3691262c2a450c39c16b8b5d71be817335146bc8f1563bfc246fb3dcf2fa9",
+      "prepared_rgb_bytes_sha256": "83cd954edbc28633f59f6fe7b2a26abb3046cd3d2fa04ef56187b1e066cf183c"
+    },
+    {
+      "hold_id": "tom_godfrey_G04",
+      "seconds": 224.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "016f7618c4c028e2bbb6784b511670481feaeb138a4516ff0e81f79c9d4796c7",
+      "prepared_rgb_bytes_sha256": "1311bbba7e2329999168fbdd1de20e3e8ac7a06f7ca28163a4ac040dd4f8c65d"
+    },
+    {
+      "hold_id": "tom_godfrey_G04",
+      "seconds": 224.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "60fbcdaa8ef5488454565ec5b28e42b2e8e097d47405dcf59e3367b0d497e5f3",
+      "prepared_rgb_bytes_sha256": "832075dd282e70778be43a321b79d6eba89bec644d9ec6efbb2f6cf42a48aa3b"
+    },
+    {
+      "hold_id": "tom_godfrey_G04",
+      "seconds": 225.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "4cd504b11b8587e24775f6aaeff2e11c145c3860c04c855b1d5bf04cebdf4574",
+      "prepared_rgb_bytes_sha256": "0feeda79c9f0a60347b28a74e9d69daa65535cf30f442d527d4748cbef3accc5"
+    },
+    {
+      "hold_id": "tom_godfrey_G04",
+      "seconds": 225.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "c07f941224a649ec0fd16cac20833b012ae78a3c65059441372506202617cb70",
+      "prepared_rgb_bytes_sha256": "de5a0f5c71bcfb3150bd3fb3afcf4a740bd3a9b194603a2e9a68e7ddc05b568b"
+    },
+    {
+      "hold_id": "tom_godfrey_G05",
+      "seconds": 234.9,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "38b9c5dd7418f772bee0bc167da35d5e39cf2cfc65d8830d8fc4a40fb748cac0",
+      "prepared_rgb_bytes_sha256": "cb359cff04e159b92185ac8b0fbc161a27251f4371242101854edef2a5adf036"
+    },
+    {
+      "hold_id": "tom_godfrey_G05",
+      "seconds": 234.9,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "75ea21e2766e9cee7a4998efc7ce57eadb9195d46e23c5de3fdeec077369d985",
+      "prepared_rgb_bytes_sha256": "84eee785855a1cab4aa65536375ba86dfd834635fc50f165f8d743ba6be9adc4"
+    },
+    {
+      "hold_id": "tom_godfrey_G05",
+      "seconds": 235.1,
+      "kind": "hand",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        198,
+        205,
+        3
+      ],
+      "crop_bytes_sha256": "a5f9db580f9fe82474068a2ca30f0cb1763c3f38925d77c55b4d4e34679dbafb",
+      "prepared_rgb_bytes_sha256": "db781909e3b21a11aacfe7857cf163d7ddaea3013809c4cd695da47c66c44ae4"
+    },
+    {
+      "hold_id": "tom_godfrey_G05",
+      "seconds": 235.1,
+      "kind": "context",
+      "source_sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "crop_shape": [
+        50,
+        106,
+        3
+      ],
+      "crop_bytes_sha256": "e85bbe6ffe32102780c7f3d5e67b37eb4099196ced1e142088572683b3825407",
+      "prepared_rgb_bytes_sha256": "6c78cf72472a4834731cf166dd90d4401b2c8cbbb57e4dffbbfcbafe0855a3d8"
+    },
+    {
+      "hold_id": "jo_bywater_C01",
+      "seconds": 213.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "84e75af7e3cab0d3db1eac3c154320de1f134828272a8599d924cd9eea6ed3e4",
+      "prepared_rgb_bytes_sha256": "3efc7496d19a97fa6063a4387826b3d3beb39621945bee15271ffb0e7bdde444"
+    },
+    {
+      "hold_id": "jo_bywater_C01",
+      "seconds": 213.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "4e06e2f3341b7d1e5a755a3de08cb10e67e6d8d17719c4dff60c252e8a556b1b",
+      "prepared_rgb_bytes_sha256": "448a89974f0a20062f92858d5edb47bc91fb7846b93415fe791357adec18a88c"
+    },
+    {
+      "hold_id": "jo_bywater_C01",
+      "seconds": 214.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "da8be21d13676898885617adcb1c17b14614d13749e23dd8d745e73319aee9ca",
+      "prepared_rgb_bytes_sha256": "97d21300bb446dad5f2efb863dcaa0f06d861449648ae52353a16249d5492ccc"
+    },
+    {
+      "hold_id": "jo_bywater_C01",
+      "seconds": 214.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "471cb06f7a9fbcabdaf814e0f3b75a45f76c08da1e33c0bf1a1281b722077d3a",
+      "prepared_rgb_bytes_sha256": "06263293d3baac461aa703a092bee9b5f4da7d470bbad0e7f86090ab7af364e7"
+    },
+    {
+      "hold_id": "jo_bywater_C02",
+      "seconds": 217.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "896ffec1525cf99a366dbc32363e34dc5d8e8de3d29910665cdef5257f4abe95",
+      "prepared_rgb_bytes_sha256": "29481f43ca13498ff663958895b4caabebf20860fa0623656002cb51358842de"
+    },
+    {
+      "hold_id": "jo_bywater_C02",
+      "seconds": 217.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "cfefc1e769ee2543eec7244aa81544a52c41c6b0924e3e242b92b59086ec2300",
+      "prepared_rgb_bytes_sha256": "44b3396f445be3c522de180f2bd2326e1c0bc7818f00882125c5deb4f9678665"
+    },
+    {
+      "hold_id": "jo_bywater_C02",
+      "seconds": 218.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "a9a4254d581193ed0b85153d92f6f69f111a88b596f495203cab84c7a2360625",
+      "prepared_rgb_bytes_sha256": "8745cbf20955a0653397257d0bc1b121b14dafa102c55ca48d16382aa0104c57"
+    },
+    {
+      "hold_id": "jo_bywater_C02",
+      "seconds": 218.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "f99b5a1b9e773e20480e6e4c025b9d7374655db3a028bd7eced09f7846ecf248",
+      "prepared_rgb_bytes_sha256": "937ecdd42d1bb00ee8edf72d70ad2fb60bc37f08891c27fa86f33473362791bc"
+    },
+    {
+      "hold_id": "jo_bywater_C03",
+      "seconds": 221.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "634607db58fbc0ddf7aecc11a52f4ecf36f36cc0cc9febf7eb3f3c851978640c",
+      "prepared_rgb_bytes_sha256": "59c0c5e626ec9552ce14f3716e8c5eecc858a38545d17831748946bc45215ade"
+    },
+    {
+      "hold_id": "jo_bywater_C03",
+      "seconds": 221.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "43ea28867bd99968e9e5086d0f3af3818bea7bd82b692ab6bf4d3bb7a4086f12",
+      "prepared_rgb_bytes_sha256": "45decf2f918cdbfc46b1b5e4782920bcc3e2c8fe24d47f7d368368a24a42283c"
+    },
+    {
+      "hold_id": "jo_bywater_C03",
+      "seconds": 222.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "727631873fff3761caa489a35a8898e28f7fa9109e90078365908d1953447ccb",
+      "prepared_rgb_bytes_sha256": "6a60481b8974bdf8063273c48e23f530459beb21d5b893b8be873256ff5de1d7"
+    },
+    {
+      "hold_id": "jo_bywater_C03",
+      "seconds": 222.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "121e80291b91dfb3e64d3fc7eedfc9b28f85c11c425cf19408709fa16c399e9d",
+      "prepared_rgb_bytes_sha256": "df83467bd72eee699b746755f6395d37fd877649dfce8f4b754f0eed7918c983"
+    },
+    {
+      "hold_id": "jo_bywater_C04",
+      "seconds": 225.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "f96ac578d6ec677e45045ae7f445087cee9ded1723e210a22975d94e91d3a8db",
+      "prepared_rgb_bytes_sha256": "8721560fb53630e24ab3844d2a390ebec3cc96298d2e6bc3f90018306e41a74b"
+    },
+    {
+      "hold_id": "jo_bywater_C04",
+      "seconds": 225.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "b565036e2aaa21b66cced1170db473c444d9e444f80ffc673ac8f10f4f519eeb",
+      "prepared_rgb_bytes_sha256": "b043089b3761b993d9952fa35e9dbd47ba9784f755315e692c8470703815a4a9"
+    },
+    {
+      "hold_id": "jo_bywater_C04",
+      "seconds": 226.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "6f13e0c533442715d71a7d414dc0c226d28fbee648984775204f152d97c71267",
+      "prepared_rgb_bytes_sha256": "baec39b9de6da0a5f62dd4b8f70ee7d25eeeda0f64b43d6e3f0352d5514d8756"
+    },
+    {
+      "hold_id": "jo_bywater_C04",
+      "seconds": 226.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "6623163f04a1f17686fd902b9802de439222fa483e7862500cdccb50e0028402",
+      "prepared_rgb_bytes_sha256": "375c34cf25a1ef28c4d4751946508b255b4506db8cf8d79102abc7360bec5354"
+    },
+    {
+      "hold_id": "jo_bywater_C05",
+      "seconds": 229.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "1293f0cf5d4902417aff6f97cc92764c6e270c884b4c3d88736cfbdda9e683d9",
+      "prepared_rgb_bytes_sha256": "89fb3f89b96a13949f35a7038ecda4cf22476153f32cec63d954c7160767145e"
+    },
+    {
+      "hold_id": "jo_bywater_C05",
+      "seconds": 229.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "07be1e4e4aeb5ddcaff4c4cc73877fef7b6f19c586e9f131d9feaf74b88a5b4b",
+      "prepared_rgb_bytes_sha256": "ff04e20f3ba9e9155cf4debe6d720fc4540d3ee90431da9803f5b8c2821311ca"
+    },
+    {
+      "hold_id": "jo_bywater_C05",
+      "seconds": 230.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "80609b804ce99bf8337e2d14fbc7c49a472ad4c77b34ff8ccd3da387915d8187",
+      "prepared_rgb_bytes_sha256": "d38c07198dacec778c79debbe92e42f6126ed59c1d339926b5a058e2cf8a9011"
+    },
+    {
+      "hold_id": "jo_bywater_C05",
+      "seconds": 230.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "eeaa30dd5e27f5d892c092c8f4c1a2d777403f03f34aebe4b26f8361fab149cb",
+      "prepared_rgb_bytes_sha256": "b0eb35b778eb83a3d21f419663817226b7dae7cf51f810687a254e0e5617558b"
+    },
+    {
+      "hold_id": "jo_bywater_D01",
+      "seconds": 215.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "2d722f237a621cb4392e1e0ee8b590cd637c5265ad2b5b0c62d13597efd99377",
+      "prepared_rgb_bytes_sha256": "ca3a4e61a2d8c883dda0e0ed660e436dfd57cf282abe1ccac30437695a76d63d"
+    },
+    {
+      "hold_id": "jo_bywater_D01",
+      "seconds": 215.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "6242288e2b95d1452f453f33db5cdbf5ad0bb40fa6f1829f33a92c3991d2b4ef",
+      "prepared_rgb_bytes_sha256": "17066a7f47485df84d95d1ea9b1a9f0dfef9f25f69d8f12ee5d2b04d35f05843"
+    },
+    {
+      "hold_id": "jo_bywater_D01",
+      "seconds": 216.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "2eaec11d62eb63ba2fadc7b78c42e87fdb8d106589b0b9f23d6106859ff8790c",
+      "prepared_rgb_bytes_sha256": "e4717abea4093d8cad0860a070f6dc1e8000878a778626f186398127de259dbc"
+    },
+    {
+      "hold_id": "jo_bywater_D01",
+      "seconds": 216.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "088d8f469e7aa740c55912faf7ab60b6f4e6e5cec4219d0e2c4adb1fe457f17d",
+      "prepared_rgb_bytes_sha256": "e149b2ec5171e7f6a0c2da32e9f7c46e21717e20fe4cd91f50c5321a749e111f"
+    },
+    {
+      "hold_id": "jo_bywater_D02",
+      "seconds": 223.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "5bf76761bab07cb81b1c52542314bf4ae49803c310a43c0f699d78a98618851d",
+      "prepared_rgb_bytes_sha256": "c327e0d046c705d57b33a5b2a08fcd9b543f347c37ee49c24cdfeabb26a86b63"
+    },
+    {
+      "hold_id": "jo_bywater_D02",
+      "seconds": 223.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "da7a0d7896742e316769a19acbc7c8f04688b6a58af7cd8af4f6735aefaf7d78",
+      "prepared_rgb_bytes_sha256": "868dcf39585aa220b14c49675ed44b7d6e0066f5a5dc7582047dae8f1e09f2fc"
+    },
+    {
+      "hold_id": "jo_bywater_D02",
+      "seconds": 224.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "534a505f2e18cfd89c1a7fc6339e34319dbfc61de5fdb7a02646779c1db8fbe4",
+      "prepared_rgb_bytes_sha256": "6c88db65dc6d3868df69f1d49b01443b11b10736e65a4333d45b1995c33cce26"
+    },
+    {
+      "hold_id": "jo_bywater_D02",
+      "seconds": 224.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "23d73b9db2476d016bbd406bdb3d5f76c03ec8e5507f00b137eaef9867d30ab5",
+      "prepared_rgb_bytes_sha256": "848be55b76a78634e7edaeefe380d787351e8a1923c2b6948bf3f6cce12fdd88"
+    },
+    {
+      "hold_id": "jo_bywater_D03",
+      "seconds": 231.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "eef1441dfd1a2d03afbe7cd9b2707a9fdb1ccfded0dbb898b0bf42d34e95a497",
+      "prepared_rgb_bytes_sha256": "7119e07d43fc366811ce03124699fd8aae8e4e38f5508a77dd3688cf02950dec"
+    },
+    {
+      "hold_id": "jo_bywater_D03",
+      "seconds": 231.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "5574a3f39cd51b3fbccc3cafa62d7d2ad0853d58432196b0a4125ace2cd8ccf1",
+      "prepared_rgb_bytes_sha256": "4fe4abe196712d8e91d96cef395b1eb98155ff6deebaceed664fcc139d4d998b"
+    },
+    {
+      "hold_id": "jo_bywater_D03",
+      "seconds": 232.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "ef70252c21802310a31137622d827914f65a5e4fc18503772267e865f3dd4ae3",
+      "prepared_rgb_bytes_sha256": "f8f60c5f74c10c7ee7466bc7e5caed844daaf0fd6a80c2b59a87514dbf71f77f"
+    },
+    {
+      "hold_id": "jo_bywater_D03",
+      "seconds": 232.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "e926aec22ff27f3cb522ba8d5d7391059ae5896d5ad198db10c00bc50fbd5dc0",
+      "prepared_rgb_bytes_sha256": "07eeb02ed734d5c079788be2db333eb44c650c6d4f512f2024f37085a160b91b"
+    },
+    {
+      "hold_id": "jo_bywater_D04",
+      "seconds": 239.4,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "06aa8dae6154a93b219b2c08930ec4c24780294836f8aac86b75f1032d446eae",
+      "prepared_rgb_bytes_sha256": "a9d3873086258c462fe563986f339b021ede7937ad095d59b8ef7db8fd33e923"
+    },
+    {
+      "hold_id": "jo_bywater_D04",
+      "seconds": 239.4,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "045828bec566066e0b218eda47cce35588b7db5050a45248160935d7e7f1c0c6",
+      "prepared_rgb_bytes_sha256": "5e070a23f65ecb20b42b9c5c35f28e9a1563bcc1265bc969837e530fe2913fb1"
+    },
+    {
+      "hold_id": "jo_bywater_D04",
+      "seconds": 239.6,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "9dba15c959b380721089ec2170c327630328a515dc523118c103f8d8e9ae686b",
+      "prepared_rgb_bytes_sha256": "0db41923844243ecf02146da38e2b4de4b07b665e4c79eaf14cf199ef35a9cb0"
+    },
+    {
+      "hold_id": "jo_bywater_D04",
+      "seconds": 239.6,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "15636d544ed23e4fa112524fac7ab1ce89e47a2e3135ba69fd2ad7e8e29af2e7",
+      "prepared_rgb_bytes_sha256": "c6e5b8f3541367944839d08d4577e507d99b7acb95f4d2e27426496bb31978d6"
+    },
+    {
+      "hold_id": "jo_bywater_D05",
+      "seconds": 526.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "d17ef65b16c61497130d4acbbfa5383b6eef3720c47461ff9b1015cf9937c88f",
+      "prepared_rgb_bytes_sha256": "5944d741a3684252d579f167549f2bf3625291d51cd5ccfb40329d4df17bd262"
+    },
+    {
+      "hold_id": "jo_bywater_D05",
+      "seconds": 526.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "d9a1785e2e7ce840887ed0440b8aaa2cb946b2ca96dd9d5f954418351970961e",
+      "prepared_rgb_bytes_sha256": "15398c576b5e1005d44556299aa0076ed9f00db7f082bada53ff07894b1e4d12"
+    },
+    {
+      "hold_id": "jo_bywater_D05",
+      "seconds": 527.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "70ece49b2f7df065d74c855bf736cff9414403a8a5b6ad17906a1f6828d13a75",
+      "prepared_rgb_bytes_sha256": "3a8d5e149eb7dbcfcdd679e93d93980984ec4d4e5f5a8b970bb4bca48bd5ea3d"
+    },
+    {
+      "hold_id": "jo_bywater_D05",
+      "seconds": 527.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "15bfac7cb610ac0c019c0237621d62a15e5ab95c46ff43b2a58dbc319dbea277",
+      "prepared_rgb_bytes_sha256": "ed3ebe16ae2a7f38e30767649c31a1b3edb5e1f265cd192d255e96e1cd3174d5"
+    },
+    {
+      "hold_id": "jo_bywater_G01",
+      "seconds": 211.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "52e1712c9452f29110290f9b1819bdf092e333dbb6093f2587b24718005bcf1b",
+      "prepared_rgb_bytes_sha256": "2f9796620ad9f39574517fa034a932948e5372da0e2993b75f630139b0787725"
+    },
+    {
+      "hold_id": "jo_bywater_G01",
+      "seconds": 211.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "4e51948355de70498aec2a9b8fbc61317dd30b3d83ec74f754a7ba94fe95f6de",
+      "prepared_rgb_bytes_sha256": "142099c341c970abbc53a86d13ee7a9fc5c3c8a5bf2b7b8b39f1812de1181b59"
+    },
+    {
+      "hold_id": "jo_bywater_G01",
+      "seconds": 212.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "de9d859dbb7f14579063629b6187801cb688640f517c76f500f1ae88cea5d02c",
+      "prepared_rgb_bytes_sha256": "011128a1694c457bca73f328dd2a0ecb8679937185647c99595e7802aeb2c4b2"
+    },
+    {
+      "hold_id": "jo_bywater_G01",
+      "seconds": 212.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "f0d30ec81ca4df98f4975fd885b3213dd70ed301c98eae302807c25386b3338c",
+      "prepared_rgb_bytes_sha256": "27bdb01a5cd8be4bb475f6b34cf6446ac200eeba02b60db467243c9f426f8294"
+    },
+    {
+      "hold_id": "jo_bywater_G02",
+      "seconds": 219.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "88da4341240592daa77ce43ad73008aec5d913fedae09fa4c960b56fd5cb0e99",
+      "prepared_rgb_bytes_sha256": "eaf0ef0e7e2ebbd3355a080540b81c73056995f6a19b585f63bdc4581b59b819"
+    },
+    {
+      "hold_id": "jo_bywater_G02",
+      "seconds": 219.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "05df31da3299784786f4e4de4d7f861c8cc21cb782e155e6d5a67eb245efc76c",
+      "prepared_rgb_bytes_sha256": "9909dabf0929d5dc2592eca2a5a7eff79581000f61c2e3b698f775a32ac27260"
+    },
+    {
+      "hold_id": "jo_bywater_G02",
+      "seconds": 220.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "d846853da3926e00389cdb892479ea1cb67fbed45598aab67d7423aa3e370500",
+      "prepared_rgb_bytes_sha256": "f88b30a88b0f7c12082e0b53f06e2ba14b175d6fede4c9ae2deb16ae14d7eb16"
+    },
+    {
+      "hold_id": "jo_bywater_G02",
+      "seconds": 220.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "383149501788d2fc049bd38f143e8e8ebcd7efffb0966f19ea596eca955a3746",
+      "prepared_rgb_bytes_sha256": "d49fe2b73a3c9f0023acce0da5095bee475cdfa0f95cd21e3b93262e92e93c33"
+    },
+    {
+      "hold_id": "jo_bywater_G03",
+      "seconds": 227.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "0e32c67b3f7ba0d734e262b2bd3586a3f6a63a7ca660ff1fb718b680c62a5fa4",
+      "prepared_rgb_bytes_sha256": "d15f1582c68917af5c2a76211f9ad603ab8b00927861e1177764135cfa013bd5"
+    },
+    {
+      "hold_id": "jo_bywater_G03",
+      "seconds": 227.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "efcbe4e012dd7885cef129418eab821813817039189552d357f2d2e1755ce5a6",
+      "prepared_rgb_bytes_sha256": "5bd295934f38403a67c65089978cb062b2115187f24f93b4d9a8eac2ee0609c6"
+    },
+    {
+      "hold_id": "jo_bywater_G03",
+      "seconds": 228.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "9913041041a8e66823c7046528c4eb57251585b7abc985cfc5b649bba5787863",
+      "prepared_rgb_bytes_sha256": "d534a0241cea8acc5542710d7e32a56a6f669ea74fe04ef0ac52072bd6f9c5db"
+    },
+    {
+      "hold_id": "jo_bywater_G03",
+      "seconds": 228.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "1fbc9dcd8b397ab30326d939a56c6787c123e11c1db2d0fafe49f390ec9371db",
+      "prepared_rgb_bytes_sha256": "e1d6852175ea090c2742460262fa4dafb8a16b1e6a6e4369c03961be6123f71d"
+    },
+    {
+      "hold_id": "jo_bywater_G04",
+      "seconds": 235.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "1ea47c86a06f5d1673f9527c60ae412be172454de79abe96123307f9001706f2",
+      "prepared_rgb_bytes_sha256": "d5d169fbfe87a5440b8a482544087bd6148ee0616d2449cc7c3fdf4a6e70c7e9"
+    },
+    {
+      "hold_id": "jo_bywater_G04",
+      "seconds": 235.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "24907aa6fcc1f96e8f7741fda9f983beed156db834ad6fec9506d7995dc033d2",
+      "prepared_rgb_bytes_sha256": "c901f3e2658bd9b8e360fa90a8b09c67ffb6ac294f6e92b01654367fc9a9dd0f"
+    },
+    {
+      "hold_id": "jo_bywater_G04",
+      "seconds": 236.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "1c67fbe0c04d3fb82b206b6fa6ba9f2e9794a8feeffdc8188ba5bbe3d3851f06",
+      "prepared_rgb_bytes_sha256": "a19f023a3930490082880d023c5e28015cea02da4f58e02c150ddff617100dae"
+    },
+    {
+      "hold_id": "jo_bywater_G04",
+      "seconds": 236.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "accbbe99f8eb84674f464ce347f0e9727c24c7391e24674a70b2d1511bfe5394",
+      "prepared_rgb_bytes_sha256": "d1dd36d82015da4f7eaca0c3bc3611ba8b6f4d6f23c7bee123c0a4d3b45ba57e"
+    },
+    {
+      "hold_id": "jo_bywater_G05",
+      "seconds": 506.9,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "c1df0b68b51152c267ab54e70f90bbef52558bcc8f767e99ba71990989f2b852",
+      "prepared_rgb_bytes_sha256": "e352d66dfc2f0b3082bee70f7566de77f32d7b5fd57f48c7e1fa2ff176210f90"
+    },
+    {
+      "hold_id": "jo_bywater_G05",
+      "seconds": 506.9,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "00130f868bd88e01624ff1ba797f90e6f71e3fc04ea29cd59110cc31feba5448",
+      "prepared_rgb_bytes_sha256": "5a0eec1a3c79a2a828397918334f7b5be55cb6ee34aa9270d0714d7e7624c5cc"
+    },
+    {
+      "hold_id": "jo_bywater_G05",
+      "seconds": 507.1,
+      "kind": "hand",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        293,
+        333,
+        3
+      ],
+      "crop_bytes_sha256": "e7a5fbcb70238025727d9fac73f551fcae11e5b42ccac5aad83d8ca3bfc2d539",
+      "prepared_rgb_bytes_sha256": "e51b6646f9eade2cf16eb7a7cf883deef34d422055d74a57c49b860fea870ac9"
+    },
+    {
+      "hold_id": "jo_bywater_G05",
+      "seconds": 507.1,
+      "kind": "context",
+      "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "crop_shape": [
+        92,
+        469,
+        3
+      ],
+      "crop_bytes_sha256": "a6dfb80a32ccca301b00d9219a83c3019e2aa49fd1b45fa88795ac9e3159aa8f",
+      "prepared_rgb_bytes_sha256": "7f2652c4159c96b798db725687fadfe11ee622d73c5897047d60ce7bde5e4d51"
+    },
+    {
+      "hold_id": "megan_lesle_C01",
+      "seconds": 63.4,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "5563bc0f47acec86aaff4b6ae37bb72f7c289ac00fa44c1552cde100db6a67de",
+      "prepared_rgb_bytes_sha256": "4598378845be2a29bdd4938bb69610e95361ac857b21a0d51d4c05d10104ce8b"
+    },
+    {
+      "hold_id": "megan_lesle_C01",
+      "seconds": 63.4,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "e8e2509ecc066f1973da65b3b583879a8e628dac3377484b4c05bbfa303e0662",
+      "prepared_rgb_bytes_sha256": "876c3294a7a06cedfc8e8d23d9a1ca0620caf53fb60f9dd512a75f58eaccae59"
+    },
+    {
+      "hold_id": "megan_lesle_C01",
+      "seconds": 63.6,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "0730a29cb7d0d1bcffad3a208b2fae68d7dee0b0e94a3b55750ba299c38dbd63",
+      "prepared_rgb_bytes_sha256": "eeef83413999b72890c801232a3067acafaaf3004628a2d974c05f105e9bbb61"
+    },
+    {
+      "hold_id": "megan_lesle_C01",
+      "seconds": 63.6,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "0a0be7c101ba0a02f30d648b16581a5ab05ec67a1e53215674b74319a36e74f7",
+      "prepared_rgb_bytes_sha256": "1cbcd616d2efcc4bcfe0eb77c10637e5cc9c97f653884ae60dcf6393e4979b0c"
+    },
+    {
+      "hold_id": "megan_lesle_C02",
+      "seconds": 70.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "a4c5b20ab36f67776fe172d0699a810be10ec4aebcca952bf321aad4a851e8f8",
+      "prepared_rgb_bytes_sha256": "044f9ccaa2cc53e210ae49863a4a074d06461384a7afae88bf1b8b490e1f5eff"
+    },
+    {
+      "hold_id": "megan_lesle_C02",
+      "seconds": 70.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "1eaa07c0d69033056dc604fd63348fc7ed8c8e5c58e7d6779212a3234acaa11c",
+      "prepared_rgb_bytes_sha256": "40c165aa9df889e1dcc9ff32965e78e5ebcb39c3b39b2c7fcea759a3d5d534b1"
+    },
+    {
+      "hold_id": "megan_lesle_C02",
+      "seconds": 71.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "aa3c8e15e65c0ab012e322f94c4aab2d316716bba38cf79a80824b9901d30286",
+      "prepared_rgb_bytes_sha256": "4fcf025b939c3a6a1b143a8b20c966d6788be99d7bdf75fc01de608209c75b76"
+    },
+    {
+      "hold_id": "megan_lesle_C02",
+      "seconds": 71.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "ded0538df71758ab0074f3d9e3f1562f4f4d777cfde6b0e52f1e625572e379b5",
+      "prepared_rgb_bytes_sha256": "11628e2f1bf44c1be5ba274b7f61193a7c4942873df7f27717749d9a652f064b"
+    },
+    {
+      "hold_id": "megan_lesle_C03",
+      "seconds": 78.4,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "3fee6bd4a82068c83f6e09e5330d5c6b1759463539ff933c16dda2d6f2c0dd06",
+      "prepared_rgb_bytes_sha256": "f64b83738ec05e2624e583a75458dc7901904d3159512e3156bc7690d6f433cf"
+    },
+    {
+      "hold_id": "megan_lesle_C03",
+      "seconds": 78.4,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "836713763f8cf8eb7e91656364a13adfafaef2bdfc2179c619816bd3b0c42270",
+      "prepared_rgb_bytes_sha256": "9419ae218fb16e02b65a5ee95e203b9141d7428b0f8b07349025fd928cacb2a8"
+    },
+    {
+      "hold_id": "megan_lesle_C03",
+      "seconds": 78.6,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "bdc279c80c7f596257b95e020a1a001d94fe0fc4b32e0558dc3ca9230cb10944",
+      "prepared_rgb_bytes_sha256": "b82404190c266d186c08f0d46d8250b95dec8fd2149f50b13e9c4ca9cfb19514"
+    },
+    {
+      "hold_id": "megan_lesle_C03",
+      "seconds": 78.6,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "69251b0dc5588365beaef5a53738c67a6206549367b09bd2314c2c0bbb2f4291",
+      "prepared_rgb_bytes_sha256": "0d6c79bc958b9d2223913ce13444df7d8acdb66fbf64d1936e4e56d20daeef64"
+    },
+    {
+      "hold_id": "megan_lesle_C04",
+      "seconds": 85.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "567c3dc5569dff9b41d42b3cbe3ecab604b74418f73f09b8d391aa4fa665fd48",
+      "prepared_rgb_bytes_sha256": "f784f2b83e997199755107e8d7374f3e86ee4b3db617b4fa78da2861a7fca4eb"
+    },
+    {
+      "hold_id": "megan_lesle_C04",
+      "seconds": 85.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "6a23ab65c5945ec2ffa30159b5d9751d8514dd51a24819fe8ce840efd3c88315",
+      "prepared_rgb_bytes_sha256": "07a66af5afcf3a8078ca27b1058e223321fd165f7e4c920320883c6a27b22253"
+    },
+    {
+      "hold_id": "megan_lesle_C04",
+      "seconds": 86.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "ce4a63c39bfe7fc4b6fdaa4e42b59f50b3614cdf234175b194c28d4c852fa334",
+      "prepared_rgb_bytes_sha256": "46ea2ea28708f0c2ae9355326e418c22b11c7ce087d48d2e6d8dcb0fff2ca507"
+    },
+    {
+      "hold_id": "megan_lesle_C04",
+      "seconds": 86.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "4eb78cfa4233a3a3073789ffdf5207b9684aaa446dc759e863c49b16bfddcd15",
+      "prepared_rgb_bytes_sha256": "cf11268f3e562b88e341bb0a514acd79f3660c613ca6d4d6f21dd9a6b159df43"
+    },
+    {
+      "hold_id": "megan_lesle_C05",
+      "seconds": 93.4,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "5164634f53ec46cbd8275024d5e3459487731c5cf751cd542686292a3cc299e6",
+      "prepared_rgb_bytes_sha256": "5aa6a855d119cbe562b8c53299e945103fe513c62084ac75dc2117f0f0238863"
+    },
+    {
+      "hold_id": "megan_lesle_C05",
+      "seconds": 93.4,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "08ef397434ccddaee302014b9eedb35f41cbb8bc74a827f25ff32900dd6a2e3a",
+      "prepared_rgb_bytes_sha256": "a25593c0d88e6492f2e9124e956b74d2150deae0932e6845a430e0ae03f0fe4a"
+    },
+    {
+      "hold_id": "megan_lesle_C05",
+      "seconds": 93.6,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "3a35fb57ca07ec5c61f27d71e943b424b327c501ccfe725661cf98a8de92a451",
+      "prepared_rgb_bytes_sha256": "6c215b6246815b0c492aa4aa23845d04636ab0688940e369d80308eadc73c4bb"
+    },
+    {
+      "hold_id": "megan_lesle_C05",
+      "seconds": 93.6,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "8b32ec6738a7301d8223a9d5b68688d5df7a6a50a36add93ba3fc67904dd3c47",
+      "prepared_rgb_bytes_sha256": "1afa61c07e30c5e8acb02367c8d9fb4d3f282030a381aa6fa935517c96cd5ada"
+    },
+    {
+      "hold_id": "megan_lesle_D01",
+      "seconds": 65.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "5c97323d3c9cf96cd9c65cfa54a912e76bd83fee4259363e8d69c342589a8448",
+      "prepared_rgb_bytes_sha256": "773bc898f8e041cc729222a8262c6d9e034d3e20ddc0521165757cde682157cf"
+    },
+    {
+      "hold_id": "megan_lesle_D01",
+      "seconds": 65.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "d3d3b2bce9458ec5d296c2f3e9f2184762bfe8fe1c06cbf4fd2e92e9ca8ddf42",
+      "prepared_rgb_bytes_sha256": "c3108f851d57be861d37ff99fcf73b3b08998bc6912adec0fb5cf83233487174"
+    },
+    {
+      "hold_id": "megan_lesle_D01",
+      "seconds": 66.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "eedc4916357e36a010f91d472629aa821d8c13263129e3a5a3e80711971ca16b",
+      "prepared_rgb_bytes_sha256": "3401b86c1c476e5396ce4f29a7f60e9b6939a485c8fdaa48f821b9d3b676477b"
+    },
+    {
+      "hold_id": "megan_lesle_D01",
+      "seconds": 66.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "eb953b2d4192cad65cd5e38b69e84526dba050b013049b1ac9fe76d5894719d8",
+      "prepared_rgb_bytes_sha256": "2964f3b2bb6430d814bac98d2fc102fd6412a1900f67a8fd925b3933ad4d11e9"
+    },
+    {
+      "hold_id": "megan_lesle_D02",
+      "seconds": 73.4,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "875b4ef4e9563907a09cf32e60735797fb55256a7744b5bf514b87e5b6d47377",
+      "prepared_rgb_bytes_sha256": "1ce6b7ccf6a433de2aade82829327f854c96c3561090b7f8eabb5646812c6a27"
+    },
+    {
+      "hold_id": "megan_lesle_D02",
+      "seconds": 73.4,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "c69e648bffa247c2d35b02c6a5de34b211578170d5664e556d668b72f8cd4d22",
+      "prepared_rgb_bytes_sha256": "753881aa46be98187bed48d4d2cb74d80e8c423d2293400fb4450061823a8e5f"
+    },
+    {
+      "hold_id": "megan_lesle_D02",
+      "seconds": 73.6,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "c325fdf760ca7438c19cb59593885c88f358327c9df8359a276a771a0ad2c3b3",
+      "prepared_rgb_bytes_sha256": "2deff9196e96f96b49ca2e4449524b194e15e95999bef2a8e01c4f6c3b015ee8"
+    },
+    {
+      "hold_id": "megan_lesle_D02",
+      "seconds": 73.6,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "c79dae28c3734488264da4d98a90aa6f1a6e0cb7e94b3694a9e2449cb7d216a6",
+      "prepared_rgb_bytes_sha256": "997a58e12b8c4e2534597856095e2df8c1d2350bc22afd0e555908879c21e833"
+    },
+    {
+      "hold_id": "megan_lesle_D03",
+      "seconds": 80.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "d948b959dfec3594666dd133a5be92d5851c5889d92fcde49967578ff9edd56c",
+      "prepared_rgb_bytes_sha256": "0b13d6658b16b4b6f06248709285094178c21ccc4d7071d1b39a43bca579aeaf"
+    },
+    {
+      "hold_id": "megan_lesle_D03",
+      "seconds": 80.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "2b49c6bd3b9579b638154189c0afa18402900094b3639b45065411917fbdafc8",
+      "prepared_rgb_bytes_sha256": "991b8ac9c124868aa3377925334a09bac0470a41e860dab6b6ec08bb7e2c4d36"
+    },
+    {
+      "hold_id": "megan_lesle_D03",
+      "seconds": 81.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "0d3ad176a2f57a79047efa1a555a544a0909c60f54ad23d20ec99cfe5652aebf",
+      "prepared_rgb_bytes_sha256": "df3bd28be017179638c94af9c5195b662f01ca3e6c4f0dcebe870bde9957cfc8"
+    },
+    {
+      "hold_id": "megan_lesle_D03",
+      "seconds": 81.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "a916729e8aaf9dc22c8e0961b3e63bc884e0f320060bd019f76ed4b62992cba0",
+      "prepared_rgb_bytes_sha256": "ff34ef0aa9c1ebdc6761b71e6bf89ff72143cbac4d567ab50d75ad1973ecf5d4"
+    },
+    {
+      "hold_id": "megan_lesle_D04",
+      "seconds": 88.4,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "6e993f6ec1263178be064d92ca46c4a677d2e6b20e41e9e48b6da462a58d8770",
+      "prepared_rgb_bytes_sha256": "4d47617ae39a00b9c8a9d686583c6b86b19ec79363e976ddc8495c71bf86b07a"
+    },
+    {
+      "hold_id": "megan_lesle_D04",
+      "seconds": 88.4,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "6d950a20cf559080ee3316d9eee973b87d4c35703f375557feedb69ffc2dfe63",
+      "prepared_rgb_bytes_sha256": "f82367584addbd4507a5a801acc14cafd129efacb839cf0cf814fd26021cfb0c"
+    },
+    {
+      "hold_id": "megan_lesle_D04",
+      "seconds": 88.6,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "5e9d7bcafc87ba832bb04c409fa87bd61fea52fca172547392a2ca819c029f2a",
+      "prepared_rgb_bytes_sha256": "bac592c155379c5e64a4a3d0d7d0bfd3df077a70e72609c9cd529204cc096a91"
+    },
+    {
+      "hold_id": "megan_lesle_D04",
+      "seconds": 88.6,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "3381d572de873413a80b41cc12753ab2187f7946e95567d93a1a2b2900bf77d7",
+      "prepared_rgb_bytes_sha256": "32bc380eabbcd5dc20a5c26e29089b87defe7a78e18c561c9a016b799a4f9e89"
+    },
+    {
+      "hold_id": "megan_lesle_D05",
+      "seconds": 95.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "bfec25437c9f13f32d78045adf96450320d3d0fdb7c47d6916faca9d34f8f329",
+      "prepared_rgb_bytes_sha256": "b6c16b75082f0525c4c4d0ff7a7e0b1c35d83035b5f53c1436247b54583132d2"
+    },
+    {
+      "hold_id": "megan_lesle_D05",
+      "seconds": 95.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "15de28b972a884d10dec752304c1ea9df6ec1434c4ce170f0118b25a5c1507d1",
+      "prepared_rgb_bytes_sha256": "7379ced85c612004bee8c16a468283eac7bcbcbd8f8b23b8fc85ba026103a92d"
+    },
+    {
+      "hold_id": "megan_lesle_D05",
+      "seconds": 96.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "669b2e34d3b73c08311f2b7578d7685d20c452bc359bd505443343bf32683f5f",
+      "prepared_rgb_bytes_sha256": "40b26148307f1dc1b393c4a2e6a6da7bcdbee508ef9d3d5cc59de083cf5f7dff"
+    },
+    {
+      "hold_id": "megan_lesle_D05",
+      "seconds": 96.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "a62ab3227216e9409419cc2e55d654493ada3e098bb1105a65c5d1df363e0e0a",
+      "prepared_rgb_bytes_sha256": "6aff131f874cf356a7a7fd327911abcfea44e0e66a3d139c3ca02c3e2acafa30"
+    },
+    {
+      "hold_id": "megan_lesle_G01",
+      "seconds": 60.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "8ad1ba1c9cae3cd66596b071d6a0892f79c0d051adb29096e353931bf2b5bea3",
+      "prepared_rgb_bytes_sha256": "286e43f20e6873e8378c1fa0ad62ed5b8815c0d038ec06b200402ab353b6f77e"
+    },
+    {
+      "hold_id": "megan_lesle_G01",
+      "seconds": 60.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "64b1d536ad640d3ca9536fce3e2fa9c6a90d12a9e5397e5c956f2e91fe5803c5",
+      "prepared_rgb_bytes_sha256": "474bda6e5715873c72562b0d360a66cc14eeedde9f283070a25824a0237c79ae"
+    },
+    {
+      "hold_id": "megan_lesle_G01",
+      "seconds": 61.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "a958437e23b22f5f6e2b2ecc5e187ffea78b5f7883a44e8b5c2fde40b241e9aa",
+      "prepared_rgb_bytes_sha256": "31f0670c2bad600ae9d88d693d439b8b6339e94db16225e87d11e32c0d978a4f"
+    },
+    {
+      "hold_id": "megan_lesle_G01",
+      "seconds": 61.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "69d6a5b6640b32af545443fe7979be93b2bbcc0486abc724cf34ec17003d34da",
+      "prepared_rgb_bytes_sha256": "939d4c743d52b55dda48af1408e5ca6f8e05de582d986932abd50f4c857fbef2"
+    },
+    {
+      "hold_id": "megan_lesle_G02",
+      "seconds": 67.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "536a8ced770009e66aa08c3f35465a2e786d812875af7bcdb006533a088f8bff",
+      "prepared_rgb_bytes_sha256": "21ccfc1bb45853b7aa5c5cafdc85794c6f31fa71d38efd5f71019134b5e16696"
+    },
+    {
+      "hold_id": "megan_lesle_G02",
+      "seconds": 67.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "06c2b71ccfb7916e846204769984be9b6131b3e66c75c0d52c195a6ba0df5f83",
+      "prepared_rgb_bytes_sha256": "e8a0c5d6cefa64b3fc0ae0c9e3f68d486c2951213a6954f438c54769976201dd"
+    },
+    {
+      "hold_id": "megan_lesle_G02",
+      "seconds": 68.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "78812bdf70d1f1d2b0c82e17f35a13d86f0d3b6f573e6aac2a6f0f50784b6c4b",
+      "prepared_rgb_bytes_sha256": "68453940004211368c83ebc1f067f9dc549ffc7854cb475fac4de660c16c4cfb"
+    },
+    {
+      "hold_id": "megan_lesle_G02",
+      "seconds": 68.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "6206cbc8283d5d3fd5806f32b7d00f6a222058e5214202df02b94b376db0ba83",
+      "prepared_rgb_bytes_sha256": "2f9aa75a60cf5a938134ce0de2223f486eafb004d69bda57c26afb46aaf70059"
+    },
+    {
+      "hold_id": "megan_lesle_G03",
+      "seconds": 75.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "b20d445b5dc52841fe32a5d7f36087a342cca1da587fefc04077dc2a2d9ef55b",
+      "prepared_rgb_bytes_sha256": "249281c20912be017dc0802687f1bb95b54f2a2826c225b73c9b49a6a4b15c31"
+    },
+    {
+      "hold_id": "megan_lesle_G03",
+      "seconds": 75.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "ac27edbf27bc585184ef8a2f7fd2a0275696efe898fa81bb2346419f83a032a0",
+      "prepared_rgb_bytes_sha256": "f0878b5ec52e665b277d455fc74210c6f8bb379f2e0e4180947726e9c3407791"
+    },
+    {
+      "hold_id": "megan_lesle_G03",
+      "seconds": 76.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "44a8affaa89ed3e07b9fa467b349232fe95561cb4fa0f77f1e53c43ba183c4c2",
+      "prepared_rgb_bytes_sha256": "85c3033883400192ceb0068cbbf13d8e4a5d93f18749b145d024a15750b62538"
+    },
+    {
+      "hold_id": "megan_lesle_G03",
+      "seconds": 76.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "8be6b1a2ab3f25c2bbeb0c54943610e47a6cefa7637c1e23c474a6eafa49086d",
+      "prepared_rgb_bytes_sha256": "cf9b99f9179040b022d15a0c32d329f54d2d54ecc0527c6d601a9fdac57dd3f1"
+    },
+    {
+      "hold_id": "megan_lesle_G04",
+      "seconds": 82.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "0bf40709723f8ffb9a65acff523ddc5fc6f546472ee49b62ce27fc4e13911449",
+      "prepared_rgb_bytes_sha256": "0c75f45e86c6a1d6ccab6263dd3f8e4cb3c12e677ec8a86eb6d327e44ea67db0"
+    },
+    {
+      "hold_id": "megan_lesle_G04",
+      "seconds": 82.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "2fd8b5d9f21e028d9222a668e5ff38a810466fb7480a6cd0ab99fb9e1220b68d",
+      "prepared_rgb_bytes_sha256": "2224c4171acbbe361215b69a17a701e9cd69f642d66178ada2f7860ba182f7b0"
+    },
+    {
+      "hold_id": "megan_lesle_G04",
+      "seconds": 83.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "21b2c0562834616db1f1206b8759542687cfeb64a1da5b4c3825e94dfe438a1d",
+      "prepared_rgb_bytes_sha256": "0008d3b42521a98391fb277e76ae5102215eb8ea16698ea0fe784c5fa61aa953"
+    },
+    {
+      "hold_id": "megan_lesle_G04",
+      "seconds": 83.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "22a93e8597207cafc0e42cc42460d75e70ab6a847706b95b43b42df6b030c978",
+      "prepared_rgb_bytes_sha256": "bc777fc88b37771c749b8bcf60bc4b55e729aa6b08a436bcf73aa8ddda0a9c0c"
+    },
+    {
+      "hold_id": "megan_lesle_G05",
+      "seconds": 90.9,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "1aa96d0709d46320ee568798913b085b021afd30b9f8ee1562261b4b227f8620",
+      "prepared_rgb_bytes_sha256": "c1bd07b691aec1ce8e5e7e333cebfd7c605cdafe2c77a9af1396ad2c6d1b6280"
+    },
+    {
+      "hold_id": "megan_lesle_G05",
+      "seconds": 90.9,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "00ca33c3efafbef1b8046f433ab8ad9c1c31c0a4c3a23ff6a29210d06f7eefbb",
+      "prepared_rgb_bytes_sha256": "521d7eb3bce68447baf4bedd82176c1af4cc96311bd356374a12dabdd1c90afa"
+    },
+    {
+      "hold_id": "megan_lesle_G05",
+      "seconds": 91.1,
+      "kind": "hand",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        187,
+        250,
+        3
+      ],
+      "crop_bytes_sha256": "1a86f854f731b1ff7aa5a48c4beed7f4a022665519e3bd3ecf93647b970db11a",
+      "prepared_rgb_bytes_sha256": "b669b84100d5ef4b867bfa1ff41b4b8f960db66e79e275167854261fdb5ba280"
+    },
+    {
+      "hold_id": "megan_lesle_G05",
+      "seconds": 91.1,
+      "kind": "context",
+      "source_sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "crop_shape": [
+        115,
+        167,
+        3
+      ],
+      "crop_bytes_sha256": "360984dc625f91455b4d8611d55a278edcaeedfcec0673f13dbeff1c0ec77849",
+      "prepared_rgb_bytes_sha256": "ce1a14775350c5da3b573975baace972c9119d1d828260bb294b3f234beb1bdb"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "candidate_sha256": "8f179ca118a6a3f1aa76f6ce8cf04f97fb396df8c673ffbdeed6c93324963593",
+  "decision": "Pending three local corrections, other holds provisionally acceptable",
+  "visual_review": "All15 prior/full-frame/padded-hand/context sheets plus independently decoded D/A comparison at74,78,82,90,94,96.5,106,109,112,114.5,119.5,121.5",
+  "caption_review": "Source automatic captions65\u2013127s and238\u2013323s; explicit D/A and D7/G and G/C switch sections",
+  "findings": [
+    {
+      "id": "H1",
+      "finding": "hal_C_4 at313 has G visual shape; hal_G_4 at314.3 has C visual shape. Both are settled but assigned labels reversed.",
+      "fix": "Swap labels/IDs and update evidence; first prior312 is sameG, use prior documented C296.4 to establish independent return"
+    },
+    {
+      "id": "H2",
+      "finding": "hal_G_3 pair262.92/263.08 straddles camera cut; second sample loses most hand under closeup ROI",
+      "fix": "Move stable interval completely before cut, e.g262.4 center subject review"
+    }
+  ],
+  "D_review": "All5 intended D shapes agree with explicit D reference; preceding112 and119.5 are A shapes, so return holds are supported, not just alternate same-D fingering",
+  "other_inputs": "No visible chord labels/diagrams in hand or context; relevant hand and neck retained except camera-cut failure H2",
+  "limitations": "AI-reviewed intended labels only; no tuning, hidden contact or sounded-voicing certification"
+}

@@ -1,0 +1,93 @@
+{
+  "date": "2026-11-07",
+  "acquisition": "Existing yt-dlp 2026.10.26 with public URLs; no cookies/account/DRM bypass. Network permitted through tool escalation.",
+  "command": "PYTHONPATH=scratch/new_source_review/download_tools .venv/bin/python -B -m yt_dlp --no-progress --js-runtimes node:/opt/homebrew/bin/node -f 'bestvideo[height<=480][ext=mp4]/best[height<=480]' --no-playlist --write-info-json --write-auto-subs --sub-langs en -o 'scratch/supervised_sources/%(id)s.%(ext)s' URL",
+  "sources": [
+    {
+      "id": "0WDpX60wC9Y",
+      "url": "https://www.youtube.com/watch?v=0WDpX60wC9Y",
+      "title": "Daily Guitar Lesson - Chord Fun Strum Along (G C D and Em C D)",
+      "channel": "Megan Lesle",
+      "channel_id": "UC0g-ispJfiw1eIPfR70eLew",
+      "duration_seconds": 418,
+      "video_path": "scratch/supervised_sources/0WDpX60wC9Y.mp4",
+      "sha256": "fab8076809990c817fe93a3e8a7e07e9f2a5729edacb6ea0c400cea22b8d2f2f",
+      "bytes": 19407578,
+      "format_id": "605",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Acquired candidate, admission requires independent review"
+    },
+    {
+      "id": "DJDd5u_xXK8",
+      "url": "https://www.youtube.com/watch?v=DJDd5u_xXK8",
+      "title": "If You Have No One To Practice G, C and D With, Try This BACKING TRACK",
+      "channel": "Dave's Guitar From Scratch",
+      "channel_id": "UCRmJrOjbrG8tU0e__VJ65lw",
+      "duration_seconds": 170,
+      "video_path": "scratch/supervised_sources/DJDd5u_xXK8.mp4",
+      "sha256": "e56e0dbfdf7e0a96a8cfe3106f7b34456943ba6bf4589862139d9dc9a210e349",
+      "bytes": 760145,
+      "format_id": "605",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Rejected: diagrams only, no human footage"
+    },
+    {
+      "id": "h-Riif23Q1M",
+      "url": "https://www.youtube.com/watch?v=h-Riif23Q1M",
+      "title": "Learn These Chords First | Beginning Guitar Lesson",
+      "channel": "Godfrey Guitar",
+      "channel_id": "UCufnNcBCWp_utnThaK-Lfbg",
+      "duration_seconds": 329,
+      "video_path": "scratch/supervised_sources/h-Riif23Q1M.mp4",
+      "sha256": "401916b856c5aadda96629bc976ccea022f9c3e03f83cdbdaa1f002fed5772cf",
+      "bytes": 5166719,
+      "format_id": "605",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Acquired candidate, admission requires independent review"
+    },
+    {
+      "id": "hNZ_nf7xSfI",
+      "url": "https://www.youtube.com/watch?v=hNZ_nf7xSfI",
+      "title": "Strum This G C D Major Chord Progression in 10 Minutes | Guitar Lessons For Beginners",
+      "channel": "Dave's Guitar From Scratch",
+      "channel_id": "UCRmJrOjbrG8tU0e__VJ65lw",
+      "duration_seconds": 659,
+      "video_path": "scratch/supervised_sources/hNZ_nf7xSfI.mp4",
+      "sha256": "aef0c1aa5d34764a814111dfa6c11e44a44e8c7e1f9ac1dccae584616f89cf53",
+      "bytes": 18198421,
+      "format_id": "605",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Acquired candidate, admission requires independent review"
+    },
+    {
+      "id": "oY8i39b14SE",
+      "url": "https://www.youtube.com/watch?v=oY8i39b14SE",
+      "title": "Practice Chord Changes - Guitar Lesson",
+      "channel": "Quail Studios Guitar - Hal Stead",
+      "channel_id": "UCcL5GaY6RTYOHxLiN02umMQ",
+      "duration_seconds": 580,
+      "video_path": "scratch/supervised_sources/oY8i39b14SE.mp4",
+      "sha256": "812dcd641dd725fe64e1b1c8dc6348547c3a91d926120d35a978a28bf7f536b6",
+      "bytes": 27751685,
+      "format_id": "605",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Acquired candidate, admission requires independent review"
+    },
+    {
+      "id": "q1ymRFG8tOs",
+      "url": "https://www.youtube.com/watch?v=q1ymRFG8tOs",
+      "title": "5 Classic Guitar Songs with G, C & D Chords | Beginner \u2192 Improver Rhythm Lesson",
+      "channel": "Jo Bywater Guitar Tuition",
+      "channel_id": "UCoHIU6S_sqfNlQtGTNOUuVA",
+      "duration_seconds": 739,
+      "video_path": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+      "sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+      "bytes": 31684412,
+      "format_id": "397",
+      "license_status": "No reuse grant verified; local-only media and raw metadata; canonical provenance only may be tracked.",
+      "status": "Acquired candidate, admission requires independent review"
+    }
+  ],
+  "review": "Candidate annotation scripts and third-party frames remain scratch/ ignored. Training/evaluation scores never used to select these intervals. No human verification.",
+  "reserved": "MB and GuiFiR official validation/test not opened or scored by this acquisition agent."
+}

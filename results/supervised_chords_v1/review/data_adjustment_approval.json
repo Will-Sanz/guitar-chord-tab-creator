@@ -1,0 +1,44 @@
+{
+  "date": "2026-11-07",
+  "reviewer": "independent Codex reviewer",
+  "decision": "Approve acquisition-target amendment and candidate sources before canonical extraction; final extracted-input freeze review still required before training",
+  "candidate_sha256": {
+    "scratch/supervised_sources/hal_candidate_v2.json": "b8f121d7f7b04bf6d285575d256153e39cdf5943b6a23fc840f1230b778db4b9",
+    "scratch/supervised_sources/tony_candidate_v2.json": "9b49b09aa447bfc638cd142b3e79fc353c5359afb101475951cec387af0b7393",
+    "scratch/supervised_sources/dave_ruchpaul_candidate.json": "9e34716accc5c61d6d996493e76554a6856389ab106a7e4f74a189af5cbca82d",
+    "scratch/supervised_sources/source_search_candidates.json": "15ad2bdae432707dd6158bf7c44ee28148b24d6af7775efd7ec469adad2186c9"
+  },
+  "original_target": "60 training holds:4instructors\u00d73chords\u00d75;30external holds:2instructors\u00d73chords\u00d75",
+  "amended_counts": {
+    "train": {
+      "tom_godfrey": 15,
+      "hal_stead": 15,
+      "tony_valley": 12,
+      "dave_ruchpaul": 9
+    },
+    "external": {
+      "jo_bywater": 15,
+      "megan_lesle": 15
+    },
+    "total_train": 51,
+    "total_external": 30,
+    "classes": "C,G,D; each instructor balanced over its3classes"
+  },
+  "rationale": "Do not count partial formation, sustained strumming, clipped hand crops or source-confounded extra single-class footage to force60. Four distinct training instructors and two unseen development instructors with5holds/class remain; independently reformed holds supply information despite within-source correlation. Targets are pilot feasibility, not known sufficiency.",
+  "weighting": "Neural fitting uses equal hierarchical instructor/chord/hold/frame weights; appearance3NN uses exactly same frames with fixed method. Unequal train instructor supports are disclosed, not interpreted as equal-independent-instructor statistical evidence.",
+  "source_review": {
+    "hal_v2": "ClosedH1 label swap313G/314.3C andH2 camera-cut interval moved262.4. Independently decoded both corrected frames and prepared padded inputs; stable/completely visible. D/A formations checked against caption and source images.",
+    "tony_v2": "Excluded all3 initial closeups (G/C clipped); remaining12 reviewed stable source-labeled holds. G2/G3 precedingD evidence references corrected. Severe51x74wide crop resolution and occlusion remain disclosed. T3 initial preview mismatch retracted after exact second-sample verification.",
+    "dave": "All9 prior/full/pair/hand/context panels reviewed. Explicit diagrams support C,D and easyGxx0003; two later practice returns perclass. First teaching section countedonce despite partial builds. All9 crops text-free and retain visible hand/neck; source byte hash independently verified. Additional D-only source appropriately excluded.",
+    "tom_jo_megan": "See source_search_data_review.json and180independent input hashes;15each accepted with weaker Megan sequence/shape provenance and exact-voicing uncertainty."
+  },
+  "requires_next": [
+    "Canonical combined manifest and exact input pixel hashes match approved candidates",
+    "Inspect all canonical model-visible Dave/Tony/Hal pairs; compare Tom/Jo/Megan against independent180hashes",
+    "Record amendment and six-instructor split in committed preregistration before fitting",
+    "Final data/model versions and reviewer approval pinned before training"
+  ],
+  "prohibited_data": "MB and GuiFiR official evaluation remain unopened/unscored",
+  "human_verification": false,
+  "model_scores_seen": false
+}

@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-07",
+  "reviewer": "independent Codex reviewer; did not acquire or author candidate manifest",
+  "candidate_sha256": "15ad2bdae432707dd6158bf7c44ee28148b24d6af7775efd7ec469adad2186c9",
+  "decision": "All45 candidate holds acceptable as provisional instructional intended-chord labels, conditional on canonical extraction hash match and complete final split freeze",
+  "counts": {
+    "tom_godfrey": {
+      "C": 5,
+      "G": 5,
+      "D": 5
+    },
+    "jo_bywater": {
+      "C": 5,
+      "G": 5,
+      "D": 5
+    },
+    "megan_lesle": {
+      "C": 5,
+      "G": 5,
+      "D": 5
+    }
+  },
+  "source_sha256_checks": "All3 source files independently byte-hashed and matched candidate record",
+  "visual_review": [
+    "All9 author evidence sheets, showing prior different state and both selected full frames/hand crops",
+    "All180 actual padded hand/context model inputs independently decoded and reconstructed using prepare_rgb, all visually inspected in9 sheets",
+    "Megan explicit-G reference24.4s and sequence at26.5,29,31.5 independently compared with61,63.5,66,68,71s",
+    "Caption evidence for Megan stated G,C,D and beginning G read at16.65\u201326.57s; these are automatic captions, not independently transcribed speech"
+  ],
+  "input_hash_record": "source_search_independent_input_hashes.json",
+  "observations": {
+    "tom_godfrey": [
+      "C/D switching and G/Em switching supply distinct repeated formations; original G examples include different instructional fingerings",
+      "Instructional chord diagrams and text remain outside all selected hand/context inputs",
+      "All selected sample pairs show settled shape; no obvious transition found"
+    ],
+    "jo_bywater": [
+      "Highlighted chord strips support current intended labels and prior different shapes support reforms",
+      "All selected hand/context crops exclude label strip; hand and neck retained",
+      "First12-ish holds closely spaced in one progression; repeated formations are correlated within instructor/source"
+    ],
+    "megan_lesle": [
+      "Evidence is weaker: introductory G/C/D declaration plus continuous sequence and visible shape; there are no explicit per-hold screen labels",
+      "Spoken-G reference image matches the repeated selected G appearance; D has distinct triangular hand pattern, C is the intermediate source-declared shape",
+      "Exact C fingering, hidden contacts and sounded voicing cannot be certified from this oblique view; retain variant uncertainty, do not claim independently established pure triad or recovered voicing",
+      "The camera/neck move somewhat within fixed crop, but selected complete hand/first-position field stays visible; no visible capo"
+    ]
+  },
+  "limitations": [
+    "Independent AI agreement is not human verification",
+    "No tuning measurement or audio-derived chord labels",
+    "No universal alias/repost detector; distinct primary channels/instructor appearances, whole-source grouping required",
+    "Final training-target amendment and complete-data freeze still pending; this record does not authorize a full fit by itself"
+  ],
+  "hold_disposition": {
+    "tom_godfrey_C01": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_C02": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_C03": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_C04": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_C05": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_D01": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_D02": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_D03": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_D04": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_D05": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_G01": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_G02": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_G03": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_G04": "accept provisional intended label and reviewed inputs",
+    "tom_godfrey_G05": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_C01": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_C02": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_C03": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_C04": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_C05": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_D01": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_D02": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_D03": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_D04": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_D05": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_G01": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_G02": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_G03": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_G04": "accept provisional intended label and reviewed inputs",
+    "jo_bywater_G05": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_C01": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_C02": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_C03": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_C04": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_C05": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_D01": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_D02": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_D03": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_D04": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_D05": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_G01": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_G02": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_G03": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_G04": "accept provisional intended label and reviewed inputs",
+    "megan_lesle_G05": "accept provisional intended label and reviewed inputs"
+  },
+  "model_scores_seen": false
+}
