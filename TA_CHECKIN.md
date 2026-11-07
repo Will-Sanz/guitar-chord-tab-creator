@@ -1,14 +1,14 @@
 # TA check-in: Guitar Chord Tab Creator
 
-Group 26: Amiel Shah, Sachith Mankala, Will Sanz. Evidence reviewed November 1, 2026.
+Group 26: Amiel Shah, Sachith Mankala, Will Sanz. Evidence reviewed November 7, 2026.
 
 **Follow-up completed:** [V7](results/online_pilot_v7/README.md) adds the audited
 JustinGuitar instructor with fixed settings and the same benchmark. It regresses
 from 17/40 to 10/40 (42.5% to 25.0%, macro F1 .315 to .148). C rises 3/13 to 10/13,
 D falls 14/14 to 0/14, and G stays 0/13. Keep V5 as the better checkpoint. This
-fulfills the instructor-addition experiment proposed below; the original PDF and
-bundle remain historical snapshots before V7. New predictions, source influence
-and independent integrity checks are in the linked follow-up.
+fulfills the instructor-addition experiment. The current Markdown supersedes the
+historical PDF and bundle snapshots before V7. The [model audit](MODEL_AUDIT.md)
+records the subsequent failure diagnostics, software repairs and 50 passing tests.
 
 ## What we are bringing
 
@@ -41,14 +41,20 @@ only 1/3 original recording majorities is correct. The constant-D control gets
    detector context and a frozen pretrained image encoder. They failed to solve
    transfer. A stronger background result exposed another shortcut; we rejected
    it instead of presenting it as chord recognition.
-6. We therefore prioritize verified examples with varied views and independent
-   people before more model tuning. We can demonstrate the full pipeline now,
-   including its mistakes, and explain exactly what evidence is still missing.
+6. Adding the third instructor, Justin, regressed to 10/40: C improved, D collapsed,
+   and G stayed at zero. The audit gets 108/108 when adjacent frames of the same
+   hold remain, but only 7/108 after source exclusion and 31/108 after instructor
+   exclusion. Coarse appearance and correlated examples are the limiting evidence;
+   the spatial-mask test did not isolate background as the cause.
+7. We now prioritize human visibility/label review, independently reformed holds,
+   and one justified hand/fretboard-relative feasibility test before more tuning.
+   The pipeline demo includes mistakes; it is ready for a candid progress review.
 
 ## Fixed benchmark and label provenance
 
 V5 contains 72 training frames: two instructors, 24 frames per chord, drawn from
-four original tutorial files. The 40 development frames come from nine strum
+four original tutorial files. V7 adds 36 Justin frames, totaling 108 training
+frames from three instructors (36 per chord). The 40 development frames come from nine strum
 segments of three Will originals (one player), with 13 G, 13 C, 14 D. Adjacent frames
 and repeated strums are correlated;40 frames are not 40 independent trials.
 
@@ -65,8 +71,9 @@ excluded from performance comparisons. We retained the audit trail.
 
 ## Results and decisions
 
-All rows below retain the same 40 development timestamps. Training is 36 frames
-for V2/V3 and 72 for V5 and later. No smoothing is used in these comparisons.
+The model comparisons below retain the same 40 development timestamps. Training
+is 36 frames for V2/V3, 72 for V5/V6 and their diagnostic variants, and 108 for V7.
+No smoothing is used in these comparisons.
 
 | Experiment | Correct | Macro F1 | Decision |
 | --- | ---: | ---: | --- |
@@ -77,6 +84,23 @@ for V2/V3 and 72 for V5 and later. No smoothing is used in these comparisons.
 | Fixed HOG + linear SVM |14/40|.183| Reject; only D recognized, matches constant-D accuracy |
 | Full-frame / padded hand detection +3-NN |0/40 each|.000| Reject;37/40 and40/40 missing detections respectively |
 | Frozen MobileNetV2 +3-NN / linear SVM |12/40 /6/40|.154 /.108| Reject; background3-NN is higher at21/40 |
+| V7 same model, balanced third instructor |10/40|.148| Reject revision; seven C errors fixed, 14 new D errors, G still zero |
+
+The separate [causal diagnostics](results/model_audit_diagnostics/README.md) use
+the 108 training frames for these pooled exclusion checks:
+
+| Training-only check | Correct | Meaning |
+| --- | ---: | --- |
+| Exclude only the queried frame |108/108| All three neighbors remain from the same held interval |
+| Exclude the original recording |7/108| Poor source transfer; all fitting folds still cover G/C/D |
+| Exclude the instructor |31/108| Poor transfer across the three known instructors |
+
+For 102/108 queries, a wrong chord from the same instructor is closer than a
+correct chord from another instructor. Intensity and edges also conflict: removing
+intensity restores some G predictions but loses C. These explain dependence on
+source appearance and feature blocks; they do not identify a particular physical
+cue or establish a replacement model. Spatial masks were inconclusive. See
+[MODEL_AUDIT.md](MODEL_AUDIT.md) for the bounded conclusions and independent review.
 
 The original cropped landmark setup has no C training detections, so its
 classification score was skipped rather than fitting an incomplete model.
@@ -100,6 +124,10 @@ incorrectly predicted as C; the video does not hide this failure. Audio is resto
 for playback but never fed to the visual classifier. Stored tabs are reference
 fingerings, not recovered played notes. The legacy default model is preserved.
 
+November 7 checks fully decoded the 6.52-second H.264/AAC montage and ran the V5
+model on the known D third-strum clip: all 74 frames produced D. These verify
+known-input runtime behavior and add no independent recognition-accuracy evidence.
+
 ```sh
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python scripts/build_online_demo.py --output scratch/rebuilt_online_demo
@@ -115,56 +143,41 @@ supported vocabulary; three-class and original five-class paths are tested.
 Detailed evidence: `results/online_pilot_v6/`, `results/landmark_context_diagnostic/`,
 `results/pretrained_visual_diagnostic/`, `results/audio_reference_diagnostic/`.
 Each includes a frozen procedure, predictions/coverage and reproduction script.
-All 39 automated tests pass; the model export also asserts exact V5 results and
+All 50 automated tests pass; the model export also asserts exact V5 results and
 training-only rows. Full recognition quality on unseen people is not established.
 
 ## Concrete work after this check-in
 
-The next acquisition is now concrete: the official
-[GuiFiR dataset](https://github.com/kmu-ee-ailab/guifir_dataset) archive has been
-downloaded locally (about 734 MiB), but has **not** been used to train or score any
-model in this brief. It provides guitar clips, per-string tablature and hand/neck
-boxes. Its actual source-link/time mapping CSVs contain placeholder rows, so we
-cannot claim its official splits are independent by original video or instructor.
-Training labels may be pseudo ground truth. The access audit found that
-24,056/29,051 training rows describe a single played string; `20` means not
-played, not necessarily a muted or unfretted string in the held shape. String
-order is undocumented and the literal no-capo G/C/D reference arrays were absent
-in both possible orders. These are **not ready-made held-chord labels**. See
-`data/online_pilot/new_sources/guifir_access.json` for the pinned archive and audit.
-Preserve the author's research/education terms; do not mirror the archive.
+1. **Confirm visibility and labels with a guitarist.** Review representative G/C/D
+   frames, mark visible finger/string/fret relationships, and flag occluded or
+   ambiguous contacts. Confirm the group's responsibilities and the narrowed
+   reference-fingering product scope with the TA.
+2. **Acquire independent holds under matched conditions.** Prefer a continuous
+   C/G/D lesson or progression with repeated releases and reformed shapes under
+   one camera/guitar/lighting setup. Balance holds by chord and instructor; group
+   by original source before splitting. Keep MB unscored and reserved. The Tom
+   Godfrey lesson is a lead, not already verified/admitted training data.
+3. **Test geometry feasibility before another model change.** Use the visibility
+   annotations to justify one hand/fretboard-relative representation. Freeze its
+   procedure and compare on fixed data with all-class recall, constant/background
+   controls and whole-source/instructor exclusions. Do not tune another weight
+   grid on the same 40 development frames.
+4. **Then evaluate a continuous product flow.** On an agreed recording condition,
+   measure unknown coverage, chord duration accuracy and transition timing. Keep
+   the iteration ledger, failure cases, member duties and AI disclosure explicit
+   for the November 20 midterm. Afterward, complete at least three further
+   evidence-based iterations for the December 6 demo and December 10 final package.
 
-First inspect at most ten training clips for independent visible chord labels or
-diagrams and usable views. Confirm string/annotation meaning and source groups;
-if held-chord labels cannot be established, use a new explicitly labeled tutorial
-instructor instead and retain GuiFiR only as a geometry-data lead. No chord
-training run should proceed from the note arrays alone.
-
-After a candidate passes that audit, the next bounded comparison is to add a balanced, visually audited, train-only
-G/C/D subset with confirmed label semantics, cap contributions per source group,
-and keep the current edge features, 3-NN and all 40 Will development timestamps.
-Record crop/localization changes explicitly. Treat uncertain identity groups
-conservatively and do not use the dataset's validation/test assets as a new blind
-score until their source grouping is resolved. Keep MB unscored. This is a planned
-experiment, not an unreported improvement in the table above.
-
-The more direct held-chord acquisition candidate is one named instructor's
-official JustinGuitar [C](https://www.justinguitar.com/guitar-lessons/the-c-chord-bc-132),
-[G](https://www.justinguitar.com/guitar-lessons/the-g-chord-bc-131) and
-[D](https://www.justinguitar.com/guitar-lessons/the-d-chord-bc-111) lessons.
-Review stable intervals and a shared text-free crop before including any frame.
-These are candidate lessons, not already audited training data. Prefer this route
-for the next chord-data comparison; retain GuiFiR as a geometry lead unless its
-held-chord labels can be independently established.
-
-| By | Work and decision rule |
-| --- | --- |
-| November 4 | Group reviews all training/development interval labels and representative exact fingerings. Keep ambiguous/transitional intervals out before scoring. Confirm actual member responsibilities. |
-| November 8 | Add complete G/C/D training instructors with different hand/camera views, balanced per instructor/class. Add another development instructor. Keep the newly catalogued MB instructor unscored as a reserved source; seek another independent reserved instructor. Compare the fixed edge model before changing classifier settings. |
-| November 12 | If data improves all-class recall beyond constant/background controls, test one justified representation/fine-tuning change. Otherwise bring visibility examples to the TA and choose between a clearer recording condition and explicit audio assistance. Do not tune another grid on the40 frames. |
-| November 16 | Record/evaluate a labeled continuous progression: duration-weighted chord accuracy, unknown coverage and transition timing. Freeze the midterm pipeline and draft report with failure cases, team duties and AI disclosure. |
-| November 20 | Submit the required midterm PDF and complete the TA check-in that week. Check current course announcements before submission. |
-| After midterm | Perform at least three further evidence-based iterations; reserve genuinely new people/sources for final evaluation. Prepare the five-minute in-person December 6 demo and December 10 report/code/demo-video package. |
+[GuiFiR](https://github.com/kmu-ee-ailab/guifir_dataset) remains a geometry-data
+lead, not admitted chord training/evaluation data. Its locally downloaded archive
+has hand/neck boxes, but source/time mapping CSVs contain placeholders and source/
+instructor independence is unresolved. Labels may be pseudo ground truth;
+24,056/29,051 training rows describe a single played string, `20` means not played,
+and string order is undocumented. Literal G/C/D arrays were absent in either
+order, so these are not ready-made held-chord labels. Resolve semantics and source
+groups before use; keep its validation/test assets unused. See
+`data/online_pilot/new_sources/guifir_access.json`. Preserve research/education
+terms and do not mirror the archive.
 
 For the next fixed-data comparison, use macro F1 plus per-class recall as primary
 development criteria. A higher headline accuracy from one recognized chord is
