@@ -12,6 +12,15 @@ records the subsequent failure diagnostics, software repairs and 50 passing test
 
 ## What we are bringing
 
+**Assignment-checkpoint follow-up:** the fixed 24-frame
+[U-Net versus MediaPipe comparison](results/pose_checkpoint_diagnostic/README.md)
+is complete. The frozen class checkpoint produces outputs on 24/24 frames but
+only 4/62 provisional visible-tip references meet the 10% tolerance, versus
+MediaPipe 448 at 21/62 (12/24 outputs). Among 12 frames with enough visible
+references, adequate poses are 0/12 versus 3/12. Reject this frozen checkpoint.
+References are independently AI-reviewed, not human ground truth. The assignment
+is unchanged, and no downstream chord score or fine-tuning result is claimed.
+
 A working video-to-chord prototype, a source-separated development benchmark,
 reproducible comparisons that include failures and controls, and a narrower
 G/C/D product scope. The model is **not yet a reliable general-purpose chord

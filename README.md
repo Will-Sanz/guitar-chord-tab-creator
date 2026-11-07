@@ -13,7 +13,13 @@ separate runtime/reproducibility bugs are fixed. The [bounded audit diagnostics]
 include source/instructor exclusions and feature-block tests. Software repairs
 do not improve the recorded 42.5%/25.0% V5/V7 recognition results.
 
-## Current TA check-in package (November 1)
+The [24-frame assignment-checkpoint comparison](results/pose_checkpoint_diagnostic/README.md)
+rejects the frozen hand-pose U-Net: fingertip hits are 4/62 versus MediaPipe's
+21/62, with identical manual hand fields and provisional AI references. More
+output coverage does not give better joint placement. The assignment is unchanged;
+no chord-accuracy improvement or default-model change is claimed.
+
+## Current TA check-in package (November 7)
 
 The [third-instructor follow-up](results/online_pilot_v7/README.md) adds 36 verified
 JustinGuitar C/G/D frames with the same model and benchmark. Accuracy **falls from

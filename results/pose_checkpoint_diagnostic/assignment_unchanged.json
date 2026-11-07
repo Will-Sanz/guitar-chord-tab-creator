@@ -1,0 +1,12 @@
+{
+  "critical_file_hashes_verified": {
+    "CIS_5810_Project_7.ipynb": "1461b972c798d468e32f8b0f135bf59ee1290790a4897507f33c72be165ce196",
+    "dataset/data_util.py": "d3b589f0d3093a3c1017eb63d9902b7c529d4722ead2fcbf9a5bae95e5ed2370",
+    "dataset/dataset.py": "893938ac172e8e24b06bb6ab5ed30b5a3cfa2b9d84b0437c71fe2f919280b7f9",
+    "utils/function.py": "ba72cb2e77cc6ffb263598f11095831ff218bc028135255e48859e032cfc8d0c",
+    "utils/loss.py": "ac402cfd4f52269c3997a1d597ae7d752897e1a3642a19a1f4dbac183011f711",
+    "output/2026-11-07-13-46/final_state.pth.tar": "69d01a4e61d6bca9bd3ee3b800a3ae6a211b43e7aea1ced0288d2d7ffcc89528"
+  },
+  "all_file_footprints_unchanged": 25221,
+  "status": "unchanged"
+}

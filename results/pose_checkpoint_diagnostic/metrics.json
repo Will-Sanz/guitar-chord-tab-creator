@@ -1,0 +1,596 @@
+{
+  "unet": {
+    "all": {
+      "frames": 24,
+      "raw_outputs": 24,
+      "reference_scorable_frames": 12,
+      "reference_adequate_frames": 0,
+      "all_points": {
+        "references": 67,
+        "hits_10": 5,
+        "hits_20": 14,
+        "median_error_conditional": 0.3645619681583305
+      },
+      "wrist": {
+        "references": 5,
+        "hits_10": 1,
+        "hits_20": 2,
+        "median_error_conditional": 0.4710234117262234
+      },
+      "fingertips": {
+        "references": 62,
+        "hits_10": 4,
+        "hits_20": 12,
+        "median_error_conditional": 0.3630475873201763
+      }
+    },
+    "by_creator": {
+      "andy_stocks": {
+        "frames": 6,
+        "raw_outputs": 6,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 28,
+          "hits_10": 0,
+          "hits_20": 4,
+          "median_error_conditional": 0.3698521630588918
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 28,
+          "hits_10": 0,
+          "hits_20": 4,
+          "median_error_conditional": 0.3698521630588918
+        }
+      },
+      "justin_sandercoe": {
+        "frames": 6,
+        "raw_outputs": 6,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 26,
+          "hits_10": 3,
+          "hits_20": 7,
+          "median_error_conditional": 0.3414282516409967
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 26,
+          "hits_10": 3,
+          "hits_20": 7,
+          "median_error_conditional": 0.3414282516409967
+        }
+      },
+      "tony_valley": {
+        "frames": 6,
+        "raw_outputs": 6,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 7,
+          "hits_10": 2,
+          "hits_20": 3,
+          "median_error_conditional": 0.4710234117262234
+        },
+        "wrist": {
+          "references": 5,
+          "hits_10": 1,
+          "hits_20": 2,
+          "median_error_conditional": 0.4710234117262234
+        },
+        "fingertips": {
+          "references": 2,
+          "hits_10": 1,
+          "hits_20": 1,
+          "median_error_conditional": 0.4227121927814125
+        }
+      },
+      "will_sanz": {
+        "frames": 6,
+        "raw_outputs": 6,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 6,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.7533668270785467
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 6,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.7533668270785467
+        }
+      }
+    },
+    "by_chord": {
+      "G": {
+        "frames": 8,
+        "raw_outputs": 8,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 22,
+          "hits_10": 1,
+          "hits_20": 4,
+          "median_error_conditional": 0.4289974033196393
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.5056177069667647
+        },
+        "fingertips": {
+          "references": 20,
+          "hits_10": 1,
+          "hits_20": 4,
+          "median_error_conditional": 0.4105141127716413
+        }
+      },
+      "C": {
+        "frames": 8,
+        "raw_outputs": 8,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 25,
+          "hits_10": 3,
+          "hits_20": 6,
+          "median_error_conditional": 0.33921846057257937
+        },
+        "wrist": {
+          "references": 1,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.5898915679454202
+        },
+        "fingertips": {
+          "references": 24,
+          "hits_10": 3,
+          "hits_20": 6,
+          "median_error_conditional": 0.3371184385195831
+        }
+      },
+      "D": {
+        "frames": 8,
+        "raw_outputs": 8,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 20,
+          "hits_10": 1,
+          "hits_20": 4,
+          "median_error_conditional": 0.3819070504981266
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 1,
+          "hits_20": 2,
+          "median_error_conditional": 0.095508150504094
+        },
+        "fingertips": {
+          "references": 18,
+          "hits_10": 0,
+          "hits_20": 2,
+          "median_error_conditional": 0.4534577849214111
+        }
+      }
+    }
+  },
+  "mediapipe_448": {
+    "all": {
+      "frames": 24,
+      "raw_outputs": 12,
+      "reference_scorable_frames": 12,
+      "reference_adequate_frames": 3,
+      "all_points": {
+        "references": 67,
+        "hits_10": 21,
+        "hits_20": 29,
+        "median_error_conditional": 0.15243172164951427
+      },
+      "wrist": {
+        "references": 5,
+        "hits_10": 0,
+        "hits_20": 0,
+        "median_error_conditional": null
+      },
+      "fingertips": {
+        "references": 62,
+        "hits_10": 21,
+        "hits_20": 29,
+        "median_error_conditional": 0.15243172164951427
+      }
+    },
+    "by_creator": {
+      "andy_stocks": {
+        "frames": 6,
+        "raw_outputs": 5,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 1,
+        "all_points": {
+          "references": 28,
+          "hits_10": 5,
+          "hits_20": 10,
+          "median_error_conditional": 0.20964911506731954
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 28,
+          "hits_10": 5,
+          "hits_20": 10,
+          "median_error_conditional": 0.20964911506731954
+        }
+      },
+      "justin_sandercoe": {
+        "frames": 6,
+        "raw_outputs": 4,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 2,
+        "all_points": {
+          "references": 26,
+          "hits_10": 15,
+          "hits_20": 18,
+          "median_error_conditional": 0.06043496278828244
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 26,
+          "hits_10": 15,
+          "hits_20": 18,
+          "median_error_conditional": 0.06043496278828244
+        }
+      },
+      "tony_valley": {
+        "frames": 6,
+        "raw_outputs": 1,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 7,
+          "hits_10": 1,
+          "hits_20": 1,
+          "median_error_conditional": 0.04139051068906358
+        },
+        "wrist": {
+          "references": 5,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 2,
+          "hits_10": 1,
+          "hits_20": 1,
+          "median_error_conditional": 0.04139051068906358
+        }
+      },
+      "will_sanz": {
+        "frames": 6,
+        "raw_outputs": 2,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 6,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.5884708535435601
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 6,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.5884708535435601
+        }
+      }
+    },
+    "by_chord": {
+      "G": {
+        "frames": 8,
+        "raw_outputs": 3,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 3,
+        "all_points": {
+          "references": 22,
+          "hits_10": 12,
+          "hits_20": 13,
+          "median_error_conditional": 0.031757000094128296
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 20,
+          "hits_10": 12,
+          "hits_20": 13,
+          "median_error_conditional": 0.031757000094128296
+        }
+      },
+      "C": {
+        "frames": 8,
+        "raw_outputs": 5,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 25,
+          "hits_10": 8,
+          "hits_20": 13,
+          "median_error_conditional": 0.15770893153442045
+        },
+        "wrist": {
+          "references": 1,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 24,
+          "hits_10": 8,
+          "hits_20": 13,
+          "median_error_conditional": 0.15770893153442045
+        }
+      },
+      "D": {
+        "frames": 8,
+        "raw_outputs": 4,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 20,
+          "hits_10": 1,
+          "hits_20": 3,
+          "median_error_conditional": 0.32308370557149735
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 18,
+          "hits_10": 1,
+          "hits_20": 3,
+          "median_error_conditional": 0.32308370557149735
+        }
+      }
+    }
+  },
+  "mediapipe_112": {
+    "all": {
+      "frames": 24,
+      "raw_outputs": 17,
+      "reference_scorable_frames": 12,
+      "reference_adequate_frames": 3,
+      "all_points": {
+        "references": 67,
+        "hits_10": 22,
+        "hits_20": 34,
+        "median_error_conditional": 0.14290743701455177
+      },
+      "wrist": {
+        "references": 5,
+        "hits_10": 0,
+        "hits_20": 0,
+        "median_error_conditional": 0.26301812492606746
+      },
+      "fingertips": {
+        "references": 62,
+        "hits_10": 22,
+        "hits_20": 34,
+        "median_error_conditional": 0.13502053968197752
+      }
+    },
+    "by_creator": {
+      "andy_stocks": {
+        "frames": 6,
+        "raw_outputs": 6,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 1,
+        "all_points": {
+          "references": 28,
+          "hits_10": 5,
+          "hits_20": 14,
+          "median_error_conditional": 0.1971513381344325
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 28,
+          "hits_10": 5,
+          "hits_20": 14,
+          "median_error_conditional": 0.1971513381344325
+        }
+      },
+      "justin_sandercoe": {
+        "frames": 6,
+        "raw_outputs": 4,
+        "reference_scorable_frames": 6,
+        "reference_adequate_frames": 2,
+        "all_points": {
+          "references": 26,
+          "hits_10": 15,
+          "hits_20": 17,
+          "median_error_conditional": 0.04655259138842362
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 26,
+          "hits_10": 15,
+          "hits_20": 17,
+          "median_error_conditional": 0.04655259138842362
+        }
+      },
+      "tony_valley": {
+        "frames": 6,
+        "raw_outputs": 3,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 7,
+          "hits_10": 1,
+          "hits_20": 2,
+          "median_error_conditional": 0.16580884464912313
+        },
+        "wrist": {
+          "references": 5,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.26301812492606746
+        },
+        "fingertips": {
+          "references": 2,
+          "hits_10": 1,
+          "hits_20": 2,
+          "median_error_conditional": 0.07196684647453751
+        }
+      },
+      "will_sanz": {
+        "frames": 6,
+        "raw_outputs": 4,
+        "reference_scorable_frames": 0,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 6,
+          "hits_10": 1,
+          "hits_20": 1,
+          "median_error_conditional": 0.6088818320894753
+        },
+        "wrist": {
+          "references": 0,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 6,
+          "hits_10": 1,
+          "hits_20": 1,
+          "median_error_conditional": 0.6088818320894753
+        }
+      }
+    },
+    "by_chord": {
+      "G": {
+        "frames": 8,
+        "raw_outputs": 5,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 3,
+        "all_points": {
+          "references": 22,
+          "hits_10": 14,
+          "hits_20": 15,
+          "median_error_conditional": 0.06435935486811417
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.22335197563504156
+        },
+        "fingertips": {
+          "references": 20,
+          "hits_10": 14,
+          "hits_20": 15,
+          "median_error_conditional": 0.06279737004988792
+        }
+      },
+      "C": {
+        "frames": 8,
+        "raw_outputs": 8,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 25,
+          "hits_10": 8,
+          "hits_20": 15,
+          "median_error_conditional": 0.14985804181899415
+        },
+        "wrist": {
+          "references": 1,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": 0.30268427421709343
+        },
+        "fingertips": {
+          "references": 24,
+          "hits_10": 8,
+          "hits_20": 15,
+          "median_error_conditional": 0.14652862590633775
+        }
+      },
+      "D": {
+        "frames": 8,
+        "raw_outputs": 4,
+        "reference_scorable_frames": 4,
+        "reference_adequate_frames": 0,
+        "all_points": {
+          "references": 20,
+          "hits_10": 0,
+          "hits_20": 4,
+          "median_error_conditional": 0.39708910113862494
+        },
+        "wrist": {
+          "references": 2,
+          "hits_10": 0,
+          "hits_20": 0,
+          "median_error_conditional": null
+        },
+        "fingertips": {
+          "references": 18,
+          "hits_10": 0,
+          "hits_20": 4,
+          "median_error_conditional": 0.39708910113862494
+        }
+      }
+    }
+  }
+}
