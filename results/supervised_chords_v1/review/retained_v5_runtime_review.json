@@ -1,0 +1,42 @@
+{
+  "reviewer": "independent Codex reviewer",
+  "decision": "Retained V5 known-input runtime outputs verified; not new generalization evidence",
+  "checks": {
+    "G": {
+      "frames": 60,
+      "raw_counts": {
+        "C": 60
+      },
+      "timeline_events": 1
+    },
+    "C": {
+      "frames": 61,
+      "raw_counts": {
+        "D": 15,
+        "C": 46
+      },
+      "timeline_events": 4
+    },
+    "D": {
+      "frames": 74,
+      "raw_counts": {
+        "D": 74
+      },
+      "timeline_events": 1
+    }
+  },
+  "montage_frames": 195,
+  "streams": [
+    "video",
+    "audio"
+  ],
+  "duration_seconds": 6.521029,
+  "model_arrays_match_original_selected_V5": true,
+  "summary": "All195frames decoded in perclip outputs and combinedmontage; timestamps monotonic; everytimelinechange equalsCSVchange; reference-fingering text correctly disclaims recovered notes; audio playback stream present",
+  "limitations": "Known Will third-strum inputs, montage editing, closed vocabulary/manual ROI; G/Cmistakes retained; no newaccuracyclaim",
+  "artifacts_sha256": {
+    "results/supervised_chords_v1/retained_v5_demo/tutorial_transfer_demo.mp4": "26c8216ce39b89e2f597520e0400f50a71c7df5510fb76d98ab9f219d486f441",
+    "results/supervised_chords_v1/retained_v5_demo/tutorial_edges.npz": "39b93b4a6d9e8aa04ca8f56868ba11e7c052e1a7df2bd54631d4b72dfa15e8a0",
+    "results/supervised_chords_v1/retained_v5_demo/model_card.json": "87b7434fcec0092893e22d9f81601b208a1a4c46dfb89d3490decd205df0d413"
+  }
+}
