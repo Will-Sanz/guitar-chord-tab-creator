@@ -1,0 +1,52 @@
+{
+  "sources": [
+    {
+      "name": "dduka/guitar-chords",
+      "url": "https://huggingface.co/datasets/dduka/guitar-chords",
+      "revision": "4781653699f22293e7ee6109871565595737b1a5",
+      "admitted_training_images": 193,
+      "cleaning": "Reuse frozen cleaned manifest from HF follow-up; instructional overlays and named/exact duplicates removed."
+    },
+    {
+      "name": "manuelkeck/Guitar_Chord_Classifier",
+      "url": "https://github.com/manuelkeck/Guitar_Chord_Classifier/tree/4119743ef90f8769a950e15a9a3e6967e476ebcc",
+      "revision": "4119743ef90f8769a950e15a9a3e6967e476ebcc",
+      "admitted_training_images": 763,
+      "counts": {
+        "C": 251,
+        "D": 258,
+        "G": 254
+      },
+      "label_limit": "Collection uses automated audio chord detection and manual collection; class folders are provisional labels. Correlated camera/lighting captures, no person IDs. Nine training examples visually reviewed before fitting, no exhaustive label verification.",
+      "license_limit": "Public repository, no standalone image/data license located. README references GPL3 integrated code. Educational local experiment; raw images not redistributed. Validation/test not downloaded."
+    },
+    {
+      "name": "Ultralytics Hand Keypoints",
+      "url": "https://docs.ultralytics.com/datasets/pose/hand-keypoints/",
+      "download": "https://github.com/ultralytics/assets/releases/download/v0.0.0/hand-keypoints.zip",
+      "license": "CC BY-NC-SA 4.0 according to dataset page",
+      "attribution": "Ultralytics / Rion Dsilva; 11k Hands and Kaggle 2000 Hand Gestures / Gesture Recognition sources; Google MediaPipe-generated annotations.",
+      "admitted_pose_training_images": 4000,
+      "internal_validation_images": 512,
+      "limits": "Generic hand poses with generated annotations; exact duplicate checks do not establish source/person independence. Official validation kept unused."
+    }
+  ],
+  "excluded_leads": [
+    {
+      "name": "j-asra-j/guitar-chords",
+      "reason": "Clone of dduka images; not new independent data"
+    },
+    {
+      "name": "GuiFiR",
+      "reason": "Released training annotations lack dense hand joint GT; reserved validation/test not used"
+    },
+    {
+      "name": "Roboflow guitar-fret-6pt / guitar-chord collections",
+      "reason": "Public pages found, unauthenticated export unavailable; no access bypass attempted"
+    },
+    {
+      "name": "UCI Guitar Chords Finger Positions",
+      "reason": "Symbolic finger IDs, not labelled camera images or measured fret coordinates"
+    }
+  ]
+}
