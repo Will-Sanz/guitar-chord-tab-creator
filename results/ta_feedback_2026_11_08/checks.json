@@ -10,5 +10,6 @@
   "source_media": "local only",
   "camera_test": "not run",
   "fresh_blind_test": "not run",
-  "assignment": "unchanged; inventory and critical hashes verified"
+  "assignment": "unchanged; inventory and critical hashes verified",
+  "selected_weighting": "Passed: all selected originals retained, weights sum to image count; corpus/instructor/class/capture hierarchy. MP variable-view weighting limitation disclosed in report."
 }

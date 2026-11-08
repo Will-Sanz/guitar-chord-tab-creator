@@ -47,6 +47,8 @@ All candidates use the same prepared source pool and declared training-instructo
 | U-Net fingers + fitted lines | 0.329 | 13/30 / 0.387 | 1 / 5 / 7 | 12/40 | 17/43 |
 | RGB + U-Net relationships | 0.619 | 19/30 / 0.517 | 0 / 9 / 10 | 18/40 | 30/43 |
 
+Weighting detail: the implementation divides each corpus/instructor/class/capture weight equally among its available training views. For RGB, every original has exactly four views (or one in the unaugmented control), so this also balances originals within a capture. MediaPipe misses a variable number of views: its originals with more successful detections therefore receive more weight within a capture. This differs from the ideal original-then-view weighting in the frozen plan; the deviation is retained and does not affect the selected unaugmented RGB model.
+
 Constant-class controls score 10/30 tutorial holds (33.3%, macro F1 .167), and 13/40 C/G or 14/40 D on Will. Missing MediaPipe hands count as unknown errors: tutorial hold coverage is 19/30 (63.3%), Will coverage is 0/40. On original training images it provides usable points on 75/102 tutorial frames, 24/193 HF images and only 1/763 Keck images. This limits the semantic alternatives before classification even starts. U-Net coverage is output availability, not joint accuracy. See [coverage](geometry_coverage.json).
 
 ![Development comparison, including the C regression](model_comparison.png)
