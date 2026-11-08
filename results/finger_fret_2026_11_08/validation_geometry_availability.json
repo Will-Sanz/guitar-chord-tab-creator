@@ -1,0 +1,266 @@
+[
+  {
+    "image": "0/image2.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "C"
+  },
+  {
+    "image": "0/image3.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "C"
+  },
+  {
+    "image": "0/image4.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      2,
+      6
+    ],
+    "oracle_prediction": "unknown"
+  },
+  {
+    "image": "0/image7.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "unknown"
+  },
+  {
+    "image": "0/image8.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      20,
+      6
+    ],
+    "oracle_prediction": "C"
+  },
+  {
+    "image": "0/image14.jpg",
+    "truth": "C",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "C"
+  },
+  {
+    "image": "0/image20.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      5,
+      6
+    ],
+    "oracle_prediction": "D"
+  },
+  {
+    "image": "0/image25.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      7,
+      6
+    ],
+    "oracle_prediction": "C"
+  },
+  {
+    "image": "0/image27.jpg",
+    "truth": "D",
+    "annotated_geometry_available": false,
+    "annotation_counts": [
+      3,
+      12,
+      4
+    ],
+    "oracle_prediction": "unknown"
+  },
+  {
+    "image": "0/image29.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      10,
+      6
+    ],
+    "oracle_prediction": "D"
+  },
+  {
+    "image": "0/image30.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "D"
+  },
+  {
+    "image": "0/image34.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      4,
+      6
+    ],
+    "oracle_prediction": "D"
+  },
+  {
+    "image": "0/image38.jpg",
+    "truth": "D",
+    "annotated_geometry_available": false,
+    "annotation_counts": [
+      3,
+      4,
+      2
+    ],
+    "oracle_prediction": "unknown"
+  },
+  {
+    "image": "0/image40.jpg",
+    "truth": "D",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      20,
+      6
+    ],
+    "oracle_prediction": "D"
+  },
+  {
+    "image": "0/image42.jpg",
+    "truth": "D",
+    "annotated_geometry_available": false,
+    "annotation_counts": [
+      3,
+      7,
+      4
+    ],
+    "oracle_prediction": "unknown"
+  },
+  {
+    "image": "0/image75.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      4,
+      5,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image76.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image81.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      4,
+      3,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image83.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      4,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image85.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      4,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image90.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      4,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image92.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      3,
+      3,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image93.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      4,
+      3,
+      6
+    ],
+    "oracle_prediction": "G"
+  },
+  {
+    "image": "0/image94.jpg",
+    "truth": "G",
+    "annotated_geometry_available": true,
+    "annotation_counts": [
+      4,
+      4,
+      6
+    ],
+    "oracle_prediction": "G"
+  }
+]
