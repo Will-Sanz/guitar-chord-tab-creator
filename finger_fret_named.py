@@ -30,11 +30,17 @@ def prepare(base_data, raw, output):
     if output.exists():
         raise FileExistsError(output)
     images, old, old_valid, rows, provenance = load_data(base_data)
+    if sha256(raw / 'download_manifest.json') != provenance['download_manifest_sha256']:
+        raise ValueError('Ordered-label source manifest changed')
+    source_files = {r['path']: r['sha256'] for r in json.loads((raw / 'download_manifest.json').read_text())['files']}
     points = np.zeros((len(rows), 11, 20, 2), np.float32); valid = np.zeros((len(rows), 11, 20), bool)
     for i, row in enumerate(rows):
         file = raw / row['image']
         for suffix, count, channels in [('fingers', 4, range(4)), ('strings', 6, range(5, 11))]:
-            p = np.loadtxt(file.with_name(file.stem + '_' + suffix + '.csv'), delimiter=',', ndmin=2)
+            annotation = file.with_name(file.stem + '_' + suffix + '.csv')
+            if sha256(annotation) != source_files[str(annotation.relative_to(raw))]:
+                raise ValueError('Ordered source annotation changed')
+            p = np.loadtxt(annotation, delimiter=',', ndmin=2)
             if p.shape != (count, 2) or not np.isfinite(p).all() or not np.all((p >= 0).all(1) | (p == -1).all(1)):
                 raise ValueError('Invalid ordered annotation')
             for j, c in enumerate(channels):
@@ -47,7 +53,7 @@ def prepare(base_data, raw, output):
     output.mkdir(parents=True)
     np.savez_compressed(output / 'inputs.npz', images=images, points=points, valid=valid)
     result = {'base': provenance, 'inputs_sha256': sha256(output / 'inputs.npz'), 'channels': list(CHANNELS),
-              'warning': 'Finger row identities inferred from provisional 12-photo training audit; usable marker availability is not pressure.'}
+              'warning': 'Finger rows inferred from a provisional 12-photo audit: 10 training and 2 validation photos; no test-score feedback.'}
     (output / 'provenance.json').write_text(json.dumps(result, indent=2) + '\n'); print(json.dumps(result), flush=True)
 
 
@@ -56,6 +62,13 @@ def load(data, base_data):
     _, _, _, rows, base = load_data(base_data)
     if provenance['base'] != base or sha256(data / 'inputs.npz') != provenance['inputs_sha256']:
         raise ValueError('Named marker inputs changed')
+    if 'manifest_sha256' in provenance:
+        if sha256(data / 'manifest.json') != provenance['manifest_sha256']:
+            raise ValueError('Extended manifest changed')
+        extended = json.loads((data / 'manifest.json').read_text())
+        if extended[:len(rows)] != rows or any(r['split'] not in ('train', 'excluded') for r in extended[len(rows):]):
+            raise ValueError('Extended data changed frozen holdout')
+        rows = extended
     with np.load(data / 'inputs.npz', allow_pickle=False) as a:
         images, points, valid = a['images'], a['points'], a['valid']
     if points.shape != (len(rows), 11, 20, 2) or valid.shape != (len(rows), 11, 20) or images.shape != (len(rows), 128, 128, 3):
@@ -225,21 +238,41 @@ def calibrate(maps, availability, points, valid):
     return thresholds, distance, localization(predictions, points, valid)
 
 
-def train(data, base_data, output=ROOT, assignment=None):
+def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mobile_backbone=None):
     import torch
     from supervised_train import cpu_state, seed_all
     output = Path(output); output.mkdir(parents=True, exist_ok=True)
+    if sum(bool(v) for v in (assignment, initial_named, mobile_backbone)) > 1:
+        raise ValueError('Choose one localization initialization')
     if (output / 'pose.pt').exists():
         raise FileExistsError('Named checkpoint already exists')
     seed_all(581); torch.set_num_threads(2)
     images, points, valid, rows, provenance = load(data, base_data)
-    model = named_network(None if assignment else BASE / 'selected_pose.pt', assignment); torch.set_num_threads(2)
-    optimizer = torch.optim.AdamW(model.parameters(), lr=.001, weight_decay=.0001)
+    refine = initial_named is not None
+    if mobile_backbone:
+        from finger_fret_mobile import network as mobile_network
+        model = mobile_network(mobile_backbone)
+    else:
+        model = NamedPredictor(initial_named).model if refine else named_network(None if assignment else BASE / 'selected_pose.pt', assignment)
+    torch.set_num_threads(2)
+    if mobile_backbone:
+        optimizer = torch.optim.AdamW([{'params': model.encoder.parameters(), 'lr': .0001},
+            {'params': [p for n, p in model.named_parameters() if not n.startswith('encoder.')], 'lr': .001}], weight_decay=.0001)
+    else:
+        optimizer = torch.optim.AdamW(model.parameters(), lr=.0003 if refine else .001, weight_decay=.0001)
     ti = np.array([i for i, r in enumerate(rows) if r['split'] == 'train'])
     vi = np.array([i for i, r in enumerate(rows) if r['split'] == 'valid'])
+    source_weights = np.ones(len(rows), np.float32)
+    if refine or mobile_backbone:
+        sources = np.array([int(not rows[i]['image'].startswith('0/')) for i in ti]); counts = np.bincount(sources, minlength=2)
+        if np.any(counts == 0): raise ValueError('Source-balanced refinement needs both source families')
+        source_weights[ti] = len(ti) / (2 * counts[sources])
     rng = np.random.default_rng(581); history = []; best = -1.; started = time.perf_counter()
-    for epoch in range(1, 21):
+    for epoch in range(1, 11 if refine else 21):
         model.train(); total = 0.
+        if mobile_backbone:
+            model.encoder.eval()
+            for parameter in model.encoder.parameters(): parameter.requires_grad_(epoch > 3)
         order = rng.permutation(ti)
         for start in range(0, len(order), 16):
             ids = order[start:start + 16]; xs, ps = [], []
@@ -251,7 +284,12 @@ def train(data, base_data, output=ROOT, assignment=None):
             target, mask = target_maps(torch.from_numpy(np.stack(ps)).float(), torch.from_numpy(valid[ids]))
             usable = torch.from_numpy(valid[ids][:, [0, 1, 2, 3, 5, 6, 7, 8, 9, 10], 0]).float()
             optimizer.zero_grad(set_to_none=True); logits, present = model(x)
-            loss = masked_loss(logits, target, mask) + .2 * torch.nn.functional.binary_cross_entropy_with_logits(present, usable)
+            if refine or mobile_backbone:
+                losses = [masked_loss(logits[j:j+1], target[j:j+1], mask[j:j+1]) +
+                          .2 * torch.nn.functional.binary_cross_entropy_with_logits(present[j], usable[j]) for j in range(len(ids))]
+                loss = (torch.stack(losses) * torch.from_numpy(source_weights[ids])).mean()
+            else:
+                loss = masked_loss(logits, target, mask) + .2 * torch.nn.functional.binary_cross_entropy_with_logits(present, usable)
             if not torch.isfinite(loss): raise ValueError('Nonfinite identified-marker loss')
             loss.backward(); torch.nn.utils.clip_grad_norm_(model.parameters(), 5); optimizer.step()
             total += float(loss.detach()) * len(ids)
@@ -260,13 +298,18 @@ def train(data, base_data, output=ROOT, assignment=None):
             maps, usable = infer(model, images[vi])
             thresholds, distance, metric = calibrate(maps, usable, points[vi], valid[vi])
             entry.update(validation=metric, thresholds=thresholds, fret_distance=distance)
-            score = float(np.mean([v['f1'] for v in metric.values()]))
+            score = metric['fingers']['f1'] if refine or mobile_backbone else float(np.mean([v['f1'] for v in metric.values()]))
             if score > best:
                 best = score
-                metadata = {'architecture': ARCHITECTURE, 'channels': list(CHANNELS), 'size': 128, 'selected_epoch': epoch,
+                from finger_fret_mobile import ARCHITECTURE as MOBILE_ARCHITECTURE
+                metadata = {'architecture': MOBILE_ARCHITECTURE if mobile_backbone else ARCHITECTURE, 'channels': list(CHANNELS), 'size': 128, 'selected_epoch': epoch,
                             'thresholds': thresholds, 'fret_distance': distance, 'validation': metric, 'data': provenance,
-                            'initial_pose_sha256': None if assignment else sha256(BASE / 'selected_pose.pt'),
+                            'initial_pose_sha256': None if assignment or refine or mobile_backbone else sha256(BASE / 'selected_pose.pt'),
                             'assignment_sha256': sha256(assignment) if assignment else None, 'code_sha256': sha256(__file__),
+                            'initial_named_sha256': sha256(initial_named) if refine else None,
+                            'refinement': '10 epochs, lr .0003, per-image valid-normalized source-balanced loss, finger-F1 selection' if refine else None,
+                            'mobile_backbone_sha256': sha256(mobile_backbone) if mobile_backbone else None,
+                            'mobile_code_sha256': sha256('finger_fret_mobile.py') if mobile_backbone else None,
                             'seed': 581, 'threads': 2, 'warning': 'Provisional source row identities and usable markers; no verified pad contacts.'}
                 torch.save({'metadata': metadata, 'state_dict': cpu_state(model)}, output / 'pose.pt')
         history.append(entry); save('history.json', history, output); print(json.dumps(entry), flush=True)
@@ -276,13 +319,19 @@ class NamedPredictor:
     def __init__(self, path):
         import torch
         payload = torch.load(path, map_location='cpu', weights_only=True); meta, state = payload['metadata'], payload['state_dict']
-        if meta.get('architecture') != ARCHITECTURE or meta.get('channels') != list(CHANNELS) or meta.get('size') != 128:
+        from finger_fret_mobile import ARCHITECTURE as MOBILE_ARCHITECTURE
+        if meta.get('architecture') not in (ARCHITECTURE, MOBILE_ARCHITECTURE) or meta.get('channels') != list(CHANNELS) or meta.get('size') != 128:
             raise ValueError('Unsupported named-marker checkpoint')
         if len(meta.get('thresholds', [])) != 3 or not all(np.isfinite(v) and 0 <= v <= 1 for v in meta['thresholds']):
             raise ValueError('Invalid named-marker thresholds')
         if meta.get('fret_distance') not in (1, 2, 4) or not all(isinstance(v, torch.Tensor) and torch.isfinite(v).all() for v in state.values()):
             raise ValueError('Invalid named-marker parameters')
-        self.model = named_network(); self.model.load_state_dict(state, strict=True); self.model.eval(); self.metadata = meta
+        if meta['architecture'] == MOBILE_ARCHITECTURE:
+            from finger_fret_mobile import network as mobile_network
+            self.model = mobile_network()
+        else:
+            self.model = named_network()
+        self.model.load_state_dict(state, strict=True); self.model.eval(); self.metadata = meta
 
     def predict_rgb(self, rgb):
         canvas, matrix = letterbox(rgb); maps, availability = infer(self.model, canvas[None])
@@ -306,6 +355,8 @@ if __name__ == '__main__':
     parser.add_argument('--raw', default='scratch/finger_fret_20261108/albert_data')
     parser.add_argument('--output', default=str(ROOT))
     parser.add_argument('--assignment')
+    parser.add_argument('--initial-named', help='Use the fixed 10-epoch source-balanced, finger-focused refinement preset')
+    parser.add_argument('--mobile-backbone', help='Use the fixed pretrained spatial-encoder U-Net experiment preset')
     args = parser.parse_args()
     if args.command == 'prepare': prepare(args.base_data, args.raw, args.data)
-    else: train(args.data, args.base_data, args.output, args.assignment)
+    else: train(args.data, args.base_data, args.output, args.assignment, args.initial_named, args.mobile_backbone)

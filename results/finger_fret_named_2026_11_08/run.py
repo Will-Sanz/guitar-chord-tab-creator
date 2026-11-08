@@ -41,11 +41,12 @@ def calibrate(data, base_data):
     warning = 'Finger rows inferred from a provisional 12-photo audit: 10 training and 2 validation photos; no test-score feedback.'
     provenance = json.loads((Path(data) / 'provenance.json').read_text()); provenance['warning'] = warning
     (Path(data) / 'provenance.json').write_text(json.dumps(provenance, indent=2) + '\n')
-    payload['metadata']['data'] = provenance
-    payload['metadata']['audit_wording_correction'] = {'original_checkpoint_sha256': original, 'state_digest': before,
-        'correction': 'Original metadata called all 12 reviewed examples training photos; actual split is 10 train / 2 validation.'}
-    torch.save(payload, ROOT / 'pose.pt')
-    assert tensor_digest(torch.load(ROOT / 'pose.pt', map_location='cpu', weights_only=True)['state_dict']) == before
+    if payload['metadata']['data']['warning'] != warning:
+        payload['metadata']['data'] = provenance
+        payload['metadata']['audit_wording_correction'] = {'original_checkpoint_sha256': original, 'state_digest': before,
+            'correction': 'Original metadata called all 12 reviewed examples training photos; actual split is 10 train / 2 validation.'}
+        torch.save(payload, ROOT / 'pose.pt')
+        assert tensor_digest(torch.load(ROOT / 'pose.pt', map_location='cpu', weights_only=True)['state_dict']) == before
     images, points, valid, rows, provenance = named.load(data, base_data)
     predictor = named.NamedPredictor(ROOT / 'pose.pt'); torch.set_num_threads(2)
     ti = np.array([i for i, row in enumerate(rows) if row['split'] == 'train'])
@@ -54,6 +55,8 @@ def calibrate(data, base_data):
     predicted = named.decode(maps, availability, predictor.metadata['thresholds'], predictor.metadata['fret_distance'])
     xs, oks, training_rows, weights, ledger = [], [], [], [], []
     for i in ti:
+        if rows[i]['chord'] is None:
+            continue
         p, v = points[i], valid[i]
         variants = [v[:4, 0].copy()]
         for j in np.flatnonzero(v[:4, 0]):
@@ -151,7 +154,8 @@ def existing(work):
         bgr = cv2.imread(str(work / 'feasibility_frames' / f'{i:02d}.png')); h, w = bgr.shape[:2]
         a, b, c, d = row['hand_roi']; box = [int(a*w), int(b*h), int(c*w), int(d*h)]; x0, y0, x1, y1 = box
         p = predictor.predict_rgb(bgr[y0:y1, x0:x1, ::-1].copy())
-        x, ok = named.features(p['fingers'][:, :2], p['finger_valid'], p['frets'][:, :2], p['strings'][:, :2], p['string_valid'])
+        scale = max(y1-y0, x1-x0) / 128
+        x, ok = named.features(p['fingers'][:, :2]/scale, p['finger_valid'], p['frets'][:, :2]/scale, p['strings'][:, :2]/scale, p['string_valid'])
         y, probability = chords.predict(x[None], [ok], state)
         record = {'index': i, 'hold_id': row['hold_id'], 'instructor_id': row['instructor_id'], 'truth': row['chord'],
                   'crop_xyxy': box, 'png_sha256': sha256(work / 'feasibility_frames' / f'{i:02d}.png'),
@@ -163,7 +167,7 @@ def existing(work):
             if tracked is not None:
                 board = BoardCalibration(tracked.intersections - [x0, y0], tracked.far_fret)
                 frets = board.project(np.c_[fret_position(np.arange(1, 4)), np.zeros(3)], board.to_image)
-                x, ok = named.features(p['fingers'][:, :2], p['finger_valid'], frets, board.intersections[:, 0], np.ones(6, bool))
+                x, ok = named.features(p['fingers'][:, :2]/scale, p['finger_valid'], frets/scale, board.intersections[:, 0]/scale, np.ones(6, bool))
                 y, probability = chords.predict(x[None], [ok], state)
                 record.update(calibrated_prediction=chords.LABELS[y[0]], calibrated_probabilities=probability[0].tolist(),
                               tracked_intersections=tracked.intersections.tolist())
@@ -177,6 +181,7 @@ def existing(work):
               'warning': 'Design footage; baseline has trained on these instructors. All unknowns remain; physical contacts are unverified.'}
     save('existing_predictions.json', ledger); save('existing_results.json', result)
     source = cv2.imread(str(work / 'feasibility_frames/18.png')); x0, y0, x1, y1 = ledger[18]['crop_xyxy']; timings = []
+    scale = max(y1-y0, x1-x0) / 128
     for i in range(110):
         start = time.perf_counter()
         tracked, _ = track_board(reference, cv2.cvtColor(source, cv2.COLOR_BGR2GRAY), initial, seed['tracking_polygon'])
@@ -184,7 +189,7 @@ def existing(work):
         if tracked is not None:
             board = BoardCalibration(tracked.intersections - [x0, y0], 3)
             frets = board.project(np.c_[fret_position(np.arange(1, 4)), np.zeros(3)], board.to_image)
-            x, ok = named.features(p['fingers'][:, :2], p['finger_valid'], frets, board.intersections[:, 0], np.ones(6, bool))
+            x, ok = named.features(p['fingers'][:, :2]/scale, p['finger_valid'], frets/scale, board.intersections[:, 0]/scale, np.ones(6, bool))
             chords.predict(x[None], [ok], state)
             for point, usable in zip(p['fingers'], p['finger_valid']):
                 if usable: board.candidates(point[:2], 6)
@@ -204,7 +209,9 @@ if __name__ == '__main__':
     parser.add_argument('--data', default='scratch/finger_fret_20261108/prepared_named')
     parser.add_argument('--base-data', default='scratch/finger_fret_20261108/prepared')
     parser.add_argument('--work', default='scratch/finger_fret_20261108')
+    parser.add_argument('--output', default=str(ROOT))
     args = parser.parse_args()
+    ROOT = Path(args.output)
     if args.command == 'calibrate': calibrate(args.data, args.base_data)
     elif args.command == 'score': score(args.data, args.base_data, args.work)
     else: existing(args.work)
