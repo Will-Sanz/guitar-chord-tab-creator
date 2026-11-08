@@ -25,3 +25,4 @@ jobs:
       - run: python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
       - run: python -m pip install Pillow opencv-python-headless
       - run: python -B -m unittest discover -s tests -p 'test_supervised_model.py' -v
+      - run: python -B -m unittest discover -s tests -p 'test_hf_chords.py' -v

@@ -1,0 +1,17 @@
+{
+  "ordinary_suite": {
+    "command": ".venv/bin/python -B -m unittest discover -s tests -v",
+    "tests": 64,
+    "skipped": 4,
+    "result": "pass",
+    "seconds": 5.965
+  },
+  "torch_targeted": {
+    "command": "PYTHONDONTWRITEBYTECODE=1 /opt/anaconda3/envs/cis581-p2/bin/python -B -m unittest discover -s tests -p test_hf_chords.py -v",
+    "tests": 4,
+    "skipped": 0,
+    "result": "pass",
+    "seconds": 3.377
+  },
+  "scope": "New prep/fit/score and compatible runtime loading; no performance claim from software tests."
+}
