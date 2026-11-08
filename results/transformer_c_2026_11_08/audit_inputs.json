@@ -408,5 +408,14 @@
   ],
   "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
   "input_archive_sha256": "49c24af73a45200c2a727b75183caff907857cfab31becf6d7f0a61cfaf623e5",
-  "raw_images_redistributed": false
+  "raw_images_redistributed": false,
+  "local_review_sheets": [
+    "scratch/transformer_c_20261108/c_evaluation_1.jpg",
+    "scratch/transformer_c_20261108/c_evaluation_2.jpg",
+    "scratch/transformer_c_20261108/c_evaluation_3.jpg",
+    "scratch/transformer_c_20261108/c_evaluation_4.jpg",
+    "scratch/transformer_c_20261108/train_review_1.jpg",
+    "scratch/transformer_c_20261108/train_review_2.jpg",
+    "scratch/transformer_c_20261108/train_review_3.jpg"
+  ]
 }

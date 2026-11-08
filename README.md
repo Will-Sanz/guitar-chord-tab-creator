@@ -7,6 +7,13 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [C-focused pretrained transformer experiment](results/transformer_c_2026_11_08/README.md)
+reviews all 47 exposed C evaluation inputs and trains DINOv2 frozen-feature heads.
+It does **not improve C** and loses G/D successes (14/30 tutorial holds versus
+20/30 for the current RGB model), so it is rejected. Processing is fast
+(35 ms at the 95th percentile), but accuracy remains the limit. The current
+model and defaults are retained; the full audit, guards and timing are included.
+
 The [TA-guided update](results/ta_feedback_2026_11_08/README.md) adds public training data,
 rotation/translation, finger relationships, fitted lines and a newly trained U-Net.
 The selected RGB model reaches **20/30 tutorial holds and 25/40 Will frames**;

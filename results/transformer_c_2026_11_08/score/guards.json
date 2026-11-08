@@ -1,0 +1,104 @@
+{
+  "transformer": {
+    "passed": false,
+    "splits": {
+      "external": {
+        "baseline_correct": {
+          "C": 1,
+          "G": 9,
+          "D": 10
+        },
+        "candidate_correct": {
+          "C": 1,
+          "G": 6,
+          "D": 7
+        },
+        "gd_nonregression": false,
+        "c_target_passed": false,
+        "passed": false
+      },
+      "secondary": {
+        "baseline_correct": {
+          "C": 0,
+          "G": 11,
+          "D": 14
+        },
+        "candidate_correct": {
+          "C": 0,
+          "G": 2,
+          "D": 14
+        },
+        "gd_nonregression": false,
+        "c_target_passed": false,
+        "passed": false
+      },
+      "hf_test": {
+        "baseline_correct": {
+          "C": 12,
+          "G": 7,
+          "D": 11
+        },
+        "candidate_correct": {
+          "C": 12,
+          "G": 9,
+          "D": 6
+        },
+        "gd_nonregression": false,
+        "c_target_passed": true,
+        "passed": false
+      }
+    },
+    "limits": "Strict observed-development guard; not a population non-regression guarantee."
+  },
+  "blend": {
+    "passed": false,
+    "splits": {
+      "external": {
+        "baseline_correct": {
+          "C": 1,
+          "G": 9,
+          "D": 10
+        },
+        "candidate_correct": {
+          "C": 0,
+          "G": 8,
+          "D": 10
+        },
+        "gd_nonregression": false,
+        "c_target_passed": false,
+        "passed": false
+      },
+      "secondary": {
+        "baseline_correct": {
+          "C": 0,
+          "G": 11,
+          "D": 14
+        },
+        "candidate_correct": {
+          "C": 0,
+          "G": 3,
+          "D": 14
+        },
+        "gd_nonregression": false,
+        "c_target_passed": false,
+        "passed": false
+      },
+      "hf_test": {
+        "baseline_correct": {
+          "C": 12,
+          "G": 7,
+          "D": 11
+        },
+        "candidate_correct": {
+          "C": 12,
+          "G": 7,
+          "D": 8
+        },
+        "gd_nonregression": false,
+        "c_target_passed": true,
+        "passed": false
+      }
+    },
+    "limits": "Strict observed-development guard; not a population non-regression guarantee."
+  }
+}

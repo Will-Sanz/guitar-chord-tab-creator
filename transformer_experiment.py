@@ -2,6 +2,7 @@
 import argparse
 from collections import defaultdict
 import csv
+import hashlib
 import json
 from pathlib import Path
 import time
@@ -123,6 +124,12 @@ def write_csv(path, rows):
         writer = csv.DictWriter(f, fieldnames=list(rows[0])); writer.writeheader(); writer.writerows(rows)
 
 
+def csv_digest_matches(path, digest):
+    # Git normalizes these numeric CSVs to LF; preserve value identity across checkouts.
+    lf = Path(path).read_bytes().replace(b'\r\n', b'\n')
+    return digest in {hashlib.sha256(value).hexdigest() for value in (lf, lf.replace(b'\n', b'\r\n'))}
+
+
 def fit(data, features, output):
     output = Path(output)
     if output.exists():
@@ -203,7 +210,7 @@ def score(data, features, fitted, output):
             raise ValueError('Selected checkpoint changed')
         with np.load(path,allow_pickle=False) as a:
             state={k:a[k] for k in ('mean','std','weight','bias')};meta=json.loads(str(a['metadata']))
-        if meta['features']['manifest_sha256']!=feature_meta['manifest_sha256'] or meta['baseline_sha256']!=sha256(BASELINE) or meta['reference_evaluation_sha256']!=sha256(OLD/'score/predictions.csv'):
+        if meta['features']['manifest_sha256']!=feature_meta['manifest_sha256'] or meta['baseline_sha256']!=sha256(BASELINE) or not csv_digest_matches(OLD/'score/predictions.csv',meta['reference_evaluation_sha256']):
             raise ValueError('Evaluation data differs from fit')
         raw=probabilities(feature_slice(x,meta['feature']),state)
         methods[name]=meta['alpha']*raw+(1-meta['alpha'])*baseline

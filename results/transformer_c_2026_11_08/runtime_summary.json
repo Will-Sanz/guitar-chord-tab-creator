@@ -1,0 +1,29 @@
+{
+  "decisions": 19,
+  "cadence_seconds": {
+    "median": 0.9990500204730779,
+    "min": 0.9733767079887912,
+    "max": 1.0214885420864448
+  },
+  "startup_seconds": 1.2534384169848636,
+  "camera_opened": false,
+  "queue_capacity": 1,
+  "source": "Same 18-second lossless replay as prior experiment, at 10fps. Edited input crops, not physical chord-transition evidence.",
+  "timings": {
+    "preprocess_and_inference_ms": {
+      "median": 55.389625020325184,
+      "p95": 61.32874941686168,
+      "max": 61.89312506467104
+    },
+    "capture_to_decision_ms": {
+      "median": 135.92962501570582,
+      "p95": 141.81705038063228,
+      "max": 142.96462491620332
+    },
+    "frame_age_before_inference_ms": {
+      "median": 79.79641703423113,
+      "p95": 83.91035454114899,
+      "max": 84.88179207779467
+    }
+  }
+}

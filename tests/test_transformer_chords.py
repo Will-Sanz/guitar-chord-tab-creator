@@ -20,6 +20,13 @@ def candidate(c, g, d, **extra):
 
 
 class TransformerSafetyTests(unittest.TestCase):
+    def test_reference_hash_allows_git_newlines_but_rejects_changed_predictions(self):
+        from transformer_experiment import csv_digest_matches
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/'predictions.csv';p.write_bytes(b'prediction,p_C\r\nC,0.8\r\n');digest=sha256(p)
+            p.write_bytes(b'prediction,p_C\nC,0.8\n');self.assertTrue(csv_digest_matches(p,digest))
+            p.write_bytes(b'prediction,p_C\nC,0.9\n');self.assertFalse(csv_digest_matches(p,digest))
+
     def test_selection_cannot_trade_away_g_or_d_for_c(self):
         base=candidate(1,9,10)['metrics']
         got=choose([candidate(10,8,10),candidate(4,9,10),candidate(8,9,9)],base)

@@ -1,0 +1,117 @@
+{
+  "transformer": "Parameters and plan hashes verified; training code matches recorded b1b5d32 Git snapshot.",
+  "blend": "Parameters and plan hashes verified; training code matches recorded b1b5d32 Git snapshot.",
+  "independent_metrics": "passed; 24 CV configurations and all 6 scored methods",
+  "runtime_equivalence": "passed; all 143 frames per method, baseline/pure/blend",
+  "live_replay": "passed; one-Hz with one-frame buffer",
+  "baseline_retained": true,
+  "recommendation_guards": {
+    "transformer": {
+      "passed": false,
+      "splits": {
+        "external": {
+          "baseline_correct": {
+            "C": 1,
+            "G": 9,
+            "D": 10
+          },
+          "candidate_correct": {
+            "C": 1,
+            "G": 6,
+            "D": 7
+          },
+          "gd_nonregression": false,
+          "c_target_passed": false,
+          "passed": false
+        },
+        "secondary": {
+          "baseline_correct": {
+            "C": 0,
+            "G": 11,
+            "D": 14
+          },
+          "candidate_correct": {
+            "C": 0,
+            "G": 2,
+            "D": 14
+          },
+          "gd_nonregression": false,
+          "c_target_passed": false,
+          "passed": false
+        },
+        "hf_test": {
+          "baseline_correct": {
+            "C": 12,
+            "G": 7,
+            "D": 11
+          },
+          "candidate_correct": {
+            "C": 12,
+            "G": 9,
+            "D": 6
+          },
+          "gd_nonregression": false,
+          "c_target_passed": true,
+          "passed": false
+        }
+      },
+      "limits": "Strict observed-development guard; not a population non-regression guarantee."
+    },
+    "blend": {
+      "passed": false,
+      "splits": {
+        "external": {
+          "baseline_correct": {
+            "C": 1,
+            "G": 9,
+            "D": 10
+          },
+          "candidate_correct": {
+            "C": 0,
+            "G": 8,
+            "D": 10
+          },
+          "gd_nonregression": false,
+          "c_target_passed": false,
+          "passed": false
+        },
+        "secondary": {
+          "baseline_correct": {
+            "C": 0,
+            "G": 11,
+            "D": 14
+          },
+          "candidate_correct": {
+            "C": 0,
+            "G": 3,
+            "D": 14
+          },
+          "gd_nonregression": false,
+          "c_target_passed": false,
+          "passed": false
+        },
+        "hf_test": {
+          "baseline_correct": {
+            "C": 12,
+            "G": 7,
+            "D": 11
+          },
+          "candidate_correct": {
+            "C": 12,
+            "G": 7,
+            "D": 8
+          },
+          "gd_nonregression": false,
+          "c_target_passed": true,
+          "passed": false
+        }
+      },
+      "limits": "Strict observed-development guard; not a population non-regression guarantee."
+    }
+  },
+  "unit_tests": "82-test suite plus 8 targeted Torch transformer tests; final logs and CI linked in report",
+  "code_ci": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/42516756354",
+  "scope": "No slides, default/reference models, source images, reserved MB or GuiFiR evaluation inputs changed.",
+  "post_fit_compatibility_fix": "Reference CSV validation accepts Git LF/CRLF equivalence with values preserved. No model parameters, selection, input images or scores changed; regression test rejects changed values.",
+  "lf_checkout_reproduction": "passed; normalized baseline CSV reproduces all metrics and guard decisions exactly"
+}
