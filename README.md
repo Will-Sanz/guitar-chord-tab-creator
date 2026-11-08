@@ -7,6 +7,12 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [new finger and fretboard plan](FINGER_FRETBOARD_PLAN.md) shifts the target to
+visible finger/string/fret contacts. It reuses the assignment U-Net architecture
+with guitar-specific supervision, calibrated fretboard geometry and a separate
+chord decoder. The first milestone is a manual geometry feasibility test; this
+is a proposed direction, not a new trained result.
+
 The [C-focused pretrained transformer experiment](results/transformer_c_2026_11_08/README.md)
 reviews all 47 exposed C evaluation inputs and trains DINOv2 frozen-feature heads.
 It does **not improve C** and loses G/D successes (14/30 tutorial holds versus
