@@ -186,16 +186,18 @@ def masked_loss(logits, target, mask):
     return (bce * mask).sum() / (mask.sum().clamp_min(1) * SIZE * SIZE) + (dice * mask[..., 0, 0]).sum() / mask.sum().clamp_min(1)
 
 
-def peaks(prob, threshold, limit):
-    if prob.shape != (SIZE, SIZE) or not np.isfinite(prob).all() or not 0 <= threshold <= 1:
+def peaks(prob, threshold, limit, min_distance=4):
+    if (prob.shape != (SIZE, SIZE) or not np.isfinite(prob).all() or not 0 <= threshold <= 1
+            or type(min_distance) is not int or not 1 <= min_distance <= 4 or type(limit) is not int or limit < 1):
         raise ValueError('Invalid probability map or threshold')
-    local = (prob == cv2.dilate(prob, np.ones((5, 5), np.uint8))) & (prob >= threshold)
+    width = 3 if min_distance < 2 else 5
+    local = (prob == cv2.dilate(prob, np.ones((width, width), np.uint8))) & (prob >= threshold)
     ys, xs = np.nonzero(local)
     order = np.argsort(-prob[ys, xs], kind='stable')
     result = []
     for j in order:
         x, y = int(xs[j]), int(ys[j])
-        if all((x - p[0]) ** 2 + (y - p[1]) ** 2 > 16 for p in result):
+        if all((x - p[0]) ** 2 + (y - p[1]) ** 2 > min_distance ** 2 for p in result):
             result.append([x, y, float(prob[y, x])])
         if len(result) == limit:
             break
@@ -323,6 +325,9 @@ class FingerFretPredictor:
             raise ValueError('Unsupported geometry checkpoint')
         if len(meta.get('thresholds', [])) != 3 or not all(np.isfinite(v) and 0 <= v <= 1 for v in meta['thresholds']):
             raise ValueError('Invalid peak thresholds')
+        distances = meta.get('peak_distances', [4, 4, 4])
+        if len(distances) != 3 or not all(type(v) is int and 1 <= v <= 4 for v in distances):
+            raise ValueError('Invalid peak separation')
         if not all(isinstance(v, torch.Tensor) and torch.isfinite(v).all() for v in state.values()):
             raise ValueError('Nonfinite geometry checkpoint')
         self.model = network(); self.model.load_state_dict(state, strict=True); self.model.eval(); self.metadata = meta
@@ -333,7 +338,7 @@ class FingerFretPredictor:
         inverse = cv2.invertAffineTransform(matrix)
         result = {}
         for c, name in enumerate(CHANNELS):
-            p = peaks(maps[c], self.metadata['thresholds'][c], LIMITS[c])
+            p = peaks(maps[c], self.metadata['thresholds'][c], LIMITS[c], self.metadata.get('peak_distances', [4, 4, 4])[c])
             if len(p):
                 p[:, :2] = transform_points(p[:, :2], inverse)
                 p = p[(p[:, :2] >= 0).all(1) & (p[:, :2] < rgb.shape[1::-1]).all(1)]

@@ -89,3 +89,43 @@ def decode_verified_contacts(contacts):
     matches = [name for name, (required, optional) in templates.items()
                if required <= cells <= required | optional]
     return matches[0] if len(matches) == 1 else 'unknown'
+
+
+def track_board(reference_gray, current_gray, calibration, reference_polygon):
+    """Track a marked, unoccluded board region; fail closed on weak evidence."""
+    if (reference_gray.dtype != np.uint8 or current_gray.dtype != np.uint8 or reference_gray.ndim != 2
+            or current_gray.shape != reference_gray.shape):
+        raise ValueError('Expected equal-sized grayscale frames')
+    polygon = np.asarray(reference_polygon, float)
+    if polygon.shape != (4, 2) or not np.isfinite(polygon).all() or not cv2.isContourConvex(polygon.astype(np.float32)):
+        raise ValueError('Expected unoccluded fretboard polygon')
+    mask = np.zeros_like(reference_gray); cv2.fillConvexPoly(mask, polygon.round().astype(np.int32), 255)
+    before = cv2.goodFeaturesToTrack(reference_gray, 200, .01, 3, mask=mask)
+    if before is None or len(before) < 12:
+        return None, {'reason': 'too_few_board_features'}
+    after, status, _ = cv2.calcOpticalFlowPyrLK(reference_gray, current_gray, before, None)
+    if after is None or status is None:
+        return None, {'reason': 'forward_tracking_failed'}
+    back, back_status, _ = cv2.calcOpticalFlowPyrLK(current_gray, reference_gray, after, None)
+    if back is None or back_status is None:
+        return None, {'reason': 'backward_tracking_failed'}
+    error = np.linalg.norm((back - before).reshape(-1, 2), axis=1)
+    keep = (status.ravel() == 1) & (back_status.ravel() == 1) & np.isfinite(error) & (error < .75)
+    a, b = before.reshape(-1, 2)[keep], after.reshape(-1, 2)[keep]
+    if len(a) < 12:
+        return None, {'reason': 'too_few_consistent_tracks'}
+    matrix, inliers = cv2.findHomography(a, b, cv2.RANSAC, 1.)
+    if matrix is None or inliers.sum() < 12 or inliers.mean() < .7:
+        return None, {'reason': 'inconsistent_board_motion'}
+    try:
+        updated = calibration.project(calibration.intersections.reshape(-1, 2), matrix).reshape(6, 2, 2)
+        board = BoardCalibration(updated, calibration.far_fret)
+    except (ValueError, np.linalg.LinAlgError):
+        return None, {'reason': 'invalid_projective_board'}
+    if np.any(updated < 0) or np.any(updated >= reference_gray.shape[::-1]):
+        return None, {'reason': 'board_left_image'}
+    reprojection = np.linalg.norm(calibration.project(a, matrix) - b, axis=1)
+    return board, {
+        'inliers': int(inliers.sum()), 'tracks': len(a), 'inlier_fraction': float(inliers.mean()),
+        'median_inlier_fit_error_px': float(np.median(reprojection[inliers.ravel() == 1])),
+        'warning': 'Track-consistency residual, not independent calibration ground-truth error.'}

@@ -1,0 +1,492 @@
+{
+  "frames": [
+    {
+      "index": 0,
+      "hold_id": "tom_godfrey_C01",
+      "instructor_id": "tom_godfrey",
+      "seconds": 67.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "cf0526761b63aa48235b37ba5618341284d4789a5d1bea55bfd09fb60fbaedf6",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 1,
+      "hold_id": "tom_godfrey_C02",
+      "instructor_id": "tom_godfrey",
+      "seconds": 129.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "93d79ec6411c761d2db21ff0281670517742911443ee5dab746fe3a6fb397e8a",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 2,
+      "hold_id": "tom_godfrey_C03",
+      "instructor_id": "tom_godfrey",
+      "seconds": 137.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "bd5e0a2809fd2187353ef3f03c5e7e4afe10cc4ff6493f23aecfe967a210535d",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 3,
+      "hold_id": "tom_godfrey_C04",
+      "instructor_id": "tom_godfrey",
+      "seconds": 151.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "9b8d23abe8b72360b89e59e132dcdb409b9caac0764c5660a08a039212f16ced",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 4,
+      "hold_id": "tom_godfrey_G01",
+      "instructor_id": "tom_godfrey",
+      "seconds": 193.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "0d9cffd55234e9a1926f5ef2ca9ccf856dc8c885c4cd76e6c75fd5cd32d8ac2f",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 5,
+      "hold_id": "tom_godfrey_G02",
+      "instructor_id": "tom_godfrey",
+      "seconds": 202.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "9bbedf31328e5bef37a9435659cb848b6a7ab95f2e204646956d4dfd088b9738",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 6,
+      "hold_id": "tom_godfrey_G03",
+      "instructor_id": "tom_godfrey",
+      "seconds": 209.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "781a85e3bd8778d7adfcee1f29b24fcc97afd9e13f5b37df7c6aa8dfbde6deb1",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 7,
+      "hold_id": "tom_godfrey_G04",
+      "instructor_id": "tom_godfrey",
+      "seconds": 224.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "a8b9db222717e070853054cfce980f40d5c6abfd36d9565885b248b5dfd208c7",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 8,
+      "hold_id": "tom_godfrey_D01",
+      "instructor_id": "tom_godfrey",
+      "seconds": 77.9,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "65ed009b8d62edfd38f3342242cdd21e7290452b0343b83703f7883e5b063117",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 9,
+      "hold_id": "tom_godfrey_D02",
+      "instructor_id": "tom_godfrey",
+      "seconds": 133.9,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "0373a7b8d1a1030270e9a448081884d1f92ed07ed574e53ab52380048435b5dd",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 10,
+      "hold_id": "tom_godfrey_D03",
+      "instructor_id": "tom_godfrey",
+      "seconds": 142.9,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "0c08d175d7163eab24fc95fb08146c495a0caa95ec6c936f937b8b8d2adb601a",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 11,
+      "hold_id": "tom_godfrey_D04",
+      "instructor_id": "tom_godfrey",
+      "seconds": 154.9,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "31f9d943a26e207df492a32cc9a6274a0d7f535938c6996b6d100f454d835319",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Dark inset player image; narrow native string spacing, occluded pads. Board can be sketched but exact contacts are not defensible ground truth.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 12,
+      "hold_id": "hal_C_1",
+      "instructor_id": "hal_stead",
+      "seconds": 290.62,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "51f93e5f431fdc6271bd89dc86a8723a67c2b899bd5ab0265c0635b85efceed0",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 13,
+      "hold_id": "hal_C_2",
+      "instructor_id": "hal_stead",
+      "seconds": 293.42,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "f48113d514cc0be5333186a30c43191490d503fb429dfde90184a39ac219439b",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 14,
+      "hold_id": "hal_C_3",
+      "instructor_id": "hal_stead",
+      "seconds": 296.32,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "16c1b7612b62c6da9b58657008d96d681c2c883fa16780d94c7e92137ae46380",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 15,
+      "hold_id": "hal_G_1",
+      "instructor_id": "hal_stead",
+      "seconds": 253.72,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "b3856ebf7fd82be75cb3ad7f9739684690ea418e60809df5c1eedb9c8101b331",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 16,
+      "hold_id": "hal_G_2",
+      "instructor_id": "hal_stead",
+      "seconds": 258.72,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "134204dc70782d84cc28a27b8c5c5617406d0f3d27d62e89cc5ada818053e9cd",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 17,
+      "hold_id": "hal_G_3",
+      "instructor_id": "hal_stead",
+      "seconds": 262.32,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "3ae14362c61866447d6eb422afcf67c5b537e634d50f13de6a09f19cd0690f6a",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 18,
+      "hold_id": "hal_D_1",
+      "instructor_id": "hal_stead",
+      "seconds": 89.92,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "778fcb28895f1ad1e8971f02ac85c8038bab664059170dbeebce5d8f133a5c96",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 19,
+      "hold_id": "hal_D_2",
+      "instructor_id": "hal_stead",
+      "seconds": 96.42,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "dfd2b6ba3d402babd1601edbf31f02e13b6d86fb06da3d4a93a6343c1286daa8",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 20,
+      "hold_id": "hal_D_3",
+      "instructor_id": "hal_stead",
+      "seconds": 108.92,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "d55463072787524e70ded426b64a4e42fa8f0505f80e027843f8e805e37ce5bc",
+      "board_detail": "higher",
+      "exact_contact_gt_verified": false,
+      "notes": "Bright close-up; strings and fret wires traceable. Visible finger markers remain above the board plane and pads overlap/occlude.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 21,
+      "hold_id": "tony_C_2",
+      "instructor_id": "tony_valley",
+      "seconds": 409.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "33a04acb9bfec11319d30b9caa212d5d98e4b333adc9e8622ebeb673a5e4ef25",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 22,
+      "hold_id": "tony_C_3",
+      "instructor_id": "tony_valley",
+      "seconds": 436.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "a3a69c9ab4d44b3405ec6b8283b84f59a388eb4d8238907ae9d021d81f3630d1",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 23,
+      "hold_id": "tony_C_4",
+      "instructor_id": "tony_valley",
+      "seconds": 454.9,
+      "intended_chord": "C",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "ad4e996794018f0c8d8bee9f60461cc1b3fc3ef8a9f2a1ceedf68f8b1fce2b32",
+      "board_detail": "medium",
+      "exact_contact_gt_verified": false,
+      "notes": "Camera zooms in; must use source-specific hand ROI, not the wide-view crop. Some fingertip/contact evidence still occluded.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 24,
+      "hold_id": "tony_G_2",
+      "instructor_id": "tony_valley",
+      "seconds": 402.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "55f53081a7a4900e879f1f3729404f6b044e68d6d4df62588f5c7f5763c89b52",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 25,
+      "hold_id": "tony_G_3",
+      "instructor_id": "tony_valley",
+      "seconds": 428.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "b03e0f448b13900d3f04d5c2b8df23400edef45c9107a9b2d8618f79e271541c",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 26,
+      "hold_id": "tony_G_4",
+      "instructor_id": "tony_valley",
+      "seconds": 446.9,
+      "intended_chord": "G",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "86d0ea77dbaa7b20d2db390aa994d3203b42b61925bd05dca439d5b5a9f665eb",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 27,
+      "hold_id": "tony_D_2",
+      "instructor_id": "tony_valley",
+      "seconds": 413.4,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "befc6c73044b5a3d3c7670c9bf177a7b23fe15184350faff261b61356b380984",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 28,
+      "hold_id": "tony_D_3",
+      "instructor_id": "tony_valley",
+      "seconds": 441.9,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "ac5005f7a488de1046c54821e678118861fa75e7e42fadd3c1e700b1dcd6fc98",
+      "board_detail": "low",
+      "exact_contact_gt_verified": false,
+      "notes": "Wide camera view; fretting hand and string gaps small. Exact contacts remain uncertain.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    },
+    {
+      "index": 29,
+      "hold_id": "tony_D_4",
+      "instructor_id": "tony_valley",
+      "seconds": 457.4,
+      "intended_chord": "D",
+      "native_wh": [
+        640,
+        360
+      ],
+      "png_sha256": "644d6411dec1179c52f0bb588a953f8f70853c1c1aeaf80d7ce1d4715e5e4578",
+      "board_detail": "medium",
+      "exact_contact_gt_verified": false,
+      "notes": "Camera zooms in; must use source-specific hand ROI, not the wide-view crop. Some fingertip/contact evidence still occluded.",
+      "reviewer": "Provisional AI visual review, not human ground truth"
+    }
+  ],
+  "scope": "Full-frame design audit; do not score uncertain finger pads against canonical chord templates.",
+  "detail_counts": {
+    "higher": 9,
+    "medium": 2,
+    "low": 19
+  },
+  "gate": "Not established: no defensible full physical-contact accuracy can be computed from this provisional audit.",
+  "not_an_observability_percentage": "No human-confirmed contact labels exist for this sample; this is not a measurement that zero contacts are visible."
+}

@@ -1,0 +1,471 @@
+{
+  "data": {
+    "source": "https://github.com/LincLabUCCS/Albert",
+    "revision": "5d4a447eda666c6010b0ecee5f49416d1ea910f2",
+    "download_manifest_sha256": "142db3c3c518539ea432638d49cb8713ca9b383245b1f0d72debc0db083c6f9f",
+    "labels_sha256": "af55fe8a6a0d5da4facb8f8ef49c1dd52aa76b4318a25ecbbe7773d21c35a26a",
+    "scenes_sha256": "f5a1a401d57789871f164a19b2a8452845412c56669a4d78cfdf81be7575334e",
+    "inputs_sha256": "6493a17d64e9b0c67ce11184102ff4c27f2b849d1ac16b919c2990450a0014e6",
+    "manifest_sha256": "466030522edde66c41026ca0f97611079123c38e69ed27ae7dc4f8710d77c3d6",
+    "partitions": {
+      "train": 247,
+      "valid": 58,
+      "test": 25
+    },
+    "groups": 79,
+    "warning": "Assisted hand ROI; scene-grouped photos, unknown person IDs; visible markers are not contact labels."
+  },
+  "pose_candidates": [
+    {
+      "initialization": "random_init",
+      "selected_epoch": 40,
+      "original_checkpoint_sha256": "d361ecf7eb1723990e8d2937d284a3f9641d8ef82b1bd080cb6a317351d8b760",
+      "thresholds": [
+        0.3,
+        0.7,
+        0.5
+      ],
+      "peak_distances": [
+        1,
+        1,
+        1
+      ],
+      "training_selection_validation": {
+        "fingers": {
+          "tp": 151,
+          "fp": 29,
+          "fn": 33,
+          "precision": 0.8388888888888889,
+          "recall": 0.8206521739130435,
+          "f1": 0.8296703296703297
+        },
+        "frets": {
+          "tp": 248,
+          "fp": 14,
+          "fn": 40,
+          "precision": 0.9465648854961832,
+          "recall": 0.8611111111111112,
+          "f1": 0.9018181818181819
+        },
+        "strings": {
+          "tp": 208,
+          "fp": 18,
+          "fn": 130,
+          "precision": 0.9203539823008849,
+          "recall": 0.6153846153846154,
+          "f1": 0.7375886524822695
+        }
+      },
+      "validation": {
+        "fingers": {
+          "tp": 153,
+          "fp": 30,
+          "fn": 31,
+          "precision": 0.8360655737704918,
+          "recall": 0.8315217391304348,
+          "f1": 0.8337874659400545
+        },
+        "frets": {
+          "tp": 250,
+          "fp": 14,
+          "fn": 38,
+          "precision": 0.946969696969697,
+          "recall": 0.8680555555555556,
+          "f1": 0.9057971014492754
+        },
+        "strings": {
+          "tp": 241,
+          "fp": 14,
+          "fn": 97,
+          "precision": 0.9450980392156862,
+          "recall": 0.7130177514792899,
+          "f1": 0.8128161888701517
+        }
+      },
+      "mean_validation_f1": 0.8508002520864939
+    },
+    {
+      "initialization": "assignment_init",
+      "selected_epoch": 40,
+      "original_checkpoint_sha256": "d2c1e4a99cdbf8d6b8d308223575c249acc251f7907613d52dadaad8b0808170",
+      "thresholds": [
+        0.7,
+        0.5,
+        0.15
+      ],
+      "peak_distances": [
+        1,
+        1,
+        1
+      ],
+      "training_selection_validation": {
+        "fingers": {
+          "tp": 146,
+          "fp": 39,
+          "fn": 38,
+          "precision": 0.7891891891891892,
+          "recall": 0.7934782608695652,
+          "f1": 0.7913279132791328
+        },
+        "frets": {
+          "tp": 243,
+          "fp": 31,
+          "fn": 45,
+          "precision": 0.8868613138686131,
+          "recall": 0.84375,
+          "f1": 0.8647686832740213
+        },
+        "strings": {
+          "tp": 178,
+          "fp": 7,
+          "fn": 160,
+          "precision": 0.9621621621621622,
+          "recall": 0.5266272189349113,
+          "f1": 0.6806883365200764
+        }
+      },
+      "validation": {
+        "fingers": {
+          "tp": 147,
+          "fp": 39,
+          "fn": 37,
+          "precision": 0.7903225806451613,
+          "recall": 0.7989130434782609,
+          "f1": 0.7945945945945946
+        },
+        "frets": {
+          "tp": 244,
+          "fp": 32,
+          "fn": 44,
+          "precision": 0.8840579710144928,
+          "recall": 0.8472222222222222,
+          "f1": 0.8652482269503546
+        },
+        "strings": {
+          "tp": 203,
+          "fp": 12,
+          "fn": 135,
+          "precision": 0.9441860465116279,
+          "recall": 0.6005917159763313,
+          "f1": 0.7341772151898734
+        }
+      },
+      "mean_validation_f1": 0.7980066789116075
+    }
+  ],
+  "selected_initialization": "random_init",
+  "selected_pose_sha256": "44e9fa452518805cfff1471a4d0d9087852c2a069d9a277655cc2e90027352e6",
+  "semantic_head_sha256": "786d9691200042489ec2c21ccab2d3e8c718ada03e23f2d880611b685c5f65cc",
+  "validation_pose": {
+    "fingers": {
+      "tp": 153,
+      "fp": 30,
+      "fn": 31,
+      "precision": 0.8360655737704918,
+      "recall": 0.8315217391304348,
+      "f1": 0.8337874659400545
+    },
+    "frets": {
+      "tp": 250,
+      "fp": 14,
+      "fn": 38,
+      "precision": 0.946969696969697,
+      "recall": 0.8680555555555556,
+      "f1": 0.9057971014492754
+    },
+    "strings": {
+      "tp": 241,
+      "fp": 14,
+      "fn": 97,
+      "precision": 0.9450980392156862,
+      "recall": 0.7130177514792899,
+      "f1": 0.8128161888701517
+    },
+    "fingers_quarter_string_gap": {
+      "tp": 57,
+      "fp": 112,
+      "fn": 112,
+      "precision": 0.33727810650887574,
+      "recall": 0.33727810650887574,
+      "f1": 0.33727810650887574,
+      "scorable_frames": 53,
+      "warning": "Localization only, on photos with six annotated string references; not press accuracy."
+    },
+    "all_six_strings": {
+      "correct_frames": 22,
+      "scorable_frames": 53,
+      "recall": 0.41509433962264153
+    }
+  },
+  "validation_chords": {
+    "annotated_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          5,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          34
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 4,
+          "total": 6,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "G": {
+          "correct": 9,
+          "total": 9,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D": {
+          "correct": 5,
+          "total": 9,
+          "recall": 0.5555555555555556,
+          "f1": 0.7142857142857143
+        },
+        "unknown": {
+          "correct": 34,
+          "total": 34,
+          "recall": 1.0,
+          "f1": 0.9315068493150684
+        }
+      },
+      "target_macro_f1": 0.8138528138528138,
+      "target_correct": 18,
+      "target_total": 24,
+      "target_coverage": 0.7916666666666666,
+      "geometry_available": 53,
+      "frames": 58
+    },
+    "predicted_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          31
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 4,
+          "total": 6,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "G": {
+          "correct": 8,
+          "total": 9,
+          "recall": 0.8888888888888888,
+          "f1": 0.8421052631578947
+        },
+        "D": {
+          "correct": 6,
+          "total": 9,
+          "recall": 0.6666666666666666,
+          "f1": 0.75
+        },
+        "unknown": {
+          "correct": 31,
+          "total": 34,
+          "recall": 0.9117647058823529,
+          "f1": 0.8857142857142857
+        }
+      },
+      "target_macro_f1": 0.7731259968102074,
+      "target_correct": 18,
+      "target_total": 24,
+      "target_coverage": 0.7916666666666666,
+      "geometry_available": 51,
+      "frames": 58
+    },
+    "predicted_points_predicted_references_with_supplied_order": {
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          5,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          3,
+          6
+        ],
+        [
+          0,
+          1,
+          1,
+          32
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "G": {
+          "correct": 5,
+          "total": 9,
+          "recall": 0.5555555555555556,
+          "f1": 0.6666666666666666
+        },
+        "D": {
+          "correct": 3,
+          "total": 9,
+          "recall": 0.3333333333333333,
+          "f1": 0.46153846153846156
+        },
+        "unknown": {
+          "correct": 32,
+          "total": 34,
+          "recall": 0.9411764705882353,
+          "f1": 0.810126582278481
+        }
+      },
+      "target_macro_f1": 0.5982905982905983,
+      "target_correct": 11,
+      "target_total": 24,
+      "target_coverage": 0.4583333333333333,
+      "geometry_available": 25,
+      "frames": 58
+    }
+  },
+  "chord_selection": {
+    "regularization": 0.1,
+    "threshold": 0.6,
+    "validation": {
+      "confusion_matrix": [
+        [
+          4,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          3
+        ],
+        [
+          1,
+          1,
+          1,
+          31
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 4,
+          "total": 6,
+          "recall": 0.6666666666666666,
+          "f1": 0.7272727272727273
+        },
+        "G": {
+          "correct": 8,
+          "total": 9,
+          "recall": 0.8888888888888888,
+          "f1": 0.8421052631578947
+        },
+        "D": {
+          "correct": 6,
+          "total": 9,
+          "recall": 0.6666666666666666,
+          "f1": 0.75
+        },
+        "unknown": {
+          "correct": 31,
+          "total": 34,
+          "recall": 0.9117647058823529,
+          "f1": 0.8857142857142857
+        }
+      },
+      "target_macro_f1": 0.7731259968102074,
+      "target_correct": 18,
+      "target_total": 24,
+      "target_coverage": 0.7916666666666666
+    }
+  },
+  "training_geometry_available": 222,
+  "test_scored_at_selection": false,
+  "code_sha256": "3ae2c768791858f99dbceae314b3b06930f799a418b502a7ad450d53cb5b9ebd"
+}

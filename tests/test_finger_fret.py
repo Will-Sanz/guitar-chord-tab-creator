@@ -3,7 +3,7 @@ import unittest
 
 import numpy as np
 
-from finger_fret_geometry import BoardCalibration, decode_verified_contacts, fret_position
+from finger_fret_geometry import BoardCalibration, decode_verified_contacts, fret_position, track_board
 from finger_fret_pose import SIZE, letterbox, peaks, point_counts
 
 
@@ -49,6 +49,21 @@ class CalibratedBoardTests(unittest.TestCase):
         self.assertEqual(decode_verified_contacts(contacts[:2]), 'unknown')
         contacts[0]['contact_verified'] = False
         self.assertEqual(decode_verified_contacts(contacts), 'unknown')
+
+    def test_board_tracking_checks_known_motion_and_rejects_blank(self):
+        import cv2
+        board = self.board(); image = np.zeros((200, 500), np.uint8)
+        rng = np.random.default_rng(581)
+        for x, y in rng.integers([110, 90], [300, 140], (100, 2)):
+            cv2.circle(image, (int(x), int(y)), 2, 255, -1)
+        matrix = np.float32([[1, 0, 4], [0, 1, -3]])
+        shifted = cv2.warpAffine(image, matrix, image.shape[::-1])
+        polygon = [[100, 80], [310, 80], [310, 150], [100, 150]]
+        tracked, stats = track_board(image, shifted, board, polygon)
+        self.assertIsNotNone(tracked); self.assertGreaterEqual(stats['inliers'], 12)
+        np.testing.assert_allclose(tracked.intersections, board.intersections + [4, -3], atol=.2)
+        blank = np.zeros_like(image)
+        self.assertIsNone(track_board(blank, blank, board, polygon)[0])
 
 
 class PointExtractionTests(unittest.TestCase):
