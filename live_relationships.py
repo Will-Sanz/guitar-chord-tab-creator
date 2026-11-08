@@ -105,14 +105,14 @@ def capture(source, buffer, stop, done, paced):
         cap.release(); done.set()
 
 
-def run(args):
+def run(args, predictor_factory=RelationshipPredictor):
     if args.seconds is not None and args.seconds <= 0:
         raise ValueError('Duration must be positive')
     x0, y0, x1, y1 = args.roi
     if not (0 <= x0 < x1 <= 1 and 0 <= y0 < y1 <= 1):
         raise ValueError('ROI must be inside the frame')
     started = time.perf_counter()
-    model = RelationshipPredictor(args.model, args.backbone, args.pose)
+    model = predictor_factory(args.model, args.backbone, args.pose)
     model.predict_rgb(np.zeros((224, 224, 3), np.uint8))
     startup = time.perf_counter() - started
     buffer, stop, done = queue.Queue(maxsize=1), threading.Event(), threading.Event()

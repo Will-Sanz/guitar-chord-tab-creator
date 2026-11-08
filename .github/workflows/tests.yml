@@ -28,3 +28,4 @@ jobs:
       - run: python -B -m unittest discover -s tests -p 'test_supervised_model.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_hf_chords.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_ta_feedback.py' -v
+      - run: python -B -m unittest discover -s tests -p 'test_transformer_chords.py' -v

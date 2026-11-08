@@ -1,0 +1,39 @@
+{
+  "review": "AI visual review of all 47 already-exposed C evaluation inputs and 27 source-balanced training inputs at actual model-visible resolution. No acoustic or hidden-contact verification.",
+  "inputs_sha256": "49c24af73a45200c2a727b75183caff907857cfab31becf6d7f0a61cfaf623e5",
+  "class_original_counts": {
+    "C": 415,
+    "D": 324,
+    "G": 319
+  },
+  "findings": [
+    {
+      "scope": "Jo Bywater, all 10 C frames",
+      "evidence": "Hand and first frets are in view. Thumb and visible fingertip shapes remain present; several contacts overlap/are hidden. The same recording setup yields 9 D predictions and 1 C. No empty crop or instructional diagram is visible in these model inputs.",
+      "interpretation": "Failure persists despite a plausible fretting-hand crop; does not establish which image cues the model uses."
+    },
+    {
+      "scope": "Megan Lesle, all 10 C frames",
+      "evidence": "Slanted neck, wrist/palm facing the camera; several fingers overlap against the neck. All ten model predictions are G. Neck/nut and visible fingertips remain in frame.",
+      "interpretation": "Pose/camera setup differs from the front-facing source images. Hidden contact positions cannot be verified from these frames."
+    },
+    {
+      "scope": "Will, all 13 C frames",
+      "evidence": "Low side/underside view along the neck. Multiple fingers overlap in projection; background/neck illumination and apparent palm shape differ from source images. Thumb and visible fingertips are present. Ten predictions are D and three G.",
+      "interpretation": "Viewpoint/occlusion is a plausible transfer obstacle. This review does not prove that a particular finger or crop boundary caused the errors."
+    },
+    {
+      "scope": "HF supplied C test, all 14 images",
+      "evidence": "Twelve recognized C. Many share the same grunge wall/shirt or metallic cabinet scenes, with rotations, color changes and varying field of view. Several sampled training inputs share these scenes. Exact sounded voicing and contacts remain provisional.",
+      "interpretation": "Strong supplied-test recognition is compatible with scene/source dependence; it is not independent-player evidence."
+    },
+    {
+      "scope": "27 training C/G/D samples",
+      "evidence": "Tutorial fields range from dark closeups to bright or low-detail crops. HF fields range from hand closeups to whole torso/guitar, often transformed. Keck samples show a fixed guitar/camera and two recurring lighting conditions.",
+      "interpretation": "Raw image count overstates diversity. Differences in framing, lighting and contact visibility remain after pixel-level cleaning."
+    }
+  ],
+  "actions": "Keep all frozen images, splits, labels and crops unchanged for the transformer/CNN comparison. No example removed or corrected using evaluation predictions.",
+  "causal_limit": "Visual observations support hypotheses; no causal background-occlusion intervention or human annotation study was performed.",
+  "next_data_priority": "Matched C/G/D recordings from each new player/setup, with visible fretboard reference and repeated releases; guitar-specific joint/fret labels for a later geometry model."
+}
