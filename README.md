@@ -7,6 +7,14 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [TA-guided update](results/ta_feedback_2026_11_08/README.md) adds public training data,
+rotation/translation, finger relationships, fitted lines and a newly trained U-Net.
+The selected RGB model reaches **20/30 tutorial holds and 25/40 Will frames**;
+C remains poor (1/10 tutorial holds, 0/13 Will frames). Recorded inference runs
+in about 62 ms at the 95th percentile with one decision/second. The generic-hand
+U-Net fails the guitar check. All comparisons, checkpoints and opt-in runtime
+are included; defaults stay unchanged and a live camera trial is still pending.
+
 The [November 8 Hugging Face follow-up](results/hf_chords_2026_11_08/README.md)
 trains frozen-feature and fine-tuned MobileNetV2 models on cleaned C/G/D images.
 Fine-tuning gets **31/43 supplied dataset images (72.1%)**, but only **15/30**

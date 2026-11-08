@@ -1,0 +1,31 @@
+{
+  "source": "Lossless FFV1 replay of 18 existing Jo/Megan input crops, 10fps, one image/second; edited replay, no physical transition timing.",
+  "decisions": 19,
+  "requested_hz": 1,
+  "cadence_seconds": {
+    "median": 1.0013613960472867,
+    "min": 0.9519091669935733,
+    "max": 1.0546832079999149
+  },
+  "cold_start_seconds": 2.134836000041105,
+  "timings": {
+    "preprocess_and_inference_ms": {
+      "median": 49.211708013899624,
+      "p95": 61.75643305759868,
+      "max": 99.81720801442862
+    },
+    "capture_to_decision_ms": {
+      "median": 134.8349170293659,
+      "p95": 146.9802250619977,
+      "max": 184.9408750422299
+    },
+    "frame_age_before_inference_ms": {
+      "median": 85.25633299723268,
+      "p95": 90.18107877345756,
+      "max": 90.91229096520692
+    }
+  },
+  "camera_opened": false,
+  "queue_capacity": 1,
+  "limits": "Computer replay arrival timestamps, not hardware exposure latency. Manual fretting-hand crop. One Hz scheduling adds up to one second before inference; real chord-transition response is unmeasured. Scores are uncalibrated."
+}

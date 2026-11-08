@@ -1,0 +1,11 @@
+{
+  "kind": "rgb",
+  "split": "train",
+  "rows": 4232,
+  "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
+  "features_sha256": "78189e145d88213e800fb54e7c08d821e5cceeab3420238354786e2c4c02334c",
+  "weights_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "pose_sha256": null,
+  "detector_sha256": null,
+  "seconds": 374.3654575420078
+}

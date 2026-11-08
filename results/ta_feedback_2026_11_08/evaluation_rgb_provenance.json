@@ -1,0 +1,11 @@
+{
+  "kind": "rgb",
+  "split": "evaluation",
+  "rows": 143,
+  "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
+  "features_sha256": "165377cc224affcf7fa78a7b76d5eb1ef03eff34e623bb3ca9c145fd1d4b1ce8",
+  "weights_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "pose_sha256": null,
+  "detector_sha256": null,
+  "seconds": 10.952947832993232
+}

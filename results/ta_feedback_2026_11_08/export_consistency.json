@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "frames": 143,
+  "max_probability_error": 1.3709068298339844e-06,
+  "identical_argmax_predictions": 143,
+  "checkpoint_sha256": "2373ba598932e9f594744c3275d921226689596f34dbe2807be4789e386b22f2"
+}

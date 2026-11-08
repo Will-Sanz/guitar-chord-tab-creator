@@ -1,0 +1,1190 @@
+[
+  {
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 213.7,
+    "end": 214.3,
+    "release_evidence_seconds": [
+      212,
+      214
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 213.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0030_v0",
+    "frame_sha256": "cff35e0eee035ca17bf41396089de4b91e762a6ed6f8f4b732b12adafe91dda1",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "9bf3368e9e321026edfd428e2c4034e8800aea24c22e48bea4c243c87deb8e14",
+    "hand_input_sha256": "74b85cfda70ceca0d21a405f391f6efa1f6ac2183aee7eebc3bac7d7d5f59150",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "9befa12ca5f2302a62bdd444e63b34d27d1819947237d419d0aff41dd5a8de68",
+    "context_input_sha256": "3d4441ed3998cf30b10127d716259c099fbcdc2ec08b03c4a8b446f6d42eb6e0",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C01",
+    "input_sha256": "74b85cfda70ceca0d21a405f391f6efa1f6ac2183aee7eebc3bac7d7d5f59150",
+    "original_frame_id": "f0030",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 213.7,
+    "end": 214.3,
+    "release_evidence_seconds": [
+      212,
+      214
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 214.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0031_v0",
+    "frame_sha256": "d7657ed7db5894c421151f25ac309c7bb1c1b78f5288a35b986dc04121666bd6",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "6da4bfb6eb8f8ae9b80833f7c20ff92149fc117578714c2cf085b1a84404199d",
+    "hand_input_sha256": "17316b971e4a47872f68a1a6dd0ad34c189b417a752585e6ca6b7b669143a04d",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "3d2b98a73fee8014aec836a4faeb29a58ff36c899b19fb7d3f81044aa7c80ca0",
+    "context_input_sha256": "9a6f462cb57799b01f811797af1bf48ea60d71a59946565b238c564fedec8453",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C01",
+    "input_sha256": "17316b971e4a47872f68a1a6dd0ad34c189b417a752585e6ca6b7b669143a04d",
+    "original_frame_id": "f0031",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 217.7,
+    "end": 218.3,
+    "release_evidence_seconds": [
+      216,
+      218
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 217.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0032_v0",
+    "frame_sha256": "5136172a1e951e49a0ac2e2346f7474c0de11f29284325cbfd2345d5d1e4ff8e",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "ff03f17325ee425616bd5af06f3ca0a3ba0180897785a0d2d1271fe232631c99",
+    "hand_input_sha256": "a1a444ba95f3bc8cb58432df05806679bfb6135cf5693e5486fc3570b0964f45",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "b237b4e9c902c3a4b8c4e458f0cb80d5a381c4d3a95449c2a5e800900311f2d8",
+    "context_input_sha256": "c0d8f676d39449542e13c7a1a9e78b3b6a36fe714bed0c9c1120f153ab31db66",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C02",
+    "input_sha256": "a1a444ba95f3bc8cb58432df05806679bfb6135cf5693e5486fc3570b0964f45",
+    "original_frame_id": "f0032",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 217.7,
+    "end": 218.3,
+    "release_evidence_seconds": [
+      216,
+      218
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 218.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0033_v0",
+    "frame_sha256": "1e2b5994b18d15d41f7e57c5ed25483384306d05545c8936fd503dae721f75e7",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "67496f8e9b4f1611a488dfe57bc6aa57447e4b2e393a2bda25f0390fdeecb2ee",
+    "hand_input_sha256": "4065e7d4cd771f2b1a5de4b42975fd9fbfd2a45f09965386d3be5c08d0edc34c",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "6800dc0adcae519ecd628af318f9846c1e182da7525fe14aa012f151ee623092",
+    "context_input_sha256": "824271c09a0e03a3e35ace8b87f81e7058cfcf4a3d45c1a9cfae1566e1f6be70",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C02",
+    "input_sha256": "4065e7d4cd771f2b1a5de4b42975fd9fbfd2a45f09965386d3be5c08d0edc34c",
+    "original_frame_id": "f0033",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 221.7,
+    "end": 222.3,
+    "release_evidence_seconds": [
+      220,
+      222
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 221.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0034_v0",
+    "frame_sha256": "3535d7439f366d95e8ca315687b35454e87ae01ce49467acb141ea133e768346",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "e105131e4a8f8056795adead66ae165a1a97ad5149d6d882bc08c06976852b46",
+    "hand_input_sha256": "42d0e7409392cb7d09e946da70b406b599183b5f9d094bc9253f85f2287dc313",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "ba36e26b914856b1e9c226dccfff61e4065ef815fc5875c4a8202646eb687260",
+    "context_input_sha256": "6638ddce42cd385d66c38067ca75b2229d61657a3057fa99e76d7f6e8d42308f",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C03",
+    "input_sha256": "42d0e7409392cb7d09e946da70b406b599183b5f9d094bc9253f85f2287dc313",
+    "original_frame_id": "f0034",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "C",
+    "split": "external",
+    "start": 221.7,
+    "end": 222.3,
+    "release_evidence_seconds": [
+      220,
+      222
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 222.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0035_v0",
+    "frame_sha256": "38fb27a8d000246d25b0735deeb8c3f6a38d6e1d0817999d664a671b9d5b339e",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "1f0ac4c0e85f041abd5f23be62b7dd3a5a09bd86aca9f5ea6542153955165d3f",
+    "hand_input_sha256": "024f928cf254afbe1dc4f91beecfa821b4fd76f3bee77e7af22929c517bd45e4",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "d0b73f8db8d52acfebe42f6fd4cab95d4c6a7e4fd17e4353a40a6c7474182edb",
+    "context_input_sha256": "5510c0d7f874ecb5c87103f508c66f15a4a77f90a202bfcee78102100bbd57c5",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_C03",
+    "input_sha256": "024f928cf254afbe1dc4f91beecfa821b4fd76f3bee77e7af22929c517bd45e4",
+    "original_frame_id": "f0035",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 211.7,
+    "end": 212.3,
+    "release_evidence_seconds": [
+      208,
+      212
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 211.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0050_v0",
+    "frame_sha256": "25930a61a7fdba8f60b8ad3deb749a9b540b7b7b50299676d9eda01ff19f9f57",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "6a95f1de34dd2a7a829a60f4ca5d379be50a1a89d98ed598f7bf08998fbfb2fa",
+    "hand_input_sha256": "7f4c553121f481f1b6c9d34c2beace6e9ded21626063451d135ea2683c02b3d1",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "07ec4415b8e7b8957376e660dc029c86fcd6d4befa7e3ca3128d9acecf86cb6c",
+    "context_input_sha256": "5bbefee6e1bc608fd58213389fc8c207ce2f31857cdbe9eb98ca54aec285b9cc",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G01",
+    "input_sha256": "7f4c553121f481f1b6c9d34c2beace6e9ded21626063451d135ea2683c02b3d1",
+    "original_frame_id": "f0050",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 211.7,
+    "end": 212.3,
+    "release_evidence_seconds": [
+      208,
+      212
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 212.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0051_v0",
+    "frame_sha256": "e187fe6054c449dec5564dd7cd5b52c95f87f0c61e5a71b7fa26d0f16a99af5e",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "e53699fe0eac9d8c1fcbea3a63c75d280efa5aa74c4bf0883b84e5c9f0ca0a9b",
+    "hand_input_sha256": "51c7adf677a1d7dfbdb5c25079421c84503ea174a65c19ce12d58e68dc7a8795",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "2705fa700f44a00bf3f775c4be2ae68323330bc9161aa429e3b215acc282052a",
+    "context_input_sha256": "7a9c28f79a16f7d9cd84879ac528b6c7e9b7e50a24d12c59ae6459313e28848e",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G01",
+    "input_sha256": "51c7adf677a1d7dfbdb5c25079421c84503ea174a65c19ce12d58e68dc7a8795",
+    "original_frame_id": "f0051",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 219.7,
+    "end": 220.3,
+    "release_evidence_seconds": [
+      218,
+      220
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 219.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0052_v0",
+    "frame_sha256": "ce888c28fdeedaa963c4ad4180be01c3c9156ae79570091a622313b42ee0e187",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "94b03f925f81e80a736c6e565c5e9aabf834ee75104898d6349b795e86b7dbaf",
+    "hand_input_sha256": "5686f01e28b9ce4659d5eff084fc012ee9441684dbfb7db0cd9d03661fea5e81",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "db141faa9dc7d95066d809db7a7375c30718f3d7d194b4aa45b8a143875ce37a",
+    "context_input_sha256": "b67858066bf0542bb7cb802602d01dcc093d48e4a04ed725dcd436bc95a4b9f4",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G02",
+    "input_sha256": "5686f01e28b9ce4659d5eff084fc012ee9441684dbfb7db0cd9d03661fea5e81",
+    "original_frame_id": "f0052",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 219.7,
+    "end": 220.3,
+    "release_evidence_seconds": [
+      218,
+      220
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 220.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0053_v0",
+    "frame_sha256": "031dbaf62ce8003973b9797b8b67eacb93be3cc2490891f297d08a22483e9225",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "52c3a748df03c97a56d27fb3071b5bf42a0b6a9c207162a7ed2a420ef635a03f",
+    "hand_input_sha256": "65a408b17459f5985059b54309c94b7c3d31716eb1f391008b687e2cd2dec1e5",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "24c91b68cb96be5aea2be841c2751447ec6545bb3f248a3aabf78048ddc34d95",
+    "context_input_sha256": "5ca7976907dab918290213c390fb85f23c083089810fed649cfd4ddae17e1f8b",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G02",
+    "input_sha256": "65a408b17459f5985059b54309c94b7c3d31716eb1f391008b687e2cd2dec1e5",
+    "original_frame_id": "f0053",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 227.7,
+    "end": 228.3,
+    "release_evidence_seconds": [
+      226,
+      228
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 227.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0054_v0",
+    "frame_sha256": "00342f48c9b81299175ecfb498c144bdc984ee64ca100829e592d8b198c4f8ef",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "a468b45ac859b16593dc26f853444bb5a46e00be062d444055b914514e57bf30",
+    "hand_input_sha256": "639fca35ca6d57e6977309a22d26fd0b246c57a0a5a99915920c10ff4f4fd24f",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "ba236bab053eeeabbe1f657b526e8576006b9405cf980c86aed827227089195a",
+    "context_input_sha256": "ad39e947e8b2da527beee936db6ef64c367893d00f58ed29ed06a4b50589322d",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G03",
+    "input_sha256": "639fca35ca6d57e6977309a22d26fd0b246c57a0a5a99915920c10ff4f4fd24f",
+    "original_frame_id": "f0054",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "G",
+    "split": "external",
+    "start": 227.7,
+    "end": 228.3,
+    "release_evidence_seconds": [
+      226,
+      228
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 228.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0055_v0",
+    "frame_sha256": "3598433eb63cfdd143b527f2db949fc674e11cd265769f4fd7a91b873cade123",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "511e7b5c206f40ca787d22569f6b0fc871b43c9e931a9d760b7ad2d383e96b4d",
+    "hand_input_sha256": "aab8946e88077074d1baa5c813cc79f5af5aae36412f3aa75d6a2a3276bcbd86",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "f23d95737c12af7aa991c56c42adf3f645a20230583dbf6d645da7e704ea587c",
+    "context_input_sha256": "750b37712847b088c500fb9d6d1aaf70617e74b0c03f4c6afb4944147756dc41",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_G03",
+    "input_sha256": "aab8946e88077074d1baa5c813cc79f5af5aae36412f3aa75d6a2a3276bcbd86",
+    "original_frame_id": "f0055",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 215.7,
+    "end": 216.3,
+    "release_evidence_seconds": [
+      214,
+      216
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 215.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0040_v0",
+    "frame_sha256": "ef046980c9ea01eb7b7d1cfb686c7270162a89428bf9f2b3b37ce48f51874117",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "5cb264db0d2b59ce965486b88c9f24eb8b4a7d5661eb8ac53b29b80ea4c9353a",
+    "hand_input_sha256": "780c4ef79c8742b162bec2ff100422db3c76ac82960e9331a079b186e0a42ca1",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "30444a821a7318f00ecabc64ba821a0bd816408834f4e0c58c013936611308aa",
+    "context_input_sha256": "e1f25dbc62f47931a9806cdf77e3c2213d284a37db4acf9b650d5cd5d24a5d7d",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D01",
+    "input_sha256": "780c4ef79c8742b162bec2ff100422db3c76ac82960e9331a079b186e0a42ca1",
+    "original_frame_id": "f0040",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 215.7,
+    "end": 216.3,
+    "release_evidence_seconds": [
+      214,
+      216
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 216.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0041_v0",
+    "frame_sha256": "e30b4a416d89ad4482b4223f9ed6a7b55eec51ffb0e4f18031367c132dc7b548",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "cea015980fc8f30322cffaffaa3885c6b92f080b4d87d65cfce6d73450d55252",
+    "hand_input_sha256": "a059ce89c6722cdd484dc25a153999a533072ac8ab08726bdc20164e06c8e602",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "102148967cd370ccf4dc6e36d0b62c6eb23a243035253e2c48bb4ca8b84f3473",
+    "context_input_sha256": "c901861b2f1750d6bbe2c1d2d7a7e57fd72f84153cb549609999260e816ab3d2",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D01",
+    "input_sha256": "a059ce89c6722cdd484dc25a153999a533072ac8ab08726bdc20164e06c8e602",
+    "original_frame_id": "f0041",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 223.7,
+    "end": 224.3,
+    "release_evidence_seconds": [
+      222,
+      224
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 223.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0042_v0",
+    "frame_sha256": "ffc913f4d8693ae6585524d65cda17eb9407eb2e847ce19da7f530f9cff26bbb",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "7ede88ccb1ab1b032215dc14855927a2c231dcd605a5b6965d3e89f4e8a7dff4",
+    "hand_input_sha256": "a54ba82f2c9cdec0484de50e6ae46d1665736507ad4fb47b4a55097b9262b5fd",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "82183442bf3576e28ee290c5e28bf1a4be05a672f294fe4bbc54ccc1de89576b",
+    "context_input_sha256": "f92a14459da9d9748ae74fba1a142ac1cdc2ce904ed5482404a0c55774cd9b39",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D02",
+    "input_sha256": "a54ba82f2c9cdec0484de50e6ae46d1665736507ad4fb47b4a55097b9262b5fd",
+    "original_frame_id": "f0042",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 223.7,
+    "end": 224.3,
+    "release_evidence_seconds": [
+      222,
+      224
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 224.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0043_v0",
+    "frame_sha256": "80c80e71c7658c30dd3b817baac77901176e24ffce789722206e3fb57bbeeb10",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "29d3ee73c9731165148f604a0bc0c4c0efe3d9e06fe87e8a97758f1dafc7d990",
+    "hand_input_sha256": "0a20077e61323aca6f370b36ab61ae115214fef4e6e234f2817cef214ace8987",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "1978964912940e8352e2f6bbdd25f8a689a378e06318f1c65f336a8e4ea33ccc",
+    "context_input_sha256": "7c8c83f4601679bec88342a9fcbcbf7e7be164ffa9f3ea4c246534ddc3372f5c",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D02",
+    "input_sha256": "0a20077e61323aca6f370b36ab61ae115214fef4e6e234f2817cef214ace8987",
+    "original_frame_id": "f0043",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 231.7,
+    "end": 232.3,
+    "release_evidence_seconds": [
+      230,
+      232
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 231.9,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0044_v0",
+    "frame_sha256": "fde9832936aac3b95a2e0a4eaf8dd0bad89a8ba499a170e4806d74ed34c00d8b",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "d56b1b020041be5ee84c27652acf523fd4afafe0f3073a48f3d12fb61bfbdb8e",
+    "hand_input_sha256": "ef2653110ab9486efe19b578c95c0512f3d2a9e45a70e61e537dd6f6406cdbbc",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "47d47c32ff272c424306aabe11f41053255ab8e95d9f44c2eb2ccc2b63c85a72",
+    "context_input_sha256": "74eb0ac507d39d0cb8d000fa698bbd5234d68a96ea782dcc9615ebc9611210eb",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D03",
+    "input_sha256": "ef2653110ab9486efe19b578c95c0512f3d2a9e45a70e61e537dd6f6406cdbbc",
+    "original_frame_id": "f0044",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  {
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "source_id": "q1ymRFG8tOs",
+    "setup_id": "jo_bywater_fixed",
+    "video": "scratch/supervised_sources/q1ymRFG8tOs.mp4",
+    "chord": "D",
+    "split": "external",
+    "start": 231.7,
+    "end": 232.3,
+    "release_evidence_seconds": [
+      230,
+      232
+    ],
+    "hand_roi": [
+      0.71,
+      0.32,
+      0.965,
+      0.7
+    ],
+    "context_roi": [
+      0.02,
+      0.01,
+      0.57,
+      0.2
+    ],
+    "label_evidence": "Explicit changing chord highlight in tutorial progression strip, checked against visible shape and preceding different chord; strip outside both crops.",
+    "uncertainty": "Visible shape only; hidden fingertip contacts and exact sounded voicing unverified. Reformations within one lesson are correlated performances, not independent instructor draws.",
+    "seconds": 232.1,
+    "source_sha256": "d360f4e9106e603ac5b1cb64fbf8f7fe82f93398c09594fbd3ae36b8bfa45405",
+    "frame_id": "f0045_v0",
+    "frame_sha256": "5e9d6c125b1a427e2d8e41f5f4f44f3d85b30198451af2fd77d8dd7e1edbc4fe",
+    "source_frame_size": [
+      854,
+      480
+    ],
+    "hand_crop_sha256": "a70668a5f2bdbb9d882e85c36d03741cb8eca4dbc3fab235310b19b5093f0981",
+    "hand_input_sha256": "5b60288fd778a4da94af6114fae4415c1da0152219d904ca8f28cbe48a419d57",
+    "hand_pixel_box": [
+      606,
+      153,
+      824,
+      336
+    ],
+    "context_crop_sha256": "fb0bb333ee4de79a6d21c8ca0f948b8feaf3787031c05f49b915e6da30d04ef3",
+    "context_input_sha256": "1a7579ffff71c2cc6f473e87b30a071f365e8a9adc77cae22354327a830e4fcd",
+    "context_pixel_box": [
+      17,
+      4,
+      486,
+      96
+    ],
+    "corpus": "tutorial",
+    "group": "jo_bywater_D03",
+    "input_sha256": "5b60288fd778a4da94af6114fae4415c1da0152219d904ca8f28cbe48a419d57",
+    "original_frame_id": "f0045",
+    "view": 0,
+    "augmentation": {
+      "angle": 0.0,
+      "shrink": 1.0,
+      "shift": [
+        0.0,
+        0.0
+      ]
+    }
+  }
+]

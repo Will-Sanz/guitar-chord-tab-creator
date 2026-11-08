@@ -1,0 +1,22 @@
+[
+  {
+    "start_seconds": 0.0,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 1.6,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  },
+  {
+    "start_seconds": 1.633,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 1.833,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  }
+]

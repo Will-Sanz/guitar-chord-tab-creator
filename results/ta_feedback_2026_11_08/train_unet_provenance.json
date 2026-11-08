@@ -1,0 +1,11 @@
+{
+  "kind": "unet",
+  "split": "train",
+  "rows": 4232,
+  "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
+  "features_sha256": "f729dfc7896712f2215796c7157d4d1fe9ca9e02cac218e33a2a9f9b93b82e81",
+  "weights_sha256": null,
+  "pose_sha256": "80b0f924dbc1476685a0614348e4a3e9bfb0dc5687019a67c5d6adb92af03c7a",
+  "detector_sha256": null,
+  "seconds": 30.966951040900312
+}

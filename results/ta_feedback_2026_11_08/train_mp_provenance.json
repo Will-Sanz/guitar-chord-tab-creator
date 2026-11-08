@@ -1,0 +1,11 @@
+{
+  "kind": "mp",
+  "split": "train",
+  "rows": 4232,
+  "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
+  "features_sha256": "531bad487a971fe658d36f7b106520dd4c532494bdbb39c9fc7c675272867cf5",
+  "weights_sha256": null,
+  "pose_sha256": null,
+  "detector_sha256": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1",
+  "seconds": 96.9209956250852
+}

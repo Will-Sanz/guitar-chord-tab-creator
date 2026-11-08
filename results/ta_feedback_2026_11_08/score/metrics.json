@@ -1,0 +1,3027 @@
+{
+  "original_rgb": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.6,
+        "macro_f1": 0.4834563850150397,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            10,
+            10,
+            0
+          ],
+          [
+            1,
+            16,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6956521739130435,
+          "D": 0.7547169811320755
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.6,
+        "macro_f1": 0.47879763821792803,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            0,
+            8,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6956521739130435,
+          "D": 0.7407407407407407
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 8,
+          "D": 10
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.6917874396135266,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            7,
+            6,
+            0
+          ],
+          [
+            3,
+            1,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8,
+          "G": 0.6086956521739131,
+          "D": 0.6666666666666666
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.6917874396135266,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            7,
+            6,
+            0
+          ],
+          [
+            3,
+            1,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8,
+          "G": 0.6086956521739131,
+          "D": 0.6666666666666666
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 12,
+          "G": 7,
+          "D": 11
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.375,
+        "macro_f1": 0.22833333333333336,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            11,
+            0
+          ],
+          [
+            1,
+            1,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.125,
+          "D": 0.56
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.34848484848484845,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.5,
+          "D": 0.5454545454545454
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 1,
+          "D": 3
+        }
+      }
+    }
+  },
+  "pooled_rgb": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.65,
+        "macro_f1": 0.546969696969697,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            10,
+            9,
+            0
+          ],
+          [
+            1,
+            18,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.09090909090909091,
+          "G": 0.75,
+          "D": 0.8
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.5833333333333334,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            5,
+            4,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.16666666666666666,
+          "G": 0.75,
+          "D": 0.8333333333333334
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 1,
+          "G": 9,
+          "D": 10
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.689068100358423,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            7,
+            5,
+            0
+          ],
+          [
+            3,
+            1,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.7741935483870968,
+          "G": 0.5833333333333334,
+          "D": 0.7096774193548387
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.689068100358423,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            7,
+            5,
+            0
+          ],
+          [
+            3,
+            1,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.7741935483870968,
+          "G": 0.5833333333333334,
+          "D": 0.7096774193548387
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 12,
+          "G": 7,
+          "D": 11
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.625,
+        "macro_f1": 0.5049382716049382,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            10,
+            0
+          ],
+          [
+            0,
+            11,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.8148148148148148,
+          "D": 0.7
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.5357142857142857,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.8571428571428571,
+          "D": 0.75
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 3,
+          "D": 3
+        }
+      }
+    }
+  },
+  "augmented_rgb": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.6,
+        "macro_f1": 0.48829431438127086,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            10,
+            10,
+            0
+          ],
+          [
+            2,
+            16,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6956521739130435,
+          "D": 0.7692307692307693
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.6,
+        "macro_f1": 0.48829431438127086,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            1,
+            8,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6956521739130435,
+          "D": 0.7692307692307693
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 8,
+          "D": 10
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.691908388237643,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            7,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8275862068965517,
+          "G": 0.5384615384615384,
+          "D": 0.7096774193548387
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.691908388237643,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            7,
+            5,
+            0
+          ],
+          [
+            1,
+            3,
+            11,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8275862068965517,
+          "G": 0.5384615384615384,
+          "D": 0.7096774193548387
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 12,
+          "G": 7,
+          "D": 11
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.425,
+        "macro_f1": 0.313015873015873,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            6,
+            7,
+            0
+          ],
+          [
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            4,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6190476190476191,
+          "D": 0.32
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.4444444444444444,
+        "macro_f1": 0.3333333333333333,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6666666666666666,
+          "D": 0.3333333333333333
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 3,
+          "D": 1
+        }
+      }
+    }
+  },
+  "finger_relationships": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.21666666666666667,
+        "macro_f1": 0.23356009070294784,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            3,
+            4,
+            10,
+            3
+          ],
+          [
+            1,
+            0,
+            9,
+            10
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.3333333333333333,
+          "D": 0.3673469387755102
+        },
+        "coverage": 0.6166666666666667
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.23333333333333334,
+        "macro_f1": 0.24444444444444446,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            2,
+            2,
+            5,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            5
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.3333333333333333,
+          "D": 0.4
+        },
+        "coverage": 0.6333333333333333,
+        "correct_per_class": {
+          "C": 0,
+          "G": 2,
+          "D": 5
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.06976744186046512,
+        "macro_f1": 0.10939112487100104,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            1,
+            11
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.11764705882352941,
+          "D": 0.21052631578947367
+        },
+        "coverage": 0.16279069767441862
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.06976744186046512,
+        "macro_f1": 0.10939112487100104,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            1,
+            11
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.11764705882352941,
+          "D": 0.21052631578947367
+        },
+        "coverage": 0.16279069767441856,
+        "correct_per_class": {
+          "C": 0,
+          "G": 1,
+          "D": 2
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            13
+          ],
+          [
+            0,
+            0,
+            0,
+            13
+          ],
+          [
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 0.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 0.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 0
+        }
+      }
+    }
+  },
+  "fingers_lines": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.26666666666666666,
+        "macro_f1": 0.29273504273504275,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            10,
+            10
+          ],
+          [
+            3,
+            6,
+            8,
+            3
+          ],
+          [
+            0,
+            0,
+            10,
+            10
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.46153846153846156,
+          "D": 0.4166666666666667
+        },
+        "coverage": 0.6166666666666667
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.26666666666666666,
+        "macro_f1": 0.29877369007803795,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            5,
+            5
+          ],
+          [
+            3,
+            3,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            5,
+            5
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.46153846153846156,
+          "D": 0.43478260869565216
+        },
+        "coverage": 0.6333333333333333,
+        "correct_per_class": {
+          "C": 0,
+          "G": 3,
+          "D": 5
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.06976744186046512,
+        "macro_f1": 0.10833333333333334,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            11
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.125,
+          "D": 0.2
+        },
+        "coverage": 0.16279069767441862
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.06976744186046512,
+        "macro_f1": 0.10833333333333334,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            11
+          ],
+          [
+            0,
+            1,
+            1,
+            12
+          ],
+          [
+            0,
+            0,
+            2,
+            13
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.125,
+          "D": 0.2
+        },
+        "coverage": 0.16279069767441856,
+        "correct_per_class": {
+          "C": 0,
+          "G": 1,
+          "D": 2
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            13
+          ],
+          [
+            0,
+            0,
+            0,
+            13
+          ],
+          [
+            0,
+            0,
+            0,
+            14
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 0.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            3
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 0.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 0
+        }
+      }
+    }
+  },
+  "unet_relationships": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.40391071388870364,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            12,
+            5,
+            0
+          ],
+          [
+            3,
+            9,
+            8,
+            0
+          ],
+          [
+            3,
+            3,
+            14,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.20689655172413793,
+          "G": 0.4090909090909091,
+          "D": 0.5957446808510638
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.4666666666666667,
+        "macro_f1": 0.4334283000949668,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            5,
+            3,
+            0
+          ],
+          [
+            0,
+            4,
+            6,
+            0
+          ],
+          [
+            1,
+            1,
+            8,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.3076923076923077,
+          "G": 0.4,
+          "D": 0.5925925925925926
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 2,
+          "G": 4,
+          "D": 8
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.3023255813953488,
+        "macro_f1": 0.2965034965034965,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            5,
+            8,
+            1,
+            0
+          ],
+          [
+            4,
+            6,
+            4,
+            0
+          ],
+          [
+            2,
+            11,
+            2,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.4,
+          "G": 0.3076923076923077,
+          "D": 0.18181818181818182
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.3023255813953488,
+        "macro_f1": 0.2965034965034965,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            5,
+            8,
+            1,
+            0
+          ],
+          [
+            4,
+            6,
+            4,
+            0
+          ],
+          [
+            2,
+            11,
+            2,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.4,
+          "G": 0.3076923076923077,
+          "D": 0.18181818181818182
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 5,
+          "G": 6,
+          "D": 2
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.25,
+        "macro_f1": 0.20624546114742193,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            6,
+            7,
+            0
+          ],
+          [
+            6,
+            2,
+            5,
+            0
+          ],
+          [
+            0,
+            6,
+            8,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.14814814814814814,
+          "D": 0.47058823529411764
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.1111111111111111,
+        "macro_f1": 0.09523809523809523,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.2857142857142857
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 1
+        }
+      }
+    }
+  },
+  "unet_lines": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.38333333333333336,
+        "macro_f1": 0.3439084613068353,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            2,
+            9,
+            9,
+            0
+          ],
+          [
+            0,
+            8,
+            12,
+            0
+          ],
+          [
+            3,
+            4,
+            13,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.16,
+          "G": 0.3902439024390244,
+          "D": 0.48148148148148145
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.43333333333333335,
+        "macro_f1": 0.38655788655788653,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            5,
+            4,
+            0
+          ],
+          [
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            1,
+            2,
+            7,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.16666666666666666,
+          "G": 0.45454545454545453,
+          "D": 0.5384615384615384
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 1,
+          "G": 5,
+          "D": 7
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.3953488372093023,
+        "macro_f1": 0.3994647327980661,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            7,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            6,
+            6,
+            0
+          ],
+          [
+            3,
+            8,
+            4,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.5384615384615384,
+          "G": 0.36363636363636365,
+          "D": 0.2962962962962963
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.3953488372093023,
+        "macro_f1": 0.3994647327980661,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            7,
+            5,
+            2,
+            0
+          ],
+          [
+            2,
+            6,
+            6,
+            0
+          ],
+          [
+            3,
+            8,
+            4,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.5384615384615384,
+          "G": 0.36363636363636365,
+          "D": 0.2962962962962963
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 7,
+          "G": 6,
+          "D": 4
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.3,
+        "macro_f1": 0.25838509316770186,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            2,
+            11,
+            0
+          ],
+          [
+            9,
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            5,
+            9,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.2608695652173913,
+          "D": 0.5142857142857142
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.2222222222222222,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 2
+        }
+      }
+    }
+  },
+  "rgb_unet": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.5833333333333334,
+        "macro_f1": 0.48028368794326237,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            11,
+            9,
+            0
+          ],
+          [
+            2,
+            16,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            19,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.6808510638297872,
+          "D": 0.76
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.6333333333333333,
+        "macro_f1": 0.5166666666666667,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            5,
+            5,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.75,
+          "D": 0.8
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 9,
+          "D": 10
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.6830039525691699,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            6,
+            0
+          ],
+          [
+            2,
+            1,
+            12,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8,
+          "G": 0.5217391304347826,
+          "D": 0.7272727272727273
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.6976744186046512,
+        "macro_f1": 0.6830039525691699,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            6,
+            6,
+            0
+          ],
+          [
+            2,
+            1,
+            12,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.8,
+          "G": 0.5217391304347826,
+          "D": 0.7272727272727273
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 12,
+          "G": 6,
+          "D": 12
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.45,
+        "macro_f1": 0.3593466424682396,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            9,
+            0
+          ],
+          [
+            0,
+            8,
+            5,
+            0
+          ],
+          [
+            0,
+            4,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.5517241379310345,
+          "D": 0.5263157894736842
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.25925925925925924,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.3333333333333333,
+          "D": 0.4444444444444444
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 1,
+          "D": 2
+        }
+      }
+    }
+  },
+  "constant_C": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            20,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.5,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.5,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 10,
+          "G": 0,
+          "D": 0
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.32558139534883723,
+        "macro_f1": 0.16374269005847952,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.49122807017543857,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.32558139534883723,
+        "macro_f1": 0.16374269005847952,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            0,
+            0,
+            0
+          ],
+          [
+            15,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.49122807017543857,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 14,
+          "G": 0,
+          "D": 0
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.325,
+        "macro_f1": 0.16352201257861634,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            0,
+            0
+          ],
+          [
+            13,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.49056603773584906,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.5,
+          "G": 0.0,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 3,
+          "G": 0,
+          "D": 0
+        }
+      }
+    }
+  },
+  "constant_G": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0
+          ],
+          [
+            0,
+            20,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.5,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.5,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 10,
+          "D": 0
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.32558139534883723,
+        "macro_f1": 0.16374269005847952,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.49122807017543857,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.32558139534883723,
+        "macro_f1": 0.16374269005847952,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            0,
+            0
+          ],
+          [
+            0,
+            15,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.49122807017543857,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 14,
+          "D": 0
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.325,
+        "macro_f1": 0.16352201257861634,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            13,
+            0,
+            0
+          ],
+          [
+            0,
+            14,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.49056603773584906,
+          "D": 0.0
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.5,
+          "D": 0.0
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 3,
+          "D": 0
+        }
+      }
+    }
+  },
+  "constant_D": {
+    "external": {
+      "frame": {
+        "n": 60,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 30,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 10
+        }
+      }
+    },
+    "hf_test": {
+      "frame": {
+        "n": 43,
+        "accuracy": 0.3488372093023256,
+        "macro_f1": 0.1724137931034483,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5172413793103449
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 43,
+        "accuracy": 0.3488372093023256,
+        "macro_f1": 0.1724137931034483,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            15,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5172413793103449
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 15
+        }
+      }
+    },
+    "secondary": {
+      "frame": {
+        "n": 40,
+        "accuracy": 0.35,
+        "macro_f1": 0.1728395061728395,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            13,
+            0
+          ],
+          [
+            0,
+            0,
+            13,
+            0
+          ],
+          [
+            0,
+            0,
+            14,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5185185185185185
+        },
+        "coverage": 1.0
+      },
+      "hold": {
+        "n": 9,
+        "accuracy": 0.3333333333333333,
+        "macro_f1": 0.16666666666666666,
+        "labels": [
+          "C",
+          "G",
+          "D"
+        ],
+        "prediction_columns": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0
+          ]
+        ],
+        "per_class_f1": {
+          "C": 0.0,
+          "G": 0.0,
+          "D": 0.5
+        },
+        "coverage": 1.0,
+        "correct_per_class": {
+          "C": 0,
+          "G": 0,
+          "D": 3
+        }
+      }
+    }
+  }
+}

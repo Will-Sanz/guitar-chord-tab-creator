@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checkpoint_sha256": "2373ba598932e9f594744c3275d921226689596f34dbe2807be4789e386b22f2",
+  "clips": {
+    "G": {
+      "source_sha256": "9ec92fb17e455cf8587e12311b087c6e256cd2c7e4090c6c894d19fe6a54b220",
+      "frames": 60,
+      "raw_prediction_counts": {
+        "G": 54,
+        "D": 6
+      },
+      "annotated_mp4_local": "scratch/ta_feedback_20261108/pipeline/G/annotated.mp4"
+    },
+    "C": {
+      "source_sha256": "f47fd0c6b242221032bd05b657f49dd5de03b174c12fd3d7a012bad934895acb",
+      "frames": 61,
+      "raw_prediction_counts": {
+        "G": 48,
+        "D": 8,
+        "C": 5
+      },
+      "annotated_mp4_local": "scratch/ta_feedback_20261108/pipeline/C/annotated.mp4"
+    },
+    "D": {
+      "source_sha256": "f75c29f90f9b3efccb4f344e5ad0df5152a447ea1ab0bd7f827f8caf8c035667",
+      "frames": 74,
+      "raw_prediction_counts": {
+        "D": 70,
+        "G": 4
+      },
+      "annotated_mp4_local": "scratch/ta_feedback_20261108/pipeline/D/annotated.mp4"
+    }
+  },
+  "note": "All decoded source frames passed through unchanged existing predict.py with the exported selected checkpoint. Runtime illustration on exposed edited clips, not new accuracy or transition evidence. Historical demos retained."
+}

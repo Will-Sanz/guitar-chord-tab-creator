@@ -1,0 +1,72 @@
+[
+  {
+    "start_seconds": 0.0,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 0.167,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  },
+  {
+    "start_seconds": 0.2,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 0.267,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  },
+  {
+    "start_seconds": 0.367,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 0.433,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  },
+  {
+    "start_seconds": 0.467,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 0.967,
+    "chord": "C",
+    "reference_tab": "e|--0--\nB|--1--\nG|--0--\nD|--2--\nA|--3--\nE|--x--"
+  },
+  {
+    "start_seconds": 1.0,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 1.033,
+    "chord": "C",
+    "reference_tab": "e|--0--\nB|--1--\nG|--0--\nD|--2--\nA|--3--\nE|--x--"
+  },
+  {
+    "start_seconds": 1.133,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 1.567,
+    "chord": "C",
+    "reference_tab": "e|--0--\nB|--1--\nG|--0--\nD|--2--\nA|--3--\nE|--x--"
+  },
+  {
+    "start_seconds": 1.6,
+    "chord": "G",
+    "reference_tab": "e|--3--\nB|--0--\nG|--0--\nD|--0--\nA|--2--\nE|--3--"
+  },
+  {
+    "start_seconds": 1.933,
+    "chord": "D",
+    "reference_tab": "e|--2--\nB|--3--\nG|--2--\nD|--0--\nA|--x--\nE|--x--"
+  }
+]
