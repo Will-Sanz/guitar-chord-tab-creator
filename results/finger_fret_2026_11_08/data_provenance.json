@@ -1,0 +1,16 @@
+{
+  "source": "https://github.com/LincLabUCCS/Albert",
+  "revision": "5d4a447eda666c6010b0ecee5f49416d1ea910f2",
+  "download_manifest_sha256": "142db3c3c518539ea432638d49cb8713ca9b383245b1f0d72debc0db083c6f9f",
+  "labels_sha256": "af55fe8a6a0d5da4facb8f8ef49c1dd52aa76b4318a25ecbbe7773d21c35a26a",
+  "scenes_sha256": "f5a1a401d57789871f164a19b2a8452845412c56669a4d78cfdf81be7575334e",
+  "inputs_sha256": "6493a17d64e9b0c67ce11184102ff4c27f2b849d1ac16b919c2990450a0014e6",
+  "manifest_sha256": "466030522edde66c41026ca0f97611079123c38e69ed27ae7dc4f8710d77c3d6",
+  "partitions": {
+    "train": 247,
+    "valid": 58,
+    "test": 25
+  },
+  "groups": 79,
+  "warning": "Assisted hand ROI; scene-grouped photos, unknown person IDs; visible markers are not contact labels."
+}

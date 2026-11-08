@@ -1,0 +1,134 @@
+{
+  "12": {
+    "far_fret": 3,
+    "intersections": [
+      [
+        [
+          550,
+          139
+        ],
+        [
+          413,
+          162
+        ]
+      ],
+      [
+        [
+          552,
+          147
+        ],
+        [
+          415,
+          171
+        ]
+      ],
+      [
+        [
+          553,
+          155
+        ],
+        [
+          417,
+          180
+        ]
+      ],
+      [
+        [
+          555,
+          163
+        ],
+        [
+          419,
+          190
+        ]
+      ],
+      [
+        [
+          557,
+          172
+        ],
+        [
+          421,
+          200
+        ]
+      ],
+      [
+        [
+          559,
+          180
+        ],
+        [
+          423,
+          209
+        ]
+      ]
+    ],
+    "visible_markers": [
+      [
+        422,
+        155
+      ],
+      [
+        476,
+        157
+      ],
+      [
+        522,
+        192
+      ]
+    ],
+    "marker_radius_px": 4,
+    "note": "Visible skin/fingertip representatives only; pads and exact press points are occluded. Do not use C template as ground truth.",
+    "mapped_markers": [
+      {
+        "board_xy": [
+          0.14872976845795077,
+          -0.5705383886964764
+        ],
+        "cells": [
+          [
+            0,
+            3
+          ]
+        ],
+        "status": "ambiguous",
+        "outside_calibrated_area": true,
+        "contact_verified": false
+      },
+      {
+        "board_xy": [
+          0.09257203554412403,
+          0.6086749289521671
+        ],
+        "cells": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "status": "ambiguous",
+        "outside_calibrated_area": false,
+        "contact_verified": false
+      },
+      {
+        "board_xy": [
+          0.048742530788048404,
+          5.459273551905539
+        ],
+        "cells": [
+          [
+            5,
+            1
+          ]
+        ],
+        "status": "ambiguous",
+        "outside_calibrated_area": true,
+        "contact_verified": false
+      }
+    ]
+  }
+}
