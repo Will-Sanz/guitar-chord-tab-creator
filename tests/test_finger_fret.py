@@ -1,4 +1,7 @@
 import importlib.util
+import json
+from pathlib import Path
+import tempfile
 import unittest
 
 import numpy as np
@@ -99,6 +102,33 @@ class PointExtractionTests(unittest.TestCase):
         self.assertEqual(point_counts([], [[20, 10]], 3), [0, 0, 1])
         self.assertEqual(len(peaks(prob, .95, 4)), 0)
 
+    def test_close_string_markers_are_not_suppressed_by_finger_spacing(self):
+        prob = np.zeros((SIZE, SIZE), np.float32); prob[20, 20] = .9; prob[20, 23] = .8
+        self.assertEqual(len(peaks(prob, .5, 6)), 1)
+        self.assertEqual(len(peaks(prob, .5, 6, 1)), 2)
+
+    def test_resolution_change_preserves_original_coordinates(self):
+        from chord_geometry import transform_points
+        from finger_fret_refine import extract
+        rgb = np.zeros((63, 101, 3), np.uint8)
+        _, a = letterbox(rgb); _, b = letterbox(rgb, 256)
+        old = np.r_[a, [[0, 0, 1]]]; new = np.r_[b, [[0, 0, 1]]]
+        to_base = (old @ np.linalg.inv(new))[:2]
+        point = np.array([[102, 100]])
+        expected = transform_points(point, to_base)
+        maps = np.zeros((1, 3, 256, 256), np.float32); maps[0, :, 100, 102] = 1
+        result = extract(maps, [.5] * 3, [2] * 3, [to_base])
+        for p in result[0]: np.testing.assert_allclose(p, expected, atol=1e-6)
+
+    def test_source_manifest_rejects_path_traversal_before_download(self):
+        from scripts.fetch_finger_fret import fetch
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory); manifest = root / 'source.json'
+            manifest.write_text(json.dumps({'source': 'https://github.com/LincLabUCCS/Albert', 'revision': '0' * 40,
+                'files': [{'path': '../outside.jpg', 'size': 1, 'sha256': '0' * 64, 'git_blob': '0' * 40}]}))
+            with self.assertRaises(ValueError): fetch(manifest, root / 'raw')
+            self.assertFalse((root / 'raw').exists())
+
 
 @unittest.skipUnless(importlib.util.find_spec('torch'), 'Optional training environment')
 class HeatmapTests(unittest.TestCase):
@@ -116,6 +146,12 @@ class HeatmapTests(unittest.TestCase):
         b = masked_loss(logits, target + (1 - mask) * 99, mask)
         self.assertTrue(torch.isfinite(a)); torch.testing.assert_close(a, b)
         a.backward()
+        valid[:] = False; valid[0, 1, -1] = True; points[0, 1, -1] = torch.tensor([10, 20])
+        target, _ = heatmaps(points, valid, size=256, sigma=2)
+        self.assertEqual(float(target[0, 1, 20, 10]), 1)
+        valid[:] = False
+        target, mask = heatmaps(points, valid, size=256, sigma=2)
+        self.assertEqual(float(target.sum() + mask.sum()), 0)
 
 
 if __name__ == '__main__':

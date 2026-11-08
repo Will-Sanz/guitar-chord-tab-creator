@@ -167,6 +167,18 @@ def score(data, work):
                        'probabilities': probability[j].tolist()} for j, i in enumerate(ids))
     save('test_predictions.json', ledger)
     save('test_results.json', result)
+    existing(work, ROOT)
+
+
+def existing(work, output):
+    import torch
+    output = Path(output)
+
+    def save(name, value):
+        (output / name).write_text(json.dumps(value, indent=2) + '\n')
+
+    predictor = FingerFretPredictor(output / 'selected_pose.pt')
+    state, _ = chords.load(output / 'geometry_chords.npz')
 
     # Existing-source frames were selected before training; keep every frame/unknown.
     work = Path(work); holds = json.loads((ROOT / 'feasibility_selection.json').read_text())
@@ -245,21 +257,22 @@ def score(data, work):
                          'rgb_reference_median_ms': float(np.median(rgb_timings)), 'rgb_reference_p95_ms': float(np.percentile(rgb_timings, 95)),
                          'includes': 'Frame grayscale conversion, board feature tracking/RANSAC, ROI color conversion/letterbox, U-Net, peak decoding, calibrated geometry/head and candidate mapping',
                          'excludes': 'Video/camera capture, hand detection, calibration startup and temporal smoothing; not capture-to-decision latency.'})
-    save('artifacts.json', {'pose_sha256': sha256(ROOT / 'selected_pose.pt'), 'semantic_head_sha256': sha256(ROOT / 'geometry_chords.npz'),
+    save('artifacts.json', {'pose_sha256': sha256(output / 'selected_pose.pt'), 'semantic_head_sha256': sha256(output / 'geometry_chords.npz'),
                             'pose_code_sha256': sha256('finger_fret_pose.py'), 'geometry_code_sha256': sha256('finger_fret_geometry.py'),
                             'chord_code_sha256': sha256('finger_fret_chords.py'), 'runner_sha256': sha256(__file__),
                             'parameters': sum(p.numel() for p in predictor.model.parameters()), 'numpy': np.__version__, 'opencv': cv2.__version__})
-    print(json.dumps(json.loads((ROOT / 'test_results.json').read_text())), flush=True)
     print(json.dumps(result), flush=True)
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('command', choices=('calibrate', 'score'))
+    parser.add_argument('command', choices=('calibrate', 'score', 'existing'))
     parser.add_argument('--data', default='scratch/finger_fret_20261108/prepared')
     parser.add_argument('--work', default='scratch/finger_fret_20261108')
     args = parser.parse_args()
     if args.command == 'calibrate':
         calibrate(args.data)
-    else:
+    elif args.command == 'score':
         score(args.data, args.work)
+    else:
+        existing(args.work, ROOT)

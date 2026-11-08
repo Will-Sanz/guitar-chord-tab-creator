@@ -19,16 +19,19 @@ LIMITS = (4, 20, 6)
 MAX_POINTS = max(LIMITS)
 TOLERANCES = (5, 3, 3)
 ARCHITECTURE = 'assignment_unet16_guitar_union3_128_v1'
+ARCHITECTURE_256 = 'assignment_unet16_guitar_union3_256_v1'
 
 
-def letterbox(rgb):
+def letterbox(rgb, size=SIZE):
     if not isinstance(rgb, np.ndarray) or rgb.dtype != np.uint8 or rgb.ndim != 3 or rgb.shape[2] != 3 or not rgb.size:
         raise ValueError('Expected nonempty uint8 RGB image')
+    if type(size) is not int or size not in (128, 256):
+        raise ValueError('Supported model sizes are 128 and 256')
     h, w = rgb.shape[:2]
-    scale = SIZE / max(h, w)
+    scale = size / max(h, w)
     nw, nh = max(1, round(w * scale)), max(1, round(h * scale))
-    left, top = (SIZE - nw) // 2, (SIZE - nh) // 2
-    result = np.full((SIZE, SIZE, 3), (124, 116, 104), np.uint8)
+    left, top = (size - nw) // 2, (size - nh) // 2
+    result = np.full((size, size, 3), (124, 116, 104), np.uint8)
     result[top:top + nh, left:left + nw] = np.asarray(Image.fromarray(rgb).resize((nw, nh), Image.Resampling.BILINEAR))
     return result, np.array([[nw / w, 0, left], [0, nh / h, top]], np.float32)
 
@@ -169,12 +172,16 @@ def network():
     return GuitarUNet()
 
 
-def heatmaps(points, valid):
+def heatmaps(points, valid, size=SIZE, sigma=1.5):
     import torch
-    axis = torch.arange(SIZE, device=points.device, dtype=torch.float32)
+    keep = valid.any(dim=(0, 1))
+    if not keep.any():
+        return points.new_zeros((*points.shape[:2], size, size)), points.new_zeros((*points.shape[:2], 1, 1))
+    points, valid = points[:, :, keep], valid[:, :, keep]
+    axis = torch.arange(size, device=points.device, dtype=torch.float32)
     d = (axis[None, None, None, None, :] - points[..., 0, None, None]) ** 2
     d = d + (axis[None, None, None, :, None] - points[..., 1, None, None]) ** 2
-    maps = (torch.exp(-d / (2 * 1.5 ** 2)) * valid[..., None, None]).amax(2)
+    maps = (torch.exp(-d / (2 * sigma ** 2)) * valid[..., None, None]).amax(2)
     return maps, valid.any(2).float()[..., None, None]
 
 
@@ -183,12 +190,12 @@ def masked_loss(logits, target, mask):
     bce = torch.nn.functional.binary_cross_entropy_with_logits(logits, target, reduction='none', pos_weight=logits.new_tensor(20.))
     prob = logits.sigmoid()
     dice = 1 - (2 * (prob * target).sum((-2, -1)) + 1) / (prob.sum((-2, -1)) + target.sum((-2, -1)) + 1)
-    return (bce * mask).sum() / (mask.sum().clamp_min(1) * SIZE * SIZE) + (dice * mask[..., 0, 0]).sum() / mask.sum().clamp_min(1)
+    return (bce * mask).sum() / (mask.sum().clamp_min(1) * logits.shape[-2] * logits.shape[-1]) + (dice * mask[..., 0, 0]).sum() / mask.sum().clamp_min(1)
 
 
 def peaks(prob, threshold, limit, min_distance=4):
-    if (prob.shape != (SIZE, SIZE) or not np.isfinite(prob).all() or not 0 <= threshold <= 1
-            or type(min_distance) is not int or not 1 <= min_distance <= 4 or type(limit) is not int or limit < 1):
+    if (prob.shape not in ((128, 128), (256, 256)) or not np.isfinite(prob).all() or not 0 <= threshold <= 1
+            or type(min_distance) is not int or not 1 <= min_distance <= 8 or type(limit) is not int or limit < 1):
         raise ValueError('Invalid probability map or threshold')
     width = 3 if min_distance < 2 else 5
     local = (prob == cv2.dilate(prob, np.ones((width, width), np.uint8))) & (prob >= threshold)
@@ -236,12 +243,12 @@ def evaluate(maps, points, valid, thresholds=None):
     return output, chosen
 
 
-def infer_maps(model, images):
+def infer_maps(model, images, batch_size=16):
     import torch
     model.eval(); output = []
     with torch.inference_mode():
-        for start in range(0, len(images), 16):
-            x = torch.from_numpy(images[start:start + 16].transpose(0, 3, 1, 2).copy()).float() / 255
+        for start in range(0, len(images), batch_size):
+            x = torch.from_numpy(images[start:start + batch_size].transpose(0, 3, 1, 2).copy()).float() / 255
             output.append(model(x).sigmoid().cpu().numpy())
     return np.concatenate(output)
 
@@ -321,19 +328,20 @@ class FingerFretPredictor:
         torch.set_num_threads(4)
         payload = torch.load(checkpoint, map_location='cpu', weights_only=True)
         meta, state = payload['metadata'], payload['state_dict']
-        if meta.get('architecture') != ARCHITECTURE or meta.get('size') != SIZE or meta.get('channels') != list(CHANNELS):
+        sizes = {ARCHITECTURE: 128, ARCHITECTURE_256: 256}
+        if meta.get('architecture') not in sizes or meta.get('size') != sizes[meta['architecture']] or meta.get('channels') != list(CHANNELS):
             raise ValueError('Unsupported geometry checkpoint')
         if len(meta.get('thresholds', [])) != 3 or not all(np.isfinite(v) and 0 <= v <= 1 for v in meta['thresholds']):
             raise ValueError('Invalid peak thresholds')
         distances = meta.get('peak_distances', [4, 4, 4])
-        if len(distances) != 3 or not all(type(v) is int and 1 <= v <= 4 for v in distances):
+        if len(distances) != 3 or not all(type(v) is int and 1 <= v <= 8 for v in distances):
             raise ValueError('Invalid peak separation')
         if not all(isinstance(v, torch.Tensor) and torch.isfinite(v).all() for v in state.values()):
             raise ValueError('Nonfinite geometry checkpoint')
         self.model = network(); self.model.load_state_dict(state, strict=True); self.model.eval(); self.metadata = meta
 
     def predict_rgb(self, rgb):
-        canvas, matrix = letterbox(rgb)
+        canvas, matrix = letterbox(rgb, self.metadata['size'])
         maps = infer_maps(self.model, canvas[None])[0]
         inverse = cv2.invertAffineTransform(matrix)
         result = {}
