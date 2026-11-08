@@ -1,0 +1,3 @@
+Caching train/validation features; no test forward passes
+frozen: selected 30, validation macro F1 0.7215
+finetuned: selected 15, validation macro F1 0.7634

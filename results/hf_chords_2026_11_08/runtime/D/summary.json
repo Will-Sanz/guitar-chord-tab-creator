@@ -1,0 +1,74 @@
+{
+  "source": "data/recorded_strums/clips/D_strum3.mp4",
+  "frames": 74,
+  "fps": 30.0,
+  "accepted_frames": 74,
+  "elapsed_seconds": 4.379067542031407,
+  "processing_fps_including_encoding": 16.898574705626054,
+  "window_frames": 1,
+  "roi": [
+    0.45,
+    0.1,
+    0.83,
+    0.73
+  ],
+  "supported_chords": [
+    "C",
+    "G",
+    "D"
+  ],
+  "chord_accuracy": null,
+  "note": "Unlabeled video: runtime demonstration only, not accuracy evidence. Output is silent and nominal constant frame rate.",
+  "model_type": "supervised_mobilenet_v2",
+  "model_sha256": "b898b4c6b4d397209bd6e4926349b2aad1d3b2885a32676bc205ed8401e61c10",
+  "model_metadata": {
+    "architecture": "torchvision.mobilenet_v2.linear_3",
+    "labels": [
+      "C",
+      "G",
+      "D"
+    ],
+    "preprocessing": {
+      "size": 224,
+      "resize": "Pillow bilinear, fit, round, center pad",
+      "padding_rgb": [
+        124,
+        116,
+        104
+      ],
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ],
+      "color": "RGB"
+    },
+    "input": "hand",
+    "dataset": "dduka/guitar-chords",
+    "revision": "4781653699f22293e7ee6109871565595737b1a5",
+    "training_field_of_view": "Complete supplied image; no bounding boxes or finger/fret annotations provided",
+    "seed": 581,
+    "weights_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+    "manifest_sha256": "417a68e1c6002f2ccb8976ad881e65697b9e1d5688ec6e7f9ccd919d1c057509",
+    "inputs_sha256": "09ccffaa429f42dc15ea2d74df36402e5f01e597a688d83a99f13be6dd1972f4",
+    "train_images": 193,
+    "valid_images": 87,
+    "weighting": "Equal class then source/capture-group weight; date-named frame sequence shares one group; person identity unresolved",
+    "torch": "2.14.1",
+    "torchvision": "0.29.2",
+    "code_sha256": {
+      "hf_chords_experiment.py": "b0bcd57e8ad59c53dd102462b40c1e812e4ebcee680e7500fca3a93d6ea15fe3",
+      "supervised_model.py": "ddd431aab7d55eab10c050b247682501a929c48ee2e44b7700602427b673c737",
+      "supervised_train.py": "e596eede82d7bcdc3e913a6005dfa0f741b52b15dbbdf5156988511b3f146fdb",
+      "core.py": "f35fa9fe7175ed69f87fadb5e3c09b25a79e39da474fc7877ba7d59da4c1356a"
+    },
+    "stage": "finetuned",
+    "selected_epoch": 15
+  },
+  "min_max_softmax": 0
+}

@@ -7,6 +7,13 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [November 8 Hugging Face follow-up](results/hf_chords_2026_11_08/README.md)
+trains frozen-feature and fine-tuned MobileNetV2 models on cleaned C/G/D images.
+Fine-tuning gets **31/43 supplied dataset images (72.1%)**, but only **15/30**
+existing tutorial-development holds: C improves to 9/10 while G falls to 0/10.
+The new checkpoints are runnable experiments; the reference/default is retained.
+Dataset person/video independence is unresolved.
+
 The [completed supervised C/G/D pilot](results/supervised_chords_v1/README.md) uses
 51 reformed training holds from four instructors and 30 development holds from
 two other instructors. Initial fine-tuning gets **17/30 holds, macro F1 .452,

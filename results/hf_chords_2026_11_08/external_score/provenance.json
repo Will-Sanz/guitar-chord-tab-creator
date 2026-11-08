@@ -1,0 +1,8 @@
+{
+  "fit": "results/hf_chords_2026_11_08/fit",
+  "split": "external",
+  "external": "scratch/supervised_data_crop_v1",
+  "manifest_sha256": "5bda3ae96e9bc8ddea01e8ea5561be1ed660b1425c068538c3ad660b33b68561",
+  "inputs_sha256": "34756ec1f2466a978b79c7b94987b02559bf47e2639ba0c1adffa70089dea306",
+  "note": "Exploratory exposed development; person/source independence of Hugging Face collection is unresolved."
+}
