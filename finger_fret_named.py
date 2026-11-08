@@ -21,8 +21,8 @@ CHANNELS = (*FINGERS, 'fret_references', 'low_E', 'A', 'D', 'G', 'B', 'high_E')
 HEAD_ARCHITECTURE = 'ordered_finger_board30_softmax4_v1'
 
 
-def save(name, data):
-    (ROOT / name).write_text(json.dumps(data, indent=2) + '\n')
+def save(name, data, root=ROOT):
+    (Path(root) / name).write_text(json.dumps(data, indent=2) + '\n')
 
 
 def prepare(base_data, raw, output):
@@ -63,7 +63,7 @@ def load(data, base_data):
     return images, points, valid, rows, provenance
 
 
-def named_network(initial=None):
+def named_network(initial=None, assignment=None):
     import torch
     from torch import nn
     from finger_fret_pose import FingerFretPredictor
@@ -73,10 +73,23 @@ def named_network(initial=None):
             super().__init__()
             self.backbone = FingerFretPredictor(initial).model if initial else network()
             previous = self.backbone.output[0].weight.detach().clone()
+            if assignment:
+                state = torch.load(assignment, map_location='cpu', weights_only=True)
+                supplied = {k: v for k, v in state.items() if not k.startswith('output.')}
+                expected = {k: v for k, v in self.backbone.state_dict().items() if not k.startswith('output.')}
+                if supplied.keys() != expected.keys() or any(v.shape != expected[k].shape or not torch.isfinite(v).all() for k, v in supplied.items()):
+                    raise ValueError('Assignment backbone does not match')
+                previous = state['output.0.weight']
+                if previous.shape != (21, 16, 3, 3) or not torch.isfinite(previous).all():
+                    raise ValueError('Invalid assignment anatomical head')
+                self.backbone.load_state_dict(supplied, strict=False)
             self.backbone.output = nn.Identity()
             self.markers = nn.Conv2d(16, 11, 3, padding=1, bias=False)
             self.availability = nn.Linear(16, 10)
-            if initial:
+            if assignment:
+                with torch.no_grad():
+                    self.markers.weight[:4].copy_(previous[[8, 12, 16, 20]])
+            elif initial:
                 with torch.no_grad():
                     self.markers.weight[:4].copy_(previous[0].expand(4, -1, -1, -1))
                     self.markers.weight[4].copy_(previous[1])
@@ -212,14 +225,15 @@ def calibrate(maps, availability, points, valid):
     return thresholds, distance, localization(predictions, points, valid)
 
 
-def train(data, base_data):
+def train(data, base_data, output=ROOT, assignment=None):
     import torch
     from supervised_train import cpu_state, seed_all
-    if (ROOT / 'pose.pt').exists():
+    output = Path(output); output.mkdir(parents=True, exist_ok=True)
+    if (output / 'pose.pt').exists():
         raise FileExistsError('Named checkpoint already exists')
     seed_all(581); torch.set_num_threads(2)
     images, points, valid, rows, provenance = load(data, base_data)
-    model = named_network(BASE / 'selected_pose.pt'); torch.set_num_threads(2)
+    model = named_network(None if assignment else BASE / 'selected_pose.pt', assignment); torch.set_num_threads(2)
     optimizer = torch.optim.AdamW(model.parameters(), lr=.001, weight_decay=.0001)
     ti = np.array([i for i, r in enumerate(rows) if r['split'] == 'train'])
     vi = np.array([i for i, r in enumerate(rows) if r['split'] == 'valid'])
@@ -251,10 +265,11 @@ def train(data, base_data):
                 best = score
                 metadata = {'architecture': ARCHITECTURE, 'channels': list(CHANNELS), 'size': 128, 'selected_epoch': epoch,
                             'thresholds': thresholds, 'fret_distance': distance, 'validation': metric, 'data': provenance,
-                            'initial_pose_sha256': sha256(BASE / 'selected_pose.pt'), 'code_sha256': sha256(__file__),
+                            'initial_pose_sha256': None if assignment else sha256(BASE / 'selected_pose.pt'),
+                            'assignment_sha256': sha256(assignment) if assignment else None, 'code_sha256': sha256(__file__),
                             'seed': 581, 'threads': 2, 'warning': 'Provisional source row identities and usable markers; no verified pad contacts.'}
-                torch.save({'metadata': metadata, 'state_dict': cpu_state(model)}, ROOT / 'pose.pt')
-        history.append(entry); save('history.json', history); print(json.dumps(entry), flush=True)
+                torch.save({'metadata': metadata, 'state_dict': cpu_state(model)}, output / 'pose.pt')
+        history.append(entry); save('history.json', history, output); print(json.dumps(entry), flush=True)
 
 
 class NamedPredictor:
@@ -289,6 +304,8 @@ if __name__ == '__main__':
     parser.add_argument('--data', default='scratch/finger_fret_20261108/prepared_named')
     parser.add_argument('--base-data', default='scratch/finger_fret_20261108/prepared')
     parser.add_argument('--raw', default='scratch/finger_fret_20261108/albert_data')
+    parser.add_argument('--output', default=str(ROOT))
+    parser.add_argument('--assignment')
     args = parser.parse_args()
     if args.command == 'prepare': prepare(args.base_data, args.raw, args.data)
-    else: train(args.data, args.base_data)
+    else: train(args.data, args.base_data, args.output, args.assignment)

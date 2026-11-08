@@ -1,0 +1,9 @@
+# Anatomical initialization comparison — before test-score inspection
+
+The named-marker pilot's coordinate-only head gets 22/24 validation target chords with annotated markers, but 15/24 with detected markers and annotated references; it fails the D recall guard. That validation gap motivates one final initialization comparison. Test-score logs for all variants remain unread.
+
+Use the same identified 11-map / 10-availability architecture, prepared originals, source groups, crops, augmentation, seed, 20-epoch schedule, losses, decoder selection and coordinate-only 30-feature head as the guitar-initialized named pilot. Initialize the encoder/decoder from the user's read-only assignment checkpoint and copy its index/middle/ring/little fingertip output filters (joints 8/12/16/20) into the four corresponding heads. Fret/string and marker-availability heads start fresh. Compare with the named pilot initialized from the guitar anonymous-marker model. This tests anatomical initialization after retaining individual labels; it differs from the earlier anonymous-head initialization comparison.
+
+The assignment remains unchanged and its weights are loaded with restricted deserialization. The source finger-row convention remains provisional (ten training and two validation audit photos). No pad-contact labels, anatomical knuckles or occluded contact coordinates are manufactured. Keep the original coarse localization tolerances and count wrong identities, missing and false markers.
+
+Fit/select the chord head using only training/validation as before. Require current RGB validation G >=2/9 and D >=8/9 before considering a replacement; optimize C among candidates passing that guard. Freeze the final model/head selection before unsealing any test scores. Do not change models or thresholds afterward. A small scene-grouped photo test and design footage cannot establish the full per-player/live-video acceptance criteria or verified physical contacts.

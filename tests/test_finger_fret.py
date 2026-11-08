@@ -70,6 +70,29 @@ class CalibratedBoardTests(unittest.TestCase):
 
 
 class PointExtractionTests(unittest.TestCase):
+    def test_named_subpixel_peak_and_partial_string_fit(self):
+        from finger_fret_named import recover_strings, single_peak
+        yy, xx = np.mgrid[:128, :128]
+        probability = np.exp(-((xx - 30.25) ** 2 + (yy - 40.4) ** 2) / (2 * 1.5 ** 2)).astype(np.float32)
+        np.testing.assert_allclose(single_peak(probability)[:2], [30.25, 40.4], atol=1e-4)
+        measured = np.c_[np.full(6, 110), [10, 20, 31, 41, 51, 61]].astype(float)
+        valid = np.array([1, 0, 1, 0, 0, 1], bool)
+        reconstructed = recover_strings(measured, valid)
+        np.testing.assert_array_equal(reconstructed[valid], measured[valid])
+        np.testing.assert_allclose(reconstructed, measured, atol=1)
+        self.assertIsNone(recover_strings(measured, np.array([1, 0, 0, 0, 0, 0], bool)))
+        self.assertIsNone(recover_strings(np.zeros((6, 2)), np.ones(6, bool)))
+
+    def test_named_features_preserve_digit_identity_without_inventing_missing_finger(self):
+        from finger_fret_named import features
+        fingers = np.array([[90, 52], [70, 36], [50, 28], [0, 0]])
+        present = np.array([1, 1, 1, 0], bool)
+        strings = np.c_[np.full(6, 110), np.arange(6) * 8 + 20]
+        frets = np.array([[90, 20], [70, 20], [50, 20]])
+        x, ok = features(fingers, present, frets, strings, np.ones(6, bool))
+        y, other_ok = features(fingers[[1, 0, 2, 3]], present, frets, strings, np.ones(6, bool))
+        self.assertTrue(ok and other_ok); self.assertEqual(x.shape, (30,)); self.assertFalse(np.allclose(x, y))
+        np.testing.assert_array_equal(x[9:12], [0, 0, 0])
     def test_semantic_features_use_relative_geometry_and_fail_on_missing_grid(self):
         from finger_fret_chords import geometry_features, predict
         strings = np.c_[np.full(6, 110), np.arange(6) * 8 + 20]
@@ -132,6 +155,36 @@ class PointExtractionTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('torch'), 'Optional training environment')
 class HeatmapTests(unittest.TestCase):
+    def test_assignment_tip_filters_transfer_to_named_heads_without_changing_source(self):
+        import torch
+        from finger_fret_pose import network
+        from finger_fret_named import named_network
+        from supervised_model import sha256
+        old = network(); old.output[0] = torch.nn.Conv2d(16, 21, 3, padding=1, bias=False)
+        with torch.no_grad():
+            for i in range(21): old.output[0].weight[i].fill_(i / 21)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'assignment.pt'; torch.save(old.state_dict(), path); before = sha256(path)
+            new = named_network(assignment=path)
+            np.testing.assert_allclose(new.markers.weight[:4, 0, 0, 0].detach().numpy(), np.array([8, 12, 16, 20]) / 21)
+            self.assertEqual(sha256(path), before)
+
+    def test_ordered_head_balances_originals_across_unequal_duplicate_views(self):
+        from finger_fret_chords import fit, load, predict
+        labels = ['C', 'G', 'D', 'F']; rows = []; xs = []; weights = []
+        for j, count in enumerate([1, 2, 3, 4]):
+            x = np.zeros(30, np.float32); x[j] = 1
+            for _ in range(count): xs.append(x); rows.append({'chord': labels[j]}); weights.append(1 / count)
+        validation = np.zeros((4, 30), np.float32); validation[:, :4] = np.eye(4)
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'head.npz'
+            state, meta = fit(np.stack(xs), np.ones(len(xs), bool), rows, validation, np.ones(4, bool),
+                [{'chord': label} for label in labels], path, architecture='ordered_finger_board30_softmax4_v1',
+                sample_weights=np.array(weights), minimum_recall={'G': 1., 'D': 1.})
+            self.assertTrue(meta['guard_passed']); np.testing.assert_allclose(state['mean'][:4], .25, atol=1e-6)
+            loaded, _ = load(path); pred, _ = predict(validation, np.ones(4, bool), loaded)
+            self.assertEqual(pred.tolist(), [0, 1, 2, 3])
+
     def test_invalid_targets_do_not_create_peaks_or_change_loss(self):
         import torch
         from finger_fret_pose import MAX_POINTS, heatmaps, masked_loss, network
