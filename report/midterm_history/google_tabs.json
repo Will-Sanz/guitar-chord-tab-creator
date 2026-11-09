@@ -238,8 +238,88 @@
     },
     {
       "index": 47,
-      "tabId": "t.aww79r9wjo9r",
-      "title": "47 · Direct 3D output probe"
+      "title": "47 · Direct 3D output probe",
+      "tabId": "t.aww79r9wjo9r"
+    },
+    {
+      "index": 48,
+      "title": "48 · 3D linear3",
+      "tabId": "t.31cdfho85gr"
+    },
+    {
+      "index": 49,
+      "title": "49 · 3D rbf3",
+      "tabId": "t.8bxphqkxz5q5"
+    },
+    {
+      "index": 50,
+      "title": "50 · 3D rbf4",
+      "tabId": "t.pqm7ck8d4bwt"
+    },
+    {
+      "index": 51,
+      "title": "51 · 2D + 3D linear3",
+      "tabId": "t.y2szfpmv48r"
+    },
+    {
+      "index": 52,
+      "title": "52 · 2D + 3D rbf3 primary",
+      "tabId": "t.hjzr75yi9hx1"
+    },
+    {
+      "index": 53,
+      "title": "53 · 2D + 3D rbf4",
+      "tabId": "t.jfpncqr2y7tb"
+    },
+    {
+      "index": 54,
+      "title": "54 · Augmented linear3",
+      "tabId": "t.ritgr6r37wss"
+    },
+    {
+      "index": 55,
+      "title": "55 · Augmented rbf3 primary",
+      "tabId": "t.1hhuzqkvda1z"
+    },
+    {
+      "index": 56,
+      "title": "56 · Augmented rbf4",
+      "tabId": "t.teicm22h6apl"
+    },
+    {
+      "index": 57,
+      "title": "57 · Tutorial C source audit",
+      "tabId": "t.7svmbidysnlp"
+    },
+    {
+      "index": 58,
+      "title": "58 · Four fingers linear3",
+      "tabId": "t.v4gcsqec8q6n"
+    },
+    {
+      "index": 59,
+      "title": "59 · Four fingers rbf3 primary",
+      "tabId": "t.kvao55x29aiu"
+    },
+    {
+      "index": 60,
+      "title": "60 · Four fingers rbf4",
+      "tabId": "t.mfjpqdkxkusf"
+    },
+    {
+      "index": 61,
+      "title": "61 · Three fingers linear3",
+      "tabId": "t.ulmqja4t1x74"
+    },
+    {
+      "index": 62,
+      "title": "62 · Three fingers rbf3",
+      "tabId": "t.pnbegev80a3w"
+    },
+    {
+      "index": 63,
+      "title": "63 · Three fingers rbf4",
+      "tabId": "t.pxc15mj2njvz"
     }
   ]
 }

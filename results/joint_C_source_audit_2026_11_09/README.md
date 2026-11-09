@@ -1,3 +1,9 @@
+# Source-label follow-up
+
+The cached source record marks per-hold labels as sequence-plus-visible-shape judgments,with no on-screen per-hold chord labels and no human contact verification. Its video-only local copy has no audio stream,so sounded pitch cannot be checked from that file. The cached primary transcript names a G/C/D drill; that does not establish exact voicing or contact at every sampled time. A later,out-of-comparison section discusses moving a C shape up the neck for D,illustrating why intrinsic finger shape alone cannot determine absolute chord pitch without fretboard position. No Cadd9 or other alternative label is confirmed here. Original labels,denominators and every old score are preserved. The source was already provisional; this follow-up strengthens the need for independent voicing/geometry checks rather than silently relabeling model errors.
+
+[Primary lesson](https://www.youtube.com/watch?v=0WDpX60wC9Y). Cached source video/transcript hashes remain local; no raw media or transcript is redistributed.
+
 # Tutorial C failure audit — source concentration
 
 The hybrid model gets all five C holds from anonymous tutorial source group1 and misses all five from group2. These are10 two-frame held-shape samples, correlated within two original recordings. The five misses should not be interpreted as five unrelated users or independent camera setups. No labels,held-out splits or model weights were changed.

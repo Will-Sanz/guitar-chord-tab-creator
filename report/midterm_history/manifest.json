@@ -532,6 +532,102 @@
         "results/joint_C_source_audit_2026_11_09/audit.json",
         "results/joint_hybrid_2026_11_09/tutorial_hold_predictions.json"
       ]
+    },
+    {
+      "index": 58,
+      "title": "58 \u00b7 Four fingers linear3",
+      "sources": [
+        "results/joint_fingers_four_2026_11_09/selection.json",
+        "results/joint_fingers_four_2026_11_09/reused_results.json",
+        "results/joint_fingers_four_2026_11_09/data_audit.json",
+        "results/joint_fingers_four_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_four_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_four_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
+    },
+    {
+      "index": 59,
+      "title": "59 \u00b7 Four fingers rbf3 primary",
+      "sources": [
+        "results/joint_fingers_four_2026_11_09/selection.json",
+        "results/joint_fingers_four_2026_11_09/reused_results.json",
+        "results/joint_fingers_four_2026_11_09/data_audit.json",
+        "results/joint_fingers_four_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_four_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_four_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
+    },
+    {
+      "index": 60,
+      "title": "60 \u00b7 Four fingers rbf4",
+      "sources": [
+        "results/joint_fingers_four_2026_11_09/selection.json",
+        "results/joint_fingers_four_2026_11_09/reused_results.json",
+        "results/joint_fingers_four_2026_11_09/data_audit.json",
+        "results/joint_fingers_four_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_four_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_four_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
+    },
+    {
+      "index": 61,
+      "title": "61 \u00b7 Three fingers linear3",
+      "sources": [
+        "results/joint_fingers_three_2026_11_09/selection.json",
+        "results/joint_fingers_three_2026_11_09/reused_results.json",
+        "results/joint_fingers_three_2026_11_09/data_audit.json",
+        "results/joint_fingers_three_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_three_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_three_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
+    },
+    {
+      "index": 62,
+      "title": "62 \u00b7 Three fingers rbf3",
+      "sources": [
+        "results/joint_fingers_three_2026_11_09/selection.json",
+        "results/joint_fingers_three_2026_11_09/reused_results.json",
+        "results/joint_fingers_three_2026_11_09/data_audit.json",
+        "results/joint_fingers_three_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_three_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_three_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
+    },
+    {
+      "index": 63,
+      "title": "63 \u00b7 Three fingers rbf4",
+      "sources": [
+        "results/joint_fingers_three_2026_11_09/selection.json",
+        "results/joint_fingers_three_2026_11_09/reused_results.json",
+        "results/joint_fingers_three_2026_11_09/data_audit.json",
+        "results/joint_fingers_three_2026_11_09/latency_all_variants.json",
+        "results/joint_fingers_three_2026_11_09/evaluation_freeze.json",
+        "results/joint_fingers_three_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md",
+        "results/joint_fingers_four_2026_11_09/PROTOCOL.md",
+        "joint_fingers_experiment.py"
+      ]
     }
   ],
   "source_sha256": {
@@ -645,9 +741,23 @@
     "results/joint_augmented_2026_11_09/recheck.py": "9a98485d24ded601e564f49e5a773149f1eb3d14e5dfa5c858ebe20796a38bf1",
     "results/joint_augmented_2026_11_09/PROTOCOL.md": "9d7a33b200f78f5398a6afe7bed987b64b7963923509417a1f91da95f6a2b6f0",
     "joint_augmented_experiment.py": "b441994a7c8cd120be016d13b49cf1756145dc86e9fca17bf87cd52ca5b11d87",
-    "results/joint_C_source_audit_2026_11_09/README.md": "dcd156e701163ed96b4c23d21e7812042155de62dd0b59bc73bcfcf6d323d178",
-    "results/joint_C_source_audit_2026_11_09/audit.json": "a27a22e100f1b91e2476b7fe679487755220accf69e30d3570641ce09c341066",
-    "results/joint_hybrid_2026_11_09/tutorial_hold_predictions.json": "e2c654958c4254098a94908bf6ca96e2c7895cdcbee8a955eebfa55a681ff439"
+    "results/joint_C_source_audit_2026_11_09/README.md": "8aadd2bf50da6fb8d6f2886ecca8745db71199206b1a40f775a34237b2226bb5",
+    "results/joint_C_source_audit_2026_11_09/audit.json": "321277e6208232e77705d955d0ac4578a0acfedaf3275b2c58e3d47c9580841f",
+    "results/joint_hybrid_2026_11_09/tutorial_hold_predictions.json": "e2c654958c4254098a94908bf6ca96e2c7895cdcbee8a955eebfa55a681ff439",
+    "results/joint_fingers_four_2026_11_09/selection.json": "00447791fb323e2d21b6f084021ead37d8c6e616a42b8e6d3ecd6e7aa4a8f27d",
+    "results/joint_fingers_four_2026_11_09/reused_results.json": "89837c21a9b21bf3845694a56d53199421711762ac919610f69ed075b06c16c6",
+    "results/joint_fingers_four_2026_11_09/data_audit.json": "403e09c8575d487dc179cd55051330b6c3d8fb9d48d5ad8bd1593ff6aa375aa2",
+    "results/joint_fingers_four_2026_11_09/latency_all_variants.json": "7832792659a2e17c22b7dc7a709c4c9a02924b252bac741169cd6c2c3de2894d",
+    "results/joint_fingers_four_2026_11_09/evaluation_freeze.json": "7acf5906fb926c3528efbb163b2c90610d9a5ee5eed7597905cf3e2155bc310b",
+    "results/joint_fingers_four_2026_11_09/recheck.py": "9a98485d24ded601e564f49e5a773149f1eb3d14e5dfa5c858ebe20796a38bf1",
+    "results/joint_fingers_four_2026_11_09/PROTOCOL.md": "aae3f1dd9cc508e56b7280416b0852b643609f1d968014dd27998d03f56ed993",
+    "joint_fingers_experiment.py": "773348618d6562f6097e993ffd4a5a1aa6ce78adb800801b4dc5de88054498df",
+    "results/joint_fingers_three_2026_11_09/selection.json": "52fab5fc7000f8fc5ba8bb0da640aab37dac331e459e71aa7c52818154cacd94",
+    "results/joint_fingers_three_2026_11_09/reused_results.json": "90cb02ed18f1a649511cf7d591455157aa1d9e68fa990180a7fc17a21376670e",
+    "results/joint_fingers_three_2026_11_09/data_audit.json": "4a1ebd850738ffeb6a472ebd04114ec10041c366da4638973b204bac36c3dc4d",
+    "results/joint_fingers_three_2026_11_09/latency_all_variants.json": "304ccd7325735aee2c50046a5a37fb1541362b115c0060397e289133647f4832",
+    "results/joint_fingers_three_2026_11_09/evaluation_freeze.json": "7acf5906fb926c3528efbb163b2c90610d9a5ee5eed7597905cf3e2155bc310b",
+    "results/joint_fingers_three_2026_11_09/recheck.py": "9a98485d24ded601e564f49e5a773149f1eb3d14e5dfa5c858ebe20796a38bf1"
   },
   "doc_id": "1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q"
 }

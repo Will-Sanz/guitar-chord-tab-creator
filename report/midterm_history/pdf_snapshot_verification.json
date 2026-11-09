@@ -1,0 +1,21 @@
+{
+  "file": "report/midterm_history/archive_20261109_updated.pdf",
+  "pages": 339,
+  "bytes": 4905321,
+  "sha256": "8fd118028e6551db85666dfec9cd445efb1e013ec64e3cb1f53eed4112346b0b",
+  "native_Google_Docs_export": true,
+  "tabs": 64,
+  "native_tables": 242,
+  "all_tab_text_readback_verified": true,
+  "visually_inspected_pages": [
+    1,
+    4,
+    261,
+    262,
+    263,
+    305
+  ],
+  "representative_layout_checks": "Main summary,baseline table,leading-model introduction,continued pinned CV header,threshold table,full comparison tables,and rejected working-finger primary. No clipping/overlap in these inspected pages. Entire339-page archive not visually inspected.",
+  "original_201_page_snapshot_preserved": "report/midterm_history/archive_20261109.pdf",
+  "submission_status": "Working archive and report draft; not submitted,not a concise final course submission."
+}

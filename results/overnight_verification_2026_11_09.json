@@ -1,0 +1,100 @@
+{
+  "verified_at_utc": "2026-11-09T08:21:09.927480+00:00",
+  "families": [
+    {
+      "family": "joint_graph",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_affine",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_world",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_hybrid",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_augmented",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_fingers_four",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    },
+    {
+      "family": "joint_fingers_three",
+      "ok": true,
+      "variants": [
+        "linear3",
+        "rbf3",
+        "rbf4"
+      ],
+      "reused_frames_each": 143,
+      "tutorial_holds_each": 30,
+      "default_changed": false
+    }
+  ],
+  "fitted_heads_recounted": 21,
+  "latest_app_tests": 140,
+  "optional_skips": 20,
+  "working_finger_tests_both_environments": true,
+  "original_assignment_files_unchanged": 25221,
+  "original_critical_hashes_match": true,
+  "no_original_environment_modification": true,
+  "raw_media_not_committed": true,
+  "no_GUI_camera_or_submission": true,
+  "default_changed": false,
+  "CLI_smoke_reproduces_exact_cached_C_scores": true
+}

@@ -1,0 +1,42 @@
+{
+  "variants": {
+    "linear3": {
+      "raw": {
+        "median_ms": 40.01502104802057,
+        "p95_ms": 42.61275005992502
+      },
+      "combined": {
+        "median_ms": 70.52839599782601,
+        "p95_ms": 74.65499132522382
+      }
+    },
+    "rbf3": {
+      "raw": {
+        "median_ms": 39.794874959625304,
+        "p95_ms": 42.52183714415878
+      },
+      "combined": {
+        "median_ms": 70.96045854268596,
+        "p95_ms": 75.04395459545776
+      }
+    },
+    "rbf4": {
+      "raw": {
+        "median_ms": 40.08222895208746,
+        "p95_ms": 44.96556048979982
+      },
+      "combined": {
+        "median_ms": 71.25031255418435,
+        "p95_ms": 75.77535801683551
+      }
+    }
+  },
+  "fields": 10,
+  "warmup": 10,
+  "iterations_per_variant_mode": 100,
+  "torch_threads": 4,
+  "opencv_threads": 2,
+  "ort_threads": 2,
+  "benchmark_code_sha256": "38b06a2bb359bd0c85d7d1de05835e18d0a2a5fabe33437941693fee26045919",
+  "scope": "Raw includes hand detection,21joint estimation,graph and classifier; combined addsRGB+Crescue. No capture,setup,smoothing or actual chord-change response."
+}

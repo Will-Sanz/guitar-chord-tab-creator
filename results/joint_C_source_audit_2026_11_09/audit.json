@@ -18,5 +18,9 @@
   "private_montage_sha256": "2dd969457a45b3612eccb82c507c55b8cbec878d25c3896ea9b14612fcff38dd",
   "relabeling_performed": false,
   "joint_or_contact_ground_truth": false,
-  "limits": "Static visual inspection, two source-correlated groups, no controlled cause isolation, no verified finger-pad/string/fret labels."
+  "limits": "Static visual inspection, two source-correlated groups, no controlled cause isolation, no verified finger-pad/string/fret labels.",
+  "source_labels_provisional": true,
+  "local_source_video_has_audio": false,
+  "alternative_C_voicing_confirmed": false,
+  "labels_and_scores_unchanged": true
 }

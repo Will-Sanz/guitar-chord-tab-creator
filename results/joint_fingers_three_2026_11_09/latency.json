@@ -1,0 +1,21 @@
+{
+  "joint_graph_raw": {
+    "median_ms": 39.715083490591496,
+    "p95_ms": 41.50238537113182
+  },
+  "combined": {
+    "median_ms": 69.17493749642745,
+    "p95_ms": 73.48630799679086
+  },
+  "rgb": {
+    "median_ms": 29.20033346163109,
+    "p95_ms": 31.712695182068273
+  },
+  "warmup": 10,
+  "iterations": 100,
+  "fields": 10,
+  "torch_threads": 4,
+  "opencv_threads": 2,
+  "ort_threads": 2,
+  "scope": "Joint detector+21 joints+graph+primary classifier; combined addsRGB+Crescue. No capture,setup,smoothing or physical contact calibration."
+}
