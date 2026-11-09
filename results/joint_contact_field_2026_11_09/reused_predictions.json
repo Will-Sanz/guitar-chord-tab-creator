@@ -1,0 +1,4006 @@
+[
+  {
+    "frame_id": "f0030_v0",
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.43408888578414917,
+      0.3655327260494232,
+      0.20037835836410522
+    ],
+    "rgb_probabilities": [
+      0.03662368282675743,
+      0.26348984241485596,
+      0.6998864412307739
+    ],
+    "combined_probabilities": [
+      0.03662368282675743,
+      0.26348984241485596,
+      0.6998864412307739
+    ]
+  },
+  {
+    "frame_id": "f0031_v0",
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4879678785800934,
+      0.4075291156768799,
+      0.10450298339128494
+    ],
+    "rgb_probabilities": [
+      0.14926032721996307,
+      0.13091817498207092,
+      0.7198214530944824
+    ],
+    "combined_probabilities": [
+      0.14926032721996307,
+      0.13091817498207092,
+      0.7198214530944824
+    ]
+  },
+  {
+    "frame_id": "f0032_v0",
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.463152140378952,
+      0.3734699785709381,
+      0.16337791085243225
+    ],
+    "rgb_probabilities": [
+      0.08331423252820969,
+      0.019734099507331848,
+      0.8969516754150391
+    ],
+    "combined_probabilities": [
+      0.08331423252820969,
+      0.019734099507331848,
+      0.8969516754150391
+    ]
+  },
+  {
+    "frame_id": "f0033_v0",
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.37545260787010193,
+      0.3798212707042694,
+      0.24472612142562866
+    ],
+    "rgb_probabilities": [
+      0.023628586903214455,
+      0.06997424364089966,
+      0.9063971638679504
+    ],
+    "combined_probabilities": [
+      0.023628586903214455,
+      0.06997424364089966,
+      0.9063971638679504
+    ]
+  },
+  {
+    "frame_id": "f0034_v0",
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 3,
+    "prediction": 0,
+    "probabilities": [
+      0.30865800380706787,
+      0.3943725824356079,
+      0.2969694137573242
+    ],
+    "rgb_probabilities": [
+      0.5657249093055725,
+      0.2027982920408249,
+      0.2314767837524414
+    ],
+    "combined_probabilities": [
+      0.5657249093055725,
+      0.2027982920408249,
+      0.2314767837524414
+    ]
+  },
+  {
+    "frame_id": "f0035_v0",
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.33982571959495544,
+      0.39454135298728943,
+      0.2656329572200775
+    ],
+    "rgb_probabilities": [
+      0.28345686197280884,
+      0.2422618716955185,
+      0.4742812514305115
+    ],
+    "combined_probabilities": [
+      0.28345686197280884,
+      0.2422618716955185,
+      0.4742812514305115
+    ]
+  },
+  {
+    "frame_id": "f0036_v0",
+    "hold_id": "jo_bywater_C04",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.2973424792289734,
+      0.48335564136505127,
+      0.21930181980133057
+    ],
+    "rgb_probabilities": [
+      0.08964761346578598,
+      0.25135108828544617,
+      0.6590012907981873
+    ],
+    "combined_probabilities": [
+      0.08964761346578598,
+      0.25135108828544617,
+      0.6590012907981873
+    ]
+  },
+  {
+    "frame_id": "f0037_v0",
+    "hold_id": "jo_bywater_C04",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.3387521505355835,
+      0.45433637499809265,
+      0.20691153407096863
+    ],
+    "rgb_probabilities": [
+      0.046379417181015015,
+      0.2171856164932251,
+      0.7364349365234375
+    ],
+    "combined_probabilities": [
+      0.046379417181015015,
+      0.2171856164932251,
+      0.7364349365234375
+    ]
+  },
+  {
+    "frame_id": "f0038_v0",
+    "hold_id": "jo_bywater_C05",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.1524101197719574,
+      0.4067654311656952,
+      0.4408245086669922
+    ],
+    "rgb_probabilities": [
+      0.19374404847621918,
+      0.154275044798851,
+      0.6519808769226074
+    ],
+    "combined_probabilities": [
+      0.19374404847621918,
+      0.154275044798851,
+      0.6519808769226074
+    ]
+  },
+  {
+    "frame_id": "f0039_v0",
+    "hold_id": "jo_bywater_C05",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.15182770788669586,
+      0.4682869017124176,
+      0.37988531589508057
+    ],
+    "rgb_probabilities": [
+      0.1262238472700119,
+      0.2612522542476654,
+      0.6125239133834839
+    ],
+    "combined_probabilities": [
+      0.1262238472700119,
+      0.2612522542476654,
+      0.6125239133834839
+    ]
+  },
+  {
+    "frame_id": "f0040_v0",
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.25678756833076477,
+      0.19137272238731384,
+      0.5518397092819214
+    ],
+    "rgb_probabilities": [
+      0.0003577347961254418,
+      0.006982422899454832,
+      0.992659866809845
+    ],
+    "combined_probabilities": [
+      0.0003577347961254418,
+      0.006982422899454832,
+      0.992659866809845
+    ]
+  },
+  {
+    "frame_id": "f0041_v0",
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.3441515862941742,
+      0.22071613371372223,
+      0.43513223528862
+    ],
+    "rgb_probabilities": [
+      0.00031996998586691916,
+      0.025818854570388794,
+      0.9738611578941345
+    ],
+    "combined_probabilities": [
+      0.00031996998586691916,
+      0.025818854570388794,
+      0.9738611578941345
+    ]
+  },
+  {
+    "frame_id": "f0042_v0",
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.2122158259153366,
+      0.2710370123386383,
+      0.5167471766471863
+    ],
+    "rgb_probabilities": [
+      0.00023453397443518043,
+      0.02294158563017845,
+      0.9768238663673401
+    ],
+    "combined_probabilities": [
+      0.00023453397443518043,
+      0.02294158563017845,
+      0.9768238663673401
+    ]
+  },
+  {
+    "frame_id": "f0043_v0",
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.24027976393699646,
+      0.3263075351715088,
+      0.43341273069381714
+    ],
+    "rgb_probabilities": [
+      0.00012554637214634567,
+      0.005811199080199003,
+      0.9940633177757263
+    ],
+    "combined_probabilities": [
+      0.00012554637214634567,
+      0.005811199080199003,
+      0.9940633177757263
+    ]
+  },
+  {
+    "frame_id": "f0044_v0",
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.0719839334487915,
+      0.5121611952781677,
+      0.41585490107536316
+    ],
+    "rgb_probabilities": [
+      0.0003838344709947705,
+      0.010606532916426659,
+      0.9890096783638
+    ],
+    "combined_probabilities": [
+      0.0003838344709947705,
+      0.010606532916426659,
+      0.9890096783638
+    ]
+  },
+  {
+    "frame_id": "f0045_v0",
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.2785019874572754,
+      0.27754339575767517,
+      0.44395461678504944
+    ],
+    "rgb_probabilities": [
+      0.0022992303129285574,
+      0.005731560755521059,
+      0.9919691681861877
+    ],
+    "combined_probabilities": [
+      0.0022992303129285574,
+      0.005731560755521059,
+      0.9919691681861877
+    ]
+  },
+  {
+    "frame_id": "f0046_v0",
+    "hold_id": "jo_bywater_D04",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.10758116096258163,
+      0.5560338497161865,
+      0.33638495206832886
+    ],
+    "rgb_probabilities": [
+      0.001160595566034317,
+      0.004533200990408659,
+      0.9943061470985413
+    ],
+    "combined_probabilities": [
+      0.001160595566034317,
+      0.004533200990408659,
+      0.9943061470985413
+    ]
+  },
+  {
+    "frame_id": "f0047_v0",
+    "hold_id": "jo_bywater_D04",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.3133799731731415,
+      0.26344701647758484,
+      0.42317304015159607
+    ],
+    "rgb_probabilities": [
+      0.000428568891948089,
+      0.001983008813112974,
+      0.9975883960723877
+    ],
+    "combined_probabilities": [
+      0.000428568891948089,
+      0.001983008813112974,
+      0.9975883960723877
+    ]
+  },
+  {
+    "frame_id": "f0048_v0",
+    "hold_id": "jo_bywater_D05",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.3725145161151886,
+      0.3146321773529053,
+      0.31285330653190613
+    ],
+    "rgb_probabilities": [
+      0.10726507753133774,
+      0.015802161768078804,
+      0.8769327402114868
+    ],
+    "combined_probabilities": [
+      0.10726507753133774,
+      0.015802161768078804,
+      0.8769327402114868
+    ]
+  },
+  {
+    "frame_id": "f0049_v0",
+    "hold_id": "jo_bywater_D05",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.6902751922607422,
+      0.13506503403186798,
+      0.17465975880622864
+    ],
+    "rgb_probabilities": [
+      0.12547901272773743,
+      0.001833986840210855,
+      0.872687041759491
+    ],
+    "combined_probabilities": [
+      0.12547901272773743,
+      0.001833986840210855,
+      0.872687041759491
+    ]
+  },
+  {
+    "frame_id": "f0050_v0",
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.07800459861755371,
+      0.5084348320960999,
+      0.4135605990886688
+    ],
+    "rgb_probabilities": [
+      0.009031476452946663,
+      0.8312421441078186,
+      0.1597263514995575
+    ],
+    "combined_probabilities": [
+      0.009031476452946663,
+      0.8312421441078186,
+      0.1597263514995575
+    ]
+  },
+  {
+    "frame_id": "f0051_v0",
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.1199149638414383,
+      0.5385767817497253,
+      0.34150823950767517
+    ],
+    "rgb_probabilities": [
+      0.02928239479660988,
+      0.32216691970825195,
+      0.6485507488250732
+    ],
+    "combined_probabilities": [
+      0.02928239479660988,
+      0.32216691970825195,
+      0.6485507488250732
+    ]
+  },
+  {
+    "frame_id": "f0052_v0",
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.12807947397232056,
+      0.3425149917602539,
+      0.5294055342674255
+    ],
+    "rgb_probabilities": [
+      0.012519772164523602,
+      0.923845112323761,
+      0.06363506615161896
+    ],
+    "combined_probabilities": [
+      0.012519772164523602,
+      0.923845112323761,
+      0.06363506615161896
+    ]
+  },
+  {
+    "frame_id": "f0053_v0",
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.3777635991573334,
+      0.44690313935279846,
+      0.17533332109451294
+    ],
+    "rgb_probabilities": [
+      0.003137399675324559,
+      0.9852482080459595,
+      0.01161445863544941
+    ],
+    "combined_probabilities": [
+      0.003137399675324559,
+      0.9852482080459595,
+      0.01161445863544941
+    ]
+  },
+  {
+    "frame_id": "f0054_v0",
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.15365399420261383,
+      0.33144688606262207,
+      0.5148991346359253
+    ],
+    "rgb_probabilities": [
+      0.0027718916535377502,
+      0.957944393157959,
+      0.039283692836761475
+    ],
+    "combined_probabilities": [
+      0.0027718916535377502,
+      0.957944393157959,
+      0.039283692836761475
+    ]
+  },
+  {
+    "frame_id": "f0055_v0",
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.04590964317321777,
+      0.6447588801383972,
+      0.3093315064907074
+    ],
+    "rgb_probabilities": [
+      0.016370683908462524,
+      0.8532739877700806,
+      0.13035531342029572
+    ],
+    "combined_probabilities": [
+      0.016370683908462524,
+      0.8532739877700806,
+      0.13035531342029572
+    ]
+  },
+  {
+    "frame_id": "f0056_v0",
+    "hold_id": "jo_bywater_G04",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.3323087990283966,
+      0.15213096141815186,
+      0.5155602693557739
+    ],
+    "rgb_probabilities": [
+      0.21711355447769165,
+      0.4942847788333893,
+      0.2886016070842743
+    ],
+    "combined_probabilities": [
+      0.21711355447769165,
+      0.4942847788333893,
+      0.2886016070842743
+    ]
+  },
+  {
+    "frame_id": "f0057_v0",
+    "hold_id": "jo_bywater_G04",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.058761920779943466,
+      0.557638943195343,
+      0.3835991322994232
+    ],
+    "rgb_probabilities": [
+      0.055517058819532394,
+      0.8579405546188354,
+      0.08654238283634186
+    ],
+    "combined_probabilities": [
+      0.055517058819532394,
+      0.8579405546188354,
+      0.08654238283634186
+    ]
+  },
+  {
+    "frame_id": "f0058_v0",
+    "hold_id": "jo_bywater_G05",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.1569104790687561,
+      0.44603827595710754,
+      0.3970511555671692
+    ],
+    "rgb_probabilities": [
+      0.22121360898017883,
+      0.7468536496162415,
+      0.03193274885416031
+    ],
+    "combined_probabilities": [
+      0.22121360898017883,
+      0.7468536496162415,
+      0.03193274885416031
+    ]
+  },
+  {
+    "frame_id": "f0059_v0",
+    "hold_id": "jo_bywater_G05",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.15128260850906372,
+      0.4137842059135437,
+      0.43493324518203735
+    ],
+    "rgb_probabilities": [
+      0.9632604122161865,
+      0.01307816430926323,
+      0.023661427199840546
+    ],
+    "combined_probabilities": [
+      0.9632604122161865,
+      0.01307816430926323,
+      0.023661427199840546
+    ]
+  },
+  {
+    "frame_id": "f0060_v0",
+    "hold_id": "megan_lesle_C01",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.497750848531723,
+      0.26344534754753113,
+      0.23880372941493988
+    ],
+    "rgb_probabilities": [
+      0.007796703837811947,
+      0.9921051263809204,
+      9.820542618399486e-05
+    ],
+    "combined_probabilities": [
+      0.007796703837811947,
+      0.9921051263809204,
+      9.820542618399486e-05
+    ]
+  },
+  {
+    "frame_id": "f0061_v0",
+    "hold_id": "megan_lesle_C01",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.369625449180603,
+      0.3739865720272064,
+      0.25638794898986816
+    ],
+    "rgb_probabilities": [
+      0.0010207637678831816,
+      0.9988409876823425,
+      0.00013827122165821493
+    ],
+    "combined_probabilities": [
+      0.0010207637678831816,
+      0.9988409876823425,
+      0.00013827122165821493
+    ]
+  },
+  {
+    "frame_id": "f0062_v0",
+    "hold_id": "megan_lesle_C02",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.12592175602912903,
+      0.5047778487205505,
+      0.3693004548549652
+    ],
+    "rgb_probabilities": [
+      0.03749416023492813,
+      0.9622243046760559,
+      0.00028149542049504817
+    ],
+    "combined_probabilities": [
+      0.03749416023492813,
+      0.9622243046760559,
+      0.00028149542049504817
+    ]
+  },
+  {
+    "frame_id": "f0063_v0",
+    "hold_id": "megan_lesle_C02",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.2696978449821472,
+      0.4800058901309967,
+      0.2502962052822113
+    ],
+    "rgb_probabilities": [
+      0.024045411497354507,
+      0.9758510589599609,
+      0.00010357174323871732
+    ],
+    "combined_probabilities": [
+      0.024045411497354507,
+      0.9758510589599609,
+      0.00010357174323871732
+    ]
+  },
+  {
+    "frame_id": "f0064_v0",
+    "hold_id": "megan_lesle_C03",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.31631800532341003,
+      0.330056756734848,
+      0.35362520813941956
+    ],
+    "rgb_probabilities": [
+      0.0007391697727143764,
+      0.9990962743759155,
+      0.00016460218466818333
+    ],
+    "combined_probabilities": [
+      0.0007391697727143764,
+      0.9990962743759155,
+      0.00016460218466818333
+    ]
+  },
+  {
+    "frame_id": "f0065_v0",
+    "hold_id": "megan_lesle_C03",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.36385536193847656,
+      0.43235138058662415,
+      0.2037932425737381
+    ],
+    "rgb_probabilities": [
+      0.011605041101574898,
+      0.9879112243652344,
+      0.0004838341847062111
+    ],
+    "combined_probabilities": [
+      0.011605041101574898,
+      0.9879112243652344,
+      0.0004838341847062111
+    ]
+  },
+  {
+    "frame_id": "f0066_v0",
+    "hold_id": "megan_lesle_C04",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.4196091592311859,
+      0.43892019987106323,
+      0.14147062599658966
+    ],
+    "rgb_probabilities": [
+      0.04343726113438606,
+      0.9241484999656677,
+      0.032414257526397705
+    ],
+    "combined_probabilities": [
+      0.04343726113438606,
+      0.9241484999656677,
+      0.032414257526397705
+    ]
+  },
+  {
+    "frame_id": "f0067_v0",
+    "hold_id": "megan_lesle_C04",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.37322691082954407,
+      0.33611807227134705,
+      0.2906549274921417
+    ],
+    "rgb_probabilities": [
+      0.08176346868276596,
+      0.906126856803894,
+      0.012109623290598392
+    ],
+    "combined_probabilities": [
+      0.08176346868276596,
+      0.906126856803894,
+      0.012109623290598392
+    ]
+  },
+  {
+    "frame_id": "f0068_v0",
+    "hold_id": "megan_lesle_C05",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.5293487906455994,
+      0.3300287127494812,
+      0.14062252640724182
+    ],
+    "rgb_probabilities": [
+      0.026061315089464188,
+      0.9716578722000122,
+      0.0022808320354670286
+    ],
+    "combined_probabilities": [
+      0.026061315089464188,
+      0.9716578722000122,
+      0.0022808320354670286
+    ]
+  },
+  {
+    "frame_id": "f0069_v0",
+    "hold_id": "megan_lesle_C05",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.400170236825943,
+      0.46458297967910767,
+      0.13524676859378815
+    ],
+    "rgb_probabilities": [
+      0.007861878722906113,
+      0.9903528094291687,
+      0.0017853077733889222
+    ],
+    "combined_probabilities": [
+      0.007861878722906113,
+      0.9903528094291687,
+      0.0017853077733889222
+    ]
+  },
+  {
+    "frame_id": "f0070_v0",
+    "hold_id": "megan_lesle_D01",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4040324091911316,
+      0.254646360874176,
+      0.34132128953933716
+    ],
+    "rgb_probabilities": [
+      8.852633618516847e-05,
+      6.969125388422981e-05,
+      0.9998418092727661
+    ],
+    "combined_probabilities": [
+      8.852633618516847e-05,
+      6.969125388422981e-05,
+      0.9998418092727661
+    ]
+  },
+  {
+    "frame_id": "f0071_v0",
+    "hold_id": "megan_lesle_D01",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.2541537284851074,
+      0.5030907988548279,
+      0.2427554428577423
+    ],
+    "rgb_probabilities": [
+      1.2460128345992416e-05,
+      3.561298944987357e-05,
+      0.999951958656311
+    ],
+    "combined_probabilities": [
+      1.2460128345992416e-05,
+      3.561298944987357e-05,
+      0.999951958656311
+    ]
+  },
+  {
+    "frame_id": "f0072_v0",
+    "hold_id": "megan_lesle_D02",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.12772083282470703,
+      0.4814493656158447,
+      0.39082974195480347
+    ],
+    "rgb_probabilities": [
+      0.009050620719790459,
+      0.0016979514621198177,
+      0.989251434803009
+    ],
+    "combined_probabilities": [
+      0.009050620719790459,
+      0.0016979514621198177,
+      0.989251434803009
+    ]
+  },
+  {
+    "frame_id": "f0073_v0",
+    "hold_id": "megan_lesle_D02",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.16720585525035858,
+      0.4396432638168335,
+      0.3931509256362915
+    ],
+    "rgb_probabilities": [
+      0.015229682438075542,
+      0.004748413804918528,
+      0.9800218939781189
+    ],
+    "combined_probabilities": [
+      0.015229682438075542,
+      0.004748413804918528,
+      0.9800218939781189
+    ]
+  },
+  {
+    "frame_id": "f0074_v0",
+    "hold_id": "megan_lesle_D03",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.2923392355442047,
+      0.3491072356700897,
+      0.35855352878570557
+    ],
+    "rgb_probabilities": [
+      0.0008340139174833894,
+      0.0008510171319358051,
+      0.9983149766921997
+    ],
+    "combined_probabilities": [
+      0.0008340139174833894,
+      0.0008510171319358051,
+      0.9983149766921997
+    ]
+  },
+  {
+    "frame_id": "f0075_v0",
+    "hold_id": "megan_lesle_D03",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.3668227195739746,
+      0.3615890145301819,
+      0.2715882956981659
+    ],
+    "rgb_probabilities": [
+      0.003974920604377985,
+      0.006562235299497843,
+      0.9894629120826721
+    ],
+    "combined_probabilities": [
+      0.003974920604377985,
+      0.006562235299497843,
+      0.9894629120826721
+    ]
+  },
+  {
+    "frame_id": "f0076_v0",
+    "hold_id": "megan_lesle_D04",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5683550834655762,
+      0.33623671531677246,
+      0.09540823847055435
+    ],
+    "rgb_probabilities": [
+      0.0002796381013467908,
+      0.0016427879454568028,
+      0.9980775117874146
+    ],
+    "combined_probabilities": [
+      0.0002796381013467908,
+      0.0016427879454568028,
+      0.9980775117874146
+    ]
+  },
+  {
+    "frame_id": "f0077_v0",
+    "hold_id": "megan_lesle_D04",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.12064950168132782,
+      0.6733980178833008,
+      0.2059524655342102
+    ],
+    "rgb_probabilities": [
+      0.0001456643658457324,
+      0.010931341908872128,
+      0.9889230728149414
+    ],
+    "combined_probabilities": [
+      0.0001456643658457324,
+      0.010931341908872128,
+      0.9889230728149414
+    ]
+  },
+  {
+    "frame_id": "f0078_v0",
+    "hold_id": "megan_lesle_D05",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.21101118624210358,
+      0.5754119753837585,
+      0.2135768085718155
+    ],
+    "rgb_probabilities": [
+      0.0006554084829986095,
+      0.0001283537712879479,
+      0.9992161989212036
+    ],
+    "combined_probabilities": [
+      0.0006554084829986095,
+      0.0001283537712879479,
+      0.9992161989212036
+    ]
+  },
+  {
+    "frame_id": "f0079_v0",
+    "hold_id": "megan_lesle_D05",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.22574077546596527,
+      0.5009801387786865,
+      0.273279070854187
+    ],
+    "rgb_probabilities": [
+      0.00016835775750223547,
+      0.0001335115812253207,
+      0.9996981620788574
+    ],
+    "combined_probabilities": [
+      0.00016835775750223547,
+      0.0001335115812253207,
+      0.9996981620788574
+    ]
+  },
+  {
+    "frame_id": "f0080_v0",
+    "hold_id": "megan_lesle_G01",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.3944200575351715,
+      0.40557608008384705,
+      0.20000386238098145
+    ],
+    "rgb_probabilities": [
+      0.003547494765371084,
+      0.9962934851646423,
+      0.00015902405721135437
+    ],
+    "combined_probabilities": [
+      0.003547494765371084,
+      0.9962934851646423,
+      0.00015902405721135437
+    ]
+  },
+  {
+    "frame_id": "f0081_v0",
+    "hold_id": "megan_lesle_G01",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.350100040435791,
+      0.5574521422386169,
+      0.09244779497385025
+    ],
+    "rgb_probabilities": [
+      0.0027864384464919567,
+      0.9971875548362732,
+      2.599101935629733e-05
+    ],
+    "combined_probabilities": [
+      0.0027864384464919567,
+      0.9971875548362732,
+      2.599101935629733e-05
+    ]
+  },
+  {
+    "frame_id": "f0082_v0",
+    "hold_id": "megan_lesle_G02",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.2593593895435333,
+      0.5663778185844421,
+      0.17426279187202454
+    ],
+    "rgb_probabilities": [
+      0.07847635447978973,
+      0.9204472303390503,
+      0.0010763822356238961
+    ],
+    "combined_probabilities": [
+      0.07847635447978973,
+      0.9204472303390503,
+      0.0010763822356238961
+    ]
+  },
+  {
+    "frame_id": "f0083_v0",
+    "hold_id": "megan_lesle_G02",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.3140338659286499,
+      0.4438435137271881,
+      0.2421225607395172
+    ],
+    "rgb_probabilities": [
+      0.005597597453743219,
+      0.9922216534614563,
+      0.0021807702723890543
+    ],
+    "combined_probabilities": [
+      0.005597597453743219,
+      0.9922216534614563,
+      0.0021807702723890543
+    ]
+  },
+  {
+    "frame_id": "f0084_v0",
+    "hold_id": "megan_lesle_G03",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.5216537714004517,
+      0.2631199061870575,
+      0.21522627770900726
+    ],
+    "rgb_probabilities": [
+      0.004539515823125839,
+      0.995408833026886,
+      5.164939648238942e-05
+    ],
+    "combined_probabilities": [
+      0.004539515823125839,
+      0.995408833026886,
+      5.164939648238942e-05
+    ]
+  },
+  {
+    "frame_id": "f0085_v0",
+    "hold_id": "megan_lesle_G03",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.2953406274318695,
+      0.5041699409484863,
+      0.20048938691616058
+    ],
+    "rgb_probabilities": [
+      0.0024146304931491613,
+      0.9972322583198547,
+      0.00035309529630467296
+    ],
+    "combined_probabilities": [
+      0.0024146304931491613,
+      0.9972322583198547,
+      0.00035309529630467296
+    ]
+  },
+  {
+    "frame_id": "f0086_v0",
+    "hold_id": "megan_lesle_G04",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.16378238797187805,
+      0.37547990679740906,
+      0.46073776483535767
+    ],
+    "rgb_probabilities": [
+      0.011996476911008358,
+      0.9878597855567932,
+      0.00014380567881744355
+    ],
+    "combined_probabilities": [
+      0.011996476911008358,
+      0.9878597855567932,
+      0.00014380567881744355
+    ]
+  },
+  {
+    "frame_id": "f0087_v0",
+    "hold_id": "megan_lesle_G04",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.387287974357605,
+      0.31130728125572205,
+      0.3014047145843506
+    ],
+    "rgb_probabilities": [
+      0.040744323283433914,
+      0.957503080368042,
+      0.0017525635194033384
+    ],
+    "combined_probabilities": [
+      0.040744323283433914,
+      0.957503080368042,
+      0.0017525635194033384
+    ]
+  },
+  {
+    "frame_id": "f0088_v0",
+    "hold_id": "megan_lesle_G05",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.5428553223609924,
+      0.29946085810661316,
+      0.15768374502658844
+    ],
+    "rgb_probabilities": [
+      0.00805038120597601,
+      0.9915807843208313,
+      0.0003687707067001611
+    ],
+    "combined_probabilities": [
+      0.00805038120597601,
+      0.9915807843208313,
+      0.0003687707067001611
+    ]
+  },
+  {
+    "frame_id": "f0089_v0",
+    "hold_id": "megan_lesle_G05",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.3520769774913788,
+      0.35520419478416443,
+      0.2927188575267792
+    ],
+    "rgb_probabilities": [
+      0.4090995788574219,
+      0.5905902981758118,
+      0.0003100590838585049
+    ],
+    "combined_probabilities": [
+      0.4090995788574219,
+      0.5905902981758118,
+      0.0003100590838585049
+    ]
+  },
+  {
+    "frame_id": "f0162_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.49056360125541687,
+      0.39318159222602844,
+      0.11625484377145767
+    ],
+    "rgb_probabilities": [
+      0.06370969116687775,
+      0.9269391894340515,
+      0.009351031854748726
+    ],
+    "combined_probabilities": [
+      0.06370969116687775,
+      0.9269391894340515,
+      0.009351031854748726
+    ]
+  },
+  {
+    "frame_id": "f0163_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.45452189445495605,
+      0.41687217354774475,
+      0.12860596179962158
+    ],
+    "rgb_probabilities": [
+      0.013711902312934399,
+      0.9825807213783264,
+      0.0037074268329888582
+    ],
+    "combined_probabilities": [
+      0.013711902312934399,
+      0.9825807213783264,
+      0.0037074268329888582
+    ]
+  },
+  {
+    "frame_id": "f0164_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.47066596150398254,
+      0.4250873327255249,
+      0.10424669831991196
+    ],
+    "rgb_probabilities": [
+      0.0031396395061165094,
+      0.9845986366271973,
+      0.012261809781193733
+    ],
+    "combined_probabilities": [
+      0.0031396395061165094,
+      0.9845986366271973,
+      0.012261809781193733
+    ]
+  },
+  {
+    "frame_id": "f0165_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.47664815187454224,
+      0.3244669735431671,
+      0.19888485968112946
+    ],
+    "rgb_probabilities": [
+      0.007644792553037405,
+      0.968639075756073,
+      0.02371625043451786
+    ],
+    "combined_probabilities": [
+      0.007644792553037405,
+      0.968639075756073,
+      0.02371625043451786
+    ]
+  },
+  {
+    "frame_id": "f0166_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.47783204913139343,
+      0.3558228611946106,
+      0.16634511947631836
+    ],
+    "rgb_probabilities": [
+      0.054432179778814316,
+      0.9181113243103027,
+      0.027456479147076607
+    ],
+    "combined_probabilities": [
+      0.054432179778814316,
+      0.9181113243103027,
+      0.027456479147076607
+    ]
+  },
+  {
+    "frame_id": "f0167_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5160638093948364,
+      0.318077027797699,
+      0.16585923731327057
+    ],
+    "rgb_probabilities": [
+      0.11693732440471649,
+      0.40898388624191284,
+      0.47407880425453186
+    ],
+    "combined_probabilities": [
+      0.11693732440471649,
+      0.40898388624191284,
+      0.47407880425453186
+    ]
+  },
+  {
+    "frame_id": "f0168_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5897659063339233,
+      0.3083760440349579,
+      0.10185810178518295
+    ],
+    "rgb_probabilities": [
+      0.014953582547605038,
+      0.37471649050712585,
+      0.6103299260139465
+    ],
+    "combined_probabilities": [
+      0.014953582547605038,
+      0.37471649050712585,
+      0.6103299260139465
+    ]
+  },
+  {
+    "frame_id": "f0169_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.48860374093055725,
+      0.32293057441711426,
+      0.18846574425697327
+    ],
+    "rgb_probabilities": [
+      0.31840381026268005,
+      0.5332349538803101,
+      0.14836125075817108
+    ],
+    "combined_probabilities": [
+      0.31840381026268005,
+      0.5332349538803101,
+      0.14836125075817108
+    ]
+  },
+  {
+    "frame_id": "f0170_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.48971766233444214,
+      0.39980870485305786,
+      0.11047369986772537
+    ],
+    "rgb_probabilities": [
+      0.07527147978544235,
+      0.8725659251213074,
+      0.052162665873765945
+    ],
+    "combined_probabilities": [
+      0.07527147978544235,
+      0.8725659251213074,
+      0.052162665873765945
+    ]
+  },
+  {
+    "frame_id": "f0171_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.4865165054798126,
+      0.39282140135765076,
+      0.12066211551427841
+    ],
+    "rgb_probabilities": [
+      0.06002166494727135,
+      0.9081507921218872,
+      0.03182753920555115
+    ],
+    "combined_probabilities": [
+      0.06002166494727135,
+      0.9081507921218872,
+      0.03182753920555115
+    ]
+  },
+  {
+    "frame_id": "f0172_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.4549950957298279,
+      0.36077946424484253,
+      0.18422551453113556
+    ],
+    "rgb_probabilities": [
+      0.041384581476449966,
+      0.9459477663040161,
+      0.012667670845985413
+    ],
+    "combined_probabilities": [
+      0.041384581476449966,
+      0.9459477663040161,
+      0.012667670845985413
+    ]
+  },
+  {
+    "frame_id": "f0173_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.3660646975040436,
+      0.3638571798801422,
+      0.2700780928134918
+    ],
+    "rgb_probabilities": [
+      0.007494725752621889,
+      0.9896181225776672,
+      0.0028871602844446898
+    ],
+    "combined_probabilities": [
+      0.007494725752621889,
+      0.9896181225776672,
+      0.0028871602844446898
+    ]
+  },
+  {
+    "frame_id": "f0174_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.5111965537071228,
+      0.3958126902580261,
+      0.09299074858427048
+    ],
+    "rgb_probabilities": [
+      0.012050935998558998,
+      0.8130365014076233,
+      0.17491257190704346
+    ],
+    "combined_probabilities": [
+      0.012050935998558998,
+      0.8130365014076233,
+      0.17491257190704346
+    ]
+  },
+  {
+    "frame_id": "f0175_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.26653823256492615,
+      0.3711269199848175,
+      0.36233484745025635
+    ],
+    "rgb_probabilities": [
+      0.012724117375910282,
+      0.013923159800469875,
+      0.9733527302742004
+    ],
+    "combined_probabilities": [
+      0.012724117375910282,
+      0.013923159800469875,
+      0.9733527302742004
+    ]
+  },
+  {
+    "frame_id": "f0176_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.43333902955055237,
+      0.4382534325122833,
+      0.12840750813484192
+    ],
+    "rgb_probabilities": [
+      0.0043656048364937305,
+      0.026185153052210808,
+      0.9694492220878601
+    ],
+    "combined_probabilities": [
+      0.0043656048364937305,
+      0.026185153052210808,
+      0.9694492220878601
+    ]
+  },
+  {
+    "frame_id": "f0177_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.25623443722724915,
+      0.5893911719322205,
+      0.15437434613704681
+    ],
+    "rgb_probabilities": [
+      0.0009431716753169894,
+      0.013049818575382233,
+      0.9860069751739502
+    ],
+    "combined_probabilities": [
+      0.0009431716753169894,
+      0.013049818575382233,
+      0.9860069751739502
+    ]
+  },
+  {
+    "frame_id": "f0178_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.3000679612159729,
+      0.4002407491207123,
+      0.2996913194656372
+    ],
+    "rgb_probabilities": [
+      0.003855789080262184,
+      0.13418462872505188,
+      0.8619595766067505
+    ],
+    "combined_probabilities": [
+      0.003855789080262184,
+      0.13418462872505188,
+      0.8619595766067505
+    ]
+  },
+  {
+    "frame_id": "f0179_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.837895393371582,
+      0.1176120862364769,
+      0.04449249804019928
+    ],
+    "rgb_probabilities": [
+      0.08766227215528488,
+      0.009354869835078716,
+      0.9029828906059265
+    ],
+    "combined_probabilities": [
+      0.08766227215528488,
+      0.009354869835078716,
+      0.9029828906059265
+    ]
+  },
+  {
+    "frame_id": "f0180_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4706794321537018,
+      0.3659433424472809,
+      0.16337719559669495
+    ],
+    "rgb_probabilities": [
+      0.10017697513103485,
+      0.021846935153007507,
+      0.8779760599136353
+    ],
+    "combined_probabilities": [
+      0.10017697513103485,
+      0.021846935153007507,
+      0.8779760599136353
+    ]
+  },
+  {
+    "frame_id": "f0181_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4337429106235504,
+      0.33250436186790466,
+      0.23375268280506134
+    ],
+    "rgb_probabilities": [
+      0.022857556119561195,
+      0.02194490097463131,
+      0.9551975727081299
+    ],
+    "combined_probabilities": [
+      0.022857556119561195,
+      0.02194490097463131,
+      0.9551975727081299
+    ]
+  },
+  {
+    "frame_id": "f0182_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5446836352348328,
+      0.38312003016471863,
+      0.07219637185335159
+    ],
+    "rgb_probabilities": [
+      0.004831277299672365,
+      0.1716928780078888,
+      0.8234758973121643
+    ],
+    "combined_probabilities": [
+      0.004831277299672365,
+      0.1716928780078888,
+      0.8234758973121643
+    ]
+  },
+  {
+    "frame_id": "f0183_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4373067617416382,
+      0.4202013909816742,
+      0.14249181747436523
+    ],
+    "rgb_probabilities": [
+      0.0011173670645803213,
+      0.1287388950586319,
+      0.8701437711715698
+    ],
+    "combined_probabilities": [
+      0.0011173670645803213,
+      0.1287388950586319,
+      0.8701437711715698
+    ]
+  },
+  {
+    "frame_id": "f0184_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.32419586181640625,
+      0.3835911750793457,
+      0.29221299290657043
+    ],
+    "rgb_probabilities": [
+      0.0011834834003821015,
+      0.32875198125839233,
+      0.6700645685195923
+    ],
+    "combined_probabilities": [
+      0.0011834834003821015,
+      0.32875198125839233,
+      0.6700645685195923
+    ]
+  },
+  {
+    "frame_id": "f0185_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.4911364018917084,
+      0.315956711769104,
+      0.19290679693222046
+    ],
+    "rgb_probabilities": [
+      0.04056394100189209,
+      0.9330335855484009,
+      0.026402577757835388
+    ],
+    "combined_probabilities": [
+      0.04056394100189209,
+      0.9330335855484009,
+      0.026402577757835388
+    ]
+  },
+  {
+    "frame_id": "f0186_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.3539266586303711,
+      0.38410326838493347,
+      0.26197007298469543
+    ],
+    "rgb_probabilities": [
+      0.22054113447666168,
+      0.7261279225349426,
+      0.0533309243619442
+    ],
+    "combined_probabilities": [
+      0.22054113447666168,
+      0.7261279225349426,
+      0.0533309243619442
+    ]
+  },
+  {
+    "frame_id": "f0187_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.48652198910713196,
+      0.34245339035987854,
+      0.1710246205329895
+    ],
+    "rgb_probabilities": [
+      0.07359110563993454,
+      0.8941571116447449,
+      0.03225182369351387
+    ],
+    "combined_probabilities": [
+      0.07359110563993454,
+      0.8941571116447449,
+      0.03225182369351387
+    ]
+  },
+  {
+    "frame_id": "f0188_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5507516264915466,
+      0.23708626627922058,
+      0.2121621072292328
+    ],
+    "rgb_probabilities": [
+      0.0016033923020586371,
+      0.01039101742208004,
+      0.9880055785179138
+    ],
+    "combined_probabilities": [
+      0.0016033923020586371,
+      0.01039101742208004,
+      0.9880055785179138
+    ]
+  },
+  {
+    "frame_id": "f0189_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.2395269125699997,
+      0.41713258624076843,
+      0.3433404266834259
+    ],
+    "rgb_probabilities": [
+      0.0007960829534567893,
+      0.009509851224720478,
+      0.9896940588951111
+    ],
+    "combined_probabilities": [
+      0.0007960829534567893,
+      0.009509851224720478,
+      0.9896940588951111
+    ]
+  },
+  {
+    "frame_id": "f0190_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5528494715690613,
+      0.3466130793094635,
+      0.10053744912147522
+    ],
+    "rgb_probabilities": [
+      0.007264637853950262,
+      0.04766549915075302,
+      0.9450698494911194
+    ],
+    "combined_probabilities": [
+      0.007264637853950262,
+      0.04766549915075302,
+      0.9450698494911194
+    ]
+  },
+  {
+    "frame_id": "f0191_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.6167590022087097,
+      0.2609802782535553,
+      0.12226071208715439
+    ],
+    "rgb_probabilities": [
+      0.0011342171346768737,
+      0.09559524804353714,
+      0.9032704830169678
+    ],
+    "combined_probabilities": [
+      0.0011342171346768737,
+      0.09559524804353714,
+      0.9032704830169678
+    ]
+  },
+  {
+    "frame_id": "f0192_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.31158846616744995,
+      0.5114104747772217,
+      0.17700107395648956
+    ],
+    "rgb_probabilities": [
+      0.0015483452007174492,
+      0.034415218979120255,
+      0.9640364050865173
+    ],
+    "combined_probabilities": [
+      0.0015483452007174492,
+      0.034415218979120255,
+      0.9640364050865173
+    ]
+  },
+  {
+    "frame_id": "f0193_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.30331793427467346,
+      0.37355899810791016,
+      0.32312309741973877
+    ],
+    "rgb_probabilities": [
+      0.057113245129585266,
+      0.13685576617717743,
+      0.8060309886932373
+    ],
+    "combined_probabilities": [
+      0.057113245129585266,
+      0.13685576617717743,
+      0.8060309886932373
+    ]
+  },
+  {
+    "frame_id": "f0194_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.18471890687942505,
+      0.42249760031700134,
+      0.3927834928035736
+    ],
+    "rgb_probabilities": [
+      0.06083626672625542,
+      0.10141004621982574,
+      0.8377537131309509
+    ],
+    "combined_probabilities": [
+      0.06083626672625542,
+      0.10141004621982574,
+      0.8377537131309509
+    ]
+  },
+  {
+    "frame_id": "f0195_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4693436324596405,
+      0.42282167077064514,
+      0.10783470422029495
+    ],
+    "rgb_probabilities": [
+      0.002097704680636525,
+      0.10486183315515518,
+      0.8930404782295227
+    ],
+    "combined_probabilities": [
+      0.002097704680636525,
+      0.10486183315515518,
+      0.8930404782295227
+    ]
+  },
+  {
+    "frame_id": "f0196_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.4366912841796875,
+      0.3976772725582123,
+      0.16563144326210022
+    ],
+    "rgb_probabilities": [
+      0.0012548888335004449,
+      0.014396424405276775,
+      0.984348714351654
+    ],
+    "combined_probabilities": [
+      0.0012548888335004449,
+      0.014396424405276775,
+      0.984348714351654
+    ]
+  },
+  {
+    "frame_id": "f0197_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5555461645126343,
+      0.2971383035182953,
+      0.14731551706790924
+    ],
+    "rgb_probabilities": [
+      0.022872786968946457,
+      0.13490676879882812,
+      0.8422204256057739
+    ],
+    "combined_probabilities": [
+      0.022872786968946457,
+      0.13490676879882812,
+      0.8422204256057739
+    ]
+  },
+  {
+    "frame_id": "f0198_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.24075360596179962,
+      0.46537667512893677,
+      0.29386967420578003
+    ],
+    "rgb_probabilities": [
+      0.030054938048124313,
+      0.10475198179483414,
+      0.8651931285858154
+    ],
+    "combined_probabilities": [
+      0.030054938048124313,
+      0.10475198179483414,
+      0.8651931285858154
+    ]
+  },
+  {
+    "frame_id": "f0199_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.3968726396560669,
+      0.21045643091201782,
+      0.39267095923423767
+    ],
+    "rgb_probabilities": [
+      0.003909877967089415,
+      0.4760660231113434,
+      0.5200240612030029
+    ],
+    "combined_probabilities": [
+      0.003909877967089415,
+      0.4760660231113434,
+      0.5200240612030029
+    ]
+  },
+  {
+    "frame_id": "f0200_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.5560382604598999,
+      0.3256174325942993,
+      0.11834436655044556
+    ],
+    "rgb_probabilities": [
+      0.008472256362438202,
+      0.3559996485710144,
+      0.635528028011322
+    ],
+    "combined_probabilities": [
+      0.008472256362438202,
+      0.3559996485710144,
+      0.635528028011322
+    ]
+  },
+  {
+    "frame_id": "f0201_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.24978989362716675,
+      0.42160817980766296,
+      0.32860201597213745
+    ],
+    "rgb_probabilities": [
+      0.0134339714422822,
+      0.1929546296596527,
+      0.793611466884613
+    ],
+    "combined_probabilities": [
+      0.0134339714422822,
+      0.1929546296596527,
+      0.793611466884613
+    ]
+  },
+  {
+    "frame_id": "hf_0_v0",
+    "hold_id": "hf_C124_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 3,
+    "prediction": 0,
+    "probabilities": [
+      0.36030465364456177,
+      0.3789422810077667,
+      0.2607530951499939
+    ],
+    "rgb_probabilities": [
+      0.7459654211997986,
+      0.002121415687724948,
+      0.2519131898880005
+    ],
+    "combined_probabilities": [
+      0.7459654211997986,
+      0.002121415687724948,
+      0.2519131898880005
+    ]
+  },
+  {
+    "frame_id": "hf_1_v0",
+    "hold_id": "hf_C139_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.4737519323825836,
+      0.08031526207923889,
+      0.4459328353404999
+    ],
+    "rgb_probabilities": [
+      2.9505260954465484e-06,
+      0.6773544549942017,
+      0.32264256477355957
+    ],
+    "combined_probabilities": [
+      2.9505260954465484e-06,
+      0.6773544549942017,
+      0.32264256477355957
+    ]
+  },
+  {
+    "frame_id": "hf_2_v0",
+    "hold_id": "hf_C143_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.37423768639564514,
+      0.2052571177482605,
+      0.420505166053772
+    ],
+    "rgb_probabilities": [
+      0.007425645366311073,
+      0.8237717747688293,
+      0.16880251467227936
+    ],
+    "combined_probabilities": [
+      0.007425645366311073,
+      0.8237717747688293,
+      0.16880251467227936
+    ]
+  },
+  {
+    "frame_id": "hf_3_v0",
+    "hold_id": "hf_C28_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.3161298632621765,
+      0.28123149275779724,
+      0.40263858437538147
+    ],
+    "rgb_probabilities": [
+      0.9968400001525879,
+      0.0030305013060569763,
+      0.00012951198732480407
+    ],
+    "combined_probabilities": [
+      0.9968400001525879,
+      0.0030305013060569763,
+      0.00012951198732480407
+    ]
+  },
+  {
+    "frame_id": "hf_4_v0",
+    "hold_id": "hf_C29_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "probabilities": [
+      0.26465561985969543,
+      0.4902302324771881,
+      0.24511422216892242
+    ],
+    "rgb_probabilities": [
+      0.9924201369285583,
+      0.006695239804685116,
+      0.0008845959091559052
+    ],
+    "combined_probabilities": [
+      0.9924201369285583,
+      0.006695239804685116,
+      0.0008845959091559052
+    ]
+  },
+  {
+    "frame_id": "hf_5_v0",
+    "hold_id": "hf_C31_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "probabilities": [
+      0.5609155893325806,
+      0.18603159487247467,
+      0.25305283069610596
+    ],
+    "rgb_probabilities": [
+      0.8778929114341736,
+      0.08442637324333191,
+      0.037680741399526596
+    ],
+    "combined_probabilities": [
+      0.8778929114341736,
+      0.08442637324333191,
+      0.037680741399526596
+    ]
+  },
+  {
+    "frame_id": "hf_6_v0",
+    "hold_id": "hf_C41_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.15598060190677643,
+      0.41773322224617004,
+      0.4262861907482147
+    ],
+    "rgb_probabilities": [
+      0.998484194278717,
+      0.0012793656205758452,
+      0.00023650903312955052
+    ],
+    "combined_probabilities": [
+      0.998484194278717,
+      0.0012793656205758452,
+      0.00023650903312955052
+    ]
+  },
+  {
+    "frame_id": "hf_7_v0",
+    "hold_id": "hf_C45_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.292293906211853,
+      0.2532365918159485,
+      0.45446956157684326
+    ],
+    "rgb_probabilities": [
+      0.9404239654541016,
+      0.04724478721618652,
+      0.012331225909292698
+    ],
+    "combined_probabilities": [
+      0.9404239654541016,
+      0.04724478721618652,
+      0.012331225909292698
+    ]
+  },
+  {
+    "frame_id": "hf_8_v0",
+    "hold_id": "hf_C48_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "probabilities": [
+      0.19788487255573273,
+      0.44146728515625,
+      0.3606477677822113
+    ],
+    "rgb_probabilities": [
+      0.9927381873130798,
+      0.006478183902800083,
+      0.0007837242446839809
+    ],
+    "combined_probabilities": [
+      0.9927381873130798,
+      0.006478183902800083,
+      0.0007837242446839809
+    ]
+  },
+  {
+    "frame_id": "hf_9_v0",
+    "hold_id": "hf_C62_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "probabilities": [
+      0.9414703249931335,
+      0.0040395185351371765,
+      0.054490044713020325
+    ],
+    "rgb_probabilities": [
+      0.9971591234207153,
+      1.568092375237029e-05,
+      0.0028251572512090206
+    ],
+    "combined_probabilities": [
+      0.9971591234207153,
+      1.568092375237029e-05,
+      0.0028251572512090206
+    ]
+  },
+  {
+    "frame_id": "hf_10_v0",
+    "hold_id": "hf_C63_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "probabilities": [
+      0.2864391803741455,
+      0.5621733665466309,
+      0.15138746798038483
+    ],
+    "rgb_probabilities": [
+      0.9957841038703918,
+      7.429319521179423e-05,
+      0.00414154352620244
+    ],
+    "combined_probabilities": [
+      0.9957841038703918,
+      7.429319521179423e-05,
+      0.00414154352620244
+    ]
+  },
+  {
+    "frame_id": "hf_11_v0",
+    "hold_id": "hf_C66_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.3172953426837921,
+      0.1083376333117485,
+      0.5743670463562012
+    ],
+    "rgb_probabilities": [
+      0.9964485168457031,
+      0.00011349569831509143,
+      0.0034379963763058186
+    ],
+    "combined_probabilities": [
+      0.9964485168457031,
+      0.00011349569831509143,
+      0.0034379963763058186
+    ]
+  },
+  {
+    "frame_id": "hf_12_v0",
+    "hold_id": "hf_C74_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "probabilities": [
+      0.9408748745918274,
+      9.383487054037687e-07,
+      0.059124261140823364
+    ],
+    "rgb_probabilities": [
+      0.9873360991477966,
+      0.004087341018021107,
+      0.008576513268053532
+    ],
+    "combined_probabilities": [
+      0.9873360991477966,
+      0.004087341018021107,
+      0.008576513268053532
+    ]
+  },
+  {
+    "frame_id": "hf_13_v0",
+    "hold_id": "hf_C77_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "truth": 0,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.39087414741516113,
+      0.1813943237066269,
+      0.4277315139770508
+    ],
+    "rgb_probabilities": [
+      0.9859455227851868,
+      0.005437941290438175,
+      0.008616541512310505
+    ],
+    "combined_probabilities": [
+      0.9859455227851868,
+      0.005437941290438175,
+      0.008616541512310505
+    ]
+  },
+  {
+    "frame_id": "hf_14_v0",
+    "hold_id": "hf_D103_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.05013072490692139,
+      0.028028760105371475,
+      0.9218405485153198
+    ],
+    "rgb_probabilities": [
+      0.9489454030990601,
+      0.005203903652727604,
+      0.04585069790482521
+    ],
+    "combined_probabilities": [
+      0.9489454030990601,
+      0.005203903652727604,
+      0.04585069790482521
+    ]
+  },
+  {
+    "frame_id": "hf_15_v0",
+    "hold_id": "hf_D120_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.3897927403450012,
+      0.4367152452468872,
+      0.17349201440811157
+    ],
+    "rgb_probabilities": [
+      4.1262672311859205e-05,
+      0.0010794769041240215,
+      0.9988792538642883
+    ],
+    "combined_probabilities": [
+      4.1262672311859205e-05,
+      0.0010794769041240215,
+      0.9988792538642883
+    ]
+  },
+  {
+    "frame_id": "hf_16_v0",
+    "hold_id": "hf_D125_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.29693567752838135,
+      0.4303895831108093,
+      0.2726747691631317
+    ],
+    "rgb_probabilities": [
+      0.0010710654314607382,
+      0.2255246341228485,
+      0.7734043002128601
+    ],
+    "combined_probabilities": [
+      0.0010710654314607382,
+      0.2255246341228485,
+      0.7734043002128601
+    ]
+  },
+  {
+    "frame_id": "hf_17_v0",
+    "hold_id": "hf_D130_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.6351140737533569,
+      0.23415815830230713,
+      0.13072769343852997
+    ],
+    "rgb_probabilities": [
+      3.6550779896060703e-06,
+      0.06882602721452713,
+      0.9311703443527222
+    ],
+    "combined_probabilities": [
+      3.6550779896060703e-06,
+      0.06882602721452713,
+      0.9311703443527222
+    ]
+  },
+  {
+    "frame_id": "hf_18_v0",
+    "hold_id": "hf_D140_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.38594481348991394,
+      0.38472291827201843,
+      0.22933220863342285
+    ],
+    "rgb_probabilities": [
+      6.028161078575067e-05,
+      0.43712860345840454,
+      0.5628110766410828
+    ],
+    "combined_probabilities": [
+      6.028161078575067e-05,
+      0.43712860345840454,
+      0.5628110766410828
+    ]
+  },
+  {
+    "frame_id": "hf_19_v0",
+    "hold_id": "hf_D14_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.15530447661876678,
+      0.3300306797027588,
+      0.514664888381958
+    ],
+    "rgb_probabilities": [
+      0.2188747227191925,
+      0.06199127063155174,
+      0.7191339731216431
+    ],
+    "combined_probabilities": [
+      0.2188747227191925,
+      0.06199127063155174,
+      0.7191339731216431
+    ]
+  },
+  {
+    "frame_id": "hf_20_v0",
+    "hold_id": "hf_D16_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.20379230380058289,
+      0.38970860838890076,
+      0.40649908781051636
+    ],
+    "rgb_probabilities": [
+      0.009855185635387897,
+      0.00015026524488348514,
+      0.9899945855140686
+    ],
+    "combined_probabilities": [
+      0.009855185635387897,
+      0.00015026524488348514,
+      0.9899945855140686
+    ]
+  },
+  {
+    "frame_id": "hf_21_v0",
+    "hold_id": "hf_D23_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.34248510003089905,
+      0.4064560532569885,
+      0.25105881690979004
+    ],
+    "rgb_probabilities": [
+      0.0005635448032990098,
+      0.000481633935123682,
+      0.9989547729492188
+    ],
+    "combined_probabilities": [
+      0.0005635448032990098,
+      0.000481633935123682,
+      0.9989547729492188
+    ]
+  },
+  {
+    "frame_id": "hf_22_v0",
+    "hold_id": "hf_D29_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "probabilities": [
+      0.4873875677585602,
+      0.274905264377594,
+      0.2377072125673294
+    ],
+    "rgb_probabilities": [
+      0.7642121911048889,
+      0.21233226358890533,
+      0.023455582559108734
+    ],
+    "combined_probabilities": [
+      0.7642121911048889,
+      0.21233226358890533,
+      0.023455582559108734
+    ]
+  },
+  {
+    "frame_id": "hf_23_v0",
+    "hold_id": "hf_D31_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.2067897915840149,
+      0.36986199021339417,
+      0.42334818840026855
+    ],
+    "rgb_probabilities": [
+      0.045739177614450455,
+      0.2528151273727417,
+      0.7014457583427429
+    ],
+    "combined_probabilities": [
+      0.045739177614450455,
+      0.2528151273727417,
+      0.7014457583427429
+    ]
+  },
+  {
+    "frame_id": "hf_24_v0",
+    "hold_id": "hf_D34_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.3674551546573639,
+      0.25816136598587036,
+      0.3743835389614105
+    ],
+    "rgb_probabilities": [
+      0.053463827818632126,
+      0.11335495859384537,
+      0.8331812620162964
+    ],
+    "combined_probabilities": [
+      0.053463827818632126,
+      0.11335495859384537,
+      0.8331812620162964
+    ]
+  },
+  {
+    "frame_id": "hf_25_v0",
+    "hold_id": "hf_D42_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "probabilities": [
+      0.25610315799713135,
+      0.5144259333610535,
+      0.22947092354297638
+    ],
+    "rgb_probabilities": [
+      0.11116648465394974,
+      0.00016035519365686923,
+      0.8886731266975403
+    ],
+    "combined_probabilities": [
+      0.11116648465394974,
+      0.00016035519365686923,
+      0.8886731266975403
+    ]
+  },
+  {
+    "frame_id": "hf_26_v0",
+    "hold_id": "hf_D45_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 3,
+    "prediction": 0,
+    "probabilities": [
+      0.3826916217803955,
+      0.23315362632274628,
+      0.384154736995697
+    ],
+    "rgb_probabilities": [
+      0.5827363729476929,
+      0.0024547092616558075,
+      0.4148089587688446
+    ],
+    "combined_probabilities": [
+      0.5827363729476929,
+      0.0024547092616558075,
+      0.4148089587688446
+    ]
+  },
+  {
+    "frame_id": "hf_27_v0",
+    "hold_id": "hf_D85_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.2611650824546814,
+      0.27920496463775635,
+      0.45962995290756226
+    ],
+    "rgb_probabilities": [
+      0.0031745408196002245,
+      7.897886825958267e-05,
+      0.9967464208602905
+    ],
+    "combined_probabilities": [
+      0.0031745408196002245,
+      7.897886825958267e-05,
+      0.9967464208602905
+    ]
+  },
+  {
+    "frame_id": "hf_28_v0",
+    "hold_id": "hf_D95_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "truth": 2,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.24566613137722015,
+      0.5704898238182068,
+      0.18384398519992828
+    ],
+    "rgb_probabilities": [
+      0.23869933187961578,
+      0.7562506794929504,
+      0.005049966741353273
+    ],
+    "combined_probabilities": [
+      0.23869933187961578,
+      0.7562506794929504,
+      0.005049966741353273
+    ]
+  },
+  {
+    "frame_id": "hf_29_v0",
+    "hold_id": "hf_G103_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.14332564175128937,
+      0.3453149199485779,
+      0.511359453201294
+    ],
+    "rgb_probabilities": [
+      0.004668529611080885,
+      0.993122398853302,
+      0.0022090778220444918
+    ],
+    "combined_probabilities": [
+      0.004668529611080885,
+      0.993122398853302,
+      0.0022090778220444918
+    ]
+  },
+  {
+    "frame_id": "hf_30_v0",
+    "hold_id": "hf_G108_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.7681700587272644,
+      0.0664716437458992,
+      0.16535833477973938
+    ],
+    "rgb_probabilities": [
+      0.056308846920728683,
+      0.7292256355285645,
+      0.21446548402309418
+    ],
+    "combined_probabilities": [
+      0.056308846920728683,
+      0.7292256355285645,
+      0.21446548402309418
+    ]
+  },
+  {
+    "frame_id": "hf_31_v0",
+    "hold_id": "hf_G123_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "probabilities": [
+      0.5086038708686829,
+      0.11829879134893417,
+      0.37309730052948
+    ],
+    "rgb_probabilities": [
+      1.5952421108522685e-06,
+      0.9998636245727539,
+      0.00013477120955940336
+    ],
+    "combined_probabilities": [
+      1.5952421108522685e-06,
+      0.9998636245727539,
+      0.00013477120955940336
+    ]
+  },
+  {
+    "frame_id": "hf_32_v0",
+    "hold_id": "hf_G145_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "probabilities": [
+      0.27867522835731506,
+      0.5013506412506104,
+      0.21997417509555817
+    ],
+    "rgb_probabilities": [
+      0.00653641764074564,
+      0.8578835129737854,
+      0.13558001816272736
+    ],
+    "combined_probabilities": [
+      0.00653641764074564,
+      0.8578835129737854,
+      0.13558001816272736
+    ]
+  },
+  {
+    "frame_id": "hf_33_v0",
+    "hold_id": "hf_G150_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 3,
+    "prediction": 1,
+    "probabilities": [
+      0.29171279072761536,
+      0.375396728515625,
+      0.33289051055908203
+    ],
+    "rgb_probabilities": [
+      0.007069573737680912,
+      0.5482829213142395,
+      0.44464752078056335
+    ],
+    "combined_probabilities": [
+      0.007069573737680912,
+      0.5482829213142395,
+      0.44464752078056335
+    ]
+  },
+  {
+    "frame_id": "hf_34_v0",
+    "hold_id": "hf_G16_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "probabilities": [
+      0.33107373118400574,
+      0.325637549161911,
+      0.34328868985176086
+    ],
+    "rgb_probabilities": [
+      0.14260494709014893,
+      0.028055135160684586,
+      0.8293399214744568
+    ],
+    "combined_probabilities": [
+      0.14260494709014893,
+      0.028055135160684586,
+      0.8293399214744568
+    ]
+  },
+  {
+    "frame_id": "hf_35_v0",
+    "hold_id": "hf_G26_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.13602274656295776,
+      0.26010510325431824,
+      0.6038721799850464
+    ],
+    "rgb_probabilities": [
+      0.26083776354789734,
+      0.7192591428756714,
+      0.01990308240056038
+    ],
+    "combined_probabilities": [
+      0.26083776354789734,
+      0.7192591428756714,
+      0.01990308240056038
+    ]
+  },
+  {
+    "frame_id": "hf_36_v0",
+    "hold_id": "hf_G37_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.024887271225452423,
+      0.4746120870113373,
+      0.5005006194114685
+    ],
+    "rgb_probabilities": [
+      0.5257967710494995,
+      0.47316035628318787,
+      0.0010428916430100799
+    ],
+    "combined_probabilities": [
+      0.5257967710494995,
+      0.47316035628318787,
+      0.0010428916430100799
+    ]
+  },
+  {
+    "frame_id": "hf_37_v0",
+    "hold_id": "hf_G40_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "probabilities": [
+      0.0492626428604126,
+      0.029055826365947723,
+      0.9216815233230591
+    ],
+    "rgb_probabilities": [
+      0.03251331299543381,
+      0.9674143195152283,
+      7.238497346406803e-05
+    ],
+    "combined_probabilities": [
+      0.03251331299543381,
+      0.9674143195152283,
+      7.238497346406803e-05
+    ]
+  },
+  {
+    "frame_id": "hf_38_v0",
+    "hold_id": "hf_G54_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.14617285132408142,
+      0.2121819108724594,
+      0.6416452527046204
+    ],
+    "rgb_probabilities": [
+      0.0005004007834941149,
+      0.037950459867715836,
+      0.9615491628646851
+    ],
+    "combined_probabilities": [
+      0.0005004007834941149,
+      0.037950459867715836,
+      0.9615491628646851
+    ]
+  },
+  {
+    "frame_id": "hf_39_v0",
+    "hold_id": "hf_G61_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.2808118164539337,
+      0.245860293507576,
+      0.4733278751373291
+    ],
+    "rgb_probabilities": [
+      1.3933919035480358e-05,
+      0.010836576111614704,
+      0.9891495108604431
+    ],
+    "combined_probabilities": [
+      1.3933919035480358e-05,
+      0.010836576111614704,
+      0.9891495108604431
+    ]
+  },
+  {
+    "frame_id": "hf_40_v0",
+    "hold_id": "hf_G80_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "probabilities": [
+      0.19639188051223755,
+      0.2797168791294098,
+      0.5238912105560303
+    ],
+    "rgb_probabilities": [
+      0.5480453968048096,
+      0.0026755090802907944,
+      0.44927912950515747
+    ],
+    "combined_probabilities": [
+      0.5480453968048096,
+      0.0026755090802907944,
+      0.44927912950515747
+    ]
+  },
+  {
+    "frame_id": "hf_41_v0",
+    "hold_id": "hf_G89_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "probabilities": [
+      0.6614938378334045,
+      0.19460394978523254,
+      0.14390219748020172
+    ],
+    "rgb_probabilities": [
+      0.07296722382307053,
+      0.015452399849891663,
+      0.9115803837776184
+    ],
+    "combined_probabilities": [
+      0.07296722382307053,
+      0.015452399849891663,
+      0.9115803837776184
+    ]
+  },
+  {
+    "frame_id": "hf_42_v0",
+    "hold_id": "hf_G95_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "truth": 1,
+    "available": true,
+    "rescue": false,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "probabilities": [
+      0.16861598193645477,
+      0.36580896377563477,
+      0.46557503938674927
+    ],
+    "rgb_probabilities": [
+      0.01733984425663948,
+      0.2661021649837494,
+      0.7165579795837402
+    ],
+    "combined_probabilities": [
+      0.01733984425663948,
+      0.2661021649837494,
+      0.7165579795837402
+    ]
+  }
+]

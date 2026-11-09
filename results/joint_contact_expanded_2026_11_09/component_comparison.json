@@ -1,0 +1,894 @@
+{
+  "results": {
+    "pilot": {
+      "checkpoint_sha256": "b2044eb50298dddade68719844bf560fb0fa073937e0edcf34431d213e7d4bd3",
+      "sources": {
+        "Contact4D": {
+          "crops": 400,
+          "joint_references": 8400,
+          "joint_error_px": 16.437889749174783,
+          "joint_hits_5px": 2873,
+          "contact_known": 2000,
+          "contact_tp_fp_fn": [
+            71,
+            25,
+            1317
+          ],
+          "contact_precision": 0.7395833333333334,
+          "contact_recall": 0.051152737752161385,
+          "contact_f1": 0.09568733153638814
+        },
+        "Guitar Transcription Dataset": {
+          "crops": 28,
+          "joint_references": 0,
+          "joint_error_px": null,
+          "joint_hits_5px": 0,
+          "contact_known": 112,
+          "contact_tp_fp_fn": [
+            8,
+            5,
+            68
+          ],
+          "contact_precision": 0.6153846153846154,
+          "contact_recall": 0.10526315789473684,
+          "contact_f1": 0.1797752808988764
+        }
+      }
+    },
+    "expanded": {
+      "checkpoint_sha256": "34f671f5d3c0d2122bc385282659f4a9b71d4c3a94f7b2197a21ea7907fab878",
+      "sources": {
+        "Contact4D": {
+          "crops": 400,
+          "joint_references": 8400,
+          "joint_error_px": 13.795764739433281,
+          "joint_hits_5px": 3754,
+          "contact_known": 2000,
+          "contact_tp_fp_fn": [
+            850,
+            389,
+            538
+          ],
+          "contact_precision": 0.6860371267150929,
+          "contact_recall": 0.6123919308357348,
+          "contact_f1": 0.6471259992386753
+        },
+        "Guitar Transcription Dataset": {
+          "crops": 28,
+          "joint_references": 0,
+          "joint_error_px": null,
+          "joint_hits_5px": 0,
+          "contact_known": 112,
+          "contact_tp_fp_fn": [
+            51,
+            22,
+            25
+          ],
+          "contact_precision": 0.6986301369863014,
+          "contact_recall": 0.6710526315789473,
+          "contact_f1": 0.6845637583892618
+        }
+      }
+    }
+  },
+  "provenance": [
+    {
+      "source": {
+        "session": 2,
+        "path": "session_02/001_session_02.tar",
+        "bytes": 4572456960,
+        "sha256": "d15d0cc06d73b987785be43a239ecb9d29b0528f1e18127fabc5e8ba501ef943",
+        "revision": "6967ed84da133f57fdd99373ac58526d2468faa1",
+        "split": "valid"
+      },
+      "inputs_sha256": "e52c09993344cf66430d1a5c4d7b910dec12a924b474b7fc9ad92945d2422984",
+      "manifest_sha256": "06310f8a934aa61fc4cd49d8aee15d1f9d914c6d9e54974321621363524d2ffc",
+      "crops": 400,
+      "native_times": 50,
+      "skipped": 0,
+      "limit": "Whole-session separation, unknown person overlap. Camera views/hands are correlated; no guitar pixel joints or exact press-to-string GT."
+    },
+    {
+      "inputs_sha256": "5bca5fcc6574b2530830efaebb2dcc551be486a651d44797f7be08895ac10671",
+      "manifest_sha256": "3883211cbf6832e2f86af9a99be2abbf0d64f9bf9a0cd59801163c8772281a74",
+      "partitions": {
+        "train": 163,
+        "valid": 28
+      },
+      "excluded": [
+        {
+          "image": "0_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "0_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "10_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "10_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "10_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "10_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "10_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "11_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "12_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "12_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "12_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "12_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "12_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_17.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "13_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "14_7.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_12.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_2.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "15_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_2.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "16_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "17_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "18_17.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "1_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "2_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "3_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_12.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_17.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_2.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "4_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_27.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_62.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "5_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_22.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_62.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "6_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_32.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_57.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_62.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "7_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_102.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_107.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_112.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_117.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_62.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_67.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_72.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_77.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_82.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_87.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_92.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "8_97.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "9_37.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "9_42.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "9_47.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "9_52.png",
+          "reason": "No usable detected fretting-hand field"
+        },
+        {
+          "image": "9_57.png",
+          "reason": "No usable detected fretting-hand field"
+        }
+      ],
+      "limitations": "No guitar joint pixel GT. One person/setup in previews; recording-level monitoring is not person-independent. Uses press state only; string/fret fields retained at source, not invented into pixel targets. Zero-only recording 24 excluded as uninformative. One middle frame per five-frame hold."
+    }
+  ],
+  "device": "mps",
+  "contact_threshold": 0.5,
+  "limits": "Matched monitoring crops, not blind people. Contact4D fields use reference-derived crops; guitar fields use successful assisted detections. No guitar joint pixels or exact contact locations. No threshold or checkpoint selected using this comparison."
+}

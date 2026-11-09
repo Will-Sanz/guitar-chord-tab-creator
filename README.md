@@ -7,6 +7,17 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [joint/contact dataset follow-up](results/joint_contact_expanded_2026_11_09/README.md)
+trains a 21-joint/contact U-Net with Contact4D and public guitar press labels,
+then expands to 4,620 training crops. Matched monitoring joint error improves
+16.44→13.80px, but contact classification still fails an always-contact baseline.
+A fixed-field fallback gets tutorial C **4/10** and Will C **7/13**, while losing
+G/D successes. No safe C correction passes validation; both corrections are
+disabled and the current RGB model is retained. Processing p95 is 82–101ms,
+excluding capture/calibration/smoothing. Complete sources, licenses, failures,
+checkpoints and regression checks are included; exact string/fret contacts
+and a live camera trial remain unverified.
+
 The [trained finger/fretboard geometry experiments](results/finger_fret_progress_2026_11_08/README.md)
 use 593 public annotated photos and a coordinate-only chord head. The selected
 prototype improves external tutorial C from **1/10 to 5/10**, but loses G/D
@@ -15,7 +26,8 @@ remains unreliable: strict finger-localization recall is 18/63 on the small
 photo holdout. Processing p95 is 26 ms excluding capture and calibration startup.
 The prototype is rejected as a replacement; defaults remain unchanged. The
 [new plan](FINGER_FRETBOARD_PLAN.md), all trained variants, failures and checks
-are retained; the proposed 21-joint/contact model has not been trained.
+are retained. The later 21-joint/binary-contact transfer test is linked above;
+the proposed guitar-specific contact-point model remains untrained.
 
 The [C-focused pretrained transformer experiment](results/transformer_c_2026_11_08/README.md)
 reviews all 47 exposed C evaluation inputs and trains DINOv2 frozen-feature heads.

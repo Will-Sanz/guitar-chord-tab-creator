@@ -1,0 +1,138 @@
+{
+  "frozen_utc": "2026-11-09T03:48:19.929463+00:00",
+  "files": {
+    "appearance_experiment.py": "217dea5838c30038fc41d2b734af367defd5186e1d784f00f56123e53b8d9116",
+    "audio_check.py": "d239df8e0b0e666cda02e3f6fe1ac1a72d4a165616b2e35e009174c3098490d0",
+    "chord_geometry.py": "9ba1ea1307e6c7803ce74c9f98c6641120558e8185b5827a0ccdd8e6380a05c2",
+    "core.py": "f35fa9fe7175ed69f87fadb5e3c09b25a79e39da474fc7877ba7d59da4c1356a",
+    "data/joint_contact_20261109/expanded_source_files.json": "420ed8a48c4031f514d337d46d1354d3cf5c7a8d2e437edcd185ab7320f07050",
+    "experiment.py": "e2a4864e054795be253df1621fbcd439c0d7715116c5217a03a1e8d2e064f29a",
+    "finger_fret_chords.py": "d8e984b8d4d8c97f9830d7d2d4272c0cb27fbd58de1f8e8852ed6da721a4c7bc",
+    "finger_fret_full.py": "e749c5a787945342c93957a5eb5066093beaa0658cc539ed22b62c9cfc7c56ab",
+    "finger_fret_geometry.py": "c81cb326d83e08988131a2fc06c64c6f105fa533185f745d7335b207fa789b21",
+    "finger_fret_mobile.py": "8f37e9fb1ffa5f76f651fe4348034042cdfbc92df5c3f823eb792538b4eb9c04",
+    "finger_fret_named.py": "add3300f07ebbd73e8e6c9a6b5519ba05203c89d8eeebc122f1357408b423f00",
+    "finger_fret_pose.py": "46e55b65555d221dd0e99ceed1a2ebdb83538e8c47c728e3167349871da2d83c",
+    "finger_fret_refine.py": "de1f98a076c8d1f8373965ccc904596a450e82a9d18f208422746fdf4cabcfdd",
+    "hand_unet.py": "ed4ec6f36a5be5e5f9cb0fe6e16ce71e41cd71c5bb1d598fb397da1bcb4c1210",
+    "hf_chords_experiment.py": "b0bcd57e8ad59c53dd102462b40c1e812e4ebcee680e7500fca3a93d6ea15fe3",
+    "joint_contact_data.py": "dd957fc25fb400adf8a0232d2530a54abcf4d24f96934d69eef5e21eb3d12ded",
+    "joint_contact_expanded.py": "a339e74e836753deef5fab2c83aa0a51734bfe41ea23bf76cc695299c3218592",
+    "joint_contact_field.py": "5aa0ce014d4ea39f6f093120bf73fe774f70e2bb51d9f957a1f4e0b11392c8b6",
+    "joint_contact_model.py": "39d6f5eac37b343c3fa7bffed1e21dd5cbc88ed4fd9ac083438b605bda3ab9d2",
+    "live_relationships.py": "bc00a04931924b6d8b8136f3d9efe55b23ec44610b66e4120b3756a72decbaa0",
+    "online_experiment.py": "f860aacc134f1c2f7a429f14efa09393b1c72272e4d937ba4f6de18820b2abd8",
+    "predict.py": "6d9389b3dd328cae525103b4b342cf1c8dd5ff7d1bb667f089cf86ee4a34fc01",
+    "prepare_clips.py": "cfe0e305459a1104557acf6132eea9f00677ea8e7f6abd45f8b46e4ffb7495c8",
+    "recorded_experiment.py": "332a7df3685afb6c80cb1a86c24e64e0803a99de4bcac4043724efbc10b1fdc9",
+    "results/joint_contact_2026_11_09/evaluation_freeze.json": "63140fc0a7208df3817ebc318ec140e45fe09122405115f78f0ba28843e45262",
+    "results/joint_contact_2026_11_09/pose.pt": "b2044eb50298dddade68719844bf560fb0fa073937e0edcf34431d213e7d4bd3",
+    "results/joint_contact_expanded_2026_11_09/PROTOCOL.md": "01ea918aeb38878e2e71ba2f78d3b0c25efdf8ec6b331363628fb4cfb59e19cd",
+    "results/joint_contact_expanded_2026_11_09/chord_head.npz": "be1befd1b61fbfaf15c77fe9306a975bff0810195524b2c8e3c50ae5fddf8151",
+    "results/joint_contact_expanded_2026_11_09/comparison_selection.json": "82ae8ed9cfb21070f7ee4a0744c9f263822d0ccfa28c88f2360beed32407a051",
+    "results/joint_contact_expanded_2026_11_09/component_compare.py": "93a51d55af9b100e7d94d2321c4cf61a75664ebea20dbc32f0db288ec4dfe38e",
+    "results/joint_contact_expanded_2026_11_09/history.json": "0916b24c16bdd8766d560b935c9d77e586963cd370367d5caf98360b519d6444",
+    "results/joint_contact_expanded_2026_11_09/pose.pt": "34f671f5d3c0d2122bc385282659f4a9b71d4c3a94f7b2197a21ea7907fab878",
+    "results/joint_contact_expanded_2026_11_09/run.py": "5726bf1377c151253f3b705426cce993e84e6ec34533c97fd4c0a403298c6ebb",
+    "results/joint_contact_expanded_2026_11_09/selection.json": "31e84d285845453595ce7f432eb76ad54ffce68a5fd080fa3bde4c4664bfebf0",
+    "results/joint_contact_expanded_2026_11_09/source_audit.json": "9dbe89ed32492237f48f49750814094696a1e33022937cc4fc4dbac153024886",
+    "results/joint_contact_field_2026_11_09/PROTOCOL.md": "74d6c95d6e28e884498bffdcf207f21704c71a73e1ac9986ae8c995bf15391d9",
+    "results/joint_contact_field_2026_11_09/chord_head.npz": "9c16f2d89150000075a30d99352c54926429c7b72ffb7fada41268b4cde1915f",
+    "results/joint_contact_field_2026_11_09/pose.pt": "34f671f5d3c0d2122bc385282659f4a9b71d4c3a94f7b2197a21ea7907fab878",
+    "results/joint_contact_field_2026_11_09/run.py": "957947cead78e97337637b7408ce5f14c8c9c6a98435af8de660a39e7c9ce4c9",
+    "results/joint_contact_field_2026_11_09/selection.json": "66af0f6a158921506eee1939b1dcee1c42608c935b51f98adfcd47a328c904d7",
+    "results/ta_feedback_2026_11_08/selected_rgb.pt": "2373ba598932e9f594744c3275d921226689596f34dbe2807be4789e386b22f2",
+    "supervised_model.py": "ddd431aab7d55eab10c050b247682501a929c48ee2e44b7700602427b673c737",
+    "supervised_prepare.py": "087db7a207ec0f93af1f59fda851ce92b8a2d77bf104ab472476b2e13241e47b",
+    "supervised_train.py": "e596eede82d7bcdc3e913a6005dfa0f741b52b15dbbdf5156988511b3f146fdb",
+    "ta_chords_experiment.py": "0de2b587de5ed929722d6831f3464f7786d9eda485c6f97413881670e214541e",
+    "transformer_chords.py": "1dcefdc2031edf822e6f45700203dc4dc35ef06be3aac26bf8dd3895df2ba209",
+    "transformer_experiment.py": "e21b5a21fabc39580ad7dc5b3c82c9cab4add483c46049d3d7511a6604a05e50",
+    "vision.py": "249067a9080c4c5ff5de5898e3cf5bab8d9e6a082e953997b0c31d43be5eadba"
+  },
+  "local_assets": {
+    "models/hand_landmarker.task": "fbc2a30080c3c557093b5ddfc334698132eb341044ccee322ccf8bcf3607cde1"
+  },
+  "runtime_packages": {
+    "torch": "2.14.1",
+    "torchvision": "0.29.2",
+    "numpy": "2.2.6",
+    "mediapipe": "1.1.0",
+    "Pillow": "12.3.0"
+  },
+  "selected": {
+    "epoch": 10,
+    "c_weight": 1,
+    "threshold": 1.01,
+    "preserves_every_correct_G_D": true,
+    "validation": {
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          9,
+          4,
+          21,
+          0
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 5,
+          "total": 6,
+          "recall": 0.8333333333333334,
+          "f1": 0.45454545454545453
+        },
+        "G": {
+          "correct": 2,
+          "total": 9,
+          "recall": 0.2222222222222222,
+          "f1": 0.26666666666666666
+        },
+        "D": {
+          "correct": 8,
+          "total": 9,
+          "recall": 0.8888888888888888,
+          "f1": 0.35555555555555557
+        },
+        "unknown": {
+          "correct": 0,
+          "total": 34,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "target_macro_f1": 0.3589225589225589,
+      "target_correct": 15,
+      "target_total": 24,
+      "target_coverage": 1.0
+    },
+    "overrides": 0,
+    "C_gain": 0
+  },
+  "pilot_143_frame_scores_opened": false,
+  "expanded_or_field_143_frame_scores_opened": false,
+  "note": "Both variants and their validation-only cross-variant choice frozen before opening any new footage results."
+}

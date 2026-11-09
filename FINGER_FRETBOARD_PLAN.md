@@ -4,6 +4,8 @@ Proposed direction, November 8, 2026. Initial scope: visible open C/G/D fingerin
 
 **Progress update:** the [geometry feasibility test and public-marker prototypes have now been run](results/finger_fret_progress_2026_11_08/README.md). On 593 public annotated photos, assignment-derived and pretrained-encoder U-Nets were trained to localize four finger markers and board references. This is not yet the proposed 21-joint/contact model. Board tracking works on 7/8 closeup transfers, but exact contact mapping remains unverified. External tutorial C improves 1/10→5/10 while G/D regress; Will C stays 0/13. No model is promoted. The design below records the intended complete system and its unmet gates.
 
+**November 9 follow-up:** the [paired joint/contact transfer experiment](results/joint_contact_expanded_2026_11_09/README.md) now trains all 21 joints plus five binary contact outputs using Contact4D and guitar press supervision. It uses 4,620 training crops with capture-separated monitoring, not thousands of independently labeled guitar images. Matched component estimates improve, but contact F1 remains below a trivial always-contact baseline. A fixed-field fallback reaches C 4/10 on tutorial holds and 7/13 on Will frames while losing G/D successes; no safe validation C correction passes, so both corrections are disabled. This does not complete the proposed guitar-specific finger-pad/contact-to-string model, physical visibility validation, or live trial. No model is promoted and reserves remain unused.
+
 ## Why we are changing direction
 
 | Evidence from our experiments | Consequence for this plan |

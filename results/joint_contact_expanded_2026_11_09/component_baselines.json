@@ -1,0 +1,42 @@
+{
+  "pilot": {
+    "Contact4D": {
+      "known_labels": 2000,
+      "positive_labels": 1388,
+      "always_contact_f1": 0.8193624557260921,
+      "always_contact_accuracy": 0.694,
+      "model_accuracy": 0.329,
+      "model_balanced_accuracy": 0.5051515322747735,
+      "always_contact_balanced_accuracy": 0.5
+    },
+    "Guitar Transcription Dataset": {
+      "known_labels": 112,
+      "positive_labels": 76,
+      "always_contact_f1": 0.8085106382978723,
+      "always_contact_accuracy": 0.6785714285714286,
+      "model_accuracy": 0.3482142857142857,
+      "model_balanced_accuracy": 0.483187134502924,
+      "always_contact_balanced_accuracy": 0.5
+    }
+  },
+  "expanded": {
+    "Contact4D": {
+      "known_labels": 2000,
+      "positive_labels": 1388,
+      "always_contact_f1": 0.8193624557260921,
+      "always_contact_accuracy": 0.694,
+      "model_accuracy": 0.5365,
+      "model_balanced_accuracy": 0.48838550790152757,
+      "always_contact_balanced_accuracy": 0.5
+    },
+    "Guitar Transcription Dataset": {
+      "known_labels": 112,
+      "positive_labels": 76,
+      "always_contact_f1": 0.8085106382978723,
+      "always_contact_accuracy": 0.6785714285714286,
+      "model_accuracy": 0.5803571428571429,
+      "model_balanced_accuracy": 0.5299707602339181,
+      "always_contact_balanced_accuracy": 0.5
+    }
+  }
+}

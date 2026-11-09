@@ -1,0 +1,152 @@
+{
+  "selected_utc": "2026-11-09T03:48:19.920620+00:00",
+  "selected_variant": "joint_contact_expanded_2026_11_09",
+  "validation_records": {
+    "joint_contact_expanded_2026_11_09": {
+      "epoch": 10,
+      "c_weight": 1,
+      "threshold": 1.01,
+      "preserves_every_correct_G_D": true,
+      "validation": {
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            6,
+            0
+          ],
+          [
+            1,
+            0,
+            8,
+            0
+          ],
+          [
+            9,
+            4,
+            21,
+            0
+          ]
+        ],
+        "labels": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "per_class": {
+          "C": {
+            "correct": 5,
+            "total": 6,
+            "recall": 0.8333333333333334,
+            "f1": 0.45454545454545453
+          },
+          "G": {
+            "correct": 2,
+            "total": 9,
+            "recall": 0.2222222222222222,
+            "f1": 0.26666666666666666
+          },
+          "D": {
+            "correct": 8,
+            "total": 9,
+            "recall": 0.8888888888888888,
+            "f1": 0.35555555555555557
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 34,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "target_macro_f1": 0.3589225589225589,
+        "target_correct": 15,
+        "target_total": 24,
+        "target_coverage": 1.0
+      },
+      "overrides": 0,
+      "C_gain": 0
+    },
+    "joint_contact_field_2026_11_09": {
+      "epoch": 10,
+      "c_weight": 1,
+      "threshold": 1.01,
+      "preserves_every_correct_G_D": true,
+      "validation": {
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            6,
+            0
+          ],
+          [
+            1,
+            0,
+            8,
+            0
+          ],
+          [
+            9,
+            4,
+            21,
+            0
+          ]
+        ],
+        "labels": [
+          "C",
+          "G",
+          "D",
+          "unknown"
+        ],
+        "per_class": {
+          "C": {
+            "correct": 5,
+            "total": 6,
+            "recall": 0.8333333333333334,
+            "f1": 0.45454545454545453
+          },
+          "G": {
+            "correct": 2,
+            "total": 9,
+            "recall": 0.2222222222222222,
+            "f1": 0.26666666666666666
+          },
+          "D": {
+            "correct": 8,
+            "total": 9,
+            "recall": 0.8888888888888888,
+            "f1": 0.35555555555555557
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 34,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "target_macro_f1": 0.3589225589225589,
+        "target_correct": 15,
+        "target_total": 24,
+        "target_coverage": 1.0
+      },
+      "overrides": 0,
+      "C_gain": 0
+    }
+  },
+  "score_results_used": false,
+  "note": "Validation-only choice. Positive C gain and reused-data G/D protection still required; no default change."
+}

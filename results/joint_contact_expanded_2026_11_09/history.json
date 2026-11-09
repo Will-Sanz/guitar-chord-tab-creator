@@ -1,0 +1,59 @@
+[
+  {
+    "epoch": 1,
+    "loss": 7.062425274869581,
+    "seconds": 59.065345959039405
+  },
+  {
+    "epoch": 2,
+    "loss": 6.590631420994217,
+    "seconds": 117.1144115839852,
+    "validation_loss": 7.050005971645078,
+    "joint_error_px": 15.570435260353705,
+    "joint_hits_5px": 3049,
+    "joint_references": 8400,
+    "contact_tp_fp_fn": [
+      398,
+      176,
+      1066
+    ]
+  },
+  {
+    "epoch": 3,
+    "loss": 6.3968849916994825,
+    "seconds": 179.32819916703738
+  },
+  {
+    "epoch": 4,
+    "loss": 6.254959093234239,
+    "seconds": 237.49580825003795,
+    "validation_loss": 6.818296681248406,
+    "joint_error_px": 14.838651324701981,
+    "joint_hits_5px": 3491,
+    "joint_references": 8400,
+    "contact_tp_fp_fn": [
+      779,
+      318,
+      685
+    ]
+  },
+  {
+    "epoch": 5,
+    "loss": 6.1302904905178845,
+    "seconds": 299.4163089999929
+  },
+  {
+    "epoch": 6,
+    "loss": 6.049419913353858,
+    "seconds": 366.8098638340598,
+    "validation_loss": 6.680184358374488,
+    "joint_error_px": 13.795764739433281,
+    "joint_hits_5px": 3754,
+    "joint_references": 8400,
+    "contact_tp_fp_fn": [
+      901,
+      411,
+      563
+    ]
+  }
+]

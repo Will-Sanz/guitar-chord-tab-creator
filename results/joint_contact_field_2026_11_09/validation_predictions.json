@@ -1,0 +1,1104 @@
+[
+  {
+    "image": "0/image2.jpg",
+    "truth": 0,
+    "baseline": 0,
+    "pure": 3,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.3278881311416626,
+      0.34227076172828674,
+      0.32984110713005066
+    ],
+    "rgb_probabilities": [
+      0.9998319149017334,
+      0.00015706088743172586,
+      1.092442744266009e-05
+    ]
+  },
+  {
+    "image": "0/image3.jpg",
+    "truth": 0,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.21695983409881592,
+      0.5127901434898376,
+      0.27025002241134644
+    ],
+    "rgb_probabilities": [
+      0.16206172108650208,
+      0.0013933336595073342,
+      0.8365449905395508
+    ]
+  },
+  {
+    "image": "0/image4.jpg",
+    "truth": 0,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.13240034878253937,
+      0.5085165500640869,
+      0.3590830862522125
+    ],
+    "rgb_probabilities": [
+      0.9016904830932617,
+      1.9438813978922553e-05,
+      0.09828998893499374
+    ]
+  },
+  {
+    "image": "0/image7.jpg",
+    "truth": 0,
+    "baseline": 0,
+    "pure": 3,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.3863801658153534,
+      0.27640101313591003,
+      0.33721885085105896
+    ],
+    "rgb_probabilities": [
+      0.6945077776908875,
+      0.05782480910420418,
+      0.24766738712787628
+    ]
+  },
+  {
+    "image": "0/image8.jpg",
+    "truth": 0,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.596672534942627,
+      0.2895020842552185,
+      0.11382539570331573
+    ],
+    "rgb_probabilities": [
+      0.8127148747444153,
+      8.966741734184325e-05,
+      0.18719542026519775
+    ]
+  },
+  {
+    "image": "0/image14.jpg",
+    "truth": 0,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.6201601028442383,
+      0.2450241595506668,
+      0.13481579720973969
+    ],
+    "rgb_probabilities": [
+      0.8542240262031555,
+      4.830716716242023e-05,
+      0.1457277089357376
+    ]
+  },
+  {
+    "image": "0/image20.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.2766137719154358,
+      0.37215712666511536,
+      0.35122907161712646
+    ],
+    "rgb_probabilities": [
+      1.751680400730038e-07,
+      3.060741437366232e-05,
+      0.9999692440032959
+    ]
+  },
+  {
+    "image": "0/image25.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.18483248353004456,
+      0.470285564661026,
+      0.34488198161125183
+    ],
+    "rgb_probabilities": [
+      1.8430981754136155e-06,
+      4.0139157135854475e-06,
+      0.999994158744812
+    ]
+  },
+  {
+    "image": "0/image27.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.064881332218647,
+      0.7752167582511902,
+      0.1599019169807434
+    ],
+    "rgb_probabilities": [
+      3.631608933574171e-06,
+      0.00019252854690421373,
+      0.9998038411140442
+    ]
+  },
+  {
+    "image": "0/image29.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.14921694993972778,
+      0.46924933791160583,
+      0.3815337121486664
+    ],
+    "rgb_probabilities": [
+      0.00466118473559618,
+      0.0003854447277262807,
+      0.9949533343315125
+    ]
+  },
+  {
+    "image": "0/image30.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.3711935877799988,
+      0.43949633836746216,
+      0.18931011855602264
+    ],
+    "rgb_probabilities": [
+      0.0032241507433354855,
+      0.0461273118853569,
+      0.9506484866142273
+    ]
+  },
+  {
+    "image": "0/image34.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.5066663026809692,
+      0.3836185932159424,
+      0.10971516370773315
+    ],
+    "rgb_probabilities": [
+      7.273101073224097e-05,
+      0.00010255915549350902,
+      0.9998247027397156
+    ]
+  },
+  {
+    "image": "0/image38.jpg",
+    "truth": 2,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.1493523269891739,
+      0.6404576897621155,
+      0.21018993854522705
+    ],
+    "rgb_probabilities": [
+      0.7824224829673767,
+      0.00024157787265721709,
+      0.21733596920967102
+    ]
+  },
+  {
+    "image": "0/image40.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.1519349366426468,
+      0.2903124988079071,
+      0.5577525496482849
+    ],
+    "rgb_probabilities": [
+      0.003954415675252676,
+      0.00023970291658770293,
+      0.9958058595657349
+    ]
+  },
+  {
+    "image": "0/image42.jpg",
+    "truth": 2,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.370962917804718,
+      0.3388625681400299,
+      0.2901744842529297
+    ],
+    "rgb_probabilities": [
+      0.026293471455574036,
+      0.0007069577113725245,
+      0.9729995727539062
+    ]
+  },
+  {
+    "image": "0/image46.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.17000937461853027,
+      0.6013921499252319,
+      0.2285984605550766
+    ],
+    "rgb_probabilities": [
+      0.01853156089782715,
+      0.211992546916008,
+      0.7694759368896484
+    ]
+  },
+  {
+    "image": "0/image56.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.18752866983413696,
+      0.5014545321464539,
+      0.3110167682170868
+    ],
+    "rgb_probabilities": [
+      0.0029337145388126373,
+      0.0008681510225869715,
+      0.9961981177330017
+    ]
+  },
+  {
+    "image": "0/image57.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.9303765296936035,
+      0.02189960516989231,
+      0.04772375896573067
+    ],
+    "rgb_probabilities": [
+      0.35440486669540405,
+      1.1452411854406819e-05,
+      0.6455836296081543
+    ]
+  },
+  {
+    "image": "0/image58.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.223905548453331,
+      0.30997344851493835,
+      0.46612098813056946
+    ],
+    "rgb_probabilities": [
+      0.9084010124206543,
+      0.030469020828604698,
+      0.061130039393901825
+    ]
+  },
+  {
+    "image": "0/image59.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.33052268624305725,
+      0.11637090146541595,
+      0.553106427192688
+    ],
+    "rgb_probabilities": [
+      0.008438721299171448,
+      0.2345685213804245,
+      0.756992757320404
+    ]
+  },
+  {
+    "image": "0/image62.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.9653459191322327,
+      0.00808005966246128,
+      0.026573989540338516
+    ],
+    "rgb_probabilities": [
+      0.030254678800702095,
+      0.36242881417274475,
+      0.6073164939880371
+    ]
+  },
+  {
+    "image": "0/image67.jpg",
+    "truth": 3,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.4755677580833435,
+      0.22728709876537323,
+      0.2971450984477997
+    ],
+    "rgb_probabilities": [
+      0.2790193259716034,
+      0.7188742160797119,
+      0.002106429310515523
+    ]
+  },
+  {
+    "image": "0/image69.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.33186590671539307,
+      0.20910139381885529,
+      0.45903265476226807
+    ],
+    "rgb_probabilities": [
+      0.08874765038490295,
+      0.00013689257320947945,
+      0.9111154675483704
+    ]
+  },
+  {
+    "image": "0/image70.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.2031678706407547,
+      0.6490776538848877,
+      0.1477544903755188
+    ],
+    "rgb_probabilities": [
+      0.5006601214408875,
+      0.018845029175281525,
+      0.4804949462413788
+    ]
+  },
+  {
+    "image": "0/image75.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.18143658339977264,
+      0.2863411009311676,
+      0.532222330570221
+    ],
+    "rgb_probabilities": [
+      0.00033162286854349077,
+      0.001699847518466413,
+      0.9979684948921204
+    ]
+  },
+  {
+    "image": "0/image76.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.38104650378227234,
+      0.4241490662097931,
+      0.1948043555021286
+    ],
+    "rgb_probabilities": [
+      0.02772752195596695,
+      0.04267079383134842,
+      0.9296017289161682
+    ]
+  },
+  {
+    "image": "0/image81.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.4283645451068878,
+      0.20298555493354797,
+      0.3686498701572418
+    ],
+    "rgb_probabilities": [
+      0.031201448291540146,
+      0.0262455977499485,
+      0.942552924156189
+    ]
+  },
+  {
+    "image": "0/image83.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.17703644931316376,
+      0.46161550283432007,
+      0.361348032951355
+    ],
+    "rgb_probabilities": [
+      0.2652565538883209,
+      0.364641010761261,
+      0.3701024353504181
+    ]
+  },
+  {
+    "image": "0/image85.jpg",
+    "truth": 1,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.14612886309623718,
+      0.652603805065155,
+      0.2012673020362854
+    ],
+    "rgb_probabilities": [
+      0.9701423048973083,
+      0.025693943724036217,
+      0.004163790959864855
+    ]
+  },
+  {
+    "image": "0/image90.jpg",
+    "truth": 1,
+    "baseline": 1,
+    "pure": 2,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.19520607590675354,
+      0.3771802484989166,
+      0.4276137351989746
+    ],
+    "rgb_probabilities": [
+      0.1354990452528,
+      0.8600291013717651,
+      0.0044719148427248
+    ]
+  },
+  {
+    "image": "0/image92.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.19801463186740875,
+      0.35530850291252136,
+      0.4466768801212311
+    ],
+    "rgb_probabilities": [
+      0.000734846806153655,
+      0.011633970774710178,
+      0.9876311421394348
+    ]
+  },
+  {
+    "image": "0/image93.jpg",
+    "truth": 1,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.34576207399368286,
+      0.43358370661735535,
+      0.2206542044878006
+    ],
+    "rgb_probabilities": [
+      0.40894991159439087,
+      0.47822582721710205,
+      0.11282430589199066
+    ]
+  },
+  {
+    "image": "0/image94.jpg",
+    "truth": 1,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.22231650352478027,
+      0.5383196473121643,
+      0.23936381936073303
+    ],
+    "rgb_probabilities": [
+      0.00021701428340747952,
+      0.008271155878901482,
+      0.9915117621421814
+    ]
+  },
+  {
+    "image": "0/image99.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.23035269975662231,
+      0.3768651485443115,
+      0.3927820920944214
+    ],
+    "rgb_probabilities": [
+      0.2262423187494278,
+      0.001036172965541482,
+      0.772721529006958
+    ]
+  },
+  {
+    "image": "0/image100.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.3985332250595093,
+      0.40124306082725525,
+      0.2002236694097519
+    ],
+    "rgb_probabilities": [
+      0.0003359424590598792,
+      0.22023329138755798,
+      0.7794307470321655
+    ]
+  },
+  {
+    "image": "0/image107.jpg",
+    "truth": 3,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.4343518316745758,
+      0.42721104621887207,
+      0.1384371519088745
+    ],
+    "rgb_probabilities": [
+      0.001550009474158287,
+      0.9840774536132812,
+      0.014372519217431545
+    ]
+  },
+  {
+    "image": "0/image115.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.22720091044902802,
+      0.5854989290237427,
+      0.18730014562606812
+    ],
+    "rgb_probabilities": [
+      0.0004950912552885711,
+      0.041387464851140976,
+      0.9581174850463867
+    ]
+  },
+  {
+    "image": "0/image116.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.6713218688964844,
+      0.07954952120780945,
+      0.2491285353899002
+    ],
+    "rgb_probabilities": [
+      0.7089697122573853,
+      0.009195439517498016,
+      0.2818349301815033
+    ]
+  },
+  {
+    "image": "0/image120.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.30142709612846375,
+      0.32968348264694214,
+      0.3688894510269165
+    ],
+    "rgb_probabilities": [
+      0.003980790730565786,
+      9.64936989475973e-05,
+      0.9959226846694946
+    ]
+  },
+  {
+    "image": "0/image122.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.0831969752907753,
+      0.24432472884655,
+      0.6724783182144165
+    ],
+    "rgb_probabilities": [
+      0.8682682514190674,
+      0.0036284071393311024,
+      0.1281033456325531
+    ]
+  },
+  {
+    "image": "0/image126.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.11011037975549698,
+      0.5119912624359131,
+      0.37789833545684814
+    ],
+    "rgb_probabilities": [
+      8.314495062222704e-06,
+      6.295310868154047e-06,
+      0.9999853372573853
+    ]
+  },
+  {
+    "image": "0/image127.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.5529412627220154,
+      0.09903623908758163,
+      0.3480225205421448
+    ],
+    "rgb_probabilities": [
+      0.00043847732013091445,
+      6.6827037699113134e-06,
+      0.9995548129081726
+    ]
+  },
+  {
+    "image": "0/image134.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.28184428811073303,
+      0.28366512060165405,
+      0.4344906210899353
+    ],
+    "rgb_probabilities": [
+      0.06341419368982315,
+      0.04591596871614456,
+      0.8906698226928711
+    ]
+  },
+  {
+    "image": "0/image140.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.3585449755191803,
+      0.2257557511329651,
+      0.415699303150177
+    ],
+    "rgb_probabilities": [
+      0.0001279520074604079,
+      0.0024621214251965284,
+      0.9974098801612854
+    ]
+  },
+  {
+    "image": "0/image141.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.31268295645713806,
+      0.315711110830307,
+      0.3716059625148773
+    ],
+    "rgb_probabilities": [
+      0.007967156358063221,
+      5.015846582523409e-08,
+      0.9920327663421631
+    ]
+  },
+  {
+    "image": "0/image143.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.1397985965013504,
+      0.25698915123939514,
+      0.6032122373580933
+    ],
+    "rgb_probabilities": [
+      0.999859094619751,
+      4.363386779004941e-06,
+      0.00013646642037201673
+    ]
+  },
+  {
+    "image": "0/image147.jpg",
+    "truth": 3,
+    "baseline": 1,
+    "pure": 1,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.1434265375137329,
+      0.725304901599884,
+      0.13126854598522186
+    ],
+    "rgb_probabilities": [
+      0.00904914177954197,
+      0.7011215686798096,
+      0.2898293435573578
+    ]
+  },
+  {
+    "image": "0/image148.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.23453539609909058,
+      0.22871758043766022,
+      0.5367470383644104
+    ],
+    "rgb_probabilities": [
+      0.5267124772071838,
+      0.4280684292316437,
+      0.04521916061639786
+    ]
+  },
+  {
+    "image": "0/image150.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.5223042368888855,
+      0.375174343585968,
+      0.10252143442630768
+    ],
+    "rgb_probabilities": [
+      0.35688474774360657,
+      0.005999316927045584,
+      0.6371159553527832
+    ]
+  },
+  {
+    "image": "0/image153.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 0,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.6673182845115662,
+      0.159899041056633,
+      0.17278267443180084
+    ],
+    "rgb_probabilities": [
+      0.7405482530593872,
+      0.23825819790363312,
+      0.02119356393814087
+    ]
+  },
+  {
+    "image": "0/image156.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 0,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.43142953515052795,
+      0.24165739119052887,
+      0.326913058757782
+    ],
+    "rgb_probabilities": [
+      6.293351907515898e-05,
+      1.255958636647847e-06,
+      0.9999358654022217
+    ]
+  },
+  {
+    "image": "0/image158.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.44985824823379517,
+      0.45939022302627563,
+      0.09075157344341278
+    ],
+    "rgb_probabilities": [
+      0.49607089161872864,
+      5.134178536536638e-06,
+      0.5039239525794983
+    ]
+  },
+  {
+    "image": "0/image165.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 2,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.17206741869449615,
+      0.3749796152114868,
+      0.4529530107975006
+    ],
+    "rgb_probabilities": [
+      0.0006735120550729334,
+      1.0354535334045067e-05,
+      0.9993160963058472
+    ]
+  },
+  {
+    "image": "0/image169.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 1,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.18247419595718384,
+      0.5790386199951172,
+      0.23848719894886017
+    ],
+    "rgb_probabilities": [
+      0.6517776846885681,
+      0.05892913043498993,
+      0.28929322957992554
+    ]
+  },
+  {
+    "image": "0/image173.jpg",
+    "truth": 3,
+    "baseline": 0,
+    "pure": 2,
+    "prediction": 0,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.39903727173805237,
+      0.07439780980348587,
+      0.52656489610672
+    ],
+    "rgb_probabilities": [
+      0.9838160872459412,
+      0.0002755661553237587,
+      0.015908367931842804
+    ]
+  },
+  {
+    "image": "0/image175.jpg",
+    "truth": 3,
+    "baseline": 1,
+    "pure": 0,
+    "prediction": 1,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.6131124496459961,
+      0.16188091039657593,
+      0.22500662505626678
+    ],
+    "rgb_probabilities": [
+      0.09963042289018631,
+      0.5611906051635742,
+      0.3391789495944977
+    ]
+  },
+  {
+    "image": "0/image177.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 3,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.23535342514514923,
+      0.3899080455303192,
+      0.37473854422569275
+    ],
+    "rgb_probabilities": [
+      0.30249926447868347,
+      0.012989549897611141,
+      0.6845111846923828
+    ]
+  },
+  {
+    "image": "0/image179.jpg",
+    "truth": 3,
+    "baseline": 2,
+    "pure": 1,
+    "prediction": 2,
+    "available": true,
+    "rescue": false,
+    "probabilities": [
+      0.1972021460533142,
+      0.6026869416236877,
+      0.20011089742183685
+    ],
+    "rgb_probabilities": [
+      0.37932294607162476,
+      0.020880945026874542,
+      0.5997961163520813
+    ]
+  }
+]

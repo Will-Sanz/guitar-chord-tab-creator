@@ -1,0 +1,12 @@
+{
+  "median_ms": 90.54537501651794,
+  "p95_ms": 100.48821044620126,
+  "iterations": 100,
+  "warmup": 10,
+  "threads": 4,
+  "sample_fields": 10,
+  "usable_geometry_iterations": 100,
+  "selection": "First up to ten fields with usable geometry; fallback fields only if none was usable",
+  "includes": "Existing224px hand field, MP-assisted crop,21-joint/contact U-Net when crop exists, geometric features,RGB reference and C-rescue rule",
+  "excludes": "Capture, initial hand ROI selection, physical board calibration and temporal smoothing; not live capture-to-decision."
+}
