@@ -7,6 +7,26 @@ from guifir_relationships import family,role,targets
 
 
 class GuiFiRDataTests(unittest.TestCase):
+    def test_hand_conditioned_grid_joins_crossing_fragments_and_ignores_distant_lines(self):
+        from guifir_grid import hand_fret_profile
+        image=np.zeros((256,256,3),np.uint8)
+        for y in range(90,141,10):cv2.line(image,(10,y),(245,y),(255,255,255),1)
+        for x in range(20,241,20):cv2.line(image,(x,85),(x,145),(255,255,255),1)
+        for y in (5,15,25):cv2.line(image,(0,y),(255,y),(255,255,255),2)
+        points=np.c_[np.linspace(100,140,21),np.linspace(90,140,21),np.ones(21)].astype(np.float32)
+        profile=hand_fret_profile(image,points);self.assertIsNotNone(profile);self.assertGreaterEqual(len(profile['wires']),3)
+        self.assertGreater(profile['origin'][1],50);self.assertLess(profile['width'],80)
+
+    def test_actual_intervals_handle_unequal_spacing_and_open_strings(self):
+        from guifir_grid import interval_coordinates,refine
+        wires=np.array([0.,10.,19.,27.1]);np.testing.assert_allclose(interval_coordinates([5,14.5,23.05],wires),[.5,1.5,2.5])
+        self.assertLess(interval_coordinates([-5],wires)[0],0)
+        with self.assertRaises(ValueError):interval_coordinates([1],[1,1])
+        f=np.zeros(FEATURE_SIZE,np.float32);xy=np.c_[np.linspace(1,24,21),np.ones(21)*2];xy[8]=[5,2];f[62:104]=xy.ravel();f[104:125]=1;f[-6]=1
+        refined,ok=refine(f,{'wires':wires.tolist(),'origin':[0,0],'gap':1})
+        self.assertTrue(ok);self.assertAlmostEqual(float(refined[62:104].reshape(21,2)[8,0]),.5,places=5)
+        occupancy=refined[155:275].reshape(6,20);self.assertTrue((occupancy[:,0]==0).all());self.assertGreater(occupancy[2,1],occupancy[2,5])
+
     def test_monitor_aggregates_missing_predictions_without_releasing_rows(self):
         from guifir_relationships import monitor_confusions,public_audit
         y=np.zeros((2,6),np.int64);pred=y.copy();pred[1,0]=-1;known=np.zeros((2,6),bool);known[:,0]=True
@@ -74,6 +94,17 @@ class GuiFiRDataTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('torch'),'Optional training environment')
 class GuiFiRLossTests(unittest.TestCase):
+    def test_grid_checkpoints_cannot_silently_use_uniform_reference_encoder(self):
+        import torch,tempfile
+        from pathlib import Path
+        from guifir_grid import RefinedPredictor
+        from guifir_relationships import RelationshipPredictor
+        with tempfile.TemporaryDirectory()as directory:
+            p=Path(directory)/'wrong.pt'
+            for loader,wrong in [(RelationshipPredictor,RefinedPredictor.ARCHITECTURE),(RefinedPredictor,RelationshipPredictor.ARCHITECTURE)]:
+                torch.save({'metadata':{'architecture':wrong},'state_dict':{}},p)
+                with self.assertRaises(ValueError):loader(p)
+
     def test_sparse_target_mask_gradients_and_global_batch_aggregation(self):
         import torch
         from guifir_relationships import weighted_loss,network

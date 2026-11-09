@@ -176,10 +176,12 @@ def train():
 
 
 class RelationshipPredictor:
+    ARCHITECTURE=ARCHITECTURE
+
     def __init__(self,path,pose_only=False):
         import torch
         payload=torch.load(path,map_location='cpu',weights_only=True);self.metadata=payload['metadata']
-        if self.metadata['architecture']!=ARCHITECTURE:raise ValueError('Unsupported relationship checkpoint')
+        if self.metadata['architecture']!=self.ARCHITECTURE:raise ValueError('Unsupported relationship checkpoint')
         if not all(isinstance(v,torch.Tensor)and torch.isfinite(v).all()for v in payload['state_dict'].values()):raise ValueError('Invalid relationship parameters')
         self.model=network();self.model.load_state_dict(payload['state_dict'],strict=True);self.model.eval();self.encoder=GeometryEncoder();self.pose_only=pose_only
         self.mean=np.asarray(self.metadata['mean'],np.float32);self.std=np.asarray(self.metadata['std'],np.float32)

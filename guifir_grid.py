@@ -29,7 +29,7 @@ def refine(features,details):
         slope=float(np.polyfit(np.arange(len(gaps)),np.log(gaps),1)[0])
         # Larger neighboring gaps tend toward the nut; this is an estimate, not numbered calibration.
         q=interval_coordinates(xy[:,0],relative)
-        if slope>0:q=len(relative)-1-q;result[-6:-4]*=-1
+        if slope>.005:q=len(relative)-1-q;result[-6:-4]*=-1
         xy[:,0]=q;refined=True
     result[62:104]=xy.ravel().clip(-12,30)
     cells=np.array([(f-.5,s)for s in range(6)for f in range(20)])
@@ -41,14 +41,69 @@ def refine(features,details):
     return result,refined
 
 
+def hand_fret_profile(rgb,points):
+    """Fit board evidence near the fingers, joining fret fragments across strings."""
+    h,w=rgb.shape[:2];resize=min(1.,512/max(h,w));small=cv2.resize(rgb,(max(2,round(w*resize)),max(2,round(h*resize))))
+    lines=cv2.createLineSegmentDetector().detect(cv2.cvtColor(small,cv2.COLOR_RGB2GRAY))[0]
+    if lines is None:return None
+    lines=lines.reshape(-1,2,2)/resize;delta=lines[:,1]-lines[:,0];length=np.linalg.norm(delta,axis=1);mid=lines.mean(1);angle=np.arctan2(delta[:,1],delta[:,0])%np.pi
+    center=np.median(points[[8,12,16],:2],axis=0);palm=max(float(np.linalg.norm(points[5,:2]-points[17,:2])),float(np.linalg.norm(points[9,:2]-points[0,:2]))*.5,8)
+    best=None
+    for theta in np.linspace(0,np.pi,36,endpoint=False):
+        u=np.array([np.cos(theta),np.sin(theta)]);v=np.array([-u[1],u[0]]);distance=np.abs((mid-center)@v);parallel=(np.abs((angle-theta+np.pi/2)%np.pi-np.pi/2)<np.deg2rad(10))&(length>=4)&(distance<=palm)
+        if parallel.sum()<2:continue
+        endpoints=lines[parallel].reshape(-1,2)@u;span=float(endpoints.max()-endpoints.min());weight=length*np.exp(-.5*(distance/(palm*.5))**2);score=float(weight[parallel].sum()*min(span/(palm*3),1))
+        if best is None or score>best[0]:best=score,parallel,weight
+    if best is None:return None
+    _,parallel,weight=best;theta=np.angle(np.sum(weight[parallel]*np.exp(2j*angle[parallel])))/2;u=np.array([np.cos(theta),np.sin(theta)])
+    if u[0]<0:u=-u
+    v=np.array([-u[1],u[0]])
+    weights=weight[parallel];ys=mid[parallel]@v;order=np.argsort(ys);cumulative=np.cumsum(weights[order]);y0,y1=np.interp(np.array([.07,.93])*cumulative[-1],cumulative,ys[order]);width=float(y1-y0)
+    xs=lines[parallel].reshape(-1,2)@u;x0,x1=np.quantile(xs,[.03,.97])
+    if width<3 or x1-x0<12:return None
+    mx=mid@u;my=mid@v;perp=(np.abs((angle-theta)%np.pi-np.pi/2)<np.deg2rad(15))&(length>=max(2,width*.06))&(my>=y0-width*.2)&(my<=y1+width*.2)&(mx>=x0)&(mx<=x1)
+    groups=[]
+    for i in np.flatnonzero(perp)[np.argsort(mx[perp])]:
+        if not groups or mx[i]-np.mean(mx[groups[-1]])>max(2,width*.04):groups.append([i])
+        else:groups[-1].append(int(i))
+    wires=[]
+    for ids in groups:
+        sy=lines[ids].reshape(-1,2)@v
+        if sy.max()-sy.min()>=width*.35 and length[ids].sum()>=width*.35:wires.append(float(np.average(mx[ids],weights=length[ids])))
+    if len(wires)<3:
+        # Direct grayscale ridge fitting survives intersections where LSD returns no perpendicular fragments.
+        nx=max(16,min(1024,int(np.ceil(x1-x0))));ny=max(8,min(128,int(np.ceil(width))));lx=np.linspace(x0,x1,nx);ly=np.linspace(y0,y1,ny)
+        grid=lx[None,:,None]*u+ly[:,None,None]*v;gray=cv2.cvtColor(rgb,cv2.COLOR_RGB2GRAY)
+        strip=cv2.remap(gray,grid[...,0].astype(np.float32),grid[...,1].astype(np.float32),cv2.INTER_LINEAR).astype(np.float32)
+        residual=np.abs(strip-cv2.GaussianBlur(strip,(0,1),2));ridge=np.median(residual,axis=0);median=float(np.median(ridge));mad=float(np.median(np.abs(ridge-median)))
+        peaks=np.flatnonzero((ridge>=cv2.dilate(ridge[None],np.ones((1,5),np.uint8))[0])&(ridge>=max(3,median+2*mad)))
+        peaks=peaks[np.argsort(-ridge[peaks],kind='stable')[:24]];wires=sorted(float(lx[i])for i in peaks)
+    gap=float(np.median(np.diff(wires)))if len(wires)>=2 else (x1-x0)/12
+    if gap<2:gap=(x1-x0)/12
+    return {'axis':u.tolist(),'origin':[float(x0),float(y0)],'width':width,'gap':gap,'wires':wires,'parallel_fraction':float(parallel.sum()/len(lines))}
+
+
+def refined_features(rgb,features,old_details):
+    xy=features[62:104].reshape(21,2);u=np.asarray(old_details['axis']);v=np.array([-u[1],u[0]])
+    a=xy[:,0]*old_details['gap']+old_details['origin'][0];b=xy[:,1]*old_details['width']/5+old_details['origin'][1]
+    points=np.c_[a[:,None]*u+b[:,None]*v,features[104:125]];profile=hand_fret_profile(rgb,points)
+    if profile is None:return refine(features,old_details)
+    u=np.asarray(profile['axis']);v=np.array([-u[1],u[0]]);xy=np.c_[(points[:,:2]@u-profile['origin'][0])/profile['gap'],(points[:,:2]@v-profile['origin'][1])/profile['width']*5]
+    base=features.copy();base[62:104]=xy.ravel().clip(-12,30);base[125:155]=(xy[[4,8,12,16,20],1,None]-np.arange(6)[None]).ravel().clip(-12,12)
+    base[-6:]=[u[0],u[1],profile['width']/max(rgb.shape[:2]),profile['gap']/max(rgb.shape[:2]),min(len(profile['wires']),20)/20,profile['parallel_fraction']]
+    return refine(base,profile)
+
+
 class RefinedEncoder(GeometryEncoder):
     def encode(self,rgb):
         values,ok,details=super().encode(rgb)
-        if ok:values,applied=refine(values,details);details['actual_interval_refinement']=applied
+        if ok:values,applied=refined_features(rgb,values,details);details['actual_interval_refinement']=applied
         return values,ok,details
 
 
 class RefinedPredictor(RelationshipPredictor):
+    ARCHITECTURE='joint_board_actual_intervals281_to_string6_fret20_mlp128_v1'
+
     def __init__(self,path,pose_only=False):
         super().__init__(path,pose_only);self.encoder=RefinedEncoder()
 
@@ -84,7 +139,7 @@ def prepare():
                 # Replay must exactly match the original geometry before any feature correction.
                 np.testing.assert_allclose(original[i,-6:-4],details['axis'],atol=1e-5)
                 np.testing.assert_allclose(original[i,-4],details['width']/max(view.shape[:2]),atol=1e-5)
-                values[i],applied=refine(original[i],details);count['refined'if applied else'fallback']+=1
+                values[i],applied=refined_features(view,original[i],details);count['refined'if applied else'fallback']+=1
             else:count['unavailable']+=1
             if i%1500==0:print(json.dumps({'views':i,'of':len(rows),'seconds':time.perf_counter()-start,**count}),flush=True)
     finally:
@@ -99,4 +154,4 @@ if __name__=='__main__':
     if a.command=='prepare':prepare()
     else:
         import guifir_relationships as experiment
-        experiment.WORK=WORK;experiment.RESULTS=RESULTS;experiment.train()
+        experiment.WORK=WORK;experiment.RESULTS=RESULTS;experiment.ARCHITECTURE=RefinedPredictor.ARCHITECTURE;experiment.train()

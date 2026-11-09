@@ -57,7 +57,7 @@ def calibrate():
         photo=np.asarray(Image.open(path).convert('RGB'));x0,y0,x1,y1=row['crop'];native.append(prepare_rgb(photo[y0:y1,x0:x1,::-1].copy()))
     native=np.stack(native);vx,vok,rgb=encode(native,model,reference);truth=np.array([LABELS.index(r['chord'])if r['chord']in LABELS else 3 for r in valid_rows]);baseline=rgb.argmax(1)
     assert len(truth)==58 and [int(np.sum((truth==i)&(baseline==i)))for i in range(3)]==[5,2,8]
-    np.savez_compressed('scratch/guifir_model_20261109/chord_features.npz',train=x,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb)
+    np.savez_compressed(Path('scratch/guifir_model_20261109')/(ROOT.name+'_chord_features.npz'),train=x,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb)
     usable=np.flatnonzero(ok)
     if len({r['chord']for i,r in enumerate(train_rows)if ok[i]})!=3:raise ValueError('Missing usable chord-training class')
     variants={};ledgers={}
