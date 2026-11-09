@@ -324,8 +324,9 @@ def main():
     entries.append(dict(title='38 · TA advice and research',body=research,sources=[]))
     entries.append(dict(title='39 · Ongoing experiment ledger',body='# Ongoing experiment ledger\n\n## Required record for every new iteration\n\nPreserve the question/hypothesis, prior result motivating it, exact data/source/license and split identities, target semantics/masks, preprocessing/augmentation, architecture and initialization, loss/optimizer/seed/budgets, all candidates, validation selection, freeze before reused comparison, complete C/G/D and unknown denominators, component baselines/ablations, inference timing scope, every error/interruption, final accept/reject decision and immutable evidence links. Use a new result directory and a new numbered document tab. Never overwrite a previous checkpoint/result or conceal a failed/invalid attempt.\n\n## Current status\n\nHistorical tabs00–38 are generated from preserved repository evidence. The next iteration will be recorded separately after the history is verified in Google Docs. Its outcome is not yet known. No new user recordings or labels, automatic submissions, camera access or reserve evaluation is assumed.\n',sources=[]))
     assert len(entries)==40 and len({e['title'] for e in entries})==40
+    entries.extend(json.loads(p.read_text()) for p in sorted(OUT.glob('[0-9][0-9].json')) if int(p.stem)>=40)
     for i,e in enumerate(entries):
-        e['index']=i;e['historical_commit']=REV
+        e['index']=i;e.setdefault('historical_commit',REV)
         (OUT/f'{i:02d}.json').write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n')
         (OUT/f'{i:02d}.md').write_text(e['body']+'\n')
     (OUT/'manifest.json').write_text(json.dumps({'historical_commit':REV,'entries':[{k:e[k] for k in ['index','title','sources']}for e in entries],'source_sha256':all_sources,'doc_id':'1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q'},indent=2)+'\n')

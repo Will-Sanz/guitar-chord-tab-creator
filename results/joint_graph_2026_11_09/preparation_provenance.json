@@ -1,0 +1,8 @@
+{
+  "preparation_execution_commit": "35caf0c",
+  "code_sha256": "1361a14aa2ce86bdd860e803be1b6a45463322c8f2069f793591c4065729bf3e",
+  "preparation_cache_sha256": "6822b15098aa377f6c7689a1ba2f4b7961f7bc649bc02b78d7e35b6c18303d06",
+  "first_failed_attempt": "Wrong supplemental pack path, before extraction/cache creation.",
+  "second_interrupted_attempt": "42 unlabeled candidate negatives detected before encoding/cache creation.",
+  "retained_cache": "Only final corrected eligibility run; no failed cache or fitted checkpoint reused."
+}

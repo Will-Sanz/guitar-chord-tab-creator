@@ -42,3 +42,6 @@ Detailed chronological report sources for the existing native Google Doc. Each n
 - [37 · GuiFiR actual intervals](37.md)
 - [38 · TA advice and research](38.md)
 - [39 · Ongoing experiment ledger](39.md)
+- [40 · Joint graph linear control](40.md)
+- [41 · Nonlinear joint graph C/G/D](41.md)
+- [42 · Joint graph with other chords](42.md)

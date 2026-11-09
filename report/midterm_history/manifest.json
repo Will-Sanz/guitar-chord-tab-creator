@@ -317,6 +317,30 @@
       "index": 39,
       "title": "39 \u00b7 Ongoing experiment ledger",
       "sources": []
+    },
+    {
+      "index": 40,
+      "title": "40 \u00b7 Joint graph linear control",
+      "sources": [
+        "results/joint_graph_2026_11_09/PROTOCOL.md",
+        "joint_graph_experiment.py"
+      ]
+    },
+    {
+      "index": 41,
+      "title": "41 \u00b7 Nonlinear joint graph C/G/D",
+      "sources": [
+        "results/joint_graph_2026_11_09/PROTOCOL.md",
+        "joint_graph_experiment.py"
+      ]
+    },
+    {
+      "index": 42,
+      "title": "42 \u00b7 Joint graph with other chords",
+      "sources": [
+        "results/joint_graph_2026_11_09/PROTOCOL.md",
+        "joint_graph_experiment.py"
+      ]
     }
   ],
   "source_sha256": {

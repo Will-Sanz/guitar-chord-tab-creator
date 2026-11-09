@@ -200,6 +200,21 @@
       "index": 39,
       "tabId": "t.a27qx2pfs0rc",
       "title": "39 · Ongoing experiment ledger"
+    },
+    {
+      "index": 40,
+      "tabId": "t.s7jbhraao9as",
+      "title": "40 · Joint graph linear control"
+    },
+    {
+      "index": 41,
+      "tabId": "t.44gikcmrou9u",
+      "title": "41 · Nonlinear joint graph C/G/D"
+    },
+    {
+      "index": 42,
+      "tabId": "t.3x1q2d2se11v",
+      "title": "42 · Joint graph with other chords"
     }
   ]
 }
