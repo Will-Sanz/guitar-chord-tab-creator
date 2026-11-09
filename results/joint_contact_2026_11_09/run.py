@@ -10,7 +10,7 @@ import cv2
 import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[2]))
 from joint_contact_model import Predictor
-from supervised_model import ChordPredictor,sha256,LABELS
+from supervised_model import ChordPredictor,sha256,LABELS,prepare_rgb
 from ta_chords_experiment import load_inputs,head_fit,probabilities
 from finger_fret_chords import metrics
 from vision import make_detector
@@ -60,7 +60,18 @@ def calibrate():
     from finger_fret_named import load
     images,_,_,allrows,provenance=load('scratch/finger_fret_20261108/prepared_named','scratch/finger_fret_20261108/prepared')
     vi=[i for i,r in enumerate(allrows)if r['split']=='valid'];valid_rows=[allrows[i]for i in vi]
-    vx,vok,rgb=encode(images[vi],model,reference)
+    from PIL import Image
+    import hashlib
+    native=[]
+    for row in valid_rows:
+        path=Path('scratch/finger_fret_20261108/albert_data')/row['image']
+        if sha256(path)!=row['image_sha256']:raise ValueError('Native validation photo changed')
+        photo=np.asarray(Image.open(path).convert('RGB'));x0,y0,x1,y1=row['crop']
+        native.append(prepare_rgb(photo[y0:y1,x0:x1,::-1].copy()))
+    native=np.stack(native)
+    vx,vok,rgb=encode(native,model,reference)
+    np.savez_compressed('scratch/joint_contact_20261109/head_features.npz',train=x,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb)
+    validation_pixels_sha256=hashlib.sha256(native.tobytes()).hexdigest()
     truth=np.array([LABELS.index(r['chord'])if r['chord']in LABELS else 3 for r in valid_rows]);baseline=rgb.argmax(1)
     usable=np.flatnonzero(ok)
     if len(set(r['chord']for i,r in enumerate(train_rows)if ok[i]))!=3:raise ValueError('Missing usable training chord class')
@@ -78,7 +89,7 @@ def calibrate():
     selected=max(eligible,key=lambda i:(records[i]['C_gain'],-records[i]['overrides'],records[i]['threshold'],-records[i]['epoch']))
     state,p,pred,use=payloads[selected];record=records[selected]
     meta={'labels':list(LABELS),'features':'21-joint relationships, fitted line orientation,5 contact scores and quality flag; no RGB embeddings',
-          'pose_sha256':sha256(ROOT/'pose.pt'),'baseline_sha256':sha256(BASELINE),'training_audit':audit,'training_rows':len(train_rows),'usable_training_rows':len(usable),'validation_data':provenance,'selected':record,'test_or_reused_143_scores_inspected_during_selection':False}
+          'pose_sha256':sha256(ROOT/'pose.pt'),'baseline_sha256':sha256(BASELINE),'training_audit':audit,'training_rows':len(train_rows),'usable_training_rows':len(usable),'validation_data':provenance,'validation_input':'Native source crop prepared with the existing224px RGB preprocessing; no intermediate128px pose resizing','validation_pixels_sha256':validation_pixels_sha256,'selected':record,'test_or_reused_143_scores_inspected_during_selection':False}
     np.savez_compressed(ROOT/'chord_head.npz',**state,metadata=np.array(json.dumps(meta)))
     save('selection.json',{**meta,'head_sha256':sha256(ROOT/'chord_head.npz'),'candidates':records,'baseline_validation':metrics(truth,baseline),'pure_geometry_validation':metrics(truth,calls(p,vok)),'deployment_approved':False})
     save('validation_predictions.json',[{'image':r['image'],'truth':int(y),'baseline':int(b),'pure':int(g),'prediction':int(c),'available':bool(a),'rescue':bool(u),'probabilities':q.tolist(),'rgb_probabilities':z.tolist()}for r,y,b,g,c,a,u,q,z in zip(valid_rows,truth,baseline,calls(p,vok),pred,vok,use,p,rgb)])
@@ -89,6 +100,8 @@ def score():
     import torch
     if (ROOT/'reused_results.json').exists():raise FileExistsError('Retain first frozen scoring')
     selected=json.loads((ROOT/'selection.json').read_text())
+    frozen=json.loads((ROOT/'evaluation_freeze.json').read_text())
+    if any(sha256(path)!=digest for path,digest in frozen['files'].items()):raise ValueError('Frozen runtime code or model changed')
     assert sha256(ROOT/'pose.pt')==selected['pose_sha256']and sha256(ROOT/'chord_head.npz')==selected['head_sha256']and sha256(BASELINE)==selected['baseline_sha256']
     with np.load(ROOT/'chord_head.npz',allow_pickle=False)as z:state={k:z[k]for k in ('mean','std','weight','bias')}
     torch.set_num_threads(4);cv2.setNumThreads(2);model=Predictor(ROOT/'pose.pt');reference=ChordPredictor(BASELINE)

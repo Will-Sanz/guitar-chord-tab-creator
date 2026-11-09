@@ -125,7 +125,8 @@ class Predictor:
         canvas,_,_,matrix=field;xy,contact=self.predict(canvas)
         inverse=cv2.invertAffineTransform(matrix);native=transform_points(xy[:,:2],inverse)
         base=semantic_features(native,rgb)
-        available=bool(base[-1] and (xy[[0,5,9,13,17],2]>=.15).all())
+        # Spatial peak mass is not a calibrated visibility probability.
+        available=bool(base[-1])
         return np.r_[base[:75],contact,available].astype(np.float32),available
 
 

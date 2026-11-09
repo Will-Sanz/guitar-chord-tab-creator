@@ -1,0 +1,87 @@
+{
+  "frozen_utc": "2026-11-09T03:09:27.911391+00:00",
+  "files": {
+    "joint_contact_model.py": "39d6f5eac37b343c3fa7bffed1e21dd5cbc88ed4fd9ac083438b605bda3ab9d2",
+    "joint_contact_data.py": "dd957fc25fb400adf8a0232d2530a54abcf4d24f96934d69eef5e21eb3d12ded",
+    "chord_geometry.py": "9ba1ea1307e6c7803ce74c9f98c6641120558e8185b5827a0ccdd8e6380a05c2",
+    "supervised_model.py": "ddd431aab7d55eab10c050b247682501a929c48ee2e44b7700602427b673c737",
+    "ta_chords_experiment.py": "0de2b587de5ed929722d6831f3464f7786d9eda485c6f97413881670e214541e",
+    "results/joint_contact_2026_11_09/run.py": "262808b23774ed9a2b450bf0d0c296dd1deb55393431a97b82567ac22fbf9610",
+    "results/joint_contact_2026_11_09/pose.pt": "b2044eb50298dddade68719844bf560fb0fa073937e0edcf34431d213e7d4bd3",
+    "results/joint_contact_2026_11_09/chord_head.npz": "8354f2c987c97967dc87c0bdab624f8ca8a1f835f03238f4f887582bfd8579a2",
+    "results/joint_contact_2026_11_09/selection.json": "6cde212aa10d95943dadc2691e48fa607a5909473de87b13831998f58d426510"
+  },
+  "selected": {
+    "epoch": 10,
+    "threshold": 1.01,
+    "preserves_every_correct_G_D": true,
+    "validation": {
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          2,
+          6,
+          0
+        ],
+        [
+          1,
+          0,
+          8,
+          0
+        ],
+        [
+          9,
+          4,
+          21,
+          0
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 5,
+          "total": 6,
+          "recall": 0.8333333333333334,
+          "f1": 0.45454545454545453
+        },
+        "G": {
+          "correct": 2,
+          "total": 9,
+          "recall": 0.2222222222222222,
+          "f1": 0.26666666666666666
+        },
+        "D": {
+          "correct": 8,
+          "total": 9,
+          "recall": 0.8888888888888888,
+          "f1": 0.35555555555555557
+        },
+        "unknown": {
+          "correct": 0,
+          "total": 34,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "target_macro_f1": 0.3589225589225589,
+      "target_correct": 15,
+      "target_total": 24,
+      "target_coverage": 1.0
+    },
+    "overrides": 0,
+    "C_gain": 0
+  },
+  "new_143_frame_scores_inspected": false,
+  "note": "Validation selected disabled C-rescue because no candidate added a C success while preserving existing G/D. Report pure geometry too; do not present baseline fallback as new accuracy improvement."
+}

@@ -34,6 +34,7 @@ def decision(row,threshold):
 
 def main():
     selected=read('selection.json');threshold=selected['selected']['threshold']
+    for file,digest in read('evaluation_freeze.json')['files'].items():assert hashlib.sha256(Path(file).read_bytes()).hexdigest()==digest
     for file,key in [('pose.pt','pose_sha256'),('chord_head.npz','head_sha256')]:
         assert hashlib.sha256((ROOT/file).read_bytes()).hexdigest()==selected[key]
     valid=read('validation_predictions.json');assert len(valid)==58
