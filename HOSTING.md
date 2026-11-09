@@ -11,7 +11,18 @@ python3 -m http.server 5811 --directory dist --bind 127.0.0.1
 
 Open http://127.0.0.1:5811, choose a browser-playable video, select the hand/neck region, and create tabs. Inference starts on demand after downloading approximately 20 MB of model/runtime assets. A current desktop browser with WebAssembly SIMD and H.264 playback is recommended. Processing time depends on the viewer's hardware; 256 MB, 10 minutes and 16 megapixels/frame are limits, not a promise of tested maximum-size performance.
 
-`vercel.json` selects `npm ci`, `npm run build`, framework `null`, and output `dist`. Connect this GitHub repository to Vercel and deploy the `main` branch. Build output is an explicit allowlist: source recordings, research reports, email addresses, Python checkpoints and ignored scratch data are not published.
+`vercel.json` selects `npm ci`, `npm run build`, framework `null`, and output `dist`. Node 22 is selected in `package.json` and checked in CI. Build output is an explicit allowlist: source recordings, research reports, email addresses, Python checkpoints and ignored scratch data are not published.
+
+The current Vercel GitHub connection cannot access this private repository. Source changes are pushed to GitHub; deployment uses a local production build of that checkout, with the existing authenticated Vercel CLI:
+
+```sh
+vercel link --project guitar-chord-tab-creator --scope will-sanzs-projects --yes
+vercel project inspect guitar-chord-tab-creator --scope will-sanzs-projects
+vercel build --prod --yes --scope will-sanzs-projects
+vercel deploy --prebuilt --prod --scope will-sanzs-projects
+```
+
+Verify the team/project and commit before deploying. Vercel's generated `.vercel/` files remain ignored. Git pushes alone do not publish this site until the owner grants the Vercel GitHub app access to the repository; that additional access was not required or granted for this deployment.
 
 ## Same model, new runtime
 
