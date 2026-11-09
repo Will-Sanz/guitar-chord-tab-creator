@@ -1,0 +1,19 @@
+{
+  "sha256": "54b511bc25739753d2247c439ffbfbba41926622614f007ca9b054f7a42ebf5b",
+  "model_iteration": 6,
+  "usable_training_fields": 2424,
+  "unavailable_training_fields": {
+    "G": 16,
+    "C": 12,
+    "Am": 9,
+    "A": 2,
+    "Dm": 6,
+    "unknown": 110,
+    "D": 7,
+    "E": 2,
+    "Em": 5
+  },
+  "code_sha256": "96a5a68f144afa4619c754e2915b502b2d32e2f7fc23e2ee475b564d459c460b",
+  "protocol_sha256": "45bb5409410bdee9c1ae7647acaa44e6a95a6cf650402faf5fe653296ee06918",
+  "features_receipt_sha256": "7ea333d70b58789352c6d8c1839b0fb58556c1d0dc8627ea5f78d4408d6a2a4c"
+}

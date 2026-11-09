@@ -1,0 +1,535 @@
+{
+  "counts": {
+    "train": {
+      "C": 541,
+      "G": 481,
+      "Am": 225,
+      "unknown": 223,
+      "D": 360,
+      "A": 272,
+      "Dm": 173,
+      "E": 153,
+      "Em": 165
+    },
+    "development": {
+      "C": 76,
+      "G": 88,
+      "Am": 40,
+      "unknown": 68,
+      "D": 24,
+      "A": 8,
+      "Dm": 12,
+      "E": 4
+    },
+    "new_pilot": {
+      "E": 4,
+      "Em": 4,
+      "Am": 4,
+      "C": 4,
+      "Dm": 4,
+      "D": 4,
+      "G": 4,
+      "A": 4
+    }
+  },
+  "sources": {
+    "scratch/eight_chord_tutorials_20261109/gmm.webm": "b275ec08330de4b5cfbb7aec520730c64c9a1342a26f3975e674e82e2582c763",
+    "data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4": "5a671464b2ea1cd0ac9448a9c30d53dac2c1023f0b42731503b24535f2360198",
+    "data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4": "a75477e47b8a467ce48573ca88ea622a21663d75a39a5193e2e67e2595fe916a",
+    "data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4": "c66c784f8b1a275e8e29fdaecb7444863831dd494ebbb20dd3924abd8ed3a985",
+    "scratch/eight_chord_tutorials_20261109/justin_VkkOFLouQDs.mp4": "7c0c10eaeaa4aa64facd34701f914cd35b6945a556847db15975118a8dac8d58",
+    "scratch/eight_chord_tutorials_20261109/justin_8H393ryDkuY.webm": "9ddf4ab0ede4cf881d5235889d451558d6f68982370d56a28c3460fee348c33f",
+    "scratch/eight_chord_tutorials_20261109/justin_Hfm4-yOI6oA.mp4": "a231ddc52ca8538dbcce241ea39df0e318d4a38cb42eaa86cd54948a39509c7e",
+    "scratch/eight_chord_tutorials_20261109/justin_kV_EABwevy4.mp4": "3d51b84425c6bb1c3e2130786654060711fecbfd2ff5bdeebfcf2d1fd5f88dc5",
+    "scratch/eight_chord_tutorials_20261109/justin_8mFF8NYVdtI.mp4": "1b381e403806347381550757dbbe14b5c2de993c079893cc7b2c2aeafda00668",
+    "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm": "49e53e176569840e55fd7cb3d0f9d6e4f082188daab2761d4de114263be787fc"
+  },
+  "windows": [
+    {
+      "chord": "G",
+      "start": 223,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "C",
+      "start": 261,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "D",
+      "start": 298,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "Em",
+      "start": 332,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "E",
+      "start": 374,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "Am",
+      "start": 410,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "A",
+      "start": 468,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "unknown",
+      "start": 540,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/gmm.webm",
+      "roi": [
+        0.52,
+        0.55,
+        0.93,
+        0.91
+      ],
+      "corpus": "owen_gmm",
+      "url": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "split": "train"
+    },
+    {
+      "chord": "G",
+      "start": 82,
+      "duration": 4,
+      "video": "data/online_pilot/videos/justin_G_gEzwpqmt2gc.mp4",
+      "roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=gEzwpqmt2gc",
+      "split": "train"
+    },
+    {
+      "chord": "C",
+      "start": 84,
+      "duration": 4,
+      "video": "data/online_pilot/videos/justin_C_RBYqdBqogo4.mp4",
+      "roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=RBYqdBqogo4",
+      "split": "train"
+    },
+    {
+      "chord": "D",
+      "start": 120,
+      "duration": 4,
+      "video": "data/online_pilot/videos/justin_D_yh6sPqDEZCY.mp4",
+      "roi": [
+        0.49,
+        0.04,
+        0.94,
+        0.96
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=yh6sPqDEZCY",
+      "split": "train"
+    },
+    {
+      "chord": "A",
+      "start": 178,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/justin_VkkOFLouQDs.mp4",
+      "roi": [
+        0.59,
+        0.25,
+        0.95,
+        0.95
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=VkkOFLouQDs",
+      "split": "train"
+    },
+    {
+      "chord": "E",
+      "start": 178,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/justin_8H393ryDkuY.webm",
+      "roi": [
+        0.59,
+        0.2,
+        0.95,
+        0.98
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=8H393ryDkuY",
+      "split": "train"
+    },
+    {
+      "chord": "Em",
+      "start": 73,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/justin_Hfm4-yOI6oA.mp4",
+      "roi": [
+        0.59,
+        0.2,
+        0.95,
+        0.98
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=Hfm4-yOI6oA",
+      "split": "train"
+    },
+    {
+      "chord": "Am",
+      "start": 98,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/justin_kV_EABwevy4.mp4",
+      "roi": [
+        0.59,
+        0.2,
+        0.95,
+        0.98
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=kV_EABwevy4",
+      "split": "train"
+    },
+    {
+      "chord": "Dm",
+      "start": 138,
+      "duration": 4,
+      "video": "scratch/eight_chord_tutorials_20261109/justin_8mFF8NYVdtI.mp4",
+      "roi": [
+        0.54,
+        0.3,
+        0.85,
+        0.85
+      ],
+      "corpus": "justin_sandercoe",
+      "url": "https://www.youtube.com/watch?v=8mFF8NYVdtI",
+      "split": "train"
+    },
+    {
+      "chord": "E",
+      "start": 190,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "E",
+      "start": 200,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Em",
+      "start": 330,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Em",
+      "start": 344,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Am",
+      "start": 405,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Am",
+      "start": 407,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "C",
+      "start": 468,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.64,
+        0.18,
+        0.91,
+        0.78
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "C",
+      "start": 469,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.64,
+        0.18,
+        0.91,
+        0.78
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Dm",
+      "start": 620,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.35,
+        0.27,
+        0.74,
+        0.87
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "Dm",
+      "start": 645,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.35,
+        0.27,
+        0.74,
+        0.87
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "D",
+      "start": 731,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "D",
+      "start": 734,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "G",
+      "start": 910,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.35,
+        0.27,
+        0.74,
+        0.87
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "G",
+      "start": 913,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.35,
+        0.27,
+        0.74,
+        0.87
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "A",
+      "start": 950,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    },
+    {
+      "chord": "A",
+      "start": 975,
+      "duration": 1,
+      "video": "scratch/eight_chord_tutorials_20261109/MeAATM_PVAA.webm",
+      "roi": [
+        0.58,
+        0.2,
+        0.98,
+        0.85
+      ],
+      "corpus": "good_guitarist",
+      "url": "https://www.youtube.com/watch?v=MeAATM_PVAA",
+      "split": "new_pilot"
+    }
+  ],
+  "protocol_sha256": "e4487485bbb8a80a3c967fdef7a31c52ccd53ddae8a41679c2f965d388d612dd",
+  "inputs_sha256": "bf31b1f777f9ba830e1a6f8e48527616dbe1851588950461580b1993dfaa60ac",
+  "rows_sha256": "781d5c418bf1c28f2958b514d1939466a83faf4ce19792d69e8f7839e1e0f034",
+  "parent_data_audit_sha256": "354cb603edfb1aa135c3ddae822535100d6ec26d9a6606636a353792b978a84c",
+  "swift_original_receipt_sha256": "c53428821da1c7368de6430a6e9be115af82aaa65dcac280cbe04c89fec5ceb8",
+  "limits": "Provisional AI-reviewed teaching labels. Good Guitarist is one correlated source; two windows are not necessarily two holds. Public photo person overlap unresolved. Swift is now training, not blind."
+}

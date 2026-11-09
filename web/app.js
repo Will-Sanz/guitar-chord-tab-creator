@@ -3,7 +3,7 @@ const $ = id => document.getElementById(id);
 const video = $('video'), canvas = $('crop'), context = canvas.getContext('2d');
 let config, file, objectURL, roi, origin, segments = [], result, jobID;
 const clock = t => `${Math.floor(t / 60).toString().padStart(2, '0')}:${Math.floor(t % 60).toString().padStart(2, '0')}`;
-const stamp = t => `${Math.floor(t / 60).toString().padStart(2, '0')}:${(t % 60).toFixed(1).padStart(4, '0')}`;
+const stamp = t => { const rounded = Math.round(t * 10) / 10; return `${Math.floor(rounded / 60).toString().padStart(2, '0')}:${(rounded % 60).toFixed(1).padStart(4, '0')}`; };
 function status(message, error = false) { $('status').textContent = message; $('status').classList.toggle('error', error); }
 async function request(url, options) {
   const response = await fetch(url, options);
@@ -47,6 +47,7 @@ function enableROI(value) {
 }
 $('select-hand').addEventListener('click', () => {
   video.pause(); canvas.hidden = false;
+  canvas.focus();
   const rect = video.getBoundingClientRect(), scale = Math.min(rect.width / video.videoWidth, rect.height / video.videoHeight);
   canvas.width = video.videoWidth * scale; canvas.height = video.videoHeight * scale;
   Object.assign(canvas.style, { width: canvas.width + 'px', height: canvas.height + 'px', left: (rect.width - canvas.width) / 2 + 'px', top: (rect.height - canvas.height) / 2 + 'px' });
@@ -112,6 +113,6 @@ $('download').addEventListener('click', async () => {
 });
 $('print').addEventListener('click', () => window.print());
 $('reset').addEventListener('click', () => { $('file').click(); });
-(async () => { try { config = await (await request('/api/config')).json(); $('vocabulary').textContent = config.labels.join(' · '); } catch (error) { status(error.message, true); $('file').disabled = true; } })();
+(async () => { try { config = await (await request('/api/config')).json(); $('vocabulary').textContent = config.labels.join(' · '); $('file').disabled = false; } catch (error) { status(error.message, true); } })();
 
 window.addEventListener('resize', () => { canvas.hidden = true; origin = null; });

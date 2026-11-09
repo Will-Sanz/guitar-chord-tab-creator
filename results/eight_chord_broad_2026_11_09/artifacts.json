@@ -1,0 +1,8 @@
+{
+  "checkpoints": {
+    "finetuned.pt": "1e46d1ad7e22a217b25d217414f5c170ad523cfcb7bdf8264493735b8937fb2b"
+  },
+  "frozen_before_evaluation": true,
+  "code_sha256": "1a2b2d9f3a8968594ddf853d50d2355844946c1bf1663feb8b7c48d3875cea69",
+  "seconds": 722.2210537500214
+}

@@ -1,0 +1,16 @@
+{
+  "model4_control": {
+    "median_ms": 34.309145994484425,
+    "p95_ms": 38.23228158871643,
+    "warmup": 10,
+    "calls": 100,
+    "scope": "Preprocessing and CPU image inference; video decode, UI and export excluded"
+  },
+  "model5_primary": {
+    "median_ms": 32.78772905468941,
+    "p95_ms": 40.75466482900082,
+    "warmup": 10,
+    "calls": 100,
+    "scope": "Preprocessing and CPU image inference; video decode, UI and export excluded"
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "candidate_photos": 463,
+  "no_hand_training_exclusions": {
+    "G": 6,
+    "C": 14,
+    "D": 16,
+    "A": 10,
+    "E": 17,
+    "Em": 17,
+    "Am": 13,
+    "Dm": 9
+  },
+  "duplicates_or_evaluation_overlaps_removed": 0,
+  "counts": {
+    "train": {
+      "C": 529,
+      "G": 469,
+      "Am": 213,
+      "unknown": 219,
+      "D": 348,
+      "A": 260,
+      "Dm": 165,
+      "E": 141,
+      "Em": 153
+    },
+    "development": {
+      "C": 76,
+      "G": 88,
+      "Am": 40,
+      "unknown": 68,
+      "D": 24,
+      "A": 8,
+      "Dm": 12,
+      "E": 4
+    }
+  },
+  "accepted_new_photos": {
+    "G": 25,
+    "C": 116,
+    "D": 16,
+    "A": 124,
+    "E": 17,
+    "Em": 17,
+    "Am": 21,
+    "Dm": 25
+  },
+  "inputs_sha256": "37d8755234b1b13d5bc26de54969e8f11a20121a4d35993121173d571dac59a8",
+  "rows_sha256": "04d499277cdf6542f82dcbc4c5bd13e2909005508c8271d164557437e049ffb1",
+  "private_photo_review_sha256": "fe3b4754d9311493ef50a72fa8778a13840b5f4b7a249c473b5f2460212a670f",
+  "parent_data_sha256": "c62ba1012db3d7168f624e12bf9454dafa9ca9c99286919cb4d5cd05359cbc91",
+  "source_manifest_sha256": "af162636a84c4a0b09157bb2adef6d2758c653d5c7644c1d1e5e5dcd3ebacb34",
+  "limits": "Inherited labels and unknown public identities; detection/crop selection affects training only. Every evaluation example retained. Broader inputs are not independent players."
+}
