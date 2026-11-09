@@ -102,7 +102,7 @@ def score():
     if (ROOT/'reused_results.json').exists():raise FileExistsError('Retain first frozen scoring')
     selected=json.loads((ROOT/'selection.json').read_text())
     frozen=json.loads((ROOT/'evaluation_freeze.json').read_text())
-    if any(sha256(path)!=digest for path,digest in frozen['files'].items()):raise ValueError('Frozen runtime code or model changed')
+    if any(sha256(path)!=digest for path,digest in {**frozen['files'],**frozen['local_assets']}.items()):raise ValueError('Frozen runtime code or model changed')
     assert sha256(ROOT/'pose.pt')==selected['pose_sha256']and sha256(ROOT/'chord_head.npz')==selected['head_sha256']and sha256(BASELINE)==selected['baseline_sha256']
     with np.load(ROOT/'chord_head.npz',allow_pickle=False)as z:state={k:z[k]for k in ('mean','std','weight','bias')}
     torch.set_num_threads(4);cv2.setNumThreads(2);model=Predictor(ROOT/'pose.pt');reference=ChordPredictor(BASELINE)
@@ -131,12 +131,14 @@ def score():
     c_gain=primary['prediction']['per_class']['C']['correct']>primary['baseline']['per_class']['C']['correct']
     result={'partitions':partitions,'guard_passed':preservation,'tutorial_C_improved':c_gain,'candidate_passes_reused_regression':bool(preservation and c_gain and selected['selected']['C_gain']>0),'default_changed':False,'audit':audit,'warning':'Reused development comparisons. Generic contact plus guitar press supervision does not verify exact string/fret assignments; no new blind people or live trial.'}
     save('reused_predictions.json',ledger);save('reused_results.json',result)
-    timings=[];image=images[0]
+    timings=[];available_iterations=0;benchmark_ids=np.flatnonzero(ok)[:10]
+    if not len(benchmark_ids):benchmark_ids=np.arange(min(10,len(images)))
     with make_detector()as detector:
         for i in range(110):
+            image=images[benchmark_ids[i%len(benchmark_ids)]]
             start=time.perf_counter();features,available=model.features(image,detector);_,_,b=reference.predict_bgr(image[...,::-1].copy());q=probabilities(features[None],state);rescue(b[None],q,[available],selected['selected']['threshold'])
-            if i>=10:timings.append((time.perf_counter()-start)*1000)
-    save('latency.json',{'median_ms':float(np.median(timings)),'p95_ms':float(np.percentile(timings,95)),'iterations':100,'warmup':10,'threads':torch.get_num_threads(),'includes':'Existing224px hand field, MP-assisted crop,21-joint/contact U-Net, geometric features,RGB reference and C-rescue rule','excludes':'Capture, initial hand ROI selection, physical board calibration and temporal smoothing; not live capture-to-decision.'})
+            if i>=10:timings.append((time.perf_counter()-start)*1000);available_iterations+=int(available)
+    save('latency.json',{'median_ms':float(np.median(timings)),'p95_ms':float(np.percentile(timings,95)),'iterations':100,'warmup':10,'threads':torch.get_num_threads(),'sample_fields':len(benchmark_ids),'usable_geometry_iterations':available_iterations,'selection':'First up to ten fields with usable geometry; fallback fields only if none was usable','includes':'Existing224px hand field, MP-assisted crop,21-joint/contact U-Net when crop exists, geometric features,RGB reference and C-rescue rule','excludes':'Capture, initial hand ROI selection, physical board calibration and temporal smoothing; not live capture-to-decision.'})
     print(json.dumps(result),flush=True)
 
 
