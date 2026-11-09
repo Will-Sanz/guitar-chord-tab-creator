@@ -332,7 +332,7 @@ def main():
     for i,e in enumerate(entries):
         e['index']=i;e.setdefault('historical_commit',REV)
         (OUT/f'{i:02d}.json').write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n')
-        (OUT/f'{i:02d}.md').write_text(e['body']+'\n')
+        (OUT/f'{i:02d}.md').write_text(e['body'].rstrip()+'\n')
     (OUT/'manifest.json').write_text(json.dumps({'historical_commit':REV,'entries':[{k:e[k] for k in ['index','title','sources']}for e in entries],'source_sha256':all_sources,'doc_id':'1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q'},indent=2)+'\n')
     (OUT/'README.md').write_text('# Midterm experiment history\n\nDetailed chronological report sources for the existing native Google Doc. Each numbered Markdown/JSON pair corresponds to one tab; the manifest pins original evidence bytes. Machine predictions/checkpoints remain in their original result directories. Entries are historical snapshots, not new blind results or verified human contributions.\n\n'+''.join(f"- [{e['title']}]({e['index']:02d}.md)\n"for e in entries))
     print(json.dumps({'tabs':len(entries),'words':sum(len(e['body'].split())for e in entries),'pinned_sources':len(all_sources)}))

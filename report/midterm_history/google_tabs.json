@@ -215,6 +215,21 @@
       "index": 42,
       "tabId": "t.3x1q2d2se11v",
       "title": "42 · Joint graph with other chords"
+    },
+    {
+      "index": 43,
+      "tabId": "t.3f21ylx33ukf",
+      "title": "43 · Palm-affine linear model"
+    },
+    {
+      "index": 44,
+      "tabId": "t.9rdczzk6iwt",
+      "title": "44 · Palm-affine nonlinear C/G/D"
+    },
+    {
+      "index": 45,
+      "tabId": "t.p6hgq5wkk9v4",
+      "title": "45 · Palm-affine other-chord model"
     }
   ]
 }

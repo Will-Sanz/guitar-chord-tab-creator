@@ -19,4 +19,3 @@ The next controlled experiment normalizes estimated joints using a palm-relative
 [Detailed completed joint-position results](https://github.com/Will-Sanz/guitar-chord-tab-creator/blob/9bfb270/results/joint_graph_2026_11_09/README.md)
 
 ## Historical midterm report baseline follows
-
