@@ -1,0 +1,23 @@
+{
+  "sha256": "a8f84f2255b241f8808da9e7eaf47f01c0ae7133e89bd84a7ac23fafae4b7861",
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "unknown"
+  ],
+  "gamma": 1.0,
+  "regularization": 1.0,
+  "fit_seconds": 0.7099522500066087,
+  "fitted_before_new_evaluation": true,
+  "model_iteration": 1,
+  "protocol_sha256": "21376bbad7a0e89e81ad7f506ca83acb2caf5a44d32bf0efec956a5de4fac8db",
+  "training_audit_sha256": "b9f6fa9f93f5da3f147c73d2171761a9ae17b05d71ae30d21b467b85a1f94fe8",
+  "model_code_sha256": "88b65d8b3187cf457fe5eac5036879c04d3c36321607c68d18ed7318d85735eb",
+  "train_code_sha256": "5339200ddd6989ff949a12d7c4737b7a27ec39eb39d16ee2b15a09d8bc97f1a5"
+}

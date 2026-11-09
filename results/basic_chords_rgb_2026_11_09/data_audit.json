@@ -1,0 +1,24 @@
+{
+  "training_fields": 2226,
+  "classes": {
+    "C": 466,
+    "D": 362,
+    "G": 385,
+    "E": 152,
+    "unknown": 250,
+    "A": 152,
+    "Dm": 151,
+    "Em": 152,
+    "Am": 156
+  },
+  "added_source_candidates": 700,
+  "removed": {},
+  "feature_cache_sha256": "3b9ccef6e1cd8ac0e19e27b06a0e9b9dfcceef41a7b20555908dee93e27c054d",
+  "rows_sha256": "dee7cd0331ad7967d82356f70b628974815f27d5141da8d4451038d62f866f37",
+  "download_manifest_sha256": "827bc4baa2f83395f2b77183568441e5d2aa5eddcabe1060ab1b7f7a1c0d5fbb",
+  "feature_size": 1721,
+  "backbone_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "photo_manifest_sha256": "ba0acdd73b8dd3ffa93b8f6d4c52644d2b46035a01a0990dec3009b7c479ee52",
+  "protocol_sha256": "03dd08363302596861d2bfe315371fa95397ac08efadb4389480c1ae7b711efa",
+  "limits": "Representation and training data change together. Keck capture labels provisional; person independence and near-duplicates unresolved; no human contact/voicing verification."
+}

@@ -1,0 +1,52 @@
+{
+  "training_fields": 1526,
+  "usable_training_fields": 1469,
+  "classes": {
+    "C": 466,
+    "D": 362,
+    "G": 385,
+    "E": 32,
+    "unknown": 150,
+    "A": 32,
+    "Dm": 31,
+    "Em": 32,
+    "Am": 36
+  },
+  "usable_classes": {
+    "C": 454,
+    "D": 341,
+    "G": 376,
+    "E": 30,
+    "unknown": 148,
+    "A": 26,
+    "Dm": 30,
+    "Em": 31,
+    "Am": 33
+  },
+  "restored_explicit_labels": {
+    "E": 32,
+    "A": 32,
+    "Dm": 31,
+    "Em": 32,
+    "Am": 36
+  },
+  "validation_fields": 58,
+  "validation_counts": {
+    "C": 6,
+    "D": 9,
+    "E": 2,
+    "unknown": 16,
+    "G": 9,
+    "A": 2,
+    "Dm": 5,
+    "Em": 5,
+    "Am": 4
+  },
+  "photo_scene_groups_disjoint": true,
+  "photo_manifest_sha256": "ba0acdd73b8dd3ffa93b8f6d4c52644d2b46035a01a0990dec3009b7c479ee52",
+  "parent_features_sha256": "8406aaf6fc6a34ea26bc27640487477e79676195e21fbf721895fd380242dafc",
+  "feature_cache_sha256": "9ead7c425b96f145b6cc6006bbce72b0f8d1c06fca0480ff938badbfa62310cb",
+  "rows_sha256": "4e09ae84a0f123b6e06da0bd7c3ddedee841eca3ddec7fdf3fb835c940f0392f",
+  "protocol_sha256": "21376bbad7a0e89e81ad7f506ca83acb2caf5a44d32bf0efec956a5de4fac8db",
+  "limits": "Known source chord labels, predicted joints, unresolved person/near-duplicate identity. Supplemental source dominates new chord training. Not a blind test."
+}
