@@ -279,7 +279,8 @@ If this fails, prioritize public guitar-specific synthetic contact/grid supervis
 
 def main():
     OUT.mkdir(parents=True,exist_ok=True)
-    entries=[dict(title='00 · Midterm report draft',body=overview,sources=[])];all_sources={}
+    latest=OUT/'latest_progress.md'
+    entries=[dict(title='00 · Midterm report draft',body=(latest.read_text()+'\n'if latest.exists()else'')+overview,sources=[])];all_sources={}
     for i,r in enumerate(records,1):
         body=f"# {r['title']}\n\n## Question and hypothesis\n\n{r['purpose']}\n\n## What changed\n\n{r['change']}\n\n## Outcome and decision\n\n{r['decision']}\n\n"
         body+='Historical snapshot: subsequent experiments are separate tabs. Proposed next steps in an older report describe the decision at that time, not completed work or requests for new user data.\n\n'
@@ -325,6 +326,9 @@ def main():
     entries.append(dict(title='39 · Ongoing experiment ledger',body='# Ongoing experiment ledger\n\n## Required record for every new iteration\n\nPreserve the question/hypothesis, prior result motivating it, exact data/source/license and split identities, target semantics/masks, preprocessing/augmentation, architecture and initialization, loss/optimizer/seed/budgets, all candidates, validation selection, freeze before reused comparison, complete C/G/D and unknown denominators, component baselines/ablations, inference timing scope, every error/interruption, final accept/reject decision and immutable evidence links. Use a new result directory and a new numbered document tab. Never overwrite a previous checkpoint/result or conceal a failed/invalid attempt.\n\n## Current status\n\nHistorical tabs00–38 are generated from preserved repository evidence. The next iteration will be recorded separately after the history is verified in Google Docs. Its outcome is not yet known. No new user recordings or labels, automatic submissions, camera access or reserve evaluation is assumed.\n',sources=[]))
     assert len(entries)==40 and len({e['title'] for e in entries})==40
     entries.extend(json.loads(p.read_text()) for p in sorted(OUT.glob('[0-9][0-9].json')) if int(p.stem)>=40)
+    for entry in entries[40:]:
+        for source in entry['sources']:
+            all_sources[source]=hashlib.sha256((ROOT/source).read_bytes()).hexdigest()
     for i,e in enumerate(entries):
         e['index']=i;e.setdefault('historical_commit',REV)
         (OUT/f'{i:02d}.json').write_text(json.dumps(e,ensure_ascii=False,indent=2)+'\n')

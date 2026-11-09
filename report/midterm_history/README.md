@@ -45,3 +45,6 @@ Detailed chronological report sources for the existing native Google Doc. Each n
 - [40 · Joint graph linear control](40.md)
 - [41 · Nonlinear joint graph C/G/D](41.md)
 - [42 · Joint graph with other chords](42.md)
+- [43 · Palm-affine linear model](43.md)
+- [44 · Palm-affine nonlinear C/G/D](44.md)
+- [45 · Palm-affine other-chord model](45.md)
