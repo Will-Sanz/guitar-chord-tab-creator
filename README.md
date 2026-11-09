@@ -2,6 +2,8 @@
 
 CIS 5810 · Group 26 · Amiel Shah, Sachith Mankala, Will Sanz
 
+**[Open the hosted video-to-tabs demo](https://guitar-chord-tab-creator.vercel.app)** · [Deployment and verification](HOSTING.md) · [Midterm report PDF](report/midterm_review_2026_11_09.pdf)
+
 An experimental vision-only chord recognizer. The **[uploaded-video website](WEB_APP.md)**
 shows tabs synchronized with playback, supports chord corrections, and exports timed
 six-string reference tablature or a printable chord sheet for **G C D A E Em Am Dm**

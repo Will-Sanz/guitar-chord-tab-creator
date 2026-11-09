@@ -1,5 +1,7 @@
 # Browser deployment
 
+**Production:** https://guitar-chord-tab-creator.vercel.app · [Observed upload/playback/export check](results/vercel_site_2026_11_09/README.md)
+
 The Vercel build publishes only `dist/`: the interface, retained model 7 exported to ONNX, and pinned ONNX Runtime Web assets. Videos stay in the browser. No Python server, database, account, or video storage service is required. The local Python interface remains available independently.
 
 ```sh
@@ -14,6 +16,8 @@ Open http://127.0.0.1:5811, choose a browser-playable video, select the hand/nec
 `vercel.json` selects `npm ci`, `npm run build`, framework `null`, and output `dist`. Node 22 is selected in `package.json` and checked in CI. Build output is an explicit allowlist: source recordings, research reports, email addresses, Python checkpoints and ignored scratch data are not published.
 
 The current Vercel GitHub connection cannot access this private repository. Source changes are pushed to GitHub; deployment uses a local production build of that checkout, with the existing authenticated Vercel CLI:
+
+The successful deployment used CLI **65.14.0**. Use that version for these commands; the previously installed 44.6.4 cannot upload to the current deployment endpoint. A temporary invocation is `npm exec --yes --package=vercel@65.14.0 -- vercel ...`, which leaves the global installation unchanged.
 
 ```sh
 vercel link --project guitar-chord-tab-creator --scope will-sanzs-projects --yes
