@@ -21,4 +21,3 @@ Raw median/p95 36.5/38.6ms; combined 67.8/89.3ms,100 calls after10 warmups. Capt
 The four-way primary fails; the linear safeguard is the first passing C/G/D correction in this family. The three-way nonlinear model has strong standalone Will results but still misses half the tutorial C holds and loses HF C compared with RGB. Next: a predeclared palm-relative view-normalization test, with the same source data and classifiers.
 
 ## Historical pre-fit record — retained unchanged
-
