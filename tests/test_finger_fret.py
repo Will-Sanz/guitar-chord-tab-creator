@@ -155,6 +155,23 @@ class PointExtractionTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('torch'), 'Optional training environment')
 class HeatmapTests(unittest.TestCase):
+    def test_spatial_loss_ignores_absent_markers_and_rewards_correct_location(self):
+        import torch
+        from finger_fret_named import spatial_loss, marker_maps
+        target = torch.zeros(1, 11, 128, 128); mask = torch.zeros_like(target)
+        target[0, 0, 30, 20] = 1; mask[:, 0] = 1
+        logits = torch.zeros_like(target, requires_grad=True)
+        loss = spatial_loss(logits, target, mask)
+        better = logits.detach().clone(); better[0, 0, 30, 20] = 10
+        self.assertLess(float(spatial_loss(better, target, mask).detach()), float(loss.detach()))
+        absent = target.clone(); absent[:, 1:] = 99
+        torch.testing.assert_close(spatial_loss(logits, absent, mask), loss)
+        loss.backward(); self.assertEqual(float(logits.grad[:, 1:].abs().sum()), 0)
+        model = type('Model', (), {'spatial_objective': True})()
+        maps = marker_maps(model, better)
+        self.assertEqual(int(maps[0, 0].argmax()), 30 * 128 + 20)
+        self.assertTrue(torch.isfinite(maps).all()); self.assertLessEqual(float(maps.max()), 1.)
+
     def test_assignment_tip_filters_transfer_to_named_heads_without_changing_source(self):
         import torch
         from finger_fret_pose import network

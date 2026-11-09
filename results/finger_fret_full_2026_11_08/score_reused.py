@@ -1,4 +1,5 @@
 """Frozen final geometry model versus RGB on the existing 143 development inputs."""
+import argparse
 from collections import defaultdict
 import json
 from pathlib import Path
@@ -66,4 +67,8 @@ def main():
     print(json.dumps(result), flush=True)
 
 
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', default=str(ROOT))
+    args = parser.parse_args(); ROOT = Path(args.output)
+    main()

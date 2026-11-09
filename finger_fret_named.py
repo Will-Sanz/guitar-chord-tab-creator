@@ -136,13 +136,31 @@ def single_peak(probability):
     return np.array([x + offsets[0], y + offsets[1], float(probability[y, x])], np.float32)
 
 
+def spatial_loss(logits, target, mask):
+    import torch
+    channels = [0, 1, 2, 3, 5, 6, 7, 8, 9, 10]
+    valid = mask[:, channels].flatten(2).amax(2)
+    truth = target[:, channels].flatten(2) * mask[:, channels].flatten(2)
+    truth = truth / truth.sum(2, keepdim=True).clamp_min(1e-8)
+    single = -(truth * logits[:, channels].flatten(2).log_softmax(2)).sum(2)
+    return (single * valid).sum() / valid.sum().clamp_min(1) + masked_loss(logits[:, 4:5], target[:, 4:5], mask[:, 4:5])
+
+
+def marker_maps(model, logits):
+    maps = logits.sigmoid()
+    if getattr(model, 'spatial_objective', False):
+        channels = [0, 1, 2, 3, 5, 6, 7, 8, 9, 10]
+        maps[:, channels] = (logits[:, channels].flatten(2).softmax(2).reshape_as(logits[:, channels]) * (2 * np.pi * 1.5 ** 2)).clamp_max(1)
+    return maps
+
+
 def infer(model, images):
     import torch
     model.eval(); maps, availability = [], []
     with torch.inference_mode():
         for start in range(0, len(images), 8):
             x = torch.from_numpy(images[start:start + 8].transpose(0, 3, 1, 2).copy()).float() / 255
-            a, b = model(x); maps.append(a.sigmoid().numpy()); availability.append(b.sigmoid().numpy())
+            a, b = model(x); maps.append(marker_maps(model, a).numpy()); availability.append(b.sigmoid().numpy())
     maps, availability = np.concatenate(maps), np.concatenate(availability)
     if not np.isfinite(maps).all() or not np.isfinite(availability).all():
         raise ValueError('Nonfinite identified-marker prediction')
@@ -238,7 +256,7 @@ def calibrate(maps, availability, points, valid):
     return thresholds, distance, localization(predictions, points, valid)
 
 
-def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mobile_backbone=None):
+def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mobile_backbone=None, spatial=False):
     import torch
     from supervised_train import cpu_state, seed_all
     output = Path(output); output.mkdir(parents=True, exist_ok=True)
@@ -248,12 +266,15 @@ def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mob
         raise FileExistsError('Named checkpoint already exists')
     seed_all(581); torch.set_num_threads(2)
     images, points, valid, rows, provenance = load(data, base_data)
+    if spatial and not initial_named: raise ValueError('Spatial refinement needs a frozen named checkpoint')
     refine = initial_named is not None
     if mobile_backbone:
         from finger_fret_mobile import network as mobile_network
         model = mobile_network(mobile_backbone)
     else:
         model = NamedPredictor(initial_named).model if refine else named_network(None if assignment else BASE / 'selected_pose.pt', assignment)
+    model.spatial_objective = spatial
+    objective = spatial_loss if spatial else masked_loss
     torch.set_num_threads(2)
     if mobile_backbone:
         optimizer = torch.optim.AdamW([{'params': model.encoder.parameters(), 'lr': .0001},
@@ -285,7 +306,7 @@ def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mob
             usable = torch.from_numpy(valid[ids][:, [0, 1, 2, 3, 5, 6, 7, 8, 9, 10], 0]).float()
             optimizer.zero_grad(set_to_none=True); logits, present = model(x)
             if refine or mobile_backbone:
-                losses = [masked_loss(logits[j:j+1], target[j:j+1], mask[j:j+1]) +
+                losses = [objective(logits[j:j+1], target[j:j+1], mask[j:j+1]) +
                           .2 * torch.nn.functional.binary_cross_entropy_with_logits(present[j], usable[j]) for j in range(len(ids))]
                 loss = (torch.stack(losses) * torch.from_numpy(source_weights[ids])).mean()
             else:
@@ -302,7 +323,7 @@ def train(data, base_data, output=ROOT, assignment=None, initial_named=None, mob
             if score > best:
                 best = score
                 from finger_fret_mobile import ARCHITECTURE as MOBILE_ARCHITECTURE
-                metadata = {'architecture': MOBILE_ARCHITECTURE if mobile_backbone else ARCHITECTURE, 'channels': list(CHANNELS), 'size': 128, 'selected_epoch': epoch,
+                metadata = {'architecture': MOBILE_ARCHITECTURE if mobile_backbone else ARCHITECTURE, 'channels': list(CHANNELS), 'size': 128, 'selected_epoch': epoch, 'spatial_objective': spatial,
                             'thresholds': thresholds, 'fret_distance': distance, 'validation': metric, 'data': provenance,
                             'initial_pose_sha256': None if assignment or refine or mobile_backbone else sha256(BASE / 'selected_pose.pt'),
                             'assignment_sha256': sha256(assignment) if assignment else None, 'code_sha256': sha256(__file__),
@@ -331,7 +352,7 @@ class NamedPredictor:
             self.model = mobile_network()
         else:
             self.model = named_network()
-        self.model.load_state_dict(state, strict=True); self.model.eval(); self.metadata = meta
+        self.model.load_state_dict(state, strict=True); self.model.spatial_objective = bool(meta.get('spatial_objective', False)); self.model.eval(); self.metadata = meta
 
     def predict_rgb(self, rgb):
         canvas, matrix = letterbox(rgb); maps, availability = infer(self.model, canvas[None])
@@ -357,6 +378,7 @@ if __name__ == '__main__':
     parser.add_argument('--assignment')
     parser.add_argument('--initial-named', help='Use the fixed 10-epoch source-balanced, finger-focused refinement preset')
     parser.add_argument('--mobile-backbone', help='Use the fixed pretrained spatial-encoder U-Net experiment preset')
+    parser.add_argument('--spatial', action='store_true', help='Fixed single-location cross-entropy refinement of a named model')
     args = parser.parse_args()
     if args.command == 'prepare': prepare(args.base_data, args.raw, args.data)
-    else: train(args.data, args.base_data, args.output, args.assignment, args.initial_named, args.mobile_backbone)
+    else: train(args.data, args.base_data, args.output, args.assignment, args.initial_named, args.mobile_backbone, args.spatial)

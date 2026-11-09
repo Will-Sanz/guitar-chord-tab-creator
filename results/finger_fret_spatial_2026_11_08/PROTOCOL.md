@@ -1,0 +1,5 @@
+# Single-location objective refinement — frozen before fitting
+
+Full-data named U-Net validation finger F1 is .720; MobileNet encoder version finishes 20 epochs at .469. Keep both results. Refine the stronger full-data shallow model for 10 epochs with its existing .0003, source-balanced, augmented protocol. Four finger and six string channels each have at most one annotated point: use normalized Gaussian spatial cross-entropy rather than independent pixel BCE/Dice; keep the fret-union masked BCE/Dice and availability BCE. Decode single channels with spatial softmax scaled by the target Gaussian area 2π(1.5)^2, clipped to 1, then existing availability and validation-only thresholds. This scale is a target-shape convention, not calibrated contact probability.
+
+Select epoch 5/10 by identified-finger validation F1 and fit the unchanged coordinate-only head with the same G/D floors. No test-score inspection or altered splits. Freeze this last candidate before inspecting held-out scores. Do not tune from the 25-photo test or reused footage. Include all variants and guard failures in the final report.
