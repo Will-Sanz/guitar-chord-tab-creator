@@ -48,3 +48,4 @@ Detailed chronological report sources for the existing native Google Doc. Each n
 - [43 · Palm-affine linear model](43.md)
 - [44 · Palm-affine nonlinear C/G/D](44.md)
 - [45 · Palm-affine other-chord model](45.md)
+- [46 · 3D hand-output availability](46.md)

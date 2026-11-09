@@ -371,6 +371,15 @@
         "results/joint_affine_2026_11_09/README.md",
         "joint_affine_experiment.py"
       ]
+    },
+    {
+      "index": 46,
+      "title": "46 \u00b7 3D hand-output availability",
+      "sources": [
+        "results/joint_world_probe_2026_11_09/README.md",
+        "results/joint_world_probe_2026_11_09/PROTOCOL.md",
+        "joint_world_probe.py"
+      ]
     }
   ],
   "source_sha256": {
@@ -453,7 +462,10 @@
     "results/joint_graph_2026_11_09/README.md": "576747ed0f501db03295f992e30b594a19d7b47f9c9ebfcc326dc2e5f037593a",
     "results/joint_affine_2026_11_09/PROTOCOL.md": "dfc16f6716ec203721bed734473e1a96064773e232b216f20e471b044aea836e",
     "results/joint_affine_2026_11_09/README.md": "dd430279462130a6f0126ad762ffd362bcbd85820ca3e8554d32b3cad2c0fa8f",
-    "joint_affine_experiment.py": "09ec16e7842e6bc835ac248f94525581df390572eb8afc3bc9a672d4647904c5"
+    "joint_affine_experiment.py": "09ec16e7842e6bc835ac248f94525581df390572eb8afc3bc9a672d4647904c5",
+    "results/joint_world_probe_2026_11_09/README.md": "cf177ac371d82a0041e88e7392380d1d533d74c9b39303eeb1ce3d52e2ca0caf",
+    "results/joint_world_probe_2026_11_09/PROTOCOL.md": "4187f290d39fdba82c80ba66e64ed580be5013d70936558383939926ace7a7b9",
+    "joint_world_probe.py": "01f7412a14a4af2fe118c43a01af289ee997d5fe15fc6c18878bfcafaf8e2ea2"
   },
   "doc_id": "1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q"
 }
