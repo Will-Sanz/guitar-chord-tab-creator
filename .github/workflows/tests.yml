@@ -32,3 +32,5 @@ jobs:
       - run: python -B -m unittest discover -s tests -p 'test_ta_feedback.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_transformer_chords.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_finger_fret.py' -v
+      - run: python -B -m unittest discover -s tests -p 'test_joint_contact.py' -v
+      - run: python -B -m unittest discover -s tests -p 'test_joint_contact_expanded.py' -v

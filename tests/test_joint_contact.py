@@ -11,6 +11,16 @@ from joint_contact_data import read_annotation, project, crop_hand
 
 
 class AnnotationTests(unittest.TestCase):
+    def test_release_extractor_rejects_traversal_before_writing(self):
+        import zipfile
+        from scripts.prepare_joint_contact_release import prepare
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory);archive=root/'source.zip'
+            with zipfile.ZipFile(archive,'w')as z:z.writestr('../outside.npy',b'bad')
+            with self.assertRaises(ValueError):prepare(archive,root/'raw')
+            self.assertFalse((root/'raw').exists());self.assertFalse((root/'outside.npy').exists())
+
+
     def test_loader_preserves_masks_and_excludes_reserved_rows(self):
         from joint_contact_model import load_data
         from supervised_model import sha256
@@ -71,6 +81,20 @@ class RescueTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('torch'),'Optional training environment')
 class JointContactTests(unittest.TestCase):
+    def test_uncalibrated_peak_mass_does_not_impersonate_visibility(self):
+        from unittest.mock import patch
+        from joint_contact_model import Predictor
+        field=np.zeros((128,128,3),np.uint8)
+        xy=np.c_[np.linspace(30,90,21),np.linspace(40,100,21)].astype(np.float32)
+        model=Predictor.__new__(Predictor)
+        model.predict=lambda canvas:(np.c_[xy,np.full(21,.001)],np.zeros(5))
+        with patch('chord_geometry.mediapipe_points',return_value=xy):
+            features,available=model.features(field,None)
+        self.assertTrue(available);self.assertEqual(features.shape,(81,))
+        with patch('chord_geometry.mediapipe_points',return_value=None):
+            features,available=model.features(field,None)
+        self.assertFalse(available);self.assertFalse(features.any())
+
     def test_joint_and_contact_unknown_masks_have_zero_loss_gradient(self):
         import torch
         from joint_contact_model import loss,network
