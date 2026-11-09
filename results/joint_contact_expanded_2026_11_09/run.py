@@ -71,7 +71,7 @@ def calibrate():
         native.append(prepare_rgb(photo[y0:y1,x0:x1,::-1].copy()))
     native=np.stack(native)
     vx,vok,rgb=encode(native,model,reference)
-    np.savez_compressed('scratch/joint_contact_20261109/expanded_head_features.npz',train=x,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb)
+    np.savez_compressed(Path('scratch/joint_contact_20261109')/(ROOT.name+'_head_features.npz'),train=x,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb)
     validation_pixels_sha256=hashlib.sha256(native.tobytes()).hexdigest()
     truth=np.array([LABELS.index(r['chord'])if r['chord']in LABELS else 3 for r in valid_rows]);baseline=rgb.argmax(1)
     usable=np.flatnonzero(ok)
@@ -90,6 +90,7 @@ def calibrate():
     selected=max(eligible,key=lambda i:(records[i]['C_gain'],-records[i]['overrides'],records[i]['threshold'],-records[i]['epoch'],-records[i]['c_weight']))
     state,p,pred,use=payloads[selected];record=records[selected]
     meta={'labels':list(LABELS),'features':'21-joint relationships, fitted line orientation,5 contact scores and quality flag; no RGB embeddings',
+          'field_policy':getattr(model,'FIELD_POLICY','MediaPipe-assisted hand crop; missing geometry retains RGB reference'),
           'pose_sha256':sha256(ROOT/'pose.pt'),'baseline_sha256':sha256(BASELINE),'training_audit':audit,'training_rows':len(train_rows),'usable_training_rows':len(usable),'validation_data':provenance,'validation_input':'Native source crop prepared with the existing224px RGB preprocessing; no intermediate128px pose resizing','validation_pixels_sha256':validation_pixels_sha256,'selected':record,'test_or_reused_143_scores_inspected_during_selection':False}
     np.savez_compressed(ROOT/'chord_head.npz',**state,metadata=np.array(json.dumps(meta)))
     save('selection.json',{**meta,'head_sha256':sha256(ROOT/'chord_head.npz'),'candidates':records,'baseline_validation':metrics(truth,baseline),'pure_geometry_validation':metrics(truth,calls(p,vok)),'deployment_approved':False})

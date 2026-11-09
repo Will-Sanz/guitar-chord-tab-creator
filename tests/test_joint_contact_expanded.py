@@ -13,6 +13,19 @@ from supervised_model import sha256
 
 
 class ExpandedPreparationTests(unittest.TestCase):
+    def test_fixed_field_fallback_keeps_good_crops_and_rejects_blank_fields(self):
+        from unittest.mock import patch,Mock
+        from joint_contact_field import FieldPredictor
+        model=FieldPredictor.__new__(FieldPredictor);model.predict=Mock(return_value=(np.c_[np.linspace(30,90,21),np.linspace(40,100,21),np.ones(21)],np.zeros(5)))
+        field=np.zeros((224,224,3),np.uint8);field[:,112:]=127
+        with patch('joint_contact_model.Predictor.features',return_value=(np.zeros(81,np.float32),False)):
+            values,available=model.features(field,None);self.assertTrue(available);self.assertEqual(values.shape,(81,));self.assertTrue(np.isfinite(values).all())
+            _,available=model.features(np.zeros_like(field),None);self.assertFalse(available)
+        model.predict.reset_mock();expected=np.ones(81,np.float32)
+        with patch('joint_contact_model.Predictor.features',return_value=(expected,True)):
+            values,available=model.features(field,None);np.testing.assert_array_equal(values,expected);self.assertTrue(available)
+        model.predict.assert_not_called()
+
     @unittest.skipUnless(importlib.util.find_spec('torch'),'Optional training environment')
     def test_weighted_contacts_are_batch_partition_invariant_and_mask_unknowns(self):
         import torch
