@@ -1,0 +1,67 @@
+{
+  "annotation_sha256": "4b50b3983a1222e11e590dda3fd9def1f0d8a6e7c9c010e0656afe9a1a78f3c3",
+  "archive_sha256": "fb41df99e239a2aaa4a2f1cb1ff00083494c6702c5289d40827e2f60ebc1ff59",
+  "features_sha256": "33566ab3e78d141d73844cb86b512e45630de3329b942c5349ea5eca4f9098bd",
+  "manifest_sha256": "ab47ca2a2862cc974014b1e9dee70f85e753011b11aa03724c35b47e11b7b5e4",
+  "geometry_code_sha256": "06903dcc5f6e28fc322012b2a1681e4b8bf42d33c25f8d4229ceab23ff1051e1",
+  "selected_native_frames": 10064,
+  "unavailable_preprocessing_native_frames": 69,
+  "feature_rows": 18911,
+  "available": 17841,
+  "roles": {
+    "train": 17763,
+    "valid": 1148
+  },
+  "source_families": {
+    "train": [
+      "8e92e5edbdff80d4fa5c25f3e8b10dbfd6c4921a72e1619c56ae1285c2f69463",
+      "89dc8dae72704d08ec537e9ad97145ac915225b7509dade9bdc5a701daa66aaf",
+      "8669dcfb792537985edf27da438f4d53a2afeac21f6433c0bd4eccdb92b38663",
+      "cc6484cec255586552fdee0e7473eaf6dcb02c8132258152e2b0165ffba90786",
+      "e718b2dd3e0ac1f9208efdffe98024e7406e29c51c31bcfa9a6b29d1951b19f4",
+      "cece78dbc68c01b70e0a071ff9d6ebe74ee5064f5edf995479d42ef6aba6be11",
+      "5d09c73b05767dd4cc2032b579bd5c90ab39c7cb8c7771a6b6ff2f4e08380eb0",
+      "fccd36c0f76ac912434883e13f1a6584ff172ab95b6cd56da76496628502d36b",
+      "db4e6d23cd918dee8ebb9c08843c3fb59a6452d56537c4ec1cf7b5f0c6570941",
+      "06ba13b1b530f49f83b1b2e51b106f7aace975061ba8deea6cd458cd1a925a6f",
+      "236c7a5b40284b9fdb87d66a0e00d688aa46ee14cd8f2b91e7cc4c87423de2fc",
+      "46f322d71873ff120d36451c783a1cf3cc617bd51bc615ce93f2f38a0015b88c",
+      "f82ec67a5b6766e78fb5facaf51483e0703d6d1f087ba991f9b5b0551867f5b7",
+      "cf341707921458f015a5473a9a25f399390033bad4c9412369a9a3d5508ce013",
+      "be5105f9be2610b40abe580efa1095a4cb640ca4380873a25d98d182b0a49749",
+      "81e5b1e6c30e0e92118a8eb8a005d4a8001162db217d9a505393434cd178b024",
+      "0bd8b2e19931fe065ab5bc50a5e0880f89f4cc812bb6b31a68c4e723cf7633f7",
+      "8d85f559ec1a56d9e6d80b72f61c22b9bd4939034cdaf88e8e7a13868f24c73e",
+      "141f3faf363318b65cf5fc17c2042810c5a6fed31f6d85264c13c973c644ce28",
+      "bdb5b2f17ce09924da28b1c622502a106583698d2e54d75bafd2b9b5792cd832",
+      "701667eff73a8289f9750f69c6aa675fda2e131b505486639a9bd8fd5121a1e7",
+      "336665b051dbac2e59b32911c20f519a1d4fa75d65407207d2e4a4d09e762275",
+      "3aa83cf90eeb22260ca36214237af359ff720f36d8d5f2cf4d7e791447b934ed",
+      "f80c6200fd6001c908bc1c28a807bff79089c25da76d87627a2f2a4ec9826037",
+      "476e42f1152a32f2e5333664647c5fb8cdf8240d90dd803b02fb8bcdd9802356",
+      "bf3f795d4bdeb5b070a878da64bad79a6c2a4c1f3039768d8dfd6ee85e845f55",
+      "eaa2bded32cc585d3f37c5319abe8890ad28a697ed66d5823f10536cc9c0fdb9",
+      "0a683569d7ccab9d1482ccf779ec8ec2fb2fadec1c569dd432f6f59dc92659ba",
+      "0515aa086a21d9b65d30b41aeb325de3783a40bd9f93ecb3110ef4845aa4848f",
+      "14eef35ad4b450941a5f2365834516f78597e0740c56484052dca920eeb7c32b",
+      "349bc4267294d364279129c8ebb95d612e8be89c73d49747807720f363c8c676",
+      "d43757048a94731ebfff292515a05d89c06293ceab22d28326242298b75d173d",
+      "a9dc6dae308b1d1d315e19addc4e87a170867159bbddd2d0e618199308437163"
+    ],
+    "valid": [
+      "4e9394ca65be987340b7b706f24c2890bbd3150daef896135dae7820f5194f5c",
+      "0dde7c49df0385836221d0c17a1b39096ddfa59d61e5d84e30abcb857c3d3d58",
+      "a10335a2644cd19e4af502cb5abe0d85c3878caff3449f8fe206b556d490d6b4"
+    ]
+  },
+  "reasons": {
+    "usable": 17841,
+    "degenerate_or_low_score_pose": 114,
+    "no_hand": 887,
+    "missing_released_crop_box": 69
+  },
+  "seconds": 1026.9305300420383,
+  "limits": "Official train only, song-family split; person independence unknown. Sparse pseudo tablature. Source-index strings; physical orientation not independently verified. Relative visible fret intervals are not absolute fret calibration.",
+  "source_family_ids": "SHA256 of grouping names; raw source metadata stays local",
+  "preparation_file_at_completion_sha256": "7015e4210889db7eafa8bf08736170e300abf64833f7443a35835d152b3e4935"
+}

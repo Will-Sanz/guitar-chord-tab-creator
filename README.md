@@ -7,10 +7,14 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
-The [public-data follow-up](results/public_geometry_sources_2026_11_09/README.md)
-verifies 900 available GuiFiR training clips and 29,051 sparse string/fret labels,
-with a proposed public pretrained joint-model route. No additional user recordings
-are required. This audit adds data-source evidence, not new training results.
+The [completed GuiFiR/pretrained-joint comparison](results/guifir_grid_geometry_2026_11_09/README.md)
+trains finger/string/fret relationship models on 10,064 public no-capo frames.
+The raw primary reaches tutorial C5/10 but loses Will G successes; its safeguarded
+combination preserves G/D and improves Will C0/13→1/13, while tutorial C stays1/10.
+It fails the full promotion gate, so the RGB default remains. Complete CPU processing
+takes73 ms median/80 ms p95, excluding capture/setup/smoothing. No new user recordings
+were required. See the [source audit](results/public_geometry_sources_2026_11_09/README.md)
+for release access, weak-label semantics and licensing.
 
 The [joint/contact dataset follow-up](results/joint_contact_expanded_2026_11_09/README.md)
 trains a 21-joint/contact U-Net with Contact4D and public guitar press labels,

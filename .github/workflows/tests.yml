@@ -22,6 +22,8 @@ jobs:
       - run: python -B results/joint_contact_expanded_2026_11_09/recheck.py
       - run: python -B results/joint_contact_field_2026_11_09/recheck.py
       - run: python -B results/joint_contact_expanded_2026_11_09/recheck_comparison.py
+      - run: python -B results/guifir_geometry_2026_11_09/recheck.py
+      - run: python -B results/guifir_grid_geometry_2026_11_09/recheck.py
   supervised:
     runs-on: ubuntu-latest
     steps:

@@ -1,0 +1,15 @@
+{
+  "primary_median_ms": 73.11916694743559,
+  "primary_p95_ms": 79.90464796312153,
+  "rgb_median_ms": 30.338021053466946,
+  "rgb_p95_ms": 32.721439260058105,
+  "warmup": 10,
+  "iterations": 100,
+  "sample_fields": 10,
+  "geometry_available_iterations": 100,
+  "torch_threads": 4,
+  "opencv_threads": 2,
+  "detector_ort_threads": 2,
+  "includes": "Hand detector,pretrained21 joints,line/grid relationships,GuiFiR relationship model,RGB reference,chord head,C correction",
+  "excludes": "Capture,initial hand-field setup,physical board calibration,temporal smoothing and actual chord-change response; not live timing."
+}

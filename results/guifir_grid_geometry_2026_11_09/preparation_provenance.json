@@ -1,0 +1,12 @@
+{
+  "execution_commit": "ade2c81",
+  "refinement_code_sha256": "b41382491e873647e61790da49c99e5a539f56158d417a12466a1f473b2306c0",
+  "targets_masks_available_identical": true,
+  "manifest_identical": true,
+  "refinement_counts": {
+    "refined": 17823,
+    "unavailable": 1070,
+    "fallback": 18
+  },
+  "seconds": 507.172197457985
+}

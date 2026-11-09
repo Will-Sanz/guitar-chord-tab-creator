@@ -1,0 +1,7442 @@
+{
+  "relationships": [
+    {
+      "frame_id": "f0030_v0",
+      "hold_id": "jo_bywater_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8099178075790405,
+        0.009183550253510475,
+        0.18089862167835236
+      ],
+      "rgb_probabilities": [
+        0.03662368282675743,
+        0.26348984241485596,
+        0.6998864412307739
+      ],
+      "combined_probabilities": [
+        0.03662368282675743,
+        0.26348984241485596,
+        0.6998864412307739
+      ]
+    },
+    {
+      "frame_id": "f0031_v0",
+      "hold_id": "jo_bywater_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.7956740260124207,
+        0.011473778635263443,
+        0.19285230338573456
+      ],
+      "rgb_probabilities": [
+        0.14926032721996307,
+        0.13091817498207092,
+        0.7198214530944824
+      ],
+      "combined_probabilities": [
+        0.14926032721996307,
+        0.13091817498207092,
+        0.7198214530944824
+      ]
+    },
+    {
+      "frame_id": "f0032_v0",
+      "hold_id": "jo_bywater_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.3523600697517395,
+        0.3907318711280823,
+        0.25690802931785583
+      ],
+      "rgb_probabilities": [
+        0.08331423252820969,
+        0.019734099507331848,
+        0.8969516754150391
+      ],
+      "combined_probabilities": [
+        0.08331423252820969,
+        0.019734099507331848,
+        0.8969516754150391
+      ]
+    },
+    {
+      "frame_id": "f0033_v0",
+      "hold_id": "jo_bywater_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8881285786628723,
+        0.007246125489473343,
+        0.10462523996829987
+      ],
+      "rgb_probabilities": [
+        0.023628586903214455,
+        0.06997424364089966,
+        0.9063971638679504
+      ],
+      "combined_probabilities": [
+        0.023628586903214455,
+        0.06997424364089966,
+        0.9063971638679504
+      ]
+    },
+    {
+      "frame_id": "f0034_v0",
+      "hold_id": "jo_bywater_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.42141959071159363,
+        0.4521964192390442,
+        0.12638401985168457
+      ],
+      "rgb_probabilities": [
+        0.5657249093055725,
+        0.2027982920408249,
+        0.2314767837524414
+      ],
+      "combined_probabilities": [
+        0.5657249093055725,
+        0.2027982920408249,
+        0.2314767837524414
+      ]
+    },
+    {
+      "frame_id": "f0035_v0",
+      "hold_id": "jo_bywater_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.604010283946991,
+        0.013275135308504105,
+        0.38271453976631165
+      ],
+      "rgb_probabilities": [
+        0.28345686197280884,
+        0.2422618716955185,
+        0.4742812514305115
+      ],
+      "combined_probabilities": [
+        0.28345686197280884,
+        0.2422618716955185,
+        0.4742812514305115
+      ]
+    },
+    {
+      "frame_id": "f0036_v0",
+      "hold_id": "jo_bywater_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.4393171966075897,
+        0.35240116715431213,
+        0.20828162133693695
+      ],
+      "rgb_probabilities": [
+        0.08964761346578598,
+        0.25135108828544617,
+        0.6590012907981873
+      ],
+      "combined_probabilities": [
+        0.08964761346578598,
+        0.25135108828544617,
+        0.6590012907981873
+      ]
+    },
+    {
+      "frame_id": "f0037_v0",
+      "hold_id": "jo_bywater_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9841273427009583,
+        0.0038431824650615454,
+        0.012029450386762619
+      ],
+      "rgb_probabilities": [
+        0.046379417181015015,
+        0.2171856164932251,
+        0.7364349365234375
+      ],
+      "combined_probabilities": [
+        0.046379417181015015,
+        0.2171856164932251,
+        0.7364349365234375
+      ]
+    },
+    {
+      "frame_id": "f0038_v0",
+      "hold_id": "jo_bywater_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9530054926872253,
+        0.00836853589862585,
+        0.03862590715289116
+      ],
+      "rgb_probabilities": [
+        0.19374404847621918,
+        0.154275044798851,
+        0.6519808769226074
+      ],
+      "combined_probabilities": [
+        0.19374404847621918,
+        0.154275044798851,
+        0.6519808769226074
+      ]
+    },
+    {
+      "frame_id": "f0039_v0",
+      "hold_id": "jo_bywater_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9216093420982361,
+        0.032191433012485504,
+        0.04619916155934334
+      ],
+      "rgb_probabilities": [
+        0.1262238472700119,
+        0.2612522542476654,
+        0.6125239133834839
+      ],
+      "combined_probabilities": [
+        0.1262238472700119,
+        0.2612522542476654,
+        0.6125239133834839
+      ]
+    },
+    {
+      "frame_id": "f0040_v0",
+      "hold_id": "jo_bywater_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0006822843570262194,
+        0.001530783367343247,
+        0.9977868795394897
+      ],
+      "rgb_probabilities": [
+        0.0003577347961254418,
+        0.006982422899454832,
+        0.992659866809845
+      ],
+      "combined_probabilities": [
+        0.0003577347961254418,
+        0.006982422899454832,
+        0.992659866809845
+      ]
+    },
+    {
+      "frame_id": "f0041_v0",
+      "hold_id": "jo_bywater_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0006085181375965476,
+        0.013153278268873692,
+        0.9862382411956787
+      ],
+      "rgb_probabilities": [
+        0.00031996998586691916,
+        0.025818854570388794,
+        0.9738611578941345
+      ],
+      "combined_probabilities": [
+        0.00031996998586691916,
+        0.025818854570388794,
+        0.9738611578941345
+      ]
+    },
+    {
+      "frame_id": "f0042_v0",
+      "hold_id": "jo_bywater_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0009870061185210943,
+        0.0010581983951851726,
+        0.9979547262191772
+      ],
+      "rgb_probabilities": [
+        0.00023453397443518043,
+        0.02294158563017845,
+        0.9768238663673401
+      ],
+      "combined_probabilities": [
+        0.00023453397443518043,
+        0.02294158563017845,
+        0.9768238663673401
+      ]
+    },
+    {
+      "frame_id": "f0043_v0",
+      "hold_id": "jo_bywater_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0027046515606343746,
+        2.8613505492103286e-05,
+        0.9972667694091797
+      ],
+      "rgb_probabilities": [
+        0.00012554637214634567,
+        0.005811199080199003,
+        0.9940633177757263
+      ],
+      "combined_probabilities": [
+        0.00012554637214634567,
+        0.005811199080199003,
+        0.9940633177757263
+      ]
+    },
+    {
+      "frame_id": "f0044_v0",
+      "hold_id": "jo_bywater_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0032893246971070766,
+        0.005019667092710733,
+        0.991690993309021
+      ],
+      "rgb_probabilities": [
+        0.0003838344709947705,
+        0.010606532916426659,
+        0.9890096783638
+      ],
+      "combined_probabilities": [
+        0.0003838344709947705,
+        0.010606532916426659,
+        0.9890096783638
+      ]
+    },
+    {
+      "frame_id": "f0045_v0",
+      "hold_id": "jo_bywater_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.007721789181232452,
+        0.020725609734654427,
+        0.9715526700019836
+      ],
+      "rgb_probabilities": [
+        0.0022992303129285574,
+        0.005731560755521059,
+        0.9919691681861877
+      ],
+      "combined_probabilities": [
+        0.0022992303129285574,
+        0.005731560755521059,
+        0.9919691681861877
+      ]
+    },
+    {
+      "frame_id": "f0046_v0",
+      "hold_id": "jo_bywater_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00031293820939026773,
+        0.039875734597444534,
+        0.9598113298416138
+      ],
+      "rgb_probabilities": [
+        0.001160595566034317,
+        0.004533200990408659,
+        0.9943061470985413
+      ],
+      "combined_probabilities": [
+        0.001160595566034317,
+        0.004533200990408659,
+        0.9943061470985413
+      ]
+    },
+    {
+      "frame_id": "f0047_v0",
+      "hold_id": "jo_bywater_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.006362657994031906,
+        3.8291309465421364e-05,
+        0.9935990571975708
+      ],
+      "rgb_probabilities": [
+        0.000428568891948089,
+        0.001983008813112974,
+        0.9975883960723877
+      ],
+      "combined_probabilities": [
+        0.000428568891948089,
+        0.001983008813112974,
+        0.9975883960723877
+      ]
+    },
+    {
+      "frame_id": "f0048_v0",
+      "hold_id": "jo_bywater_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0006236445624381304,
+        0.00741623155772686,
+        0.9919601082801819
+      ],
+      "rgb_probabilities": [
+        0.10726507753133774,
+        0.015802161768078804,
+        0.8769327402114868
+      ],
+      "combined_probabilities": [
+        0.10726507753133774,
+        0.015802161768078804,
+        0.8769327402114868
+      ]
+    },
+    {
+      "frame_id": "f0049_v0",
+      "hold_id": "jo_bywater_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.003507366869598627,
+        1.022939795802813e-05,
+        0.9964823722839355
+      ],
+      "rgb_probabilities": [
+        0.12547901272773743,
+        0.001833986840210855,
+        0.872687041759491
+      ],
+      "combined_probabilities": [
+        0.12547901272773743,
+        0.001833986840210855,
+        0.872687041759491
+      ]
+    },
+    {
+      "frame_id": "f0050_v0",
+      "hold_id": "jo_bywater_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0005151056684553623,
+        0.9975566864013672,
+        0.0019281714921817183
+      ],
+      "rgb_probabilities": [
+        0.009031476452946663,
+        0.8312421441078186,
+        0.1597263514995575
+      ],
+      "combined_probabilities": [
+        0.009031476452946663,
+        0.8312421441078186,
+        0.1597263514995575
+      ]
+    },
+    {
+      "frame_id": "f0051_v0",
+      "hold_id": "jo_bywater_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.00022750311472918838,
+        0.9977966547012329,
+        0.001975772902369499
+      ],
+      "rgb_probabilities": [
+        0.02928239479660988,
+        0.32216691970825195,
+        0.6485507488250732
+      ],
+      "combined_probabilities": [
+        0.02928239479660988,
+        0.32216691970825195,
+        0.6485507488250732
+      ]
+    },
+    {
+      "frame_id": "f0052_v0",
+      "hold_id": "jo_bywater_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.008542832918465137,
+        0.9875034689903259,
+        0.003953765612095594
+      ],
+      "rgb_probabilities": [
+        0.012519772164523602,
+        0.923845112323761,
+        0.06363506615161896
+      ],
+      "combined_probabilities": [
+        0.012519772164523602,
+        0.923845112323761,
+        0.06363506615161896
+      ]
+    },
+    {
+      "frame_id": "f0053_v0",
+      "hold_id": "jo_bywater_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.001798175973817706,
+        0.9965869188308716,
+        0.00161487958393991
+      ],
+      "rgb_probabilities": [
+        0.003137399675324559,
+        0.9852482080459595,
+        0.01161445863544941
+      ],
+      "combined_probabilities": [
+        0.003137399675324559,
+        0.9852482080459595,
+        0.01161445863544941
+      ]
+    },
+    {
+      "frame_id": "f0054_v0",
+      "hold_id": "jo_bywater_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0006589015247300267,
+        0.9975048899650574,
+        0.001836205250583589
+      ],
+      "rgb_probabilities": [
+        0.0027718916535377502,
+        0.957944393157959,
+        0.039283692836761475
+      ],
+      "combined_probabilities": [
+        0.0027718916535377502,
+        0.957944393157959,
+        0.039283692836761475
+      ]
+    },
+    {
+      "frame_id": "f0055_v0",
+      "hold_id": "jo_bywater_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0006042963941581547,
+        0.9976298809051514,
+        0.0017658756114542484
+      ],
+      "rgb_probabilities": [
+        0.016370683908462524,
+        0.8532739877700806,
+        0.13035531342029572
+      ],
+      "combined_probabilities": [
+        0.016370683908462524,
+        0.8532739877700806,
+        0.13035531342029572
+      ]
+    },
+    {
+      "frame_id": "f0056_v0",
+      "hold_id": "jo_bywater_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0011148510966449976,
+        0.9923378825187683,
+        0.006547343917191029
+      ],
+      "rgb_probabilities": [
+        0.21711355447769165,
+        0.4942847788333893,
+        0.2886016070842743
+      ],
+      "combined_probabilities": [
+        0.21711355447769165,
+        0.4942847788333893,
+        0.2886016070842743
+      ]
+    },
+    {
+      "frame_id": "f0057_v0",
+      "hold_id": "jo_bywater_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00045264119398780167,
+        0.9984657764434814,
+        0.001081597525626421
+      ],
+      "rgb_probabilities": [
+        0.055517058819532394,
+        0.8579405546188354,
+        0.08654238283634186
+      ],
+      "combined_probabilities": [
+        0.055517058819532394,
+        0.8579405546188354,
+        0.08654238283634186
+      ]
+    },
+    {
+      "frame_id": "f0058_v0",
+      "hold_id": "jo_bywater_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0003333158965688199,
+        0.9990966320037842,
+        0.0005700566107407212
+      ],
+      "rgb_probabilities": [
+        0.22121360898017883,
+        0.7468536496162415,
+        0.03193274885416031
+      ],
+      "combined_probabilities": [
+        0.22121360898017883,
+        0.7468536496162415,
+        0.03193274885416031
+      ]
+    },
+    {
+      "frame_id": "f0059_v0",
+      "hold_id": "jo_bywater_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.002999109448865056,
+        0.9819747805595398,
+        0.015026082284748554
+      ],
+      "rgb_probabilities": [
+        0.9632604122161865,
+        0.01307816430926323,
+        0.023661427199840546
+      ],
+      "combined_probabilities": [
+        0.9632604122161865,
+        0.01307816430926323,
+        0.023661427199840546
+      ]
+    },
+    {
+      "frame_id": "f0060_v0",
+      "hold_id": "megan_lesle_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.020442400127649307,
+        0.9773514866828918,
+        0.002206086879596114
+      ],
+      "rgb_probabilities": [
+        0.007796703837811947,
+        0.9921051263809204,
+        9.820542618399486e-05
+      ],
+      "combined_probabilities": [
+        0.007796703837811947,
+        0.9921051263809204,
+        9.820542618399486e-05
+      ]
+    },
+    {
+      "frame_id": "f0061_v0",
+      "hold_id": "megan_lesle_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.002300424501299858,
+        0.9915081262588501,
+        0.0061914026737213135
+      ],
+      "rgb_probabilities": [
+        0.0010207637678831816,
+        0.9988409876823425,
+        0.00013827122165821493
+      ],
+      "combined_probabilities": [
+        0.0010207637678831816,
+        0.9988409876823425,
+        0.00013827122165821493
+      ]
+    },
+    {
+      "frame_id": "f0062_v0",
+      "hold_id": "megan_lesle_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00419633649289608,
+        0.9867087602615356,
+        0.009094877168536186
+      ],
+      "rgb_probabilities": [
+        0.03749416023492813,
+        0.9622243046760559,
+        0.00028149542049504817
+      ],
+      "combined_probabilities": [
+        0.03749416023492813,
+        0.9622243046760559,
+        0.00028149542049504817
+      ]
+    },
+    {
+      "frame_id": "f0063_v0",
+      "hold_id": "megan_lesle_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.025753609836101532,
+        0.9724264740943909,
+        0.0018199215410277247
+      ],
+      "rgb_probabilities": [
+        0.024045411497354507,
+        0.9758510589599609,
+        0.00010357174323871732
+      ],
+      "combined_probabilities": [
+        0.024045411497354507,
+        0.9758510589599609,
+        0.00010357174323871732
+      ]
+    },
+    {
+      "frame_id": "f0064_v0",
+      "hold_id": "megan_lesle_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0073317475616931915,
+        0.9794304370880127,
+        0.013237765990197659
+      ],
+      "rgb_probabilities": [
+        0.0007391697727143764,
+        0.9990962743759155,
+        0.00016460218466818333
+      ],
+      "combined_probabilities": [
+        0.0007391697727143764,
+        0.9990962743759155,
+        0.00016460218466818333
+      ]
+    },
+    {
+      "frame_id": "f0065_v0",
+      "hold_id": "megan_lesle_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00822793785482645,
+        0.9877561330795288,
+        0.0040159872733056545
+      ],
+      "rgb_probabilities": [
+        0.011605041101574898,
+        0.9879112243652344,
+        0.0004838341847062111
+      ],
+      "combined_probabilities": [
+        0.011605041101574898,
+        0.9879112243652344,
+        0.0004838341847062111
+      ]
+    },
+    {
+      "frame_id": "f0066_v0",
+      "hold_id": "megan_lesle_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.015576863661408424,
+        0.978004515171051,
+        0.0064185974188148975
+      ],
+      "rgb_probabilities": [
+        0.04343726113438606,
+        0.9241484999656677,
+        0.032414257526397705
+      ],
+      "combined_probabilities": [
+        0.04343726113438606,
+        0.9241484999656677,
+        0.032414257526397705
+      ]
+    },
+    {
+      "frame_id": "f0067_v0",
+      "hold_id": "megan_lesle_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0240387711673975,
+        0.9747631549835205,
+        0.0011979726841673255
+      ],
+      "rgb_probabilities": [
+        0.08176346868276596,
+        0.906126856803894,
+        0.012109623290598392
+      ],
+      "combined_probabilities": [
+        0.08176346868276596,
+        0.906126856803894,
+        0.012109623290598392
+      ]
+    },
+    {
+      "frame_id": "f0068_v0",
+      "hold_id": "megan_lesle_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0025429651141166687,
+        0.9972522854804993,
+        0.00020471986499615014
+      ],
+      "rgb_probabilities": [
+        0.026061315089464188,
+        0.9716578722000122,
+        0.0022808320354670286
+      ],
+      "combined_probabilities": [
+        0.026061315089464188,
+        0.9716578722000122,
+        0.0022808320354670286
+      ]
+    },
+    {
+      "frame_id": "f0069_v0",
+      "hold_id": "megan_lesle_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.006945521105080843,
+        0.9916660189628601,
+        0.0013884201180189848
+      ],
+      "rgb_probabilities": [
+        0.007861878722906113,
+        0.9903528094291687,
+        0.0017853077733889222
+      ],
+      "combined_probabilities": [
+        0.007861878722906113,
+        0.9903528094291687,
+        0.0017853077733889222
+      ]
+    },
+    {
+      "frame_id": "f0070_v0",
+      "hold_id": "megan_lesle_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0029430019203573465,
+        0.007346129510551691,
+        0.9897108674049377
+      ],
+      "rgb_probabilities": [
+        8.852633618516847e-05,
+        6.969125388422981e-05,
+        0.9998418092727661
+      ],
+      "combined_probabilities": [
+        8.852633618516847e-05,
+        6.969125388422981e-05,
+        0.9998418092727661
+      ]
+    },
+    {
+      "frame_id": "f0071_v0",
+      "hold_id": "megan_lesle_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.008350931107997894,
+        0.006762864533811808,
+        0.9848862290382385
+      ],
+      "rgb_probabilities": [
+        1.2460128345992416e-05,
+        3.561298944987357e-05,
+        0.999951958656311
+      ],
+      "combined_probabilities": [
+        1.2460128345992416e-05,
+        3.561298944987357e-05,
+        0.999951958656311
+      ]
+    },
+    {
+      "frame_id": "f0072_v0",
+      "hold_id": "megan_lesle_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.01827947609126568,
+        0.04978770390152931,
+        0.9319328665733337
+      ],
+      "rgb_probabilities": [
+        0.009050620719790459,
+        0.0016979514621198177,
+        0.989251434803009
+      ],
+      "combined_probabilities": [
+        0.009050620719790459,
+        0.0016979514621198177,
+        0.989251434803009
+      ]
+    },
+    {
+      "frame_id": "f0073_v0",
+      "hold_id": "megan_lesle_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00814170204102993,
+        0.0646355077624321,
+        0.9272227883338928
+      ],
+      "rgb_probabilities": [
+        0.015229682438075542,
+        0.004748413804918528,
+        0.9800218939781189
+      ],
+      "combined_probabilities": [
+        0.015229682438075542,
+        0.004748413804918528,
+        0.9800218939781189
+      ]
+    },
+    {
+      "frame_id": "f0074_v0",
+      "hold_id": "megan_lesle_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04793843999505043,
+        0.08468933403491974,
+        0.8673722147941589
+      ],
+      "rgb_probabilities": [
+        0.0008340139174833894,
+        0.0008510171319358051,
+        0.9983149766921997
+      ],
+      "combined_probabilities": [
+        0.0008340139174833894,
+        0.0008510171319358051,
+        0.9983149766921997
+      ]
+    },
+    {
+      "frame_id": "f0075_v0",
+      "hold_id": "megan_lesle_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.009404696524143219,
+        0.04366728290915489,
+        0.9469280242919922
+      ],
+      "rgb_probabilities": [
+        0.003974920604377985,
+        0.006562235299497843,
+        0.9894629120826721
+      ],
+      "combined_probabilities": [
+        0.003974920604377985,
+        0.006562235299497843,
+        0.9894629120826721
+      ]
+    },
+    {
+      "frame_id": "f0076_v0",
+      "hold_id": "megan_lesle_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.03698946535587311,
+        0.03547436371445656,
+        0.927536129951477
+      ],
+      "rgb_probabilities": [
+        0.0002796381013467908,
+        0.0016427879454568028,
+        0.9980775117874146
+      ],
+      "combined_probabilities": [
+        0.0002796381013467908,
+        0.0016427879454568028,
+        0.9980775117874146
+      ]
+    },
+    {
+      "frame_id": "f0077_v0",
+      "hold_id": "megan_lesle_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.08828849345445633,
+        0.03153948113322258,
+        0.8801720142364502
+      ],
+      "rgb_probabilities": [
+        0.0001456643658457324,
+        0.010931341908872128,
+        0.9889230728149414
+      ],
+      "combined_probabilities": [
+        0.0001456643658457324,
+        0.010931341908872128,
+        0.9889230728149414
+      ]
+    },
+    {
+      "frame_id": "f0078_v0",
+      "hold_id": "megan_lesle_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.01105849351733923,
+        0.02360408380627632,
+        0.9653373956680298
+      ],
+      "rgb_probabilities": [
+        0.0006554084829986095,
+        0.0001283537712879479,
+        0.9992161989212036
+      ],
+      "combined_probabilities": [
+        0.0006554084829986095,
+        0.0001283537712879479,
+        0.9992161989212036
+      ]
+    },
+    {
+      "frame_id": "f0079_v0",
+      "hold_id": "megan_lesle_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.02714378759264946,
+        0.06779402494430542,
+        0.905062198638916
+      ],
+      "rgb_probabilities": [
+        0.00016835775750223547,
+        0.0001335115812253207,
+        0.9996981620788574
+      ],
+      "combined_probabilities": [
+        0.00016835775750223547,
+        0.0001335115812253207,
+        0.9996981620788574
+      ]
+    },
+    {
+      "frame_id": "f0080_v0",
+      "hold_id": "megan_lesle_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0004283481102902442,
+        0.9992734789848328,
+        0.0002981672005262226
+      ],
+      "rgb_probabilities": [
+        0.003547494765371084,
+        0.9962934851646423,
+        0.00015902405721135437
+      ],
+      "combined_probabilities": [
+        0.003547494765371084,
+        0.9962934851646423,
+        0.00015902405721135437
+      ]
+    },
+    {
+      "frame_id": "f0081_v0",
+      "hold_id": "megan_lesle_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00011815420293714851,
+        0.9998226761817932,
+        5.922385389567353e-05
+      ],
+      "rgb_probabilities": [
+        0.0027864384464919567,
+        0.9971875548362732,
+        2.599101935629733e-05
+      ],
+      "combined_probabilities": [
+        0.0027864384464919567,
+        0.9971875548362732,
+        2.599101935629733e-05
+      ]
+    },
+    {
+      "frame_id": "f0082_v0",
+      "hold_id": "megan_lesle_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.2300790399312973,
+        0.7149628400802612,
+        0.05495813861489296
+      ],
+      "rgb_probabilities": [
+        0.07847635447978973,
+        0.9204472303390503,
+        0.0010763822356238961
+      ],
+      "combined_probabilities": [
+        0.07847635447978973,
+        0.9204472303390503,
+        0.0010763822356238961
+      ]
+    },
+    {
+      "frame_id": "f0083_v0",
+      "hold_id": "megan_lesle_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.061434607952833176,
+        0.8930402994155884,
+        0.04552498832345009
+      ],
+      "rgb_probabilities": [
+        0.005597597453743219,
+        0.9922216534614563,
+        0.0021807702723890543
+      ],
+      "combined_probabilities": [
+        0.005597597453743219,
+        0.9922216534614563,
+        0.0021807702723890543
+      ]
+    },
+    {
+      "frame_id": "f0084_v0",
+      "hold_id": "megan_lesle_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        9.661606600275263e-05,
+        0.9998834133148193,
+        1.9900788174709305e-05
+      ],
+      "rgb_probabilities": [
+        0.004539515823125839,
+        0.995408833026886,
+        5.164939648238942e-05
+      ],
+      "combined_probabilities": [
+        0.004539515823125839,
+        0.995408833026886,
+        5.164939648238942e-05
+      ]
+    },
+    {
+      "frame_id": "f0085_v0",
+      "hold_id": "megan_lesle_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0002799741050694138,
+        0.9959003329277039,
+        0.0038196987006813288
+      ],
+      "rgb_probabilities": [
+        0.0024146304931491613,
+        0.9972322583198547,
+        0.00035309529630467296
+      ],
+      "combined_probabilities": [
+        0.0024146304931491613,
+        0.9972322583198547,
+        0.00035309529630467296
+      ]
+    },
+    {
+      "frame_id": "f0086_v0",
+      "hold_id": "megan_lesle_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0037676573265343904,
+        0.9840109944343567,
+        0.012221356853842735
+      ],
+      "rgb_probabilities": [
+        0.011996476911008358,
+        0.9878597855567932,
+        0.00014380567881744355
+      ],
+      "combined_probabilities": [
+        0.011996476911008358,
+        0.9878597855567932,
+        0.00014380567881744355
+      ]
+    },
+    {
+      "frame_id": "f0087_v0",
+      "hold_id": "megan_lesle_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.04886065423488617,
+        0.9338208436965942,
+        0.0173184797167778
+      ],
+      "rgb_probabilities": [
+        0.040744323283433914,
+        0.957503080368042,
+        0.0017525635194033384
+      ],
+      "combined_probabilities": [
+        0.040744323283433914,
+        0.957503080368042,
+        0.0017525635194033384
+      ]
+    },
+    {
+      "frame_id": "f0088_v0",
+      "hold_id": "megan_lesle_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0054544126614928246,
+        0.9941682815551758,
+        0.0003773733915295452
+      ],
+      "rgb_probabilities": [
+        0.00805038120597601,
+        0.9915807843208313,
+        0.0003687707067001611
+      ],
+      "combined_probabilities": [
+        0.00805038120597601,
+        0.9915807843208313,
+        0.0003687707067001611
+      ]
+    },
+    {
+      "frame_id": "f0089_v0",
+      "hold_id": "megan_lesle_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0015887385234236717,
+        0.9575410485267639,
+        0.04087027907371521
+      ],
+      "rgb_probabilities": [
+        0.4090995788574219,
+        0.5905902981758118,
+        0.0003100590838585049
+      ],
+      "combined_probabilities": [
+        0.4090995788574219,
+        0.5905902981758118,
+        0.0003100590838585049
+      ]
+    },
+    {
+      "frame_id": "f0162_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.016848232597112656,
+        0.8697394132614136,
+        0.11341233551502228
+      ],
+      "rgb_probabilities": [
+        0.06370969116687775,
+        0.9269391894340515,
+        0.009351031854748726
+      ],
+      "combined_probabilities": [
+        0.06370969116687775,
+        0.9269391894340515,
+        0.009351031854748726
+      ]
+    },
+    {
+      "frame_id": "f0163_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.23448635637760162,
+        0.03401896730065346,
+        0.731494665145874
+      ],
+      "rgb_probabilities": [
+        0.013711902312934399,
+        0.9825807213783264,
+        0.0037074268329888582
+      ],
+      "combined_probabilities": [
+        0.013711902312934399,
+        0.9825807213783264,
+        0.0037074268329888582
+      ]
+    },
+    {
+      "frame_id": "f0164_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.9625298976898193,
+        0.013117673806846142,
+        0.024352360516786575
+      ],
+      "rgb_probabilities": [
+        0.0031396395061165094,
+        0.9845986366271973,
+        0.012261809781193733
+      ],
+      "combined_probabilities": [
+        0.0031396395061165094,
+        0.9845986366271973,
+        0.012261809781193733
+      ]
+    },
+    {
+      "frame_id": "f0165_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.8219677805900574,
+        0.17028887569904327,
+        0.007743337657302618
+      ],
+      "rgb_probabilities": [
+        0.007644792553037405,
+        0.968639075756073,
+        0.02371625043451786
+      ],
+      "combined_probabilities": [
+        0.007644792553037405,
+        0.968639075756073,
+        0.02371625043451786
+      ]
+    },
+    {
+      "frame_id": "f0166_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.04390328377485275,
+        0.0012529363157227635,
+        0.9548437595367432
+      ],
+      "rgb_probabilities": [
+        0.054432179778814316,
+        0.9181113243103027,
+        0.027456479147076607
+      ],
+      "combined_probabilities": [
+        0.054432179778814316,
+        0.9181113243103027,
+        0.027456479147076607
+      ]
+    },
+    {
+      "frame_id": "f0167_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.26023441553115845,
+        0.19401973485946655,
+        0.545745849609375
+      ],
+      "rgb_probabilities": [
+        0.11693732440471649,
+        0.40898388624191284,
+        0.47407880425453186
+      ],
+      "combined_probabilities": [
+        0.11693732440471649,
+        0.40898388624191284,
+        0.47407880425453186
+      ]
+    },
+    {
+      "frame_id": "f0168_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.028143852949142456,
+        0.7691053152084351,
+        0.20275084674358368
+      ],
+      "rgb_probabilities": [
+        0.014953582547605038,
+        0.37471649050712585,
+        0.6103299260139465
+      ],
+      "combined_probabilities": [
+        0.014953582547605038,
+        0.37471649050712585,
+        0.6103299260139465
+      ]
+    },
+    {
+      "frame_id": "f0169_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.24253766238689423,
+        0.7529977560043335,
+        0.004464632365852594
+      ],
+      "rgb_probabilities": [
+        0.31840381026268005,
+        0.5332349538803101,
+        0.14836125075817108
+      ],
+      "combined_probabilities": [
+        0.31840381026268005,
+        0.5332349538803101,
+        0.14836125075817108
+      ]
+    },
+    {
+      "frame_id": "f0170_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.10387232154607773,
+        0.03126009926199913,
+        0.8648675680160522
+      ],
+      "rgb_probabilities": [
+        0.07527147978544235,
+        0.8725659251213074,
+        0.052162665873765945
+      ],
+      "combined_probabilities": [
+        0.07527147978544235,
+        0.8725659251213074,
+        0.052162665873765945
+      ]
+    },
+    {
+      "frame_id": "f0171_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.01036830060184002,
+        0.15676115453243256,
+        0.8328705430030823
+      ],
+      "rgb_probabilities": [
+        0.06002166494727135,
+        0.9081507921218872,
+        0.03182753920555115
+      ],
+      "combined_probabilities": [
+        0.06002166494727135,
+        0.9081507921218872,
+        0.03182753920555115
+      ]
+    },
+    {
+      "frame_id": "f0172_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.854092538356781,
+        0.04205422103404999,
+        0.1038532480597496
+      ],
+      "rgb_probabilities": [
+        0.041384581476449966,
+        0.9459477663040161,
+        0.012667670845985413
+      ],
+      "combined_probabilities": [
+        0.041384581476449966,
+        0.9459477663040161,
+        0.012667670845985413
+      ]
+    },
+    {
+      "frame_id": "f0173_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.05600665882229805,
+        0.0003792879870161414,
+        0.9436140656471252
+      ],
+      "rgb_probabilities": [
+        0.007494725752621889,
+        0.9896181225776672,
+        0.0028871602844446898
+      ],
+      "combined_probabilities": [
+        0.007494725752621889,
+        0.9896181225776672,
+        0.0028871602844446898
+      ]
+    },
+    {
+      "frame_id": "f0174_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.0616711750626564,
+        0.022727247327566147,
+        0.9156015515327454
+      ],
+      "rgb_probabilities": [
+        0.012050935998558998,
+        0.8130365014076233,
+        0.17491257190704346
+      ],
+      "combined_probabilities": [
+        0.012050935998558998,
+        0.8130365014076233,
+        0.17491257190704346
+      ]
+    },
+    {
+      "frame_id": "f0175_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.17934173345565796,
+        0.00011430071026552469,
+        0.8205439448356628
+      ],
+      "rgb_probabilities": [
+        0.012724117375910282,
+        0.013923159800469875,
+        0.9733527302742004
+      ],
+      "combined_probabilities": [
+        0.012724117375910282,
+        0.013923159800469875,
+        0.9733527302742004
+      ]
+    },
+    {
+      "frame_id": "f0176_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.15054887533187866,
+        0.026086226105690002,
+        0.8233649134635925
+      ],
+      "rgb_probabilities": [
+        0.0043656048364937305,
+        0.026185153052210808,
+        0.9694492220878601
+      ],
+      "combined_probabilities": [
+        0.0043656048364937305,
+        0.026185153052210808,
+        0.9694492220878601
+      ]
+    },
+    {
+      "frame_id": "f0177_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.5575050115585327,
+        0.0577034167945385,
+        0.3847915530204773
+      ],
+      "rgb_probabilities": [
+        0.0009431716753169894,
+        0.013049818575382233,
+        0.9860069751739502
+      ],
+      "combined_probabilities": [
+        0.0009431716753169894,
+        0.013049818575382233,
+        0.9860069751739502
+      ]
+    },
+    {
+      "frame_id": "f0178_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": true,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9934303164482117,
+        0.005449672695249319,
+        0.0011200272710993886
+      ],
+      "rgb_probabilities": [
+        0.003855789080262184,
+        0.13418462872505188,
+        0.8619595766067505
+      ],
+      "combined_probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "f0179_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.4598705470561981,
+        0.178735613822937,
+        0.36139386892318726
+      ],
+      "rgb_probabilities": [
+        0.08766227215528488,
+        0.009354869835078716,
+        0.9029828906059265
+      ],
+      "combined_probabilities": [
+        0.08766227215528488,
+        0.009354869835078716,
+        0.9029828906059265
+      ]
+    },
+    {
+      "frame_id": "f0180_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.5032272338867188,
+        0.06327652931213379,
+        0.4334962069988251
+      ],
+      "rgb_probabilities": [
+        0.10017697513103485,
+        0.021846935153007507,
+        0.8779760599136353
+      ],
+      "combined_probabilities": [
+        0.10017697513103485,
+        0.021846935153007507,
+        0.8779760599136353
+      ]
+    },
+    {
+      "frame_id": "f0181_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9835973381996155,
+        0.0015782872214913368,
+        0.01482437364757061
+      ],
+      "rgb_probabilities": [
+        0.022857556119561195,
+        0.02194490097463131,
+        0.9551975727081299
+      ],
+      "combined_probabilities": [
+        0.022857556119561195,
+        0.02194490097463131,
+        0.9551975727081299
+      ]
+    },
+    {
+      "frame_id": "f0182_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.1882857084274292,
+        0.04914731904864311,
+        0.7625669836997986
+      ],
+      "rgb_probabilities": [
+        0.004831277299672365,
+        0.1716928780078888,
+        0.8234758973121643
+      ],
+      "combined_probabilities": [
+        0.004831277299672365,
+        0.1716928780078888,
+        0.8234758973121643
+      ]
+    },
+    {
+      "frame_id": "f0183_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.36747729778289795,
+        0.17159870266914368,
+        0.460923969745636
+      ],
+      "rgb_probabilities": [
+        0.0011173670645803213,
+        0.1287388950586319,
+        0.8701437711715698
+      ],
+      "combined_probabilities": [
+        0.0011173670645803213,
+        0.1287388950586319,
+        0.8701437711715698
+      ]
+    },
+    {
+      "frame_id": "f0184_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9744774699211121,
+        0.0011156185064464808,
+        0.024406904354691505
+      ],
+      "rgb_probabilities": [
+        0.0011834834003821015,
+        0.32875198125839233,
+        0.6700645685195923
+      ],
+      "combined_probabilities": [
+        0.0011834834003821015,
+        0.32875198125839233,
+        0.6700645685195923
+      ]
+    },
+    {
+      "frame_id": "f0185_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.03078070655465126,
+        0.0020472921896725893,
+        0.9671720266342163
+      ],
+      "rgb_probabilities": [
+        0.04056394100189209,
+        0.9330335855484009,
+        0.026402577757835388
+      ],
+      "combined_probabilities": [
+        0.04056394100189209,
+        0.9330335855484009,
+        0.026402577757835388
+      ]
+    },
+    {
+      "frame_id": "f0186_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.32822296023368835,
+        0.24845349788665771,
+        0.42332354187965393
+      ],
+      "rgb_probabilities": [
+        0.22054113447666168,
+        0.7261279225349426,
+        0.0533309243619442
+      ],
+      "combined_probabilities": [
+        0.22054113447666168,
+        0.7261279225349426,
+        0.0533309243619442
+      ]
+    },
+    {
+      "frame_id": "f0187_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.0410708487033844,
+        0.0034966084640473127,
+        0.9554325342178345
+      ],
+      "rgb_probabilities": [
+        0.07359110563993454,
+        0.8941571116447449,
+        0.03225182369351387
+      ],
+      "combined_probabilities": [
+        0.07359110563993454,
+        0.8941571116447449,
+        0.03225182369351387
+      ]
+    },
+    {
+      "frame_id": "f0188_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0023179848212748766,
+        0.2116340696811676,
+        0.7860479950904846
+      ],
+      "rgb_probabilities": [
+        0.0016033923020586371,
+        0.01039101742208004,
+        0.9880055785179138
+      ],
+      "combined_probabilities": [
+        0.0016033923020586371,
+        0.01039101742208004,
+        0.9880055785179138
+      ]
+    },
+    {
+      "frame_id": "f0189_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00826730765402317,
+        0.01886649616062641,
+        0.9728662371635437
+      ],
+      "rgb_probabilities": [
+        0.0007960829534567893,
+        0.009509851224720478,
+        0.9896940588951111
+      ],
+      "combined_probabilities": [
+        0.0007960829534567893,
+        0.009509851224720478,
+        0.9896940588951111
+      ]
+    },
+    {
+      "frame_id": "f0190_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.008876609615981579,
+        0.005848215892910957,
+        0.985275149345398
+      ],
+      "rgb_probabilities": [
+        0.007264637853950262,
+        0.04766549915075302,
+        0.9450698494911194
+      ],
+      "combined_probabilities": [
+        0.007264637853950262,
+        0.04766549915075302,
+        0.9450698494911194
+      ]
+    },
+    {
+      "frame_id": "f0191_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.019988352432847023,
+        0.03129587322473526,
+        0.9487158060073853
+      ],
+      "rgb_probabilities": [
+        0.0011342171346768737,
+        0.09559524804353714,
+        0.9032704830169678
+      ],
+      "combined_probabilities": [
+        0.0011342171346768737,
+        0.09559524804353714,
+        0.9032704830169678
+      ]
+    },
+    {
+      "frame_id": "f0192_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.010833182372152805,
+        0.006887529976665974,
+        0.9822792410850525
+      ],
+      "rgb_probabilities": [
+        0.0015483452007174492,
+        0.034415218979120255,
+        0.9640364050865173
+      ],
+      "combined_probabilities": [
+        0.0015483452007174492,
+        0.034415218979120255,
+        0.9640364050865173
+      ]
+    },
+    {
+      "frame_id": "f0193_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04062095284461975,
+        0.010547266341745853,
+        0.9488318562507629
+      ],
+      "rgb_probabilities": [
+        0.057113245129585266,
+        0.13685576617717743,
+        0.8060309886932373
+      ],
+      "combined_probabilities": [
+        0.057113245129585266,
+        0.13685576617717743,
+        0.8060309886932373
+      ]
+    },
+    {
+      "frame_id": "f0194_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04118073731660843,
+        0.009587929584085941,
+        0.9492313265800476
+      ],
+      "rgb_probabilities": [
+        0.06083626672625542,
+        0.10141004621982574,
+        0.8377537131309509
+      ],
+      "combined_probabilities": [
+        0.06083626672625542,
+        0.10141004621982574,
+        0.8377537131309509
+      ]
+    },
+    {
+      "frame_id": "f0195_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.03666713833808899,
+        0.0352204367518425,
+        0.9281124472618103
+      ],
+      "rgb_probabilities": [
+        0.002097704680636525,
+        0.10486183315515518,
+        0.8930404782295227
+      ],
+      "combined_probabilities": [
+        0.002097704680636525,
+        0.10486183315515518,
+        0.8930404782295227
+      ]
+    },
+    {
+      "frame_id": "f0196_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.028144819661974907,
+        0.00812708679586649,
+        0.9637280702590942
+      ],
+      "rgb_probabilities": [
+        0.0012548888335004449,
+        0.014396424405276775,
+        0.984348714351654
+      ],
+      "combined_probabilities": [
+        0.0012548888335004449,
+        0.014396424405276775,
+        0.984348714351654
+      ]
+    },
+    {
+      "frame_id": "f0197_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.05448458716273308,
+        0.014558128081262112,
+        0.9309572577476501
+      ],
+      "rgb_probabilities": [
+        0.022872786968946457,
+        0.13490676879882812,
+        0.8422204256057739
+      ],
+      "combined_probabilities": [
+        0.022872786968946457,
+        0.13490676879882812,
+        0.8422204256057739
+      ]
+    },
+    {
+      "frame_id": "f0198_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04082255810499191,
+        0.01898886077105999,
+        0.9401885867118835
+      ],
+      "rgb_probabilities": [
+        0.030054938048124313,
+        0.10475198179483414,
+        0.8651931285858154
+      ],
+      "combined_probabilities": [
+        0.030054938048124313,
+        0.10475198179483414,
+        0.8651931285858154
+      ]
+    },
+    {
+      "frame_id": "f0199_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04751867800951004,
+        0.01751849427819252,
+        0.934962809085846
+      ],
+      "rgb_probabilities": [
+        0.003909877967089415,
+        0.4760660231113434,
+        0.5200240612030029
+      ],
+      "combined_probabilities": [
+        0.003909877967089415,
+        0.4760660231113434,
+        0.5200240612030029
+      ]
+    },
+    {
+      "frame_id": "f0200_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.005114101804792881,
+        0.001736943144351244,
+        0.9931489825248718
+      ],
+      "rgb_probabilities": [
+        0.008472256362438202,
+        0.3559996485710144,
+        0.635528028011322
+      ],
+      "combined_probabilities": [
+        0.008472256362438202,
+        0.3559996485710144,
+        0.635528028011322
+      ]
+    },
+    {
+      "frame_id": "f0201_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.009607676416635513,
+        0.008231631480157375,
+        0.9821606874465942
+      ],
+      "rgb_probabilities": [
+        0.0134339714422822,
+        0.1929546296596527,
+        0.793611466884613
+      ],
+      "combined_probabilities": [
+        0.0134339714422822,
+        0.1929546296596527,
+        0.793611466884613
+      ]
+    },
+    {
+      "frame_id": "hf_0_v0",
+      "hold_id": "hf_C124_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.7459654211997986,
+        0.002121415687724948,
+        0.2519131898880005
+      ],
+      "combined_probabilities": [
+        0.7459654211997986,
+        0.002121415687724948,
+        0.2519131898880005
+      ]
+    },
+    {
+      "frame_id": "hf_1_v0",
+      "hold_id": "hf_C139_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.8138558864593506,
+        0.014152489602565765,
+        0.17199158668518066
+      ],
+      "rgb_probabilities": [
+        2.9505260954465484e-06,
+        0.6773544549942017,
+        0.32264256477355957
+      ],
+      "combined_probabilities": [
+        2.9505260954465484e-06,
+        0.6773544549942017,
+        0.32264256477355957
+      ]
+    },
+    {
+      "frame_id": "hf_2_v0",
+      "hold_id": "hf_C143_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.9129659533500671,
+        0.018443109467625618,
+        0.06859085708856583
+      ],
+      "rgb_probabilities": [
+        0.007425645366311073,
+        0.8237717747688293,
+        0.16880251467227936
+      ],
+      "combined_probabilities": [
+        0.007425645366311073,
+        0.8237717747688293,
+        0.16880251467227936
+      ]
+    },
+    {
+      "frame_id": "hf_3_v0",
+      "hold_id": "hf_C28_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.9968400001525879,
+        0.0030305013060569763,
+        0.00012951198732480407
+      ],
+      "combined_probabilities": [
+        0.9968400001525879,
+        0.0030305013060569763,
+        0.00012951198732480407
+      ]
+    },
+    {
+      "frame_id": "hf_4_v0",
+      "hold_id": "hf_C29_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.9924201369285583,
+        0.006695239804685116,
+        0.0008845959091559052
+      ],
+      "combined_probabilities": [
+        0.9924201369285583,
+        0.006695239804685116,
+        0.0008845959091559052
+      ]
+    },
+    {
+      "frame_id": "hf_5_v0",
+      "hold_id": "hf_C31_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9494569897651672,
+        0.004243153613060713,
+        0.04629993066191673
+      ],
+      "rgb_probabilities": [
+        0.8778929114341736,
+        0.08442637324333191,
+        0.037680741399526596
+      ],
+      "combined_probabilities": [
+        0.8778929114341736,
+        0.08442637324333191,
+        0.037680741399526596
+      ]
+    },
+    {
+      "frame_id": "hf_6_v0",
+      "hold_id": "hf_C41_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.8832699060440063,
+        0.10868822783231735,
+        0.00804181583225727
+      ],
+      "rgb_probabilities": [
+        0.998484194278717,
+        0.0012793656205758452,
+        0.00023650903312955052
+      ],
+      "combined_probabilities": [
+        0.998484194278717,
+        0.0012793656205758452,
+        0.00023650903312955052
+      ]
+    },
+    {
+      "frame_id": "hf_7_v0",
+      "hold_id": "hf_C45_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9555031657218933,
+        0.0005135064129717648,
+        0.043983373790979385
+      ],
+      "rgb_probabilities": [
+        0.9404239654541016,
+        0.04724478721618652,
+        0.012331225909292698
+      ],
+      "combined_probabilities": [
+        0.9404239654541016,
+        0.04724478721618652,
+        0.012331225909292698
+      ]
+    },
+    {
+      "frame_id": "hf_8_v0",
+      "hold_id": "hf_C48_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.9927381873130798,
+        0.006478183902800083,
+        0.0007837242446839809
+      ],
+      "combined_probabilities": [
+        0.9927381873130798,
+        0.006478183902800083,
+        0.0007837242446839809
+      ]
+    },
+    {
+      "frame_id": "hf_9_v0",
+      "hold_id": "hf_C62_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9999910593032837,
+        8.559622074244544e-06,
+        3.7336900504669757e-07
+      ],
+      "rgb_probabilities": [
+        0.9971591234207153,
+        1.568092375237029e-05,
+        0.0028251572512090206
+      ],
+      "combined_probabilities": [
+        0.9971591234207153,
+        1.568092375237029e-05,
+        0.0028251572512090206
+      ]
+    },
+    {
+      "frame_id": "hf_10_v0",
+      "hold_id": "hf_C63_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.6460413336753845,
+        0.004311694763600826,
+        0.3496469557285309
+      ],
+      "rgb_probabilities": [
+        0.9957841038703918,
+        7.429319521179423e-05,
+        0.00414154352620244
+      ],
+      "combined_probabilities": [
+        0.9957841038703918,
+        7.429319521179423e-05,
+        0.00414154352620244
+      ]
+    },
+    {
+      "frame_id": "hf_11_v0",
+      "hold_id": "hf_C66_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.1990790218114853,
+        0.148297980427742,
+        0.6526229977607727
+      ],
+      "rgb_probabilities": [
+        0.9964485168457031,
+        0.00011349569831509143,
+        0.0034379963763058186
+      ],
+      "combined_probabilities": [
+        0.9964485168457031,
+        0.00011349569831509143,
+        0.0034379963763058186
+      ]
+    },
+    {
+      "frame_id": "hf_12_v0",
+      "hold_id": "hf_C74_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9894211292266846,
+        0.0020229618530720472,
+        0.008555945940315723
+      ],
+      "rgb_probabilities": [
+        0.9873360991477966,
+        0.004087341018021107,
+        0.008576513268053532
+      ],
+      "combined_probabilities": [
+        0.9873360991477966,
+        0.004087341018021107,
+        0.008576513268053532
+      ]
+    },
+    {
+      "frame_id": "hf_13_v0",
+      "hold_id": "hf_C77_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.9859455227851868,
+        0.005437941290438175,
+        0.008616541512310505
+      ],
+      "combined_probabilities": [
+        0.9859455227851868,
+        0.005437941290438175,
+        0.008616541512310505
+      ]
+    },
+    {
+      "frame_id": "hf_14_v0",
+      "hold_id": "hf_D103_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.15085037052631378,
+        0.004020632244646549,
+        0.8451290130615234
+      ],
+      "rgb_probabilities": [
+        0.9489454030990601,
+        0.005203903652727604,
+        0.04585069790482521
+      ],
+      "combined_probabilities": [
+        0.9489454030990601,
+        0.005203903652727604,
+        0.04585069790482521
+      ]
+    },
+    {
+      "frame_id": "hf_15_v0",
+      "hold_id": "hf_D120_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0005778581253252923,
+        0.00471175042912364,
+        0.9947104454040527
+      ],
+      "rgb_probabilities": [
+        4.1262672311859205e-05,
+        0.0010794769041240215,
+        0.9988792538642883
+      ],
+      "combined_probabilities": [
+        4.1262672311859205e-05,
+        0.0010794769041240215,
+        0.9988792538642883
+      ]
+    },
+    {
+      "frame_id": "hf_16_v0",
+      "hold_id": "hf_D125_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00035376791493035853,
+        0.007026574108749628,
+        0.9926196932792664
+      ],
+      "rgb_probabilities": [
+        0.0010710654314607382,
+        0.2255246341228485,
+        0.7734043002128601
+      ],
+      "combined_probabilities": [
+        0.0010710654314607382,
+        0.2255246341228485,
+        0.7734043002128601
+      ]
+    },
+    {
+      "frame_id": "hf_17_v0",
+      "hold_id": "hf_D130_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        3.6550779896060703e-06,
+        0.06882602721452713,
+        0.9311703443527222
+      ],
+      "combined_probabilities": [
+        3.6550779896060703e-06,
+        0.06882602721452713,
+        0.9311703443527222
+      ]
+    },
+    {
+      "frame_id": "hf_18_v0",
+      "hold_id": "hf_D140_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00011638896103249863,
+        0.003746253438293934,
+        0.9961373209953308
+      ],
+      "rgb_probabilities": [
+        6.028161078575067e-05,
+        0.43712860345840454,
+        0.5628110766410828
+      ],
+      "combined_probabilities": [
+        6.028161078575067e-05,
+        0.43712860345840454,
+        0.5628110766410828
+      ]
+    },
+    {
+      "frame_id": "hf_19_v0",
+      "hold_id": "hf_D14_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.2188747227191925,
+        0.06199127063155174,
+        0.7191339731216431
+      ],
+      "combined_probabilities": [
+        0.2188747227191925,
+        0.06199127063155174,
+        0.7191339731216431
+      ]
+    },
+    {
+      "frame_id": "hf_20_v0",
+      "hold_id": "hf_D16_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.009855185635387897,
+        0.00015026524488348514,
+        0.9899945855140686
+      ],
+      "combined_probabilities": [
+        0.009855185635387897,
+        0.00015026524488348514,
+        0.9899945855140686
+      ]
+    },
+    {
+      "frame_id": "hf_21_v0",
+      "hold_id": "hf_D23_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.001698993961326778,
+        0.003870319575071335,
+        0.9944307208061218
+      ],
+      "rgb_probabilities": [
+        0.0005635448032990098,
+        0.000481633935123682,
+        0.9989547729492188
+      ],
+      "combined_probabilities": [
+        0.0005635448032990098,
+        0.000481633935123682,
+        0.9989547729492188
+      ]
+    },
+    {
+      "frame_id": "hf_22_v0",
+      "hold_id": "hf_D29_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.008608455769717693,
+        0.001039990340359509,
+        0.9903514981269836
+      ],
+      "rgb_probabilities": [
+        0.7642121911048889,
+        0.21233226358890533,
+        0.023455582559108734
+      ],
+      "combined_probabilities": [
+        0.7642121911048889,
+        0.21233226358890533,
+        0.023455582559108734
+      ]
+    },
+    {
+      "frame_id": "hf_23_v0",
+      "hold_id": "hf_D31_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.002074535470455885,
+        0.007758292369544506,
+        0.9901671409606934
+      ],
+      "rgb_probabilities": [
+        0.045739177614450455,
+        0.2528151273727417,
+        0.7014457583427429
+      ],
+      "combined_probabilities": [
+        0.045739177614450455,
+        0.2528151273727417,
+        0.7014457583427429
+      ]
+    },
+    {
+      "frame_id": "hf_24_v0",
+      "hold_id": "hf_D34_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.036737650632858276,
+        0.010585983283817768,
+        0.9526763558387756
+      ],
+      "rgb_probabilities": [
+        0.053463827818632126,
+        0.11335495859384537,
+        0.8331812620162964
+      ],
+      "combined_probabilities": [
+        0.053463827818632126,
+        0.11335495859384537,
+        0.8331812620162964
+      ]
+    },
+    {
+      "frame_id": "hf_25_v0",
+      "hold_id": "hf_D42_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0051782988011837006,
+        0.008216874673962593,
+        0.9866048693656921
+      ],
+      "rgb_probabilities": [
+        0.11116648465394974,
+        0.00016035519365686923,
+        0.8886731266975403
+      ],
+      "combined_probabilities": [
+        0.11116648465394974,
+        0.00016035519365686923,
+        0.8886731266975403
+      ]
+    },
+    {
+      "frame_id": "hf_26_v0",
+      "hold_id": "hf_D45_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.003911963198333979,
+        0.0011576971737667918,
+        0.9949303269386292
+      ],
+      "rgb_probabilities": [
+        0.5827363729476929,
+        0.0024547092616558075,
+        0.4148089587688446
+      ],
+      "combined_probabilities": [
+        0.5827363729476929,
+        0.0024547092616558075,
+        0.4148089587688446
+      ]
+    },
+    {
+      "frame_id": "hf_27_v0",
+      "hold_id": "hf_D85_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        0.0031745408196002245,
+        7.897886825958267e-05,
+        0.9967464208602905
+      ],
+      "combined_probabilities": [
+        0.0031745408196002245,
+        7.897886825958267e-05,
+        0.9967464208602905
+      ]
+    },
+    {
+      "frame_id": "hf_28_v0",
+      "hold_id": "hf_D95_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.0764433816075325,
+        0.0028794354293495417,
+        0.920677125453949
+      ],
+      "rgb_probabilities": [
+        0.23869933187961578,
+        0.7562506794929504,
+        0.005049966741353273
+      ],
+      "combined_probabilities": [
+        0.23869933187961578,
+        0.7562506794929504,
+        0.005049966741353273
+      ]
+    },
+    {
+      "frame_id": "hf_29_v0",
+      "hold_id": "hf_G103_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00046689610462635756,
+        0.9951573014259338,
+        0.004375725984573364
+      ],
+      "rgb_probabilities": [
+        0.004668529611080885,
+        0.993122398853302,
+        0.0022090778220444918
+      ],
+      "combined_probabilities": [
+        0.004668529611080885,
+        0.993122398853302,
+        0.0022090778220444918
+      ]
+    },
+    {
+      "frame_id": "hf_30_v0",
+      "hold_id": "hf_G108_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0009316630312241614,
+        0.9406386613845825,
+        0.05842960625886917
+      ],
+      "rgb_probabilities": [
+        0.056308846920728683,
+        0.7292256355285645,
+        0.21446548402309418
+      ],
+      "combined_probabilities": [
+        0.056308846920728683,
+        0.7292256355285645,
+        0.21446548402309418
+      ]
+    },
+    {
+      "frame_id": "hf_31_v0",
+      "hold_id": "hf_G123_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.11071541160345078,
+        0.05026809126138687,
+        0.8390164971351624
+      ],
+      "rgb_probabilities": [
+        1.5952421108522685e-06,
+        0.9998636245727539,
+        0.00013477120955940336
+      ],
+      "combined_probabilities": [
+        1.5952421108522685e-06,
+        0.9998636245727539,
+        0.00013477120955940336
+      ]
+    },
+    {
+      "frame_id": "hf_32_v0",
+      "hold_id": "hf_G145_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        2.0880941519862972e-05,
+        0.014292702078819275,
+        0.9856863617897034
+      ],
+      "rgb_probabilities": [
+        0.00653641764074564,
+        0.8578835129737854,
+        0.13558001816272736
+      ],
+      "combined_probabilities": [
+        0.00653641764074564,
+        0.8578835129737854,
+        0.13558001816272736
+      ]
+    },
+    {
+      "frame_id": "hf_33_v0",
+      "hold_id": "hf_G150_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.003053935943171382,
+        0.9824350476264954,
+        0.01451103761792183
+      ],
+      "rgb_probabilities": [
+        0.007069573737680912,
+        0.5482829213142395,
+        0.44464752078056335
+      ],
+      "combined_probabilities": [
+        0.007069573737680912,
+        0.5482829213142395,
+        0.44464752078056335
+      ]
+    },
+    {
+      "frame_id": "hf_34_v0",
+      "hold_id": "hf_G16_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.023957187309861183,
+        0.9069661498069763,
+        0.06907670944929123
+      ],
+      "rgb_probabilities": [
+        0.14260494709014893,
+        0.028055135160684586,
+        0.8293399214744568
+      ],
+      "combined_probabilities": [
+        0.14260494709014893,
+        0.028055135160684586,
+        0.8293399214744568
+      ]
+    },
+    {
+      "frame_id": "hf_35_v0",
+      "hold_id": "hf_G26_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0006195742171257734,
+        0.9895458817481995,
+        0.00983455590903759
+      ],
+      "rgb_probabilities": [
+        0.26083776354789734,
+        0.7192591428756714,
+        0.01990308240056038
+      ],
+      "combined_probabilities": [
+        0.26083776354789734,
+        0.7192591428756714,
+        0.01990308240056038
+      ]
+    },
+    {
+      "frame_id": "hf_36_v0",
+      "hold_id": "hf_G37_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.004090398550033569,
+        0.9946776628494263,
+        0.0012319704983383417
+      ],
+      "rgb_probabilities": [
+        0.5257967710494995,
+        0.47316035628318787,
+        0.0010428916430100799
+      ],
+      "combined_probabilities": [
+        0.5257967710494995,
+        0.47316035628318787,
+        0.0010428916430100799
+      ]
+    },
+    {
+      "frame_id": "hf_37_v0",
+      "hold_id": "hf_G40_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.28712892532348633,
+        0.6958439946174622,
+        0.01702704280614853
+      ],
+      "rgb_probabilities": [
+        0.03251331299543381,
+        0.9674143195152283,
+        7.238497346406803e-05
+      ],
+      "combined_probabilities": [
+        0.03251331299543381,
+        0.9674143195152283,
+        7.238497346406803e-05
+      ]
+    },
+    {
+      "frame_id": "hf_38_v0",
+      "hold_id": "hf_G54_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.08737121522426605,
+        0.17118634283542633,
+        0.7414423823356628
+      ],
+      "rgb_probabilities": [
+        0.0005004007834941149,
+        0.037950459867715836,
+        0.9615491628646851
+      ],
+      "combined_probabilities": [
+        0.0005004007834941149,
+        0.037950459867715836,
+        0.9615491628646851
+      ]
+    },
+    {
+      "frame_id": "hf_39_v0",
+      "hold_id": "hf_G61_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.02007989026606083,
+        0.797122597694397,
+        0.18279753625392914
+      ],
+      "rgb_probabilities": [
+        1.3933919035480358e-05,
+        0.010836576111614704,
+        0.9891495108604431
+      ],
+      "combined_probabilities": [
+        1.3933919035480358e-05,
+        0.010836576111614704,
+        0.9891495108604431
+      ]
+    },
+    {
+      "frame_id": "hf_40_v0",
+      "hold_id": "hf_G80_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.000717313785571605,
+        0.9744639992713928,
+        0.024818722158670425
+      ],
+      "rgb_probabilities": [
+        0.5480453968048096,
+        0.0026755090802907944,
+        0.44927912950515747
+      ],
+      "combined_probabilities": [
+        0.5480453968048096,
+        0.0026755090802907944,
+        0.44927912950515747
+      ]
+    },
+    {
+      "frame_id": "hf_41_v0",
+      "hold_id": "hf_G89_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.07776729762554169,
+        0.555446445941925,
+        0.36678624153137207
+      ],
+      "rgb_probabilities": [
+        0.07296722382307053,
+        0.015452399849891663,
+        0.9115803837776184
+      ],
+      "combined_probabilities": [
+        0.07296722382307053,
+        0.015452399849891663,
+        0.9115803837776184
+      ]
+    },
+    {
+      "frame_id": "hf_42_v0",
+      "hold_id": "hf_G95_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.0013042364735156298,
+        0.8961352109909058,
+        0.10256056487560272
+      ],
+      "rgb_probabilities": [
+        0.01733984425663948,
+        0.2661021649837494,
+        0.7165579795837402
+      ],
+      "combined_probabilities": [
+        0.01733984425663948,
+        0.2661021649837494,
+        0.7165579795837402
+      ]
+    }
+  ],
+  "pose_only": [
+    {
+      "frame_id": "f0030_v0",
+      "hold_id": "jo_bywater_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8330482244491577,
+        0.040468793362379074,
+        0.1264829784631729
+      ],
+      "rgb_probabilities": [
+        0.03662368282675743,
+        0.26348984241485596,
+        0.6998864412307739
+      ],
+      "combined_probabilities": [
+        0.03662368282675743,
+        0.26348984241485596,
+        0.6998864412307739
+      ]
+    },
+    {
+      "frame_id": "f0031_v0",
+      "hold_id": "jo_bywater_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8921266198158264,
+        0.023170532658696175,
+        0.08470285683870316
+      ],
+      "rgb_probabilities": [
+        0.14926032721996307,
+        0.13091817498207092,
+        0.7198214530944824
+      ],
+      "combined_probabilities": [
+        0.14926032721996307,
+        0.13091817498207092,
+        0.7198214530944824
+      ]
+    },
+    {
+      "frame_id": "f0032_v0",
+      "hold_id": "jo_bywater_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.6081173419952393,
+        0.2604801654815674,
+        0.13140246272087097
+      ],
+      "rgb_probabilities": [
+        0.08331423252820969,
+        0.019734099507331848,
+        0.8969516754150391
+      ],
+      "combined_probabilities": [
+        0.08331423252820969,
+        0.019734099507331848,
+        0.8969516754150391
+      ]
+    },
+    {
+      "frame_id": "f0033_v0",
+      "hold_id": "jo_bywater_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9105526208877563,
+        0.03513271361589432,
+        0.05431467294692993
+      ],
+      "rgb_probabilities": [
+        0.023628586903214455,
+        0.06997424364089966,
+        0.9063971638679504
+      ],
+      "combined_probabilities": [
+        0.023628586903214455,
+        0.06997424364089966,
+        0.9063971638679504
+      ]
+    },
+    {
+      "frame_id": "f0034_v0",
+      "hold_id": "jo_bywater_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.5131774544715881,
+        0.33352532982826233,
+        0.15329717099666595
+      ],
+      "rgb_probabilities": [
+        0.5657249093055725,
+        0.2027982920408249,
+        0.2314767837524414
+      ],
+      "combined_probabilities": [
+        0.5657249093055725,
+        0.2027982920408249,
+        0.2314767837524414
+      ]
+    },
+    {
+      "frame_id": "f0035_v0",
+      "hold_id": "jo_bywater_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.7803336977958679,
+        0.01848175935447216,
+        0.20118458569049835
+      ],
+      "rgb_probabilities": [
+        0.28345686197280884,
+        0.2422618716955185,
+        0.4742812514305115
+      ],
+      "combined_probabilities": [
+        0.28345686197280884,
+        0.2422618716955185,
+        0.4742812514305115
+      ]
+    },
+    {
+      "frame_id": "f0036_v0",
+      "hold_id": "jo_bywater_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.7833666205406189,
+        0.12202416360378265,
+        0.09460917860269547
+      ],
+      "rgb_probabilities": [
+        0.08964761346578598,
+        0.25135108828544617,
+        0.6590012907981873
+      ],
+      "combined_probabilities": [
+        0.08964761346578598,
+        0.25135108828544617,
+        0.6590012907981873
+      ]
+    },
+    {
+      "frame_id": "f0037_v0",
+      "hold_id": "jo_bywater_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9675092697143555,
+        0.023115521296858788,
+        0.00937524251639843
+      ],
+      "rgb_probabilities": [
+        0.046379417181015015,
+        0.2171856164932251,
+        0.7364349365234375
+      ],
+      "combined_probabilities": [
+        0.046379417181015015,
+        0.2171856164932251,
+        0.7364349365234375
+      ]
+    },
+    {
+      "frame_id": "f0038_v0",
+      "hold_id": "jo_bywater_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.7561335563659668,
+        0.11548995226621628,
+        0.12837642431259155
+      ],
+      "rgb_probabilities": [
+        0.19374404847621918,
+        0.154275044798851,
+        0.6519808769226074
+      ],
+      "combined_probabilities": [
+        0.19374404847621918,
+        0.154275044798851,
+        0.6519808769226074
+      ]
+    },
+    {
+      "frame_id": "f0039_v0",
+      "hold_id": "jo_bywater_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8669252395629883,
+        0.08713050186634064,
+        0.04594417288899422
+      ],
+      "rgb_probabilities": [
+        0.1262238472700119,
+        0.2612522542476654,
+        0.6125239133834839
+      ],
+      "combined_probabilities": [
+        0.1262238472700119,
+        0.2612522542476654,
+        0.6125239133834839
+      ]
+    },
+    {
+      "frame_id": "f0040_v0",
+      "hold_id": "jo_bywater_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0003120636101812124,
+        0.0028564410749822855,
+        0.996831476688385
+      ],
+      "rgb_probabilities": [
+        0.0003577347961254418,
+        0.006982422899454832,
+        0.992659866809845
+      ],
+      "combined_probabilities": [
+        0.0003577347961254418,
+        0.006982422899454832,
+        0.992659866809845
+      ]
+    },
+    {
+      "frame_id": "f0041_v0",
+      "hold_id": "jo_bywater_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0005133194499649107,
+        0.0038260300643742085,
+        0.9956606030464172
+      ],
+      "rgb_probabilities": [
+        0.00031996998586691916,
+        0.025818854570388794,
+        0.9738611578941345
+      ],
+      "combined_probabilities": [
+        0.00031996998586691916,
+        0.025818854570388794,
+        0.9738611578941345
+      ]
+    },
+    {
+      "frame_id": "f0042_v0",
+      "hold_id": "jo_bywater_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0002594381512608379,
+        0.002474742941558361,
+        0.9972658157348633
+      ],
+      "rgb_probabilities": [
+        0.00023453397443518043,
+        0.02294158563017845,
+        0.9768238663673401
+      ],
+      "combined_probabilities": [
+        0.00023453397443518043,
+        0.02294158563017845,
+        0.9768238663673401
+      ]
+    },
+    {
+      "frame_id": "f0043_v0",
+      "hold_id": "jo_bywater_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0008041950641199946,
+        0.00010492913133930415,
+        0.9990909099578857
+      ],
+      "rgb_probabilities": [
+        0.00012554637214634567,
+        0.005811199080199003,
+        0.9940633177757263
+      ],
+      "combined_probabilities": [
+        0.00012554637214634567,
+        0.005811199080199003,
+        0.9940633177757263
+      ]
+    },
+    {
+      "frame_id": "f0044_v0",
+      "hold_id": "jo_bywater_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0018574343994259834,
+        0.0191038865596056,
+        0.979038655757904
+      ],
+      "rgb_probabilities": [
+        0.0003838344709947705,
+        0.010606532916426659,
+        0.9890096783638
+      ],
+      "combined_probabilities": [
+        0.0003838344709947705,
+        0.010606532916426659,
+        0.9890096783638
+      ]
+    },
+    {
+      "frame_id": "f0045_v0",
+      "hold_id": "jo_bywater_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0025990712456405163,
+        0.027493296191096306,
+        0.9699076414108276
+      ],
+      "rgb_probabilities": [
+        0.0022992303129285574,
+        0.005731560755521059,
+        0.9919691681861877
+      ],
+      "combined_probabilities": [
+        0.0022992303129285574,
+        0.005731560755521059,
+        0.9919691681861877
+      ]
+    },
+    {
+      "frame_id": "f0046_v0",
+      "hold_id": "jo_bywater_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0001573686458868906,
+        0.012645614333450794,
+        0.9871970415115356
+      ],
+      "rgb_probabilities": [
+        0.001160595566034317,
+        0.004533200990408659,
+        0.9943061470985413
+      ],
+      "combined_probabilities": [
+        0.001160595566034317,
+        0.004533200990408659,
+        0.9943061470985413
+      ]
+    },
+    {
+      "frame_id": "f0047_v0",
+      "hold_id": "jo_bywater_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.001360718859359622,
+        0.00013519360800273716,
+        0.9985041618347168
+      ],
+      "rgb_probabilities": [
+        0.000428568891948089,
+        0.001983008813112974,
+        0.9975883960723877
+      ],
+      "combined_probabilities": [
+        0.000428568891948089,
+        0.001983008813112974,
+        0.9975883960723877
+      ]
+    },
+    {
+      "frame_id": "f0048_v0",
+      "hold_id": "jo_bywater_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0002003469126066193,
+        0.0010987627319991589,
+        0.9987008571624756
+      ],
+      "rgb_probabilities": [
+        0.10726507753133774,
+        0.015802161768078804,
+        0.8769327402114868
+      ],
+      "combined_probabilities": [
+        0.10726507753133774,
+        0.015802161768078804,
+        0.8769327402114868
+      ]
+    },
+    {
+      "frame_id": "f0049_v0",
+      "hold_id": "jo_bywater_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0009188883122988045,
+        1.3544912690122146e-05,
+        0.9990676045417786
+      ],
+      "rgb_probabilities": [
+        0.12547901272773743,
+        0.001833986840210855,
+        0.872687041759491
+      ],
+      "combined_probabilities": [
+        0.12547901272773743,
+        0.001833986840210855,
+        0.872687041759491
+      ]
+    },
+    {
+      "frame_id": "f0050_v0",
+      "hold_id": "jo_bywater_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.003930084872990847,
+        0.9810367822647095,
+        0.01503313984721899
+      ],
+      "rgb_probabilities": [
+        0.009031476452946663,
+        0.8312421441078186,
+        0.1597263514995575
+      ],
+      "combined_probabilities": [
+        0.009031476452946663,
+        0.8312421441078186,
+        0.1597263514995575
+      ]
+    },
+    {
+      "frame_id": "f0051_v0",
+      "hold_id": "jo_bywater_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.002291440963745117,
+        0.9710260033607483,
+        0.02668256312608719
+      ],
+      "rgb_probabilities": [
+        0.02928239479660988,
+        0.32216691970825195,
+        0.6485507488250732
+      ],
+      "combined_probabilities": [
+        0.02928239479660988,
+        0.32216691970825195,
+        0.6485507488250732
+      ]
+    },
+    {
+      "frame_id": "f0052_v0",
+      "hold_id": "jo_bywater_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.1040671169757843,
+        0.8371291756629944,
+        0.058803703635931015
+      ],
+      "rgb_probabilities": [
+        0.012519772164523602,
+        0.923845112323761,
+        0.06363506615161896
+      ],
+      "combined_probabilities": [
+        0.012519772164523602,
+        0.923845112323761,
+        0.06363506615161896
+      ]
+    },
+    {
+      "frame_id": "f0053_v0",
+      "hold_id": "jo_bywater_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.046665821224451065,
+        0.9042003154754639,
+        0.04913393780589104
+      ],
+      "rgb_probabilities": [
+        0.003137399675324559,
+        0.9852482080459595,
+        0.01161445863544941
+      ],
+      "combined_probabilities": [
+        0.003137399675324559,
+        0.9852482080459595,
+        0.01161445863544941
+      ]
+    },
+    {
+      "frame_id": "f0054_v0",
+      "hold_id": "jo_bywater_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.014678707346320152,
+        0.9551353454589844,
+        0.030185969546437263
+      ],
+      "rgb_probabilities": [
+        0.0027718916535377502,
+        0.957944393157959,
+        0.039283692836761475
+      ],
+      "combined_probabilities": [
+        0.0027718916535377502,
+        0.957944393157959,
+        0.039283692836761475
+      ]
+    },
+    {
+      "frame_id": "f0055_v0",
+      "hold_id": "jo_bywater_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.013551471754908562,
+        0.9517041444778442,
+        0.03474432975053787
+      ],
+      "rgb_probabilities": [
+        0.016370683908462524,
+        0.8532739877700806,
+        0.13035531342029572
+      ],
+      "combined_probabilities": [
+        0.016370683908462524,
+        0.8532739877700806,
+        0.13035531342029572
+      ]
+    },
+    {
+      "frame_id": "f0056_v0",
+      "hold_id": "jo_bywater_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.002032340969890356,
+        0.9911552667617798,
+        0.006812288425862789
+      ],
+      "rgb_probabilities": [
+        0.21711355447769165,
+        0.4942847788333893,
+        0.2886016070842743
+      ],
+      "combined_probabilities": [
+        0.21711355447769165,
+        0.4942847788333893,
+        0.2886016070842743
+      ]
+    },
+    {
+      "frame_id": "f0057_v0",
+      "hold_id": "jo_bywater_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.007269801571965218,
+        0.966459333896637,
+        0.026270834729075432
+      ],
+      "rgb_probabilities": [
+        0.055517058819532394,
+        0.8579405546188354,
+        0.08654238283634186
+      ],
+      "combined_probabilities": [
+        0.055517058819532394,
+        0.8579405546188354,
+        0.08654238283634186
+      ]
+    },
+    {
+      "frame_id": "f0058_v0",
+      "hold_id": "jo_bywater_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.007055049762129784,
+        0.966579258441925,
+        0.026365727186203003
+      ],
+      "rgb_probabilities": [
+        0.22121360898017883,
+        0.7468536496162415,
+        0.03193274885416031
+      ],
+      "combined_probabilities": [
+        0.22121360898017883,
+        0.7468536496162415,
+        0.03193274885416031
+      ]
+    },
+    {
+      "frame_id": "f0059_v0",
+      "hold_id": "jo_bywater_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.0036997864954173565,
+        0.9323028922080994,
+        0.06399726122617722
+      ],
+      "rgb_probabilities": [
+        0.9632604122161865,
+        0.01307816430926323,
+        0.023661427199840546
+      ],
+      "combined_probabilities": [
+        0.9632604122161865,
+        0.01307816430926323,
+        0.023661427199840546
+      ]
+    },
+    {
+      "frame_id": "f0060_v0",
+      "hold_id": "megan_lesle_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.04423974081873894,
+        0.9540249705314636,
+        0.001735275611281395
+      ],
+      "rgb_probabilities": [
+        0.007796703837811947,
+        0.9921051263809204,
+        9.820542618399486e-05
+      ],
+      "combined_probabilities": [
+        0.007796703837811947,
+        0.9921051263809204,
+        9.820542618399486e-05
+      ]
+    },
+    {
+      "frame_id": "f0061_v0",
+      "hold_id": "megan_lesle_C01",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0078075178898870945,
+        0.9738553762435913,
+        0.01833714358508587
+      ],
+      "rgb_probabilities": [
+        0.0010207637678831816,
+        0.9988409876823425,
+        0.00013827122165821493
+      ],
+      "combined_probabilities": [
+        0.0010207637678831816,
+        0.9988409876823425,
+        0.00013827122165821493
+      ]
+    },
+    {
+      "frame_id": "f0062_v0",
+      "hold_id": "megan_lesle_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.005609240382909775,
+        0.9871223568916321,
+        0.0072683487087488174
+      ],
+      "rgb_probabilities": [
+        0.03749416023492813,
+        0.9622243046760559,
+        0.00028149542049504817
+      ],
+      "combined_probabilities": [
+        0.03749416023492813,
+        0.9622243046760559,
+        0.00028149542049504817
+      ]
+    },
+    {
+      "frame_id": "f0063_v0",
+      "hold_id": "megan_lesle_C02",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.018321296200156212,
+        0.9804890155792236,
+        0.0011897919466719031
+      ],
+      "rgb_probabilities": [
+        0.024045411497354507,
+        0.9758510589599609,
+        0.00010357174323871732
+      ],
+      "combined_probabilities": [
+        0.024045411497354507,
+        0.9758510589599609,
+        0.00010357174323871732
+      ]
+    },
+    {
+      "frame_id": "f0064_v0",
+      "hold_id": "megan_lesle_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.022345656529068947,
+        0.9470689296722412,
+        0.03058551996946335
+      ],
+      "rgb_probabilities": [
+        0.0007391697727143764,
+        0.9990962743759155,
+        0.00016460218466818333
+      ],
+      "combined_probabilities": [
+        0.0007391697727143764,
+        0.9990962743759155,
+        0.00016460218466818333
+      ]
+    },
+    {
+      "frame_id": "f0065_v0",
+      "hold_id": "megan_lesle_C03",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.019480496644973755,
+        0.9696840643882751,
+        0.010835417546331882
+      ],
+      "rgb_probabilities": [
+        0.011605041101574898,
+        0.9879112243652344,
+        0.0004838341847062111
+      ],
+      "combined_probabilities": [
+        0.011605041101574898,
+        0.9879112243652344,
+        0.0004838341847062111
+      ]
+    },
+    {
+      "frame_id": "f0066_v0",
+      "hold_id": "megan_lesle_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.014269598759710789,
+        0.9779114127159119,
+        0.007818941958248615
+      ],
+      "rgb_probabilities": [
+        0.04343726113438606,
+        0.9241484999656677,
+        0.032414257526397705
+      ],
+      "combined_probabilities": [
+        0.04343726113438606,
+        0.9241484999656677,
+        0.032414257526397705
+      ]
+    },
+    {
+      "frame_id": "f0067_v0",
+      "hold_id": "megan_lesle_C04",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.015997320413589478,
+        0.9828762412071228,
+        0.001126495422795415
+      ],
+      "rgb_probabilities": [
+        0.08176346868276596,
+        0.906126856803894,
+        0.012109623290598392
+      ],
+      "combined_probabilities": [
+        0.08176346868276596,
+        0.906126856803894,
+        0.012109623290598392
+      ]
+    },
+    {
+      "frame_id": "f0068_v0",
+      "hold_id": "megan_lesle_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.009571713395416737,
+        0.9902836680412292,
+        0.0001445668749511242
+      ],
+      "rgb_probabilities": [
+        0.026061315089464188,
+        0.9716578722000122,
+        0.0022808320354670286
+      ],
+      "combined_probabilities": [
+        0.026061315089464188,
+        0.9716578722000122,
+        0.0022808320354670286
+      ]
+    },
+    {
+      "frame_id": "f0069_v0",
+      "hold_id": "megan_lesle_C05",
+      "split": "external",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.01621287129819393,
+        0.9784440398216248,
+        0.005343083292245865
+      ],
+      "rgb_probabilities": [
+        0.007861878722906113,
+        0.9903528094291687,
+        0.0017853077733889222
+      ],
+      "combined_probabilities": [
+        0.007861878722906113,
+        0.9903528094291687,
+        0.0017853077733889222
+      ]
+    },
+    {
+      "frame_id": "f0070_v0",
+      "hold_id": "megan_lesle_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.004325846675783396,
+        0.005995359271764755,
+        0.9896788597106934
+      ],
+      "rgb_probabilities": [
+        8.852633618516847e-05,
+        6.969125388422981e-05,
+        0.9998418092727661
+      ],
+      "combined_probabilities": [
+        8.852633618516847e-05,
+        6.969125388422981e-05,
+        0.9998418092727661
+      ]
+    },
+    {
+      "frame_id": "f0071_v0",
+      "hold_id": "megan_lesle_D01",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.007843849249184132,
+        0.008625992573797703,
+        0.9835301041603088
+      ],
+      "rgb_probabilities": [
+        1.2460128345992416e-05,
+        3.561298944987357e-05,
+        0.999951958656311
+      ],
+      "combined_probabilities": [
+        1.2460128345992416e-05,
+        3.561298944987357e-05,
+        0.999951958656311
+      ]
+    },
+    {
+      "frame_id": "f0072_v0",
+      "hold_id": "megan_lesle_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.024305392056703568,
+        0.05539041757583618,
+        0.9203042387962341
+      ],
+      "rgb_probabilities": [
+        0.009050620719790459,
+        0.0016979514621198177,
+        0.989251434803009
+      ],
+      "combined_probabilities": [
+        0.009050620719790459,
+        0.0016979514621198177,
+        0.989251434803009
+      ]
+    },
+    {
+      "frame_id": "f0073_v0",
+      "hold_id": "megan_lesle_D02",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.012490607798099518,
+        0.05239452049136162,
+        0.935114860534668
+      ],
+      "rgb_probabilities": [
+        0.015229682438075542,
+        0.004748413804918528,
+        0.9800218939781189
+      ],
+      "combined_probabilities": [
+        0.015229682438075542,
+        0.004748413804918528,
+        0.9800218939781189
+      ]
+    },
+    {
+      "frame_id": "f0074_v0",
+      "hold_id": "megan_lesle_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.12343434989452362,
+        0.2182343602180481,
+        0.6583313345909119
+      ],
+      "rgb_probabilities": [
+        0.0008340139174833894,
+        0.0008510171319358051,
+        0.9983149766921997
+      ],
+      "combined_probabilities": [
+        0.0008340139174833894,
+        0.0008510171319358051,
+        0.9983149766921997
+      ]
+    },
+    {
+      "frame_id": "f0075_v0",
+      "hold_id": "megan_lesle_D03",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.011827223934233189,
+        0.03261655196547508,
+        0.9555562138557434
+      ],
+      "rgb_probabilities": [
+        0.003974920604377985,
+        0.006562235299497843,
+        0.9894629120826721
+      ],
+      "combined_probabilities": [
+        0.003974920604377985,
+        0.006562235299497843,
+        0.9894629120826721
+      ]
+    },
+    {
+      "frame_id": "f0076_v0",
+      "hold_id": "megan_lesle_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.040745124220848083,
+        0.032202787697315216,
+        0.9270520806312561
+      ],
+      "rgb_probabilities": [
+        0.0002796381013467908,
+        0.0016427879454568028,
+        0.9980775117874146
+      ],
+      "combined_probabilities": [
+        0.0002796381013467908,
+        0.0016427879454568028,
+        0.9980775117874146
+      ]
+    },
+    {
+      "frame_id": "f0077_v0",
+      "hold_id": "megan_lesle_D04",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.08478780835866928,
+        0.04201587289571762,
+        0.8731963038444519
+      ],
+      "rgb_probabilities": [
+        0.0001456643658457324,
+        0.010931341908872128,
+        0.9889230728149414
+      ],
+      "combined_probabilities": [
+        0.0001456643658457324,
+        0.010931341908872128,
+        0.9889230728149414
+      ]
+    },
+    {
+      "frame_id": "f0078_v0",
+      "hold_id": "megan_lesle_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.018902665004134178,
+        0.02083662524819374,
+        0.9602606892585754
+      ],
+      "rgb_probabilities": [
+        0.0006554084829986095,
+        0.0001283537712879479,
+        0.9992161989212036
+      ],
+      "combined_probabilities": [
+        0.0006554084829986095,
+        0.0001283537712879479,
+        0.9992161989212036
+      ]
+    },
+    {
+      "frame_id": "f0079_v0",
+      "hold_id": "megan_lesle_D05",
+      "split": "external",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.02508852817118168,
+        0.03520699590444565,
+        0.939704418182373
+      ],
+      "rgb_probabilities": [
+        0.00016835775750223547,
+        0.0001335115812253207,
+        0.9996981620788574
+      ],
+      "combined_probabilities": [
+        0.00016835775750223547,
+        0.0001335115812253207,
+        0.9996981620788574
+      ]
+    },
+    {
+      "frame_id": "f0080_v0",
+      "hold_id": "megan_lesle_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0009438926936127245,
+        0.9983595013618469,
+        0.0006965578650124371
+      ],
+      "rgb_probabilities": [
+        0.003547494765371084,
+        0.9962934851646423,
+        0.00015902405721135437
+      ],
+      "combined_probabilities": [
+        0.003547494765371084,
+        0.9962934851646423,
+        0.00015902405721135437
+      ]
+    },
+    {
+      "frame_id": "f0081_v0",
+      "hold_id": "megan_lesle_G01",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.000224061674089171,
+        0.9996434450149536,
+        0.00013251435302663594
+      ],
+      "rgb_probabilities": [
+        0.0027864384464919567,
+        0.9971875548362732,
+        2.599101935629733e-05
+      ],
+      "combined_probabilities": [
+        0.0027864384464919567,
+        0.9971875548362732,
+        2.599101935629733e-05
+      ]
+    },
+    {
+      "frame_id": "f0082_v0",
+      "hold_id": "megan_lesle_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.025165468454360962,
+        0.9574768543243408,
+        0.017357591539621353
+      ],
+      "rgb_probabilities": [
+        0.07847635447978973,
+        0.9204472303390503,
+        0.0010763822356238961
+      ],
+      "combined_probabilities": [
+        0.07847635447978973,
+        0.9204472303390503,
+        0.0010763822356238961
+      ]
+    },
+    {
+      "frame_id": "f0083_v0",
+      "hold_id": "megan_lesle_G02",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.02371656335890293,
+        0.9496800303459167,
+        0.02660338580608368
+      ],
+      "rgb_probabilities": [
+        0.005597597453743219,
+        0.9922216534614563,
+        0.0021807702723890543
+      ],
+      "combined_probabilities": [
+        0.005597597453743219,
+        0.9922216534614563,
+        0.0021807702723890543
+      ]
+    },
+    {
+      "frame_id": "f0084_v0",
+      "hold_id": "megan_lesle_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00020103940914850682,
+        0.9996863603591919,
+        0.00011262542830081657
+      ],
+      "rgb_probabilities": [
+        0.004539515823125839,
+        0.995408833026886,
+        5.164939648238942e-05
+      ],
+      "combined_probabilities": [
+        0.004539515823125839,
+        0.995408833026886,
+        5.164939648238942e-05
+      ]
+    },
+    {
+      "frame_id": "f0085_v0",
+      "hold_id": "megan_lesle_G03",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00108378438744694,
+        0.9951043128967285,
+        0.003811975009739399
+      ],
+      "rgb_probabilities": [
+        0.0024146304931491613,
+        0.9972322583198547,
+        0.00035309529630467296
+      ],
+      "combined_probabilities": [
+        0.0024146304931491613,
+        0.9972322583198547,
+        0.00035309529630467296
+      ]
+    },
+    {
+      "frame_id": "f0086_v0",
+      "hold_id": "megan_lesle_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.005889847408980131,
+        0.9757174849510193,
+        0.01839268021285534
+      ],
+      "rgb_probabilities": [
+        0.011996476911008358,
+        0.9878597855567932,
+        0.00014380567881744355
+      ],
+      "combined_probabilities": [
+        0.011996476911008358,
+        0.9878597855567932,
+        0.00014380567881744355
+      ]
+    },
+    {
+      "frame_id": "f0087_v0",
+      "hold_id": "megan_lesle_G04",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.04186208173632622,
+        0.9281536340713501,
+        0.02998431585729122
+      ],
+      "rgb_probabilities": [
+        0.040744323283433914,
+        0.957503080368042,
+        0.0017525635194033384
+      ],
+      "combined_probabilities": [
+        0.040744323283433914,
+        0.957503080368042,
+        0.0017525635194033384
+      ]
+    },
+    {
+      "frame_id": "f0088_v0",
+      "hold_id": "megan_lesle_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0027745026163756847,
+        0.9964715242385864,
+        0.0007540031801909208
+      ],
+      "rgb_probabilities": [
+        0.00805038120597601,
+        0.9915807843208313,
+        0.0003687707067001611
+      ],
+      "combined_probabilities": [
+        0.00805038120597601,
+        0.9915807843208313,
+        0.0003687707067001611
+      ]
+    },
+    {
+      "frame_id": "f0089_v0",
+      "hold_id": "megan_lesle_G05",
+      "split": "external",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.00332461716607213,
+        0.962374210357666,
+        0.03430115804076195
+      ],
+      "rgb_probabilities": [
+        0.4090995788574219,
+        0.5905902981758118,
+        0.0003100590838585049
+      ],
+      "combined_probabilities": [
+        0.4090995788574219,
+        0.5905902981758118,
+        0.0003100590838585049
+      ]
+    },
+    {
+      "frame_id": "f0162_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.13909409940242767,
+        0.7107187509536743,
+        0.1501871794462204
+      ],
+      "rgb_probabilities": [
+        0.06370969116687775,
+        0.9269391894340515,
+        0.009351031854748726
+      ],
+      "combined_probabilities": [
+        0.06370969116687775,
+        0.9269391894340515,
+        0.009351031854748726
+      ]
+    },
+    {
+      "frame_id": "f0163_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.6438102126121521,
+        0.033978525549173355,
+        0.32221123576164246
+      ],
+      "rgb_probabilities": [
+        0.013711902312934399,
+        0.9825807213783264,
+        0.0037074268329888582
+      ],
+      "combined_probabilities": [
+        0.013711902312934399,
+        0.9825807213783264,
+        0.0037074268329888582
+      ]
+    },
+    {
+      "frame_id": "f0164_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.9693520665168762,
+        0.010118267498910427,
+        0.020529692992568016
+      ],
+      "rgb_probabilities": [
+        0.0031396395061165094,
+        0.9845986366271973,
+        0.012261809781193733
+      ],
+      "combined_probabilities": [
+        0.0031396395061165094,
+        0.9845986366271973,
+        0.012261809781193733
+      ]
+    },
+    {
+      "frame_id": "f0165_v0",
+      "hold_id": "secondary_G_strum1",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.9755192399024963,
+        0.018146589398384094,
+        0.006334160920232534
+      ],
+      "rgb_probabilities": [
+        0.007644792553037405,
+        0.968639075756073,
+        0.02371625043451786
+      ],
+      "combined_probabilities": [
+        0.007644792553037405,
+        0.968639075756073,
+        0.02371625043451786
+      ]
+    },
+    {
+      "frame_id": "f0166_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.07276800274848938,
+        0.0005117476102896035,
+        0.9267202615737915
+      ],
+      "rgb_probabilities": [
+        0.054432179778814316,
+        0.9181113243103027,
+        0.027456479147076607
+      ],
+      "combined_probabilities": [
+        0.054432179778814316,
+        0.9181113243103027,
+        0.027456479147076607
+      ]
+    },
+    {
+      "frame_id": "f0167_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.4129248857498169,
+        0.20685270428657532,
+        0.3802223801612854
+      ],
+      "rgb_probabilities": [
+        0.11693732440471649,
+        0.40898388624191284,
+        0.47407880425453186
+      ],
+      "combined_probabilities": [
+        0.11693732440471649,
+        0.40898388624191284,
+        0.47407880425453186
+      ]
+    },
+    {
+      "frame_id": "f0168_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.06487971544265747,
+        0.7766544222831726,
+        0.15846580266952515
+      ],
+      "rgb_probabilities": [
+        0.014953582547605038,
+        0.37471649050712585,
+        0.6103299260139465
+      ],
+      "combined_probabilities": [
+        0.014953582547605038,
+        0.37471649050712585,
+        0.6103299260139465
+      ]
+    },
+    {
+      "frame_id": "f0169_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.7171204686164856,
+        0.2755310833454132,
+        0.007348423358052969
+      ],
+      "rgb_probabilities": [
+        0.31840381026268005,
+        0.5332349538803101,
+        0.14836125075817108
+      ],
+      "combined_probabilities": [
+        0.31840381026268005,
+        0.5332349538803101,
+        0.14836125075817108
+      ]
+    },
+    {
+      "frame_id": "f0170_v0",
+      "hold_id": "secondary_G_strum2",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 3,
+      "prediction": 1,
+      "probabilities": [
+        0.36144107580184937,
+        0.23982593417167664,
+        0.3987330496311188
+      ],
+      "rgb_probabilities": [
+        0.07527147978544235,
+        0.8725659251213074,
+        0.052162665873765945
+      ],
+      "combined_probabilities": [
+        0.07527147978544235,
+        0.8725659251213074,
+        0.052162665873765945
+      ]
+    },
+    {
+      "frame_id": "f0171_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.07910171151161194,
+        0.3446246087551117,
+        0.5762737393379211
+      ],
+      "rgb_probabilities": [
+        0.06002166494727135,
+        0.9081507921218872,
+        0.03182753920555115
+      ],
+      "combined_probabilities": [
+        0.06002166494727135,
+        0.9081507921218872,
+        0.03182753920555115
+      ]
+    },
+    {
+      "frame_id": "f0172_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.8715395331382751,
+        0.030555736273527145,
+        0.09790481626987457
+      ],
+      "rgb_probabilities": [
+        0.041384581476449966,
+        0.9459477663040161,
+        0.012667670845985413
+      ],
+      "combined_probabilities": [
+        0.041384581476449966,
+        0.9459477663040161,
+        0.012667670845985413
+      ]
+    },
+    {
+      "frame_id": "f0173_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.04984210804104805,
+        0.00010077546903630719,
+        0.9500570893287659
+      ],
+      "rgb_probabilities": [
+        0.007494725752621889,
+        0.9896181225776672,
+        0.0028871602844446898
+      ],
+      "combined_probabilities": [
+        0.007494725752621889,
+        0.9896181225776672,
+        0.0028871602844446898
+      ]
+    },
+    {
+      "frame_id": "f0174_v0",
+      "hold_id": "secondary_G_strum3",
+      "split": "secondary",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.4468715786933899,
+        0.03914559632539749,
+        0.5139827728271484
+      ],
+      "rgb_probabilities": [
+        0.012050935998558998,
+        0.8130365014076233,
+        0.17491257190704346
+      ],
+      "combined_probabilities": [
+        0.012050935998558998,
+        0.8130365014076233,
+        0.17491257190704346
+      ]
+    },
+    {
+      "frame_id": "f0175_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.5226735472679138,
+        0.0008531921776011586,
+        0.476473331451416
+      ],
+      "rgb_probabilities": [
+        0.012724117375910282,
+        0.013923159800469875,
+        0.9733527302742004
+      ],
+      "combined_probabilities": [
+        0.012724117375910282,
+        0.013923159800469875,
+        0.9733527302742004
+      ]
+    },
+    {
+      "frame_id": "f0176_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.6986856460571289,
+        0.055724237114191055,
+        0.24559012055397034
+      ],
+      "rgb_probabilities": [
+        0.0043656048364937305,
+        0.026185153052210808,
+        0.9694492220878601
+      ],
+      "combined_probabilities": [
+        0.0043656048364937305,
+        0.026185153052210808,
+        0.9694492220878601
+      ]
+    },
+    {
+      "frame_id": "f0177_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9112895727157593,
+        0.049581095576286316,
+        0.039129387587308884
+      ],
+      "rgb_probabilities": [
+        0.0009431716753169894,
+        0.013049818575382233,
+        0.9860069751739502
+      ],
+      "combined_probabilities": [
+        0.0009431716753169894,
+        0.013049818575382233,
+        0.9860069751739502
+      ]
+    },
+    {
+      "frame_id": "f0178_v0",
+      "hold_id": "secondary_C_strum1",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": true,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9978212118148804,
+        0.002001154003664851,
+        0.00017764621588867158
+      ],
+      "rgb_probabilities": [
+        0.003855789080262184,
+        0.13418462872505188,
+        0.8619595766067505
+      ],
+      "combined_probabilities": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "frame_id": "f0179_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.5722233057022095,
+        0.2476118803024292,
+        0.18016482889652252
+      ],
+      "rgb_probabilities": [
+        0.08766227215528488,
+        0.009354869835078716,
+        0.9029828906059265
+      ],
+      "combined_probabilities": [
+        0.08766227215528488,
+        0.009354869835078716,
+        0.9029828906059265
+      ]
+    },
+    {
+      "frame_id": "f0180_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.8041079640388489,
+        0.08601126819849014,
+        0.10988075286149979
+      ],
+      "rgb_probabilities": [
+        0.10017697513103485,
+        0.021846935153007507,
+        0.8779760599136353
+      ],
+      "combined_probabilities": [
+        0.10017697513103485,
+        0.021846935153007507,
+        0.8779760599136353
+      ]
+    },
+    {
+      "frame_id": "f0181_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9551612138748169,
+        0.014043863862752914,
+        0.0307949036359787
+      ],
+      "rgb_probabilities": [
+        0.022857556119561195,
+        0.02194490097463131,
+        0.9551975727081299
+      ],
+      "combined_probabilities": [
+        0.022857556119561195,
+        0.02194490097463131,
+        0.9551975727081299
+      ]
+    },
+    {
+      "frame_id": "f0182_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.7949652671813965,
+        0.09783892333507538,
+        0.10719577223062515
+      ],
+      "rgb_probabilities": [
+        0.004831277299672365,
+        0.1716928780078888,
+        0.8234758973121643
+      ],
+      "combined_probabilities": [
+        0.004831277299672365,
+        0.1716928780078888,
+        0.8234758973121643
+      ]
+    },
+    {
+      "frame_id": "f0183_v0",
+      "hold_id": "secondary_C_strum2",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.6053768992424011,
+        0.2460119128227234,
+        0.1486111730337143
+      ],
+      "rgb_probabilities": [
+        0.0011173670645803213,
+        0.1287388950586319,
+        0.8701437711715698
+      ],
+      "combined_probabilities": [
+        0.0011173670645803213,
+        0.1287388950586319,
+        0.8701437711715698
+      ]
+    },
+    {
+      "frame_id": "f0184_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 0,
+      "prediction": 2,
+      "probabilities": [
+        0.9545060992240906,
+        0.006344588473439217,
+        0.039149340242147446
+      ],
+      "rgb_probabilities": [
+        0.0011834834003821015,
+        0.32875198125839233,
+        0.6700645685195923
+      ],
+      "combined_probabilities": [
+        0.0011834834003821015,
+        0.32875198125839233,
+        0.6700645685195923
+      ]
+    },
+    {
+      "frame_id": "f0185_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.24889592826366425,
+        0.004637854173779488,
+        0.7464662194252014
+      ],
+      "rgb_probabilities": [
+        0.04056394100189209,
+        0.9330335855484009,
+        0.026402577757835388
+      ],
+      "combined_probabilities": [
+        0.04056394100189209,
+        0.9330335855484009,
+        0.026402577757835388
+      ]
+    },
+    {
+      "frame_id": "f0186_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.6584699153900146,
+        0.2377384603023529,
+        0.10379163920879364
+      ],
+      "rgb_probabilities": [
+        0.22054113447666168,
+        0.7261279225349426,
+        0.0533309243619442
+      ],
+      "combined_probabilities": [
+        0.22054113447666168,
+        0.7261279225349426,
+        0.0533309243619442
+      ]
+    },
+    {
+      "frame_id": "f0187_v0",
+      "hold_id": "secondary_C_strum3",
+      "split": "secondary",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.27540987730026245,
+        0.006726713385432959,
+        0.7178634405136108
+      ],
+      "rgb_probabilities": [
+        0.07359110563993454,
+        0.8941571116447449,
+        0.03225182369351387
+      ],
+      "combined_probabilities": [
+        0.07359110563993454,
+        0.8941571116447449,
+        0.03225182369351387
+      ]
+    },
+    {
+      "frame_id": "f0188_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.006840219721198082,
+        0.108312226831913,
+        0.8848475813865662
+      ],
+      "rgb_probabilities": [
+        0.0016033923020586371,
+        0.01039101742208004,
+        0.9880055785179138
+      ],
+      "combined_probabilities": [
+        0.0016033923020586371,
+        0.01039101742208004,
+        0.9880055785179138
+      ]
+    },
+    {
+      "frame_id": "f0189_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.010089867748320103,
+        0.024645840749144554,
+        0.9652642607688904
+      ],
+      "rgb_probabilities": [
+        0.0007960829534567893,
+        0.009509851224720478,
+        0.9896940588951111
+      ],
+      "combined_probabilities": [
+        0.0007960829534567893,
+        0.009509851224720478,
+        0.9896940588951111
+      ]
+    },
+    {
+      "frame_id": "f0190_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.01374970842152834,
+        0.018163707107305527,
+        0.9680866003036499
+      ],
+      "rgb_probabilities": [
+        0.007264637853950262,
+        0.04766549915075302,
+        0.9450698494911194
+      ],
+      "combined_probabilities": [
+        0.007264637853950262,
+        0.04766549915075302,
+        0.9450698494911194
+      ]
+    },
+    {
+      "frame_id": "f0191_v0",
+      "hold_id": "secondary_D_strum1",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.030621718615293503,
+        0.05817032977938652,
+        0.9112079739570618
+      ],
+      "rgb_probabilities": [
+        0.0011342171346768737,
+        0.09559524804353714,
+        0.9032704830169678
+      ],
+      "combined_probabilities": [
+        0.0011342171346768737,
+        0.09559524804353714,
+        0.9032704830169678
+      ]
+    },
+    {
+      "frame_id": "f0192_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04064967483282089,
+        0.033037248998880386,
+        0.9263131022453308
+      ],
+      "rgb_probabilities": [
+        0.0015483452007174492,
+        0.034415218979120255,
+        0.9640364050865173
+      ],
+      "combined_probabilities": [
+        0.0015483452007174492,
+        0.034415218979120255,
+        0.9640364050865173
+      ]
+    },
+    {
+      "frame_id": "f0193_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.039045121520757675,
+        0.03468063473701477,
+        0.9262742400169373
+      ],
+      "rgb_probabilities": [
+        0.057113245129585266,
+        0.13685576617717743,
+        0.8060309886932373
+      ],
+      "combined_probabilities": [
+        0.057113245129585266,
+        0.13685576617717743,
+        0.8060309886932373
+      ]
+    },
+    {
+      "frame_id": "f0194_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.03134806454181671,
+        0.03137011080980301,
+        0.9372818470001221
+      ],
+      "rgb_probabilities": [
+        0.06083626672625542,
+        0.10141004621982574,
+        0.8377537131309509
+      ],
+      "combined_probabilities": [
+        0.06083626672625542,
+        0.10141004621982574,
+        0.8377537131309509
+      ]
+    },
+    {
+      "frame_id": "f0195_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.03124099411070347,
+        0.05894624814391136,
+        0.9098127484321594
+      ],
+      "rgb_probabilities": [
+        0.002097704680636525,
+        0.10486183315515518,
+        0.8930404782295227
+      ],
+      "combined_probabilities": [
+        0.002097704680636525,
+        0.10486183315515518,
+        0.8930404782295227
+      ]
+    },
+    {
+      "frame_id": "f0196_v0",
+      "hold_id": "secondary_D_strum2",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.11115765571594238,
+        0.04234683886170387,
+        0.846495509147644
+      ],
+      "rgb_probabilities": [
+        0.0012548888335004449,
+        0.014396424405276775,
+        0.984348714351654
+      ],
+      "combined_probabilities": [
+        0.0012548888335004449,
+        0.014396424405276775,
+        0.984348714351654
+      ]
+    },
+    {
+      "frame_id": "f0197_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.053216222673654556,
+        0.04604460299015045,
+        0.9007391333580017
+      ],
+      "rgb_probabilities": [
+        0.022872786968946457,
+        0.13490676879882812,
+        0.8422204256057739
+      ],
+      "combined_probabilities": [
+        0.022872786968946457,
+        0.13490676879882812,
+        0.8422204256057739
+      ]
+    },
+    {
+      "frame_id": "f0198_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.038845986127853394,
+        0.05544164404273033,
+        0.9057123064994812
+      ],
+      "rgb_probabilities": [
+        0.030054938048124313,
+        0.10475198179483414,
+        0.8651931285858154
+      ],
+      "combined_probabilities": [
+        0.030054938048124313,
+        0.10475198179483414,
+        0.8651931285858154
+      ]
+    },
+    {
+      "frame_id": "f0199_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.04844094067811966,
+        0.048977501690387726,
+        0.902581512928009
+      ],
+      "rgb_probabilities": [
+        0.003909877967089415,
+        0.4760660231113434,
+        0.5200240612030029
+      ],
+      "combined_probabilities": [
+        0.003909877967089415,
+        0.4760660231113434,
+        0.5200240612030029
+      ]
+    },
+    {
+      "frame_id": "f0200_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.024771401658654213,
+        0.012556259520351887,
+        0.9626722931861877
+      ],
+      "rgb_probabilities": [
+        0.008472256362438202,
+        0.3559996485710144,
+        0.635528028011322
+      ],
+      "combined_probabilities": [
+        0.008472256362438202,
+        0.3559996485710144,
+        0.635528028011322
+      ]
+    },
+    {
+      "frame_id": "f0201_v0",
+      "hold_id": "secondary_D_strum3",
+      "split": "secondary",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.02747264690697193,
+        0.0389709398150444,
+        0.9335563778877258
+      ],
+      "rgb_probabilities": [
+        0.0134339714422822,
+        0.1929546296596527,
+        0.793611466884613
+      ],
+      "combined_probabilities": [
+        0.0134339714422822,
+        0.1929546296596527,
+        0.793611466884613
+      ]
+    },
+    {
+      "frame_id": "hf_0_v0",
+      "hold_id": "hf_C124_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.7459654211997986,
+        0.002121415687724948,
+        0.2519131898880005
+      ],
+      "combined_probabilities": [
+        0.7459654211997986,
+        0.002121415687724948,
+        0.2519131898880005
+      ]
+    },
+    {
+      "frame_id": "hf_1_v0",
+      "hold_id": "hf_C139_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.8679608106613159,
+        0.021125121042132378,
+        0.11091397702693939
+      ],
+      "rgb_probabilities": [
+        2.9505260954465484e-06,
+        0.6773544549942017,
+        0.32264256477355957
+      ],
+      "combined_probabilities": [
+        2.9505260954465484e-06,
+        0.6773544549942017,
+        0.32264256477355957
+      ]
+    },
+    {
+      "frame_id": "hf_2_v0",
+      "hold_id": "hf_C143_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 0,
+      "prediction": 1,
+      "probabilities": [
+        0.9156286716461182,
+        0.019892331212759018,
+        0.06447900086641312
+      ],
+      "rgb_probabilities": [
+        0.007425645366311073,
+        0.8237717747688293,
+        0.16880251467227936
+      ],
+      "combined_probabilities": [
+        0.007425645366311073,
+        0.8237717747688293,
+        0.16880251467227936
+      ]
+    },
+    {
+      "frame_id": "hf_3_v0",
+      "hold_id": "hf_C28_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.9968400001525879,
+        0.0030305013060569763,
+        0.00012951198732480407
+      ],
+      "combined_probabilities": [
+        0.9968400001525879,
+        0.0030305013060569763,
+        0.00012951198732480407
+      ]
+    },
+    {
+      "frame_id": "hf_4_v0",
+      "hold_id": "hf_C29_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.9924201369285583,
+        0.006695239804685116,
+        0.0008845959091559052
+      ],
+      "combined_probabilities": [
+        0.9924201369285583,
+        0.006695239804685116,
+        0.0008845959091559052
+      ]
+    },
+    {
+      "frame_id": "hf_5_v0",
+      "hold_id": "hf_C31_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9768123030662537,
+        0.005041272845119238,
+        0.01814650557935238
+      ],
+      "rgb_probabilities": [
+        0.8778929114341736,
+        0.08442637324333191,
+        0.037680741399526596
+      ],
+      "combined_probabilities": [
+        0.8778929114341736,
+        0.08442637324333191,
+        0.037680741399526596
+      ]
+    },
+    {
+      "frame_id": "hf_6_v0",
+      "hold_id": "hf_C41_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.7517946362495422,
+        0.2296196073293686,
+        0.018585804849863052
+      ],
+      "rgb_probabilities": [
+        0.998484194278717,
+        0.0012793656205758452,
+        0.00023650903312955052
+      ],
+      "combined_probabilities": [
+        0.998484194278717,
+        0.0012793656205758452,
+        0.00023650903312955052
+      ]
+    },
+    {
+      "frame_id": "hf_7_v0",
+      "hold_id": "hf_C45_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.8192858695983887,
+        0.0015402411809191108,
+        0.17917394638061523
+      ],
+      "rgb_probabilities": [
+        0.9404239654541016,
+        0.04724478721618652,
+        0.012331225909292698
+      ],
+      "combined_probabilities": [
+        0.9404239654541016,
+        0.04724478721618652,
+        0.012331225909292698
+      ]
+    },
+    {
+      "frame_id": "hf_8_v0",
+      "hold_id": "hf_C48_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.9927381873130798,
+        0.006478183902800083,
+        0.0007837242446839809
+      ],
+      "combined_probabilities": [
+        0.9927381873130798,
+        0.006478183902800083,
+        0.0007837242446839809
+      ]
+    },
+    {
+      "frame_id": "hf_9_v0",
+      "hold_id": "hf_C62_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.9999516010284424,
+        4.8131081712199375e-05,
+        2.503302027889731e-07
+      ],
+      "rgb_probabilities": [
+        0.9971591234207153,
+        1.568092375237029e-05,
+        0.0028251572512090206
+      ],
+      "combined_probabilities": [
+        0.9971591234207153,
+        1.568092375237029e-05,
+        0.0028251572512090206
+      ]
+    },
+    {
+      "frame_id": "hf_10_v0",
+      "hold_id": "hf_C63_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.6799640655517578,
+        0.011016788892447948,
+        0.30901920795440674
+      ],
+      "rgb_probabilities": [
+        0.9957841038703918,
+        7.429319521179423e-05,
+        0.00414154352620244
+      ],
+      "combined_probabilities": [
+        0.9957841038703918,
+        7.429319521179423e-05,
+        0.00414154352620244
+      ]
+    },
+    {
+      "frame_id": "hf_11_v0",
+      "hold_id": "hf_C66_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.33837229013442993,
+        0.0872749611735344,
+        0.5743527412414551
+      ],
+      "rgb_probabilities": [
+        0.9964485168457031,
+        0.00011349569831509143,
+        0.0034379963763058186
+      ],
+      "combined_probabilities": [
+        0.9964485168457031,
+        0.00011349569831509143,
+        0.0034379963763058186
+      ]
+    },
+    {
+      "frame_id": "hf_12_v0",
+      "hold_id": "hf_C74_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.948538064956665,
+        0.01010445598512888,
+        0.04135748744010925
+      ],
+      "rgb_probabilities": [
+        0.9873360991477966,
+        0.004087341018021107,
+        0.008576513268053532
+      ],
+      "combined_probabilities": [
+        0.9873360991477966,
+        0.004087341018021107,
+        0.008576513268053532
+      ]
+    },
+    {
+      "frame_id": "hf_13_v0",
+      "hold_id": "hf_C77_jpg",
+      "split": "hf_test",
+      "truth": 0,
+      "available": false,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 3,
+      "prediction": 0,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.9859455227851868,
+        0.005437941290438175,
+        0.008616541512310505
+      ],
+      "combined_probabilities": [
+        0.9859455227851868,
+        0.005437941290438175,
+        0.008616541512310505
+      ]
+    },
+    {
+      "frame_id": "hf_14_v0",
+      "hold_id": "hf_D103_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 0,
+      "prediction": 0,
+      "probabilities": [
+        0.6923156976699829,
+        0.020987046882510185,
+        0.28669723868370056
+      ],
+      "rgb_probabilities": [
+        0.9489454030990601,
+        0.005203903652727604,
+        0.04585069790482521
+      ],
+      "combined_probabilities": [
+        0.9489454030990601,
+        0.005203903652727604,
+        0.04585069790482521
+      ]
+    },
+    {
+      "frame_id": "hf_15_v0",
+      "hold_id": "hf_D120_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.007127115502953529,
+        0.024514757096767426,
+        0.9683581590652466
+      ],
+      "rgb_probabilities": [
+        4.1262672311859205e-05,
+        0.0010794769041240215,
+        0.9988792538642883
+      ],
+      "combined_probabilities": [
+        4.1262672311859205e-05,
+        0.0010794769041240215,
+        0.9988792538642883
+      ]
+    },
+    {
+      "frame_id": "hf_16_v0",
+      "hold_id": "hf_D125_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00040847246418707073,
+        0.007069526240229607,
+        0.9925219416618347
+      ],
+      "rgb_probabilities": [
+        0.0010710654314607382,
+        0.2255246341228485,
+        0.7734043002128601
+      ],
+      "combined_probabilities": [
+        0.0010710654314607382,
+        0.2255246341228485,
+        0.7734043002128601
+      ]
+    },
+    {
+      "frame_id": "hf_17_v0",
+      "hold_id": "hf_D130_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        3.6550779896060703e-06,
+        0.06882602721452713,
+        0.9311703443527222
+      ],
+      "combined_probabilities": [
+        3.6550779896060703e-06,
+        0.06882602721452713,
+        0.9311703443527222
+      ]
+    },
+    {
+      "frame_id": "hf_18_v0",
+      "hold_id": "hf_D140_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0004681753634940833,
+        0.007456991821527481,
+        0.9920748472213745
+      ],
+      "rgb_probabilities": [
+        6.028161078575067e-05,
+        0.43712860345840454,
+        0.5628110766410828
+      ],
+      "combined_probabilities": [
+        6.028161078575067e-05,
+        0.43712860345840454,
+        0.5628110766410828
+      ]
+    },
+    {
+      "frame_id": "hf_19_v0",
+      "hold_id": "hf_D14_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.2188747227191925,
+        0.06199127063155174,
+        0.7191339731216431
+      ],
+      "combined_probabilities": [
+        0.2188747227191925,
+        0.06199127063155174,
+        0.7191339731216431
+      ]
+    },
+    {
+      "frame_id": "hf_20_v0",
+      "hold_id": "hf_D16_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.009855185635387897,
+        0.00015026524488348514,
+        0.9899945855140686
+      ],
+      "combined_probabilities": [
+        0.009855185635387897,
+        0.00015026524488348514,
+        0.9899945855140686
+      ]
+    },
+    {
+      "frame_id": "hf_21_v0",
+      "hold_id": "hf_D23_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0007181499386206269,
+        0.003659759182482958,
+        0.9956220984458923
+      ],
+      "rgb_probabilities": [
+        0.0005635448032990098,
+        0.000481633935123682,
+        0.9989547729492188
+      ],
+      "combined_probabilities": [
+        0.0005635448032990098,
+        0.000481633935123682,
+        0.9989547729492188
+      ]
+    },
+    {
+      "frame_id": "hf_22_v0",
+      "hold_id": "hf_D29_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.010031705722212791,
+        0.00024407483579125255,
+        0.9897242784500122
+      ],
+      "rgb_probabilities": [
+        0.7642121911048889,
+        0.21233226358890533,
+        0.023455582559108734
+      ],
+      "combined_probabilities": [
+        0.7642121911048889,
+        0.21233226358890533,
+        0.023455582559108734
+      ]
+    },
+    {
+      "frame_id": "hf_23_v0",
+      "hold_id": "hf_D31_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0013227593153715134,
+        0.007332072127610445,
+        0.9913451671600342
+      ],
+      "rgb_probabilities": [
+        0.045739177614450455,
+        0.2528151273727417,
+        0.7014457583427429
+      ],
+      "combined_probabilities": [
+        0.045739177614450455,
+        0.2528151273727417,
+        0.7014457583427429
+      ]
+    },
+    {
+      "frame_id": "hf_24_v0",
+      "hold_id": "hf_D34_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.021370038390159607,
+        0.03282126784324646,
+        0.9458087086677551
+      ],
+      "rgb_probabilities": [
+        0.053463827818632126,
+        0.11335495859384537,
+        0.8331812620162964
+      ],
+      "combined_probabilities": [
+        0.053463827818632126,
+        0.11335495859384537,
+        0.8331812620162964
+      ]
+    },
+    {
+      "frame_id": "hf_25_v0",
+      "hold_id": "hf_D42_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.004680987447500229,
+        0.010192221030592918,
+        0.985126793384552
+      ],
+      "rgb_probabilities": [
+        0.11116648465394974,
+        0.00016035519365686923,
+        0.8886731266975403
+      ],
+      "combined_probabilities": [
+        0.11116648465394974,
+        0.00016035519365686923,
+        0.8886731266975403
+      ]
+    },
+    {
+      "frame_id": "hf_26_v0",
+      "hold_id": "hf_D45_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 2,
+      "prediction": 0,
+      "probabilities": [
+        0.0012961182510480285,
+        0.0012851753272116184,
+        0.9974186420440674
+      ],
+      "rgb_probabilities": [
+        0.5827363729476929,
+        0.0024547092616558075,
+        0.4148089587688446
+      ],
+      "combined_probabilities": [
+        0.5827363729476929,
+        0.0024547092616558075,
+        0.4148089587688446
+      ]
+    },
+    {
+      "frame_id": "hf_27_v0",
+      "hold_id": "hf_D85_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        0.0031745408196002245,
+        7.897886825958267e-05,
+        0.9967464208602905
+      ],
+      "combined_probabilities": [
+        0.0031745408196002245,
+        7.897886825958267e-05,
+        0.9967464208602905
+      ]
+    },
+    {
+      "frame_id": "hf_28_v0",
+      "hold_id": "hf_D95_jpg",
+      "split": "hf_test",
+      "truth": 2,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.02649622969329357,
+        0.00846073031425476,
+        0.9650430679321289
+      ],
+      "rgb_probabilities": [
+        0.23869933187961578,
+        0.7562506794929504,
+        0.005049966741353273
+      ],
+      "combined_probabilities": [
+        0.23869933187961578,
+        0.7562506794929504,
+        0.005049966741353273
+      ]
+    },
+    {
+      "frame_id": "hf_29_v0",
+      "hold_id": "hf_G103_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.003333593485876918,
+        0.9521381258964539,
+        0.04452834278345108
+      ],
+      "rgb_probabilities": [
+        0.004668529611080885,
+        0.993122398853302,
+        0.0022090778220444918
+      ],
+      "combined_probabilities": [
+        0.004668529611080885,
+        0.993122398853302,
+        0.0022090778220444918
+      ]
+    },
+    {
+      "frame_id": "hf_30_v0",
+      "hold_id": "hf_G108_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0030132513493299484,
+        0.8311436176300049,
+        0.1658431738615036
+      ],
+      "rgb_probabilities": [
+        0.056308846920728683,
+        0.7292256355285645,
+        0.21446548402309418
+      ],
+      "combined_probabilities": [
+        0.056308846920728683,
+        0.7292256355285645,
+        0.21446548402309418
+      ]
+    },
+    {
+      "frame_id": "hf_31_v0",
+      "hold_id": "hf_G123_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        0.2352953404188156,
+        0.11041197925806046,
+        0.6542927026748657
+      ],
+      "rgb_probabilities": [
+        1.5952421108522685e-06,
+        0.9998636245727539,
+        0.00013477120955940336
+      ],
+      "combined_probabilities": [
+        1.5952421108522685e-06,
+        0.9998636245727539,
+        0.00013477120955940336
+      ]
+    },
+    {
+      "frame_id": "hf_32_v0",
+      "hold_id": "hf_G145_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 2,
+      "prediction": 1,
+      "probabilities": [
+        3.51201269950252e-05,
+        0.04328553378582001,
+        0.9566792845726013
+      ],
+      "rgb_probabilities": [
+        0.00653641764074564,
+        0.8578835129737854,
+        0.13558001816272736
+      ],
+      "combined_probabilities": [
+        0.00653641764074564,
+        0.8578835129737854,
+        0.13558001816272736
+      ]
+    },
+    {
+      "frame_id": "hf_33_v0",
+      "hold_id": "hf_G150_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.020096659660339355,
+        0.9461634755134583,
+        0.033739905804395676
+      ],
+      "rgb_probabilities": [
+        0.007069573737680912,
+        0.5482829213142395,
+        0.44464752078056335
+      ],
+      "combined_probabilities": [
+        0.007069573737680912,
+        0.5482829213142395,
+        0.44464752078056335
+      ]
+    },
+    {
+      "frame_id": "hf_34_v0",
+      "hold_id": "hf_G16_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.08433802425861359,
+        0.6573352813720703,
+        0.2583266794681549
+      ],
+      "rgb_probabilities": [
+        0.14260494709014893,
+        0.028055135160684586,
+        0.8293399214744568
+      ],
+      "combined_probabilities": [
+        0.14260494709014893,
+        0.028055135160684586,
+        0.8293399214744568
+      ]
+    },
+    {
+      "frame_id": "hf_35_v0",
+      "hold_id": "hf_G26_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.0010941310320049524,
+        0.9878430366516113,
+        0.011062820442020893
+      ],
+      "rgb_probabilities": [
+        0.26083776354789734,
+        0.7192591428756714,
+        0.01990308240056038
+      ],
+      "combined_probabilities": [
+        0.26083776354789734,
+        0.7192591428756714,
+        0.01990308240056038
+      ]
+    },
+    {
+      "frame_id": "hf_36_v0",
+      "hold_id": "hf_G37_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.0076233153231441975,
+        0.9903551340103149,
+        0.0020214756950736046
+      ],
+      "rgb_probabilities": [
+        0.5257967710494995,
+        0.47316035628318787,
+        0.0010428916430100799
+      ],
+      "combined_probabilities": [
+        0.5257967710494995,
+        0.47316035628318787,
+        0.0010428916430100799
+      ]
+    },
+    {
+      "frame_id": "hf_37_v0",
+      "hold_id": "hf_G40_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 1,
+      "pure": 1,
+      "prediction": 1,
+      "probabilities": [
+        0.3713496923446655,
+        0.6214151382446289,
+        0.007235195022076368
+      ],
+      "rgb_probabilities": [
+        0.03251331299543381,
+        0.9674143195152283,
+        7.238497346406803e-05
+      ],
+      "combined_probabilities": [
+        0.03251331299543381,
+        0.9674143195152283,
+        7.238497346406803e-05
+      ]
+    },
+    {
+      "frame_id": "hf_38_v0",
+      "hold_id": "hf_G54_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.00972458440810442,
+        0.38624271750450134,
+        0.6040326952934265
+      ],
+      "rgb_probabilities": [
+        0.0005004007834941149,
+        0.037950459867715836,
+        0.9615491628646851
+      ],
+      "combined_probabilities": [
+        0.0005004007834941149,
+        0.037950459867715836,
+        0.9615491628646851
+      ]
+    },
+    {
+      "frame_id": "hf_39_v0",
+      "hold_id": "hf_G61_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": false,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 3,
+      "prediction": 2,
+      "probabilities": [
+        0.00042998744174838066,
+        0.9532591700553894,
+        0.04631083458662033
+      ],
+      "rgb_probabilities": [
+        1.3933919035480358e-05,
+        0.010836576111614704,
+        0.9891495108604431
+      ],
+      "combined_probabilities": [
+        1.3933919035480358e-05,
+        0.010836576111614704,
+        0.9891495108604431
+      ]
+    },
+    {
+      "frame_id": "hf_40_v0",
+      "hold_id": "hf_G80_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 0,
+      "pure": 1,
+      "prediction": 0,
+      "probabilities": [
+        0.003717928659170866,
+        0.8039703369140625,
+        0.19231171905994415
+      ],
+      "rgb_probabilities": [
+        0.5480453968048096,
+        0.0026755090802907944,
+        0.44927912950515747
+      ],
+      "combined_probabilities": [
+        0.5480453968048096,
+        0.0026755090802907944,
+        0.44927912950515747
+      ]
+    },
+    {
+      "frame_id": "hf_41_v0",
+      "hold_id": "hf_G89_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 2,
+      "prediction": 2,
+      "probabilities": [
+        0.0468260794878006,
+        0.46794676780700684,
+        0.485227108001709
+      ],
+      "rgb_probabilities": [
+        0.07296722382307053,
+        0.015452399849891663,
+        0.9115803837776184
+      ],
+      "combined_probabilities": [
+        0.07296722382307053,
+        0.015452399849891663,
+        0.9115803837776184
+      ]
+    },
+    {
+      "frame_id": "hf_42_v0",
+      "hold_id": "hf_G95_jpg",
+      "split": "hf_test",
+      "truth": 1,
+      "available": true,
+      "rescue": false,
+      "baseline": 2,
+      "pure": 1,
+      "prediction": 2,
+      "probabilities": [
+        0.0031285248696804047,
+        0.8914076685905457,
+        0.10546384006738663
+      ],
+      "rgb_probabilities": [
+        0.01733984425663948,
+        0.2661021649837494,
+        0.7165579795837402
+      ],
+      "combined_probabilities": [
+        0.01733984425663948,
+        0.2661021649837494,
+        0.7165579795837402
+      ]
+    }
+  ]
+}
