@@ -1,0 +1,49 @@
+# Uploaded-video project status — November 9, 2026
+
+## Working demo and assessment
+
+The site accepts an uploaded video, analyzes the selected fretting-hand region, follows its estimated tabs during playback and seeking, and exports a timed six-string chord sheet. Corrections and reference fingerings cover **G C D A E Em Am Dm**. The original video/audio plays in the browser; classification uses vision only. See [run instructions](WEB_APP.md).
+
+This is a working final-project **prototype with review/correction**, not a dependable transcriber for arbitrary videos. The retained eight-class image model recognizes all eight classes in a small new-source comparison, but fails several classes on other footage. Present the complete transfer results and demonstrate corrections. Exact strumming, rhythm, played voicings and hidden string contacts are not recovered.
+
+Run `web_app.py --model eight` for the eight-chord demo. It loads **model 7**, SHA256 `49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc`. Model 8 is rejected. The command without a model option retains the stronger **C/G/D baseline**; the eight-class head fails its regression guard.
+
+## Accuracy of the retained eight-class model
+
+| Scope | Result | Meaning |
+|---|---:|---|
+| New Marty teaching videos | **14/16 windows**, 25/32 frames | G/C/D/A/E/Am each 2/2; Em/Dm each 1/2. Both checkpoints and labels frozen before inference. |
+| Separate Good Guitarist source | **9/16 windows** | C/Em/Am each 0/2; failure retained. |
+| Original tutorial comparison | 24/30 holds | All original examples preserved. |
+| User-requested whole-source exclusion | 15/15 holds | Post-score scope decision, not a training gain or fresh test. |
+| Repeated Will frame audit | 2/40 frames | Serious C/G/D regression; baseline remains available. |
+| Full supplied Em and Am clips | 10/12 and 9/11 sampled frames | Exposed within-recording development; other supplied clips regress. |
+
+The Marty windows last only 0.2 seconds and are strongly correlated, often the same held shape. They test short visible moments, not sustained recognition or transition timing. One instructor is not a population benchmark; identities in third-party photographs remain unresolved. Choosing model 7 after this comparison uses that source for model selection. It cannot support a broad claim of 87.5% accuracy on uploaded videos. See the [full matched comparison](results/eight_chord_centered_2026_11_09/README.md).
+
+The C/G/D baseline retains 39/40 repeated Will frames and 25/30 original tutorial holds. The user-directed exclusion removes **all 15 holds from megan_lesle**, leaving 15/15 on the retained source. Original scores/labels remain intact; exclusion does not improve the model.
+
+## Eight actual fitted model changes
+
+Only fitted model changes count. Acquisition, crop reviews, source exclusion, website/export work, smoothing, timing, recounts and model selection do not add iterations.
+
+| Change | Actual change | Outcome |
+|---:|---|---|
+| 1 | Nine-output joint kernel with explicit new chord labels | Rejected. |
+| 2 | Add image embeddings and 700 Keck examples | Rejected. |
+| 3 | Fit a nine-output MobileNet head with additional labeled performance videos | Rejected. |
+| 4 | Fine-tune final image-feature blocks | Rejected. |
+| 5 | Broader photographs and full-network training | Released video 75/80 holds, but E 0/1, Dm 0/3, no Em; Swift 7/16 windows. Rejected. |
+| 6 | Joint kernel with explicit all-eight teaching examples | Good Guitarist 7/16 windows. Rejected. |
+| 7 | Full image-network training with those teaching sources | Retained for experimental eight-chord profile, with the limits above. |
+| 8 | Consistent detector-centered crops and reflected training views | Good Guitarist 9/16, new Marty 4/16. Rejected. |
+
+The interrupted partial attempt at 8 saved no checkpoint; its identical seed/protocol restart counts once. Checkpoints, hashes, pre-fit protocols, probabilities, class supports, unknowns and failures are preserved: [1](results/basic_chords_2026_11_09/README.md), [2](results/basic_chords_rgb_2026_11_09/README.md), [3/4](results/eight_chord_neural_2026_11_09/README.md), [5](results/eight_chord_broad_2026_11_09/README.md), [6/7](results/eight_chord_teachers_2026_11_09/README.md), [8](results/eight_chord_centered_2026_11_09/README.md).
+
+## Data and verification
+
+New acquisition includes 21 Albert videos with frame-boundary annotations, 700 Keck examples, 463 named-original HF photo candidates, and teaching footage from Swiftlessons, GuitarMasteryMethod, JustinGuitar, Good Guitarist and Marty Music. Only admitted training sources enter the model. Raw media stay ignored; source revisions/URLs, hashes, windows, exclusions and crop decisions are recorded. Albert video 7 is excluded because sampled decoded frames match 13 while its labels are incompatible; container bytes differ. Native images and augmented views are not independent players. MB and official GuiFiR validation/test reserves remain unopened.
+
+A real upload→inference→export test passes from a clean checkout, a new Python 3.10 environment on macOS arm64, and hash-verified public inference assets. The C/G/D integration fixture processes 6.57 seconds in 2.03 seconds. The eight-class profile was checked in the browser with a real Em clip: selection, analysis, playback, seeking, two explicit corrections and downloaded text work. Corrections are not credited to model accuracy. Latest local suite: 151 tests, 21 optional skips; five new data/checkpoint/crop tests pass in the model environment. See [verification receipt](results/upload_site_2026_11_09/verification.json).
+
+This is a **local website**, with source/checkpoints in GitHub. No public hosting or course submission is claimed. AI assistance covered implementation, acquisition scripts, provisional label/crop review, training, evaluation and documentation. The team should review musical output, evidence, attribution and course disclosure requirements before submission.

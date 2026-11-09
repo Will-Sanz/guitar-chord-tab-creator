@@ -2,10 +2,16 @@
 
 CIS 5810 · Group 26 · Amiel Shah, Sachith Mankala, Will Sanz
 
-An experimental vision-only chord recognizer with a separate audio tuning diagnostic.
-It reads real guitar video and exports an annotated MP4, a timestamped chord sequence,
-and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
-It does not recover the exact notes or voicing played.
+An experimental vision-only chord recognizer. The **[uploaded-video website](WEB_APP.md)**
+shows tabs synchronized with playback, supports chord corrections, and exports timed
+six-string reference tablature or a printable chord sheet for **G C D A E Em Am Dm**
+(standard tuning, no capo). It does not recover exact played notes, voicings or strum rhythm.
+
+The automatic eight-chord demo uses the retained experimental image model;
+the stronger C/G/D baseline is also available. See **[current project status](PROJECT_STATUS.md)**
+for active demo behavior, measured model changes and remaining limits. Start the site
+with `web_app.py` using the verified fresh-environment instructions in [WEB_APP.md](WEB_APP.md).
+Earlier experiment notes and legacy command-line workflows follow.
 
 The [completed GuiFiR/pretrained-joint comparison](results/guifir_grid_geometry_2026_11_09/README.md)
 trains finger/string/fret relationship models on 10,064 public no-capo frames.

@@ -1,0 +1,10 @@
+{
+  "interrupted_before_final_checkpoint": true,
+  "partial_console_epochs_observed": 2,
+  "partial_losses_observed": [
+    0.21851620276152006,
+    0.0412276892971548
+  ],
+  "final_weights_saved": false,
+  "policy": "Restart identical predeclared seed/protocol from parent7. No checkpoint choice or additional model iteration for restart."
+}

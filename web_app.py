@@ -38,9 +38,6 @@ class Application:
                 if self.model == 'eight':
                     from eight_chord_neural import Predictor
                     self.predictor = Predictor(ROOT / 'results/eight_chord_teachers_2026_11_09/finetuned.pt')
-                elif self.model == 'eight-joints':
-                    from basic_chords import BasicPredictor
-                    self.predictor = BasicPredictor(ROOT / 'results/eight_chord_teachers_2026_11_09/model.npz')
                 else:
                     self.predictor = HybridPredictor()
             def progress(value):
@@ -186,7 +183,7 @@ def make_server(port=5810, work=ROOT / 'scratch/web_uploads', model='hybrid'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=5810)
-    parser.add_argument('--model', choices=('hybrid', 'eight', 'eight-joints'), default='hybrid')
+    parser.add_argument('--model', choices=('hybrid', 'eight'), default='hybrid')
     args = parser.parse_args()
     if Path.cwd() != ROOT:
         parser.error('Run web_app.py from the repository root')

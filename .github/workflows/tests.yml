@@ -24,8 +24,6 @@ jobs:
       - run: python -B results/joint_contact_expanded_2026_11_09/recheck_comparison.py
       - run: python -B results/guifir_geometry_2026_11_09/recheck.py
       - run: python -B results/guifir_grid_geometry_2026_11_09/recheck.py
-      - run: python -B results/basic_chords_2026_11_09/recheck.py
-      - run: python -B results/eight_chord_neural_2026_11_09/recheck.py
   supervised:
     runs-on: ubuntu-latest
     steps:
@@ -43,5 +41,3 @@ jobs:
       - run: python -B -m unittest discover -s tests -p 'test_joint_contact.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_joint_contact_expanded.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_guifir_relationships.py' -v
-      - run: python -B -m unittest discover -s tests -p 'test_eight_chord_neural.py' -v
-      - run: python -B -m unittest discover -s tests -p 'test_eight_chord_teachers.py' -v

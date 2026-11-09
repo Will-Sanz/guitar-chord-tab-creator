@@ -73,3 +73,26 @@ if __name__ == '__main__':
     centered = Path('results/eight_chord_centered_2026_11_09')
     if (centered / 'results.json').exists():
         check(centered)
+    if (centered / 'marty_results.json').exists():
+        results = json.loads((centered / 'marty_results.json').read_text())
+        ledgers = json.loads((centered / 'marty_predictions.json').read_text())
+        freeze = json.loads((centered / 'marty_freeze.json').read_text())
+        assert hashlib.sha256((centered / 'marty_inputs.json').read_bytes()).hexdigest() == freeze['input_receipt_sha256']
+        for stage, records in ledgers.items():
+            checkpoint = (teachers if stage == 'model7_control' else centered) / 'finetuned.pt'
+            assert hashlib.sha256(checkpoint.read_bytes()).hexdigest() == results[stage]['model_sha256'] == freeze['models'][stage]
+            for key, rows in records.items():
+                recount(rows, results[stage][key])
+            assert Counter(r['truth'] for r in records['windows']) == dict.fromkeys(LABELS[:-1], 2)
+            groups = defaultdict(list)
+            for row in records['frames']:
+                groups[row['hold_id']].append(row['probabilities'])
+            for row in records['windows']:
+                members = groups[row['hold_id']]
+                mean = [sum(p[i] for p in members) / len(members) for i in range(9)]
+                assert row['samples'] == len(members) == 2
+                assert max(abs(a - b) for a, b in zip(mean, row['probabilities'])) < 1e-6
+            score = results[stage]['windows']
+            passed = score['correct'] >= 12 and all(score['per_class'][c]['correct'] >= 1 for c in LABELS[:-1])
+            assert passed == results[stage]['pilot_target_passed']
+        print('Marty new-source comparison: every saved probability, group, confusion matrix and decision verified')

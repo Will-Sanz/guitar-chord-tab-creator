@@ -1,0 +1,16 @@
+Em_strum3.mp4
+TIMED GUITAR CHORD TAB
+Standard tuning: E A D G B e (low to high). No capo.
+Reference open-chord arrangement; review the estimates before sharing.
+Each column is a chord change, not a strum. Follow timestamps for duration.
+x = do not play; 0 = open string; ? = unrecognized section. Rhythm is not inferred.
+
+Time      0.00s     0.60s     1.20s
+Chord     Em        Em        Em
+Hold      0.60s     0.60s     1.07s
+e | ----0---------0---------0-----|
+B | ----0---------0---------0-----|
+G | ----0---------0---------0-----|
+D | ----2---------2---------2-----|
+A | ----2---------2---------2-----|
+E | ----0---------0---------0-----|

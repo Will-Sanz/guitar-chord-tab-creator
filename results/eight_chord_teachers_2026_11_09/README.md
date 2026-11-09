@@ -1,6 +1,6 @@
-# Model changes6and7 — explicit eight-chord teaching supervision
+# Model changes 6 and 7 — explicit eight-chord teaching supervision
 
-**Both fail the declared eight-chord transfer pilot.** Model7 substantially improves the supplied Em/Am clips, but regresses on C/G/D. Neither replaces the frozen three-chord baseline.
+**Both fail the original Good Guitarist pilot.** Model 7 substantially improves the supplied Em/Am clips, but regresses on C/G/D. Neither replaces the frozen three-chord baseline. A later frozen comparison recognizes all eight classes in short Marty teaching moments; model 7 is retained for the experimental eight-class demo profile. See the [complete matched results and correlation limits](../eight_chord_centered_2026_11_09/README.md).
 
 Add96 teaching fields from Swiftlessons/Rob Swift (32previously exposed fields, now training), GuitarMasteryMethod/Owen (32fields: seven target chords and F-as-other) and JustinGuitar (32fields: all eight). Source URLs, exact intervals, crops, hashes and class counts are in `data_audit.json`. The resulting pool has2,593 native training fields. Initial untrained preparations included camera cuts, hand releases and a misplaced C crop; their audits and pre-inference corrections are preserved. Final exact model-input galleries were reviewed before training. Teaching speech/diagrams provide provisional chord labels; diagrams are excluded from model inputs. No physical contacts or identities in third-party photos are human-verified.
 

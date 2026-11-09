@@ -1,0 +1,9 @@
+{
+  "model8_centered": {
+    "median_ms": 56.92264599997543,
+    "p95_ms": 62.83386075000408,
+    "warmup": 8,
+    "calls": 32,
+    "scope": "CPU source-field preprocessing, hand detection/crop and image inference; video/UI excluded"
+  }
+}
