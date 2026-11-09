@@ -1,0 +1,22 @@
+{
+  "file": "eight-chords-49d84766.onnx",
+  "onnx_sha256": "26cdda44060e908a436c5dd7c3d8c1820c0f61371f0cec213a25e0483a92407c",
+  "checkpoint_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "unknown"
+  ],
+  "name": "Eight basic chords / finetuned MobileNetV2",
+  "model_iteration": 7,
+  "export_is_training_iteration": false,
+  "opset": 17,
+  "verification_inputs": 3,
+  "maximum_logit_difference": 2.47955322265625e-05
+}

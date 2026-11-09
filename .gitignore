@@ -18,3 +18,10 @@ report/online_pilot_review.pdf
 results/online_transfer_demo/*_annotated.mp4
 
 .web-venv/
+
+node_modules/
+dist/
+.vercel/
+
+tmp/
+output/

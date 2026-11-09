@@ -1,5 +1,7 @@
 # Uploaded video → synchronized guitar tabs
 
+The static browser build can be hosted on Vercel with `npm ci && npm run build`; see [hosting and verification](HOSTING.md). It runs the retained eight-chord model on the viewer's computer and keeps videos in the browser. The Python setup below remains available for the stronger historical C/G/D baseline and local eight-chord comparison.
+
 The website accepts a video, lets you select the fretting-hand region, analyzes it, and follows the estimated chord timeline during playback and seeking. The original browser video/audio is preserved. Correct any segment's chord, download its timed six-string `.txt` arrangement, or print/save the chord sheet as PDF. The server deletes the uploaded media after processing; derived results remain in ignored `scratch/web_uploads` and old job folders are cleaned after 24 hours on startup.
 
 The experimental eight-class profile recognizes **G C D A E Em Am Dm** and supports corrections/export for all eight. It uses model 7, retained after the final comparison; the later model 8 is rejected. Model 7 gets 14/16 short teaching windows on the new Marty source but 9/16 on Good Guitarist, and regresses on the old C/G/D audit. These small, correlated checks do not establish arbitrary-video accuracy. See [current status and all failures](PROJECT_STATUS.md). The stronger C/G/D baseline remains available with `--model hybrid` and remains the command-line default.

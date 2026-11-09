@@ -1,0 +1,10 @@
+{
+  "name": "fret-video-tabs",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build_site.mjs",
+    "test": "node --test tests/browser.test.mjs"
+  },
+  "dependencies": { "onnxruntime-web": "1.23.2" },
+  "devDependencies": { "esbuild": "0.25.12" }
+}

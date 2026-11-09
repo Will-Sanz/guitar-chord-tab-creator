@@ -1,0 +1,38 @@
+[
+  {
+    "width": 3,
+    "height": 2,
+    "pixels_sha256": "cfd749066cccce07782d17b35ebe0b8db7b53166d4c1b20fb797a9c86f4f1330",
+    "tensor_sha256": "5f97d9b59958d1478fcaac9f1d989f1de75664008b531d95f7defbf844b81289"
+  },
+  {
+    "width": 91,
+    "height": 57,
+    "pixels_sha256": "e62f8c56ad22e53c3518fdffe5b46c209ccdf099321e8ac9f33062a2e44579ec",
+    "tensor_sha256": "1d60ddd6b8f51dba6309d2265ce15b164f6e78fc5637b3ff150ad912158e64ec"
+  },
+  {
+    "width": 224,
+    "height": 224,
+    "pixels_sha256": "9e432071101f90736e9919804eef265993a078bd54ce6c5dc9e935c120337e5a",
+    "tensor_sha256": "94bc727a1f38f98f02410c7a6215306854bfdd161f6aca3b6accc061fd6a0563"
+  },
+  {
+    "width": 301,
+    "height": 517,
+    "pixels_sha256": "5621b62a5131666279ee251c0c976abc0fab562b8b23a0b1aa3c3d32b07037de",
+    "tensor_sha256": "42a7d92491ea19a85900ee8e68acda4d0bbf0aea6cfcb1dbbf32ac804abb17aa"
+  },
+  {
+    "width": 640,
+    "height": 360,
+    "pixels_sha256": "f0d47c53e306f0821fb2e11c8cb40534e5095ea027f92d7ddeb8e4f12ea2c77a",
+    "tensor_sha256": "8bd947aebdf6e9af41feabd76b11e31a52e233334f10730386e8e411ce7c1f5b"
+  },
+  {
+    "width": 448,
+    "height": 223,
+    "pixels_sha256": "6381466e4b00cedde478c38063b7e68b1ba477587ca59b2bd1567faa8773d39b",
+    "tensor_sha256": "72ac1a8c4aadc093dbe4e1d7fb53e6f7145d3913c20975c8a178c4fa171c5707"
+  }
+]

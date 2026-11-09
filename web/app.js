@@ -10,6 +10,21 @@ async function request(url, options) {
   if (!response.ok) { let message; try { message = (await response.json()).error; } catch { message = 'Request failed'; } throw new Error(message); }
   return response;
 }
+const api = window.tabAPI || {
+  config: async () => (await request('/api/config')).json(),
+  async analyze(file, roi, progress) {
+    const response = await request(`/api/jobs?roi=${roi.join(',')}`, { method: 'POST', headers: { 'Content-Type': 'application/octet-stream', 'X-Tab-Request': '1' }, body: file });
+    jobID = (await response.json()).id;
+    while (true) {
+      const job = await (await request(`/api/jobs/${jobID}`)).json();
+      if (job.status === 'failed') throw new Error(job.error);
+      if (job.status === 'complete') return job.result;
+      progress(job.progress, job.status === 'queued' ? 'Waiting for the model…' : undefined);
+      await new Promise(resolve => setTimeout(resolve, 700));
+    }
+  },
+  export: async (segments, duration, title) => (await request(`/api/jobs/${jobID}/export`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Tab-Request': '1' }, body: JSON.stringify({ title, segments }) })).blob()
+};
 function tab(chord) {
   const shape = config.fingerings[chord];
   return ['e', 'B', 'G', 'D', 'A', 'E'].map((s, i) => `${s} |----${shape ? shape[5 - i] : '?'}----|`).join('\n');
@@ -88,17 +103,9 @@ $('analyze').addEventListener('click', async () => {
   if (!file || !roi || !Number.isFinite(video.duration) || video.duration > 600 || video.error) return;
   video.pause(); canvas.hidden = true;
   for (const id of ['analyze', 'file', 'select-hand', 'full-frame']) $(id).disabled = true;
-  $('progress').hidden = false; $('progress').removeAttribute('value'); status('Uploading your video…');
+  $('progress').hidden = false; $('progress').removeAttribute('value'); status('Preparing your video…');
   try {
-    const response = await request(`/api/jobs?roi=${roi.join(',')}`, { method: 'POST', headers: { 'Content-Type': 'application/octet-stream', 'X-Tab-Request': '1' }, body: file });
-    jobID = (await response.json()).id;
-    while (true) {
-      const job = await (await request(`/api/jobs/${jobID}`)).json();
-      if (job.status === 'failed') throw new Error(job.error);
-      if (job.status === 'complete') { result = job.result; break; }
-      $('progress').value = job.progress; status(job.status === 'queued' ? 'Waiting for the model…' : `Finding chord changes… ${Math.round(job.progress * 100)}%`);
-      await new Promise(resolve => setTimeout(resolve, 700));
-    }
+    result = await api.analyze(file, roi, (value, message) => { $('progress').value = value; status(message || `Finding chord changes… ${Math.round(value * 100)}%`); });
     segments = result.segments.map(s => ({ ...s })); renderSegments(); $('results').hidden = false;
     $('progress').value = 1; status('Tabs are ready. Press play to follow along.'); video.currentTime = 0;
     $('summary').textContent = `${segments.length} sections · ${result.duration.toFixed(1)}s video · ${result.processing_seconds.toFixed(1)}s processing · estimated chord changes, not strum timing`;
@@ -107,12 +114,12 @@ $('analyze').addEventListener('click', async () => {
 });
 $('download').addEventListener('click', async () => {
   try {
-    const response = await request(`/api/jobs/${jobID}/export`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Tab-Request': '1' }, body: JSON.stringify({ title: file.name, segments }) });
-    const url = URL.createObjectURL(await response.blob()), link = document.createElement('a'); link.href = url; link.download = file.name.replace(/\.[^.]+$/, '') + '-guitar-tabs.txt'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const blob = await api.export(segments, result.duration, file.name);
+    const url = URL.createObjectURL(blob), link = document.createElement('a'); link.href = url; link.download = file.name.replace(/\.[^.]+$/, '') + '-guitar-tabs.txt'; link.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
   } catch (error) { status(error.message, true); }
 });
 $('print').addEventListener('click', () => window.print());
 $('reset').addEventListener('click', () => { $('file').click(); });
-(async () => { try { config = await (await request('/api/config')).json(); $('vocabulary').textContent = config.labels.join(' · '); $('file').disabled = false; } catch (error) { status(error.message, true); } })();
+(async () => { try { config = await api.config(); $('vocabulary').textContent = config.labels.join(' · '); $('file').disabled = false; } catch (error) { status(error.message, true); } })();
 
 window.addEventListener('resize', () => { canvas.hidden = true; origin = null; });
