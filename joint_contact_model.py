@@ -43,7 +43,7 @@ def loss(logits, present, target, valid, contacts, contact_valid):
 
 
 def load_data(paths):
-    images, points, valid, contacts, contact_valid, rows, provenance = [], [], [], [], [], [], [], []
+    images, points, valid, contacts, contact_valid, rows, provenance = [], [], [], [], [], [], []
     for path in paths:
         path = Path(path); meta = json.loads((path / 'provenance.json').read_text())
         if sha256(path / 'inputs.npz') != meta['inputs_sha256'] or sha256(path / 'manifest.json') != meta['manifest_sha256']:
@@ -51,7 +51,10 @@ def load_data(paths):
         manifest = json.loads((path / 'manifest.json').read_text())
         with np.load(path / 'inputs.npz', allow_pickle=False) as z:
             arrays = [z[k] for k in ('images', 'points', 'valid', 'contacts', 'contact_valid')]
-        if any(len(a) != len(manifest) for a in arrays): raise ValueError('Mismatched annotation rows')
+        n=len(manifest)
+        if [a.shape for a in arrays] != [(n,128,128,3),(n,21,2),(n,21),(n,5),(n,5)]:raise ValueError('Mismatched annotation shapes')
+        if arrays[0].dtype != np.uint8 or arrays[2].dtype != bool or arrays[4].dtype != bool or not all(np.isfinite(a).all() for a in arrays):raise ValueError('Invalid joint/contact arrays')
+        if not np.isin(arrays[3],[0,1]).all():raise ValueError('Contact labels must be binary; missing labels need false masks')
         ids = [i for i, r in enumerate(manifest) if r['split'] != 'reserve']
         for output, values in zip((images, points, valid, contacts, contact_valid), arrays):output.append(values[ids])
         rows.extend(manifest[i] for i in ids); provenance.append(meta)

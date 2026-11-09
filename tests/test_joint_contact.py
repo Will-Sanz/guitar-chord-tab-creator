@@ -1,6 +1,9 @@
 import importlib.util
 import io
 import unittest
+import tempfile
+import json
+from pathlib import Path
 
 import numpy as np
 
@@ -8,6 +11,18 @@ from joint_contact_data import read_annotation, project, crop_hand
 
 
 class AnnotationTests(unittest.TestCase):
+    def test_loader_preserves_masks_and_excludes_reserved_rows(self):
+        from joint_contact_model import load_data
+        from supervised_model import sha256
+        with tempfile.TemporaryDirectory() as directory:
+            root=Path(directory)
+            np.savez_compressed(root/'inputs.npz',images=np.zeros((2,128,128,3),np.uint8),points=np.zeros((2,21,2),np.float32),valid=np.zeros((2,21),bool),contacts=np.zeros((2,5),np.float32),contact_valid=np.zeros((2,5),bool))
+            (root/'manifest.json').write_text(json.dumps([{'split':'train'},{'split':'reserve'}]))
+            (root/'provenance.json').write_text(json.dumps({'inputs_sha256':sha256(root/'inputs.npz'),'manifest_sha256':sha256(root/'manifest.json')}))
+            images,points,valid,contacts,known,rows,_=load_data([root])
+            self.assertEqual(images.shape,(1,128,128,3));self.assertFalse(valid.any());self.assertFalse(known.any());self.assertEqual(len(rows),1)
+
+
     def test_restricted_numpy_dictionary_reader_and_unknown_globals(self):
         points=np.zeros((21,4));points[:,-1]=1
         stream=io.BytesIO();np.save(stream,{'left':points})
@@ -33,6 +48,25 @@ class AnnotationTests(unittest.TestCase):
         recovered=np.c_[positions,np.ones(21)]@cv2.invertAffineTransform(matrix).T
         np.testing.assert_allclose(recovered,expected,atol=1e-5)
         self.assertIsNone(crop_hand(image,xy[:,:2],np.zeros(21)))
+
+
+@unittest.skipUnless(importlib.util.find_spec('mediapipe'),'Optional crop runtime')
+class RescueTests(unittest.TestCase):
+    def test_C_rescue_preserves_existing_C_scores_and_rejects_G_D_losses(self):
+        from pathlib import Path
+        import importlib.util
+        spec=importlib.util.spec_from_file_location('joint_contact_runner',Path('results/joint_contact_2026_11_09/run.py'))
+        runner=importlib.util.module_from_spec(spec);spec.loader.exec_module(runner)
+        rgb=np.array([[.1,.8,.1],[.1,.8,.1],[.1,.1,.8],[.51,.49,0]])
+        geometry=np.array([[.9,.05,.05],[.7,.2,.1],[.1,.1,.8],[.99,.01,0]])
+        protected,use=runner.rescue(rgb,geometry,[True]*4,.8)
+        self.assertEqual(protected.argmax(1).tolist(),[0,1,2,0])
+        np.testing.assert_array_equal(protected[-1],rgb[-1])
+        self.assertTrue(runner.guard([0,1,2,0],rgb.argmax(1),protected.argmax(1)))
+        unsafe,_=runner.rescue(rgb,geometry,[True]*4,.6)
+        self.assertFalse(runner.guard([0,1,2,0],rgb.argmax(1),unsafe.argmax(1)))
+        missing,_=runner.rescue(rgb,geometry,[False]*4,.4)
+        np.testing.assert_array_equal(missing,rgb)
 
 
 @unittest.skipUnless(importlib.util.find_spec('torch'),'Optional training environment')
