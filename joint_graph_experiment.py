@@ -61,7 +61,7 @@ def assets_check():
 
 def photo(row):
     from PIL import Image
-    p=Path('scratch/finger_fret_20261108/albert_data')/row['image']
+    p=Path('scratch/finger_fret_20261108')/('albert_extra'if row.get('raw_pack')=='supplemental'else'albert_data')/row['image']
     if sha256(p)!=row['image_sha256']:raise ValueError('Public photo changed')
     image=np.asarray(Image.open(p).convert('RGB'));x0,y0,x1,y1=row['crop']
     return prepare_rgb(image[y0:y1,x0:x1,::-1].copy())
