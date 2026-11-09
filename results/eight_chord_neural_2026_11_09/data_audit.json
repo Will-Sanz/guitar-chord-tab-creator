@@ -1,0 +1,49 @@
+{
+  "source_videos": 21,
+  "admitted_videos": 20,
+  "source_bytes": 1229785218,
+  "video7_excluded": "717 decoded frames but labels extend to frame890; five checked decoded frames exactly equal source13. Source containers differ.",
+  "video_sample_fields": 875,
+  "transition_guard_frames": 6,
+  "video_roi": [
+    0.65,
+    0.37,
+    0.97,
+    0.81
+  ],
+  "counts": {
+    "train": {
+      "C": 543,
+      "G": 475,
+      "Am": 252,
+      "unknown": 219,
+      "D": 364,
+      "A": 136,
+      "Dm": 140,
+      "E": 124,
+      "Em": 196
+    },
+    "development": {
+      "C": 76,
+      "G": 88,
+      "Am": 40,
+      "unknown": 68,
+      "D": 24,
+      "A": 8,
+      "Dm": 12,
+      "E": 4
+    }
+  },
+  "video_holds": {
+    "train": 139,
+    "development": 80
+  },
+  "missing_development_chords": [
+    "Em"
+  ],
+  "removed": {},
+  "media_receipt_sha256": "53de228cbd56d26edb83769d9a6b98a15804690a4d2ff7aead8a28d9efbc9bba",
+  "inputs_sha256": "9b7e289a6586e327447e548d4b7bea3ac0dbfba7247f67ace3c61e4ca3c62b60",
+  "rows_sha256": "5373ecde90046b6cc1c44d84acf662a1fabbd9740e9fb51603587deb074f99d6",
+  "limits": "Video player3 excluded from video training; public-photo person/near-duplicate overlap unresolved. Released boundaries are provisional; no Em in this video release. Supplementary Will Em check must remain separate. Not a broad blind-player evaluation."
+}

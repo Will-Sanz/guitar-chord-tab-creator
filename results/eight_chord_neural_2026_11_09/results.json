@@ -1,0 +1,1673 @@
+{
+  "frozen": {
+    "benchmarks": {
+      "video_development_frames": {
+        "n": 320,
+        "correct": 137,
+        "accuracy": 0.428125,
+        "macro_f1_present_chords": 0.2962161950812621,
+        "unknown_calls": 10,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            87,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            15,
+            28,
+            18,
+            0,
+            0,
+            0,
+            0,
+            10,
+            5
+          ],
+          [
+            1,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            2,
+            0,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            27,
+            1,
+            10,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            10,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            59,
+            7,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 87,
+            "total": 88,
+            "recall": 0.9886363636363636,
+            "f1": 0.5979381443298969
+          },
+          "C": {
+            "correct": 28,
+            "total": 76,
+            "recall": 0.3684210526315789,
+            "f1": 0.49557522123893805
+          },
+          "D": {
+            "correct": 18,
+            "total": 24,
+            "recall": 0.75,
+            "f1": 0.48
+          },
+          "A": {
+            "correct": 3,
+            "total": 8,
+            "recall": 0.375,
+            "f1": 0.5
+          },
+          "E": {
+            "correct": 0,
+            "total": 4,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 40,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 12,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 1,
+            "total": 68,
+            "recall": 0.014705882352941176,
+            "f1": 0.02564102564102564
+          }
+        },
+        "constant_class_accuracy": 0.275
+      },
+      "video_development_holds": {
+        "n": 80,
+        "correct": 36,
+        "accuracy": 0.45,
+        "macro_f1_present_chords": 0.3314278689532239,
+        "unknown_calls": 4,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            8,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            15,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 22,
+            "total": 22,
+            "recall": 1.0,
+            "f1": 0.6470588235294118
+          },
+          "C": {
+            "correct": 8,
+            "total": 19,
+            "recall": 0.42105263157894735,
+            "f1": 0.5517241379310345
+          },
+          "D": {
+            "correct": 5,
+            "total": 6,
+            "recall": 0.8333333333333334,
+            "f1": 0.45454545454545453
+          },
+          "A": {
+            "correct": 1,
+            "total": 2,
+            "recall": 0.5,
+            "f1": 0.6666666666666666
+          },
+          "E": {
+            "correct": 0,
+            "total": 1,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 10,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 17,
+            "recall": 0.0,
+            "f1": 0.0
+          }
+        },
+        "constant_class_accuracy": 0.275
+      },
+      "tutorial_filtered": {
+        "n": 15,
+        "correct": 8,
+        "accuracy": 0.5333333333333333,
+        "macro_f1_present_chords": 0.4583333333333333,
+        "unknown_calls": 0,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 3,
+            "total": 5,
+            "recall": 0.6,
+            "f1": 0.75
+          },
+          "C": {
+            "correct": 0,
+            "total": 5,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "D": {
+            "correct": 5,
+            "total": 5,
+            "recall": 1.0,
+            "f1": 0.625
+          },
+          "A": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          }
+        },
+        "constant_class_accuracy": 0.3333333333333333
+      },
+      "will_reused_frames": {
+        "n": 40,
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1_present_chords": 0.0,
+        "unknown_calls": 3,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            4,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 0,
+            "total": 13,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "C": {
+            "correct": 0,
+            "total": 13,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "D": {
+            "correct": 0,
+            "total": 14,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "A": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          }
+        },
+        "constant_class_accuracy": 0.35
+      }
+    },
+    "known_input_will_clips": {
+      "G": {
+        "samples": 10,
+        "correct_samples": 0,
+        "calls": {
+          "Am": 6,
+          "C": 1,
+          "unknown": 2,
+          "D": 1
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "chord": "Am"
+          },
+          {
+            "start": 1.0,
+            "end": 1.2,
+            "chord": "unknown"
+          },
+          {
+            "start": 1.2,
+            "end": 1.8,
+            "chord": "Am"
+          },
+          {
+            "start": 1.8,
+            "end": 2.0,
+            "chord": "unknown"
+          }
+        ]
+      },
+      "C": {
+        "samples": 11,
+        "correct_samples": 0,
+        "calls": {
+          "G": 8,
+          "Am": 1,
+          "Dm": 2
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.033333333333333,
+            "chord": "G"
+          }
+        ]
+      },
+      "D": {
+        "samples": 13,
+        "correct_samples": 0,
+        "calls": {
+          "Dm": 7,
+          "C": 5,
+          "unknown": 1
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.4,
+            "chord": "unknown"
+          },
+          {
+            "start": 0.4,
+            "end": 1.2,
+            "chord": "Dm"
+          },
+          {
+            "start": 1.2,
+            "end": 1.4,
+            "chord": "unknown"
+          },
+          {
+            "start": 1.4,
+            "end": 1.8,
+            "chord": "Dm"
+          },
+          {
+            "start": 1.8,
+            "end": 2.4666666666666663,
+            "chord": "C"
+          }
+        ]
+      },
+      "Em": {
+        "samples": 12,
+        "correct_samples": 5,
+        "calls": {
+          "Em": 5,
+          "C": 1,
+          "D": 3,
+          "unknown": 3
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.8,
+            "chord": "Em"
+          },
+          {
+            "start": 0.8,
+            "end": 1.6,
+            "chord": "D"
+          },
+          {
+            "start": 1.6,
+            "end": 2.2666666666666666,
+            "chord": "unknown"
+          }
+        ]
+      },
+      "Am": {
+        "samples": 11,
+        "correct_samples": 0,
+        "calls": {
+          "D": 6,
+          "Dm": 4,
+          "unknown": 1
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.8,
+            "chord": "D"
+          },
+          {
+            "start": 0.8,
+            "end": 1.2,
+            "chord": "Dm"
+          },
+          {
+            "start": 1.2,
+            "end": 1.4,
+            "chord": "unknown"
+          },
+          {
+            "start": 1.4,
+            "end": 1.8,
+            "chord": "Dm"
+          },
+          {
+            "start": 1.8,
+            "end": 2.0999999999999996,
+            "chord": "D"
+          }
+        ]
+      }
+    },
+    "seven_chord_readiness_target_passed": false,
+    "Em_in_primary_video_benchmark": false
+  },
+  "finetuned": {
+    "benchmarks": {
+      "video_development_frames": {
+        "n": 320,
+        "correct": 179,
+        "accuracy": 0.559375,
+        "macro_f1_present_chords": 0.3025569883658606,
+        "unknown_calls": 5,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            81,
+            1,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            69,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            24,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            36,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            11,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            18,
+            45,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 81,
+            "total": 88,
+            "recall": 0.9204545454545454,
+            "f1": 0.8571428571428571
+          },
+          "C": {
+            "correct": 69,
+            "total": 76,
+            "recall": 0.9078947368421053,
+            "f1": 0.700507614213198
+          },
+          "D": {
+            "correct": 24,
+            "total": 24,
+            "recall": 1.0,
+            "f1": 0.41739130434782606
+          },
+          "A": {
+            "correct": 0,
+            "total": 8,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 4,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 40,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 1,
+            "total": 12,
+            "recall": 0.08333333333333333,
+            "f1": 0.14285714285714285
+          },
+          "unknown": {
+            "correct": 4,
+            "total": 68,
+            "recall": 0.058823529411764705,
+            "f1": 0.1095890410958904
+          }
+        },
+        "constant_class_accuracy": 0.275
+      },
+      "video_development_holds": {
+        "n": 80,
+        "correct": 49,
+        "accuracy": 0.6125,
+        "macro_f1_present_chords": 0.3029640427599611,
+        "unknown_calls": 2,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            22,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            19,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 22,
+            "total": 22,
+            "recall": 1.0,
+            "f1": 0.9166666666666666
+          },
+          "C": {
+            "correct": 19,
+            "total": 19,
+            "recall": 1.0,
+            "f1": 0.7755102040816326
+          },
+          "D": {
+            "correct": 6,
+            "total": 6,
+            "recall": 1.0,
+            "f1": 0.42857142857142855
+          },
+          "A": {
+            "correct": 0,
+            "total": 2,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 1,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 10,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 3,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 2,
+            "total": 17,
+            "recall": 0.11764705882352941,
+            "f1": 0.21052631578947367
+          }
+        },
+        "constant_class_accuracy": 0.275
+      },
+      "tutorial_filtered": {
+        "n": 15,
+        "correct": 15,
+        "accuracy": 1.0,
+        "macro_f1_present_chords": 1.0,
+        "unknown_calls": 0,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 5,
+            "total": 5,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "C": {
+            "correct": 5,
+            "total": 5,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "D": {
+            "correct": 5,
+            "total": 5,
+            "recall": 1.0,
+            "f1": 1.0
+          },
+          "A": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          }
+        },
+        "constant_class_accuracy": 0.3333333333333333
+      },
+      "will_reused_frames": {
+        "n": 40,
+        "correct": 14,
+        "accuracy": 0.35,
+        "macro_f1_present_chords": 0.24561403508771928,
+        "unknown_calls": 3,
+        "labels": [
+          "G",
+          "C",
+          "D",
+          "A",
+          "E",
+          "Em",
+          "Am",
+          "Dm",
+          "unknown"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            7,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            6,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            14,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "per_class": {
+          "G": {
+            "correct": 0,
+            "total": 13,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "C": {
+            "correct": 0,
+            "total": 13,
+            "recall": 0.0,
+            "f1": 0.0
+          },
+          "D": {
+            "correct": 14,
+            "total": 14,
+            "recall": 1.0,
+            "f1": 0.7368421052631579
+          },
+          "A": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "E": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Em": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Am": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "Dm": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          },
+          "unknown": {
+            "correct": 0,
+            "total": 0,
+            "recall": null,
+            "f1": 0.0
+          }
+        },
+        "constant_class_accuracy": 0.35
+      }
+    },
+    "known_input_will_clips": {
+      "G": {
+        "samples": 10,
+        "correct_samples": 0,
+        "calls": {
+          "C": 4,
+          "Am": 4,
+          "D": 2
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "chord": "C"
+          },
+          {
+            "start": 1.0,
+            "end": 1.6,
+            "chord": "Am"
+          },
+          {
+            "start": 1.6,
+            "end": 2.0,
+            "chord": "D"
+          }
+        ]
+      },
+      "C": {
+        "samples": 11,
+        "correct_samples": 0,
+        "calls": {
+          "G": 11
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.033333333333333,
+            "chord": "G"
+          }
+        ]
+      },
+      "D": {
+        "samples": 13,
+        "correct_samples": 13,
+        "calls": {
+          "D": 13
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.4666666666666663,
+            "chord": "D"
+          }
+        ]
+      },
+      "Em": {
+        "samples": 12,
+        "correct_samples": 0,
+        "calls": {
+          "unknown": 1,
+          "G": 8,
+          "D": 3
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 0.2,
+            "chord": "unknown"
+          },
+          {
+            "start": 0.2,
+            "end": 2.2666666666666666,
+            "chord": "G"
+          }
+        ]
+      },
+      "Am": {
+        "samples": 11,
+        "correct_samples": 3,
+        "calls": {
+          "D": 8,
+          "Am": 3
+        },
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 1.0,
+            "chord": "D"
+          },
+          {
+            "start": 1.0,
+            "end": 1.8,
+            "chord": "Am"
+          },
+          {
+            "start": 1.8,
+            "end": 2.0999999999999996,
+            "chord": "D"
+          }
+        ]
+      }
+    },
+    "seven_chord_readiness_target_passed": false,
+    "Em_in_primary_video_benchmark": false
+  }
+}

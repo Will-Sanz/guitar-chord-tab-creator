@@ -1,0 +1,11 @@
+{
+  "checkpoints": {
+    "frozen.pt": "34ee837d85e2ebfa455a1485e211ccc19a934f1151250e074b35f548b61e91c6",
+    "finetuned.pt": "865c902d69f8349c43c0d5e3945011c7f1a765276e14feeb132a506be811ca7a"
+  },
+  "both_frozen_before_development_forward_passes": true,
+  "seconds": 94.1226079580374,
+  "code_sha256": "f6351bf68f9ae0ce0166ca0244367ff38f9810c414604e2810fdb0f65fdf4c1b",
+  "data_code_sha256": "037f8b064942410d8046c99a90efbba8e64e446237c3c1a4f54ff3006db41d3c",
+  "MPS_bit_identical_retraining_claimed": false
+}

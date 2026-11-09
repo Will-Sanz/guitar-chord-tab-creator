@@ -3,6 +3,7 @@ const $ = id => document.getElementById(id);
 const video = $('video'), canvas = $('crop'), context = canvas.getContext('2d');
 let config, file, objectURL, roi, origin, segments = [], result, jobID;
 const clock = t => `${Math.floor(t / 60).toString().padStart(2, '0')}:${Math.floor(t % 60).toString().padStart(2, '0')}`;
+const stamp = t => `${Math.floor(t / 60).toString().padStart(2, '0')}:${(t % 60).toFixed(1).padStart(4, '0')}`;
 function status(message, error = false) { $('status').textContent = message; $('status').classList.toggle('error', error); }
 async function request(url, options) {
   const response = await fetch(url, options);
@@ -27,10 +28,10 @@ function renderSegments() {
   $('segments').replaceChildren();
   segments.forEach((segment, index) => {
     const card = document.createElement('div'); card.className = 'segment'; card.dataset.chord = segment.chord;
-    const seek = document.createElement('button'); seek.textContent = `${clock(segment.start)} → ${clock(segment.end)}`;
+    const seek = document.createElement('button'); seek.textContent = `${stamp(segment.start)} → ${stamp(segment.end)}`;
     seek.setAttribute('aria-label', `Seek to ${segment.start.toFixed(2)} seconds`);
     seek.addEventListener('click', () => { video.currentTime = segment.start; current(); });
-    const select = document.createElement('select'); select.setAttribute('aria-label', `Chord at ${clock(segment.start)}`);
+    const select = document.createElement('select'); select.setAttribute('aria-label', `Chord at ${stamp(segment.start)}`);
     [...Object.keys(config.fingerings), 'unknown'].forEach(label => { const option = document.createElement('option'); option.value = label; option.textContent = label === 'unknown' ? 'Unrecognized' : label; select.append(option); });
     select.value = segment.chord;
     const hint = document.createElement('small'); hint.textContent = `${(segment.end - segment.start).toFixed(2)} seconds`;

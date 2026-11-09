@@ -1,0 +1,18 @@
+{
+  "frozen": {
+    "median_ms": 33.33631303394213,
+    "p95_ms": 44.31937473127618,
+    "fields": 10,
+    "warmup": 10,
+    "calls": 100,
+    "scope": "CPU preprocessing + neural inference, no video decoding or tab rendering"
+  },
+  "finetuned": {
+    "median_ms": 32.44087501661852,
+    "p95_ms": 39.4822985632345,
+    "fields": 10,
+    "warmup": 10,
+    "calls": 100,
+    "scope": "CPU preprocessing + neural inference, no video decoding or tab rendering"
+  }
+}
