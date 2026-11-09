@@ -1,0 +1,65 @@
+{
+  "frozen_utc": "2026-11-09T02:07:18.225892+00:00",
+  "selected": "finger_fret_spatial_2026_11_08",
+  "variants": [
+    "finger_fret_2026_11_08",
+    "finger_fret_refine_2026_11_08",
+    "finger_fret_named_2026_11_08",
+    "finger_fret_named_assignment_2026_11_08",
+    "finger_fret_full_2026_11_08",
+    "finger_fret_mobile_2026_11_08",
+    "finger_fret_spatial_2026_11_08"
+  ],
+  "named_candidates": [
+    {
+      "name": "finger_fret_named_2026_11_08",
+      "guard_passed": false,
+      "validation_C_recall": 0.6666666666666666,
+      "validation_target_macro_f1": 0.5823013415892673,
+      "validation_correct": 15,
+      "pose_sha256": "ebd5875289509d2ecf993ff28bcf4a31028582b480f0250cb1ddf821ecfda33b",
+      "head_sha256": "beb2731f4694e62ec270d5859271856bf02ce906dd1730fb8110594e677b4c30"
+    },
+    {
+      "name": "finger_fret_named_assignment_2026_11_08",
+      "guard_passed": false,
+      "validation_C_recall": 0.5,
+      "validation_target_macro_f1": 0.5365079365079365,
+      "validation_correct": 12,
+      "pose_sha256": "3013de5d24f8b59ab06028090e07d57d75ea334cd34836191a0f62e686e92051",
+      "head_sha256": "609c73d495683b38c374aff45aa168a3a831595181d3f4b5af4ffd1c6571ffae"
+    },
+    {
+      "name": "finger_fret_full_2026_11_08",
+      "guard_passed": false,
+      "validation_C_recall": 0.6666666666666666,
+      "validation_target_macro_f1": 0.6203703703703703,
+      "validation_correct": 18,
+      "pose_sha256": "fd39985bb38bb82d354c5a9b4db4e8dc027ad06a8b0c552066c56692d72e0cb9",
+      "head_sha256": "8e07f981cb33289bbb0d8bcf2ebbcc41f87f386b7ac9627a4adbeae66788af62"
+    },
+    {
+      "name": "finger_fret_mobile_2026_11_08",
+      "guard_passed": false,
+      "validation_C_recall": 0.0,
+      "validation_target_macro_f1": 0.1692307692307692,
+      "validation_correct": 9,
+      "pose_sha256": "028baecd32c81a6e5b72a60d2ad95ac6ebd8909dcc1dcc1fa0dd4d080a50947b",
+      "head_sha256": "c088a80678ac48c513348204460ebee704539a08af4891263aad82b901e12499"
+    },
+    {
+      "name": "finger_fret_spatial_2026_11_08",
+      "guard_passed": false,
+      "validation_C_recall": 0.6666666666666666,
+      "validation_target_macro_f1": 0.6383442265795206,
+      "validation_correct": 19,
+      "pose_sha256": "8e19681bb18bf30e0f1ab2a997cb122ce88842471168ffc7561653b7398ecdb4",
+      "head_sha256": "569fb9a62112cc9c9c697ed22bf0ce20ceb4a314d422b689aa3698311f319ffd"
+    }
+  ],
+  "head_threshold": 0.4,
+  "deployment_approved": false,
+  "test_scores_inspected_during_selection": false,
+  "criterion": "Named diagnostic: G/D validation guard, then C recall, then target macro F1 using predicted markers / annotated board references. If every guard fails, selected remains a rejected diagnostic, not a replacement model. Anonymous models are retained baselines.",
+  "after_freeze": "Score all variants; no model, head or threshold changes after inspection."
+}

@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "originals": 593,
+  "partitions": {
+    "train": 510,
+    "valid": 58,
+    "test": 25
+  },
+  "original_330_pixels_points_masks_and_records_unchanged": true,
+  "supplemental_training_only": 263,
+  "pose_only_missing_chord": 42,
+  "source_group_disjoint": true,
+  "person_disjoint_not_proven": true,
+  "inputs_sha256": "316346f3b1f9b4f2aa683f7a99f455dd87e08d78b7b5999bb0b5ad00a2e1a26e",
+  "manifest_sha256": "ba0acdd73b8dd3ffa93b8f6d4c52644d2b46035a01a0990dec3009b7c479ee52"
+}

@@ -155,6 +155,25 @@ class PointExtractionTests(unittest.TestCase):
 
 @unittest.skipUnless(importlib.util.find_spec('torch'), 'Optional training environment')
 class HeatmapTests(unittest.TestCase):
+    def test_named_checkpoint_reload_preserves_mobile_and_spatial_outputs(self):
+        import torch
+        from finger_fret_mobile import network as mobile_network, ARCHITECTURE as mobile_arch
+        from finger_fret_named import named_network, ARCHITECTURE, CHANNELS, NamedPredictor, infer
+        torch.set_num_threads(2)
+        image = np.zeros((1, 128, 128, 3), np.uint8)
+        with tempfile.TemporaryDirectory() as directory:
+            for factory, architecture, spatial in [(mobile_network, mobile_arch, False), (named_network, ARCHITECTURE, True)]:
+                model = factory(); model.spatial_objective = spatial
+                before = infer(model, image)
+                metadata = {'architecture': architecture, 'channels': list(CHANNELS), 'size': 128,
+                            'thresholds': [.3, .3, .3], 'fret_distance': 1, 'spatial_objective': spatial}
+                path = Path(directory) / 'model.pt'
+                torch.save({'metadata': metadata, 'state_dict': model.state_dict()}, path)
+                loaded = NamedPredictor(path); after = infer(loaded.model, image)
+                for a, b in zip(before, after): np.testing.assert_array_equal(a, b)
+                self.assertTrue(all(np.isfinite(a).all() for a in after))
+
+
     def test_spatial_loss_ignores_absent_markers_and_rewards_correct_location(self):
         import torch
         from finger_fret_named import spatial_loss, marker_maps
