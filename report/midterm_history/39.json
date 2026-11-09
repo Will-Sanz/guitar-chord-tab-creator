@@ -1,0 +1,7 @@
+{
+  "title": "39 · Ongoing experiment ledger",
+  "body": "# Ongoing experiment ledger\n\n## Required record for every new iteration\n\nPreserve the question/hypothesis, prior result motivating it, exact data/source/license and split identities, target semantics/masks, preprocessing/augmentation, architecture and initialization, loss/optimizer/seed/budgets, all candidates, validation selection, freeze before reused comparison, complete C/G/D and unknown denominators, component baselines/ablations, inference timing scope, every error/interruption, final accept/reject decision and immutable evidence links. Use a new result directory and a new numbered document tab. Never overwrite a previous checkpoint/result or conceal a failed/invalid attempt.\n\n## Current status\n\nHistorical tabs00–38 are generated from preserved repository evidence. The next iteration will be recorded separately after the history is verified in Google Docs. Its outcome is not yet known. No new user recordings or labels, automatic submissions, camera access or reserve evaluation is assumed.\n",
+  "sources": [],
+  "index": 39,
+  "historical_commit": "e6596acbcbd8791dd0f1cc31e5ef15bf91e666de"
+}

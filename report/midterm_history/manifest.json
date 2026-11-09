@@ -1,0 +1,399 @@
+{
+  "historical_commit": "e6596acbcbd8791dd0f1cc31e5ef15bf91e666de",
+  "entries": [
+    {
+      "index": 0,
+      "title": "00 \u00b7 Midterm report draft",
+      "sources": []
+    },
+    {
+      "index": 1,
+      "title": "01 \u00b7 Original landmark baseline",
+      "sources": [
+        "results/metrics.json"
+      ]
+    },
+    {
+      "index": 2,
+      "title": "02 \u00b7 Appearance fallback",
+      "sources": [
+        "results/appearance_metrics.json"
+      ]
+    },
+    {
+      "index": 3,
+      "title": "03 \u00b7 Matched-recording prototype",
+      "sources": [
+        "results/recorded/metrics.json",
+        "results/recorded_demo/evaluation.json"
+      ]
+    },
+    {
+      "index": 4,
+      "title": "04 \u00b7 First online transfer",
+      "sources": [
+        "results/online_pilot_v1/metrics.json"
+      ]
+    },
+    {
+      "index": 5,
+      "title": "05 \u00b7 Crop repair",
+      "sources": [
+        "results/online_pilot_v2/metrics.json"
+      ]
+    },
+    {
+      "index": 6,
+      "title": "06 \u00b7 Assisted perspective alignment",
+      "sources": [
+        "results/online_pilot_v3/README.md"
+      ]
+    },
+    {
+      "index": 7,
+      "title": "07 \u00b7 Invalid Phil data attempt",
+      "sources": [
+        "results/online_pilot_v4/README.md"
+      ]
+    },
+    {
+      "index": 8,
+      "title": "08 \u00b7 Balanced second instructor",
+      "sources": [
+        "results/online_pilot_v5/metrics.json"
+      ]
+    },
+    {
+      "index": 9,
+      "title": "09 \u00b7 HOG with nearest neighbors",
+      "sources": [
+        "results/online_pilot_v6/README.md"
+      ]
+    },
+    {
+      "index": 10,
+      "title": "10 \u00b7 HOG linear SVM",
+      "sources": [
+        "results/online_pilot_v6/README.md",
+        "results/linear_hog_diagnostic/metrics.json"
+      ]
+    },
+    {
+      "index": 11,
+      "title": "11 \u00b7 Landmark context test",
+      "sources": [
+        "results/landmark_context_diagnostic/README.md",
+        "results/landmark_video_diagnostic/metrics.json"
+      ]
+    },
+    {
+      "index": 12,
+      "title": "12 \u00b7 Frozen visual encoder",
+      "sources": [
+        "results/pretrained_visual_diagnostic/README.md"
+      ]
+    },
+    {
+      "index": 13,
+      "title": "13 \u00b7 Third instructor V7",
+      "sources": [
+        "results/online_pilot_v7/README.md"
+      ]
+    },
+    {
+      "index": 14,
+      "title": "14 \u00b7 Representation and code audit",
+      "sources": [
+        "MODEL_AUDIT.md",
+        "results/model_audit_diagnostics/README.md"
+      ]
+    },
+    {
+      "index": 15,
+      "title": "15 \u00b7 Audio and tuning diagnostics",
+      "sources": [
+        "results/audio_reference_diagnostic/README.md",
+        "results/audio_crosscheck.json",
+        "results/isolated_reference_tuning.json"
+      ]
+    },
+    {
+      "index": 16,
+      "title": "16 \u00b7 Frozen assignment joints",
+      "sources": [
+        "results/pose_checkpoint_diagnostic/README.md"
+      ]
+    },
+    {
+      "index": 17,
+      "title": "17 \u00b7 Supervised initial ladder",
+      "sources": [
+        "results/supervised_chords_v1/INITIAL_RESULT.md",
+        "results/supervised_chords_v1/PLAN.md",
+        "results/supervised_chords_v1/initial_external/metrics.json"
+      ]
+    },
+    {
+      "index": 18,
+      "title": "18 \u00b7 Supervised framing correction",
+      "sources": [
+        "results/supervised_chords_v1/README.md",
+        "results/supervised_chords_v1/LEDGER.md",
+        "results/supervised_chords_v1/CROP_CHANGES.md"
+      ]
+    },
+    {
+      "index": 19,
+      "title": "19 \u00b7 HF frozen-feature model",
+      "sources": [
+        "results/hf_chords_2026_11_08/README.md"
+      ]
+    },
+    {
+      "index": 20,
+      "title": "20 \u00b7 HF fine-tuned model",
+      "sources": [
+        "results/hf_chords_2026_11_08/README.md"
+      ]
+    },
+    {
+      "index": 21,
+      "title": "21 \u00b7 TA-guided model comparison",
+      "sources": [
+        "results/ta_feedback_2026_11_08/README.md",
+        "results/ta_feedback_2026_11_08/PLAN.md"
+      ]
+    },
+    {
+      "index": 22,
+      "title": "22 \u00b7 C audit and DINOv2",
+      "sources": [
+        "results/transformer_c_2026_11_08/README.md",
+        "results/transformer_c_2026_11_08/PLAN.md"
+      ]
+    },
+    {
+      "index": 23,
+      "title": "23 \u00b7 Geometry feasibility",
+      "sources": [
+        "results/finger_fret_progress_2026_11_08/README.md"
+      ]
+    },
+    {
+      "index": 24,
+      "title": "24 \u00b7 Anonymous U-Net128 random",
+      "sources": [
+        "results/finger_fret_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_2026_11_08/selection.json",
+        "results/finger_fret_2026_11_08/test_results.json",
+        "results/finger_fret_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 25,
+      "title": "25 \u00b7 Anonymous U-Net assignment",
+      "sources": [
+        "results/finger_fret_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_2026_11_08/selection.json",
+        "results/finger_fret_2026_11_08/test_results.json",
+        "results/finger_fret_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 26,
+      "title": "26 \u00b7 Anonymous U-Net256",
+      "sources": [
+        "results/finger_fret_refine_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_refine_2026_11_08/selection.json",
+        "results/finger_fret_refine_2026_11_08/test_results.json",
+        "results/finger_fret_refine_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 27,
+      "title": "27 \u00b7 Named fingers guitar init",
+      "sources": [
+        "results/finger_fret_named_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_named_2026_11_08/selection.json",
+        "results/finger_fret_named_2026_11_08/test_results.json",
+        "results/finger_fret_named_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 28,
+      "title": "28 \u00b7 Named assignment filters",
+      "sources": [
+        "results/finger_fret_named_assignment_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_named_assignment_2026_11_08/selection.json",
+        "results/finger_fret_named_assignment_2026_11_08/test_results.json",
+        "results/finger_fret_named_assignment_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 29,
+      "title": "29 \u00b7 Full public-photo U-Net",
+      "sources": [
+        "results/finger_fret_full_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_full_2026_11_08/selection.json",
+        "results/finger_fret_full_2026_11_08/test_results.json",
+        "results/finger_fret_full_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 30,
+      "title": "30 \u00b7 MobileNet U-Net",
+      "sources": [
+        "results/finger_fret_mobile_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_mobile_2026_11_08/selection.json",
+        "results/finger_fret_mobile_2026_11_08/test_results.json",
+        "results/finger_fret_mobile_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 31,
+      "title": "31 \u00b7 Single-location refinement",
+      "sources": [
+        "results/finger_fret_spatial_2026_11_08/PROTOCOL.md",
+        "results/finger_fret_spatial_2026_11_08/selection.json",
+        "results/finger_fret_spatial_2026_11_08/test_results.json",
+        "results/finger_fret_spatial_2026_11_08/existing_results.json"
+      ]
+    },
+    {
+      "index": 32,
+      "title": "32 \u00b7 Initial joint-contact pilot",
+      "sources": [
+        "results/joint_contact_2026_11_09/README.md",
+        "results/joint_contact_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 33,
+      "title": "33 \u00b7 Expanded joint-contact data",
+      "sources": [
+        "results/joint_contact_expanded_2026_11_09/README.md",
+        "results/joint_contact_expanded_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 34,
+      "title": "34 \u00b7 Fixed-field fallback",
+      "sources": [
+        "results/joint_contact_field_2026_11_09/README.md",
+        "results/joint_contact_field_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 35,
+      "title": "35 \u00b7 Public dataset access audit",
+      "sources": [
+        "results/public_geometry_sources_2026_11_09/README.md"
+      ]
+    },
+    {
+      "index": 36,
+      "title": "36 \u00b7 GuiFiR uniform relationships",
+      "sources": [
+        "results/guifir_geometry_2026_11_09/README.md",
+        "results/guifir_geometry_2026_11_09/PROTOCOL.md",
+        "results/guifir_geometry_2026_11_09/reused_results.json"
+      ]
+    },
+    {
+      "index": 37,
+      "title": "37 \u00b7 GuiFiR actual intervals",
+      "sources": [
+        "results/guifir_grid_geometry_2026_11_09/README.md",
+        "results/guifir_grid_geometry_2026_11_09/PROTOCOL.md",
+        "results/guifir_grid_geometry_2026_11_09/REPRODUCE.md"
+      ]
+    },
+    {
+      "index": 38,
+      "title": "38 \u00b7 TA advice and research",
+      "sources": []
+    },
+    {
+      "index": 39,
+      "title": "39 \u00b7 Ongoing experiment ledger",
+      "sources": []
+    }
+  ],
+  "source_sha256": {
+    "results/metrics.json": "30054031ea8b85d65c6b999cfafd398f73b862632f85c655e1ea5700f095a3c1",
+    "results/appearance_metrics.json": "32778403db873ae7faf4f920120a9378258a537e66c9297d57057744d884cd19",
+    "results/recorded/metrics.json": "6dc442d341b413a6ddda4c6169e86a3c7a4c802bd306126bbc82758b8e3936e5",
+    "results/recorded_demo/evaluation.json": "8ffb633ba3684c056e4756f2dbc9eafbefc954f7f6f2660f5d213ae061fd2146",
+    "results/online_pilot_v1/metrics.json": "78b6adbfdb6061ba58eaedbe82c6d364ef982fc2bcfa67613684a293fa38b8a4",
+    "results/online_pilot_v2/metrics.json": "a22e3beff19a1f9ba39600fb5a426703147cf87f5ee2f4ce508397f1d3c124eb",
+    "results/online_pilot_v3/README.md": "b853e4e9650cb3573023b4b929f1f7aac66861b18dc5ce6104242cbe4c34f2e7",
+    "results/online_pilot_v4/README.md": "a41273289a2ab8904b988300d420a7b8cb9df1f6f32102e7d89a68982c3c6f6e",
+    "results/online_pilot_v5/metrics.json": "bddb40de4b12f0ae9c3f16021e8b146aecf769f7c9fe802de07e5a5b48c18ea7",
+    "results/online_pilot_v6/README.md": "ed897676b87fc548d9bea7c985b3b70e2a03273f7569016be9a29440e2162a61",
+    "results/linear_hog_diagnostic/metrics.json": "aac0d35d9287156688e170ed78c1883b8b45b9860154091cfe1662881f23e323",
+    "results/landmark_context_diagnostic/README.md": "0416b65c36db16f7492ce233474098551bb3bdb6788d4981f4e2cda076f9ddaa",
+    "results/landmark_video_diagnostic/metrics.json": "70178a29550d64f76076c2ec5a6b5c8a39629e1d5f500f7d9a2d012f7f91a0f6",
+    "results/pretrained_visual_diagnostic/README.md": "610d6c7fd4f5e6b4cd758a674728cb9f4040508bc1098e6b1870c9720d07e1ad",
+    "results/online_pilot_v7/README.md": "b1358d73de9575c4e15ffe3d6de74902bc33ec83311e0e44c5e767b8163f52ed",
+    "MODEL_AUDIT.md": "19377a3ce6a2ced0d8df7f772b4b6eac72757e49b1733a342464251d5bb9c795",
+    "results/model_audit_diagnostics/README.md": "5c2313f55e1059df689cf10e6182e7acf6ba755cee2f4e11f23116f39827b98d",
+    "results/audio_reference_diagnostic/README.md": "9169fd29d98affa75ced2d78c6a9249ef01afee9842b31470b693565c55c3cbf",
+    "results/audio_crosscheck.json": "f12110ca29bd13c1ffda54d1d782714244c9d27eacb5e4f2010d164004b99895",
+    "results/isolated_reference_tuning.json": "ce5ba44a23e2766cdca47dde6c79f0e9e4ee090babe08b7e033eb1f66e678903",
+    "results/pose_checkpoint_diagnostic/README.md": "372cb45877f6339c755a7de513eb4d0c256a8350fae505a42a692f738b521cac",
+    "results/supervised_chords_v1/INITIAL_RESULT.md": "ffd3bb1834878aa8d5babb03b2dc519b730b14338e21cae75b83e13e728a0e78",
+    "results/supervised_chords_v1/PLAN.md": "016d6c77252265bf64e0bb5b79600a2278b5a3d586d1b12f3d5cd61cff7ff58d",
+    "results/supervised_chords_v1/initial_external/metrics.json": "eee53428f03e4eafa3318237f8a7561cb513325f651234fe8040878f8e4aec42",
+    "results/supervised_chords_v1/README.md": "d8a38edc32aaaf4c40ae4c96011964c5cc096369c8d4f6873678b08a004a52fd",
+    "results/supervised_chords_v1/LEDGER.md": "21916dd289405b2057de57c09f7a13f5dd972c659df58e5ab60932f45e1ab998",
+    "results/supervised_chords_v1/CROP_CHANGES.md": "4c0c274053f3d1b5396a26db28f19324396a8d293271546456292a2994eff297",
+    "results/hf_chords_2026_11_08/README.md": "ff639b34f6af9be24eeb7f2ce1a9a96468f69931e45902b7a76cddb6c4935bd9",
+    "results/ta_feedback_2026_11_08/README.md": "674121829023c0bfde26362606e44501ce72c012bad46f53740a14184f909122",
+    "results/ta_feedback_2026_11_08/PLAN.md": "64c1381a81b8110e0b4d0c666f5900d3c30de095361f524e768222628b5532e3",
+    "results/transformer_c_2026_11_08/README.md": "d9aae6daf82efec7c6c36d428403770572442f6cecdc8edb137d5e2d5e40d1e3",
+    "results/transformer_c_2026_11_08/PLAN.md": "062d304d5eeb5f13b4cada314b29a5f5d19efbae17e89c87490a23aadcbce9f9",
+    "results/finger_fret_progress_2026_11_08/README.md": "c4d2fc9208c6956c671bd6c58f0c0a3de46651312ed24b0cdc9dda0f52b18baf",
+    "results/finger_fret_2026_11_08/PROTOCOL.md": "5bc76cf13e12a6fd45604a1c254f857014e482a672eb66c7dc91fb4fd9c44537",
+    "results/finger_fret_2026_11_08/selection.json": "afb922ec0bdf4a58687930edddf4fadd1f8c4ef4550d90045ace7656bb712b95",
+    "results/finger_fret_2026_11_08/test_results.json": "c4d0bcc3afcd21970508ee5d0e47cc5bb7d0793d7eaef241a425c46187aef791",
+    "results/finger_fret_2026_11_08/existing_results.json": "b660de926cba3ea88b4d2c62fb68f91f0c10fbfbdace4261645d1447f1194ce4",
+    "results/finger_fret_refine_2026_11_08/PROTOCOL.md": "83f0599be05522b4ae1aeb6f6e16958046ea90ca10effe93b88e6f217ceac9fe",
+    "results/finger_fret_refine_2026_11_08/selection.json": "9f03dc8cb049d8367a4fe1d86936b859a2d1cb8a5e09a4d573079343743ea077",
+    "results/finger_fret_refine_2026_11_08/test_results.json": "91dd09bed7ecf90f72729e0dfcd98c9bd051affdb01dccfe46812b0c76140df2",
+    "results/finger_fret_refine_2026_11_08/existing_results.json": "9ba7d4f4b2b72cfc40dcb28ca790e2a202f1b92b88460e1359455857b7990030",
+    "results/finger_fret_named_2026_11_08/PROTOCOL.md": "395d0b6a02282c893f7e94c95d77a8f6aeb74bc76f65c8803da75ec97ed1b3c6",
+    "results/finger_fret_named_2026_11_08/selection.json": "f6d0e46aeaecf5ffae5b90d5d8195adbc71673b186ac1c8b2eb919e10315967d",
+    "results/finger_fret_named_2026_11_08/test_results.json": "c2b28a5e019f22c17867651e2e5033185be552356ab31a86ac1a8ab351563ad4",
+    "results/finger_fret_named_2026_11_08/existing_results.json": "fb9d6bfb923b248b280478e1a6c832fc6f38240fca08d2f4db82a2e25ee7b46c",
+    "results/finger_fret_named_assignment_2026_11_08/PROTOCOL.md": "519c263665565868a16fe5d0c62133153cf105d82722abea2c1530372d36022a",
+    "results/finger_fret_named_assignment_2026_11_08/selection.json": "137dfacf2a4426399371cae464e47b7fb868b8b8d10410c3c9e2bf19da28d592",
+    "results/finger_fret_named_assignment_2026_11_08/test_results.json": "0165c0dda0131946bc01fb2700aec689fbd1d8f9837507f5bc715b72a79322fd",
+    "results/finger_fret_named_assignment_2026_11_08/existing_results.json": "6e5951ce5516a7fac0d81181f12b00b4c8c273c35656bb874fadb282a29d7a14",
+    "results/finger_fret_full_2026_11_08/PROTOCOL.md": "a93ffbf5fc591752174645f471ef87017fa71085c1fb34dc4590c6658603f993",
+    "results/finger_fret_full_2026_11_08/selection.json": "ffaf1a37dae4b90fb5c92624100217b8ccecd884cf1188c25178d67ad2c94dc7",
+    "results/finger_fret_full_2026_11_08/test_results.json": "afe908db122faa19ef9257e617d276ef93efde06085b41eb566ced469f08f177",
+    "results/finger_fret_full_2026_11_08/existing_results.json": "0fd223a2e67340f323f5ed5239e6825a203512a2732b1d14a9e473f8e6afea97",
+    "results/finger_fret_mobile_2026_11_08/PROTOCOL.md": "5d49ec4aa0b89a2241402eb53236c477dcb8384a1a9109ba5b83729536b94563",
+    "results/finger_fret_mobile_2026_11_08/selection.json": "9b85df3301b75513a728603b3ba044da0829c485517d1942c29a21da5be4b051",
+    "results/finger_fret_mobile_2026_11_08/test_results.json": "0ee0dc885d3a1e95698958d0d2b0e50f2b702018197264e6f8696a4d8bc77c4f",
+    "results/finger_fret_mobile_2026_11_08/existing_results.json": "acc78535a7c79e9353e6601525ce8c69bdf65310e9aef86bd5f7ff4d8afac0c5",
+    "results/finger_fret_spatial_2026_11_08/PROTOCOL.md": "91c6b1b156f3b10c30c2ef21d6074679e2e290a7ddbb797bcea5ceaeec1b37bc",
+    "results/finger_fret_spatial_2026_11_08/selection.json": "e625f28610bf4f625dccdb455e4e940657d033bc2c61814d992cf9a9506fd006",
+    "results/finger_fret_spatial_2026_11_08/test_results.json": "6f582d3c2a3326c9c000950559e4043357da865fbad6ee0d808140081df1c6dd",
+    "results/finger_fret_spatial_2026_11_08/existing_results.json": "14800e71895713885dffb70123bc078988bef4f00d5d820e422d28204b972aa1",
+    "results/joint_contact_2026_11_09/README.md": "a57efbbff5fdc2bc594d5e1dde261550db3669b8565c69c6d14f5832b1055326",
+    "results/joint_contact_2026_11_09/PROTOCOL.md": "1704cc9472bf1226f54d028bf1935ca1c3c19ca3e15c93e8d09e46a9d9a1316d",
+    "results/joint_contact_expanded_2026_11_09/README.md": "d787abd89ce62af554a2577dd2ac41b1f1adb0efdb84407008ae61bfdc43dca4",
+    "results/joint_contact_expanded_2026_11_09/PROTOCOL.md": "01ea918aeb38878e2e71ba2f78d3b0c25efdf8ec6b331363628fb4cfb59e19cd",
+    "results/joint_contact_field_2026_11_09/README.md": "7bff0cddb7224810c648e12d48317ef0fd9947bad5f6a021a16a515c0399699a",
+    "results/joint_contact_field_2026_11_09/PROTOCOL.md": "74d6c95d6e28e884498bffdcf207f21704c71a73e1ac9986ae8c995bf15391d9",
+    "results/public_geometry_sources_2026_11_09/README.md": "a67bb15312c36a39ab01f9e672ff3229361e3b0897a5d054d4d785f820cffc23",
+    "results/guifir_geometry_2026_11_09/README.md": "b453ece5b7429407e332fd7eaf5682a3634db2c48b583d7f0f9c604f6b57b76b",
+    "results/guifir_geometry_2026_11_09/PROTOCOL.md": "b2d5a1f1678e4ad22a162ea512f5a9ca2f41bb5ed9864ec606a727e68385b92a",
+    "results/guifir_geometry_2026_11_09/reused_results.json": "be975921c58f56e6b67ae6c3e5c20b1a3a6f3947a172ba261f66ebf958ac1707",
+    "results/guifir_grid_geometry_2026_11_09/README.md": "d5f403037442fbb28d9d50267188792a3aaf66e53c22acc2e4c05291696b7d8c",
+    "results/guifir_grid_geometry_2026_11_09/PROTOCOL.md": "6823812f7f87a7b9059cafaa49be59b927a81f3e5e7e7ce033791f0c3b79c635",
+    "results/guifir_grid_geometry_2026_11_09/REPRODUCE.md": "232e81d69e6aa7cc3e72d9101cf86b3cf2a75c6862e7cbfee8df8393219ab871"
+  },
+  "doc_id": "1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q"
+}
