@@ -1,6 +1,6 @@
 # Joint/contact data search and C improvement test
 
-**No safe C improvement was found.** Two complementary public releases were acquired and used to train a 21-joint/five-finger-contact U-Net. Expanded training improves joint error and contact F1 against the small pilot, but contact classification still fails a trivial baseline. The raw chord models lose G/D successes. Both validation-selected C corrections are disabled; the app keeps the existing RGB model. Identical combined scores below are baseline fallback, not a new-model gain.
+**No safe C improvement was found.** Two complementary public releases were acquired and used to train a 21-joint/five-finger-contact U-Net. Expanded training improves joint error and contact F1 against the small pilot, but contact classification still fails a trivial baseline. The raw chord models lose G/D successes. Both validation-selected C corrections are disabled; the existing RGB reference is retained and app defaults are unchanged. Identical combined scores below are baseline fallback, not a new-model gain.
 
 ## The data we found and actually used
 
