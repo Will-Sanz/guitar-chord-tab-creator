@@ -1,0 +1,252 @@
+{
+  "frames": 25,
+  "pose": {
+    "fingers": {
+      "tp": 67,
+      "fp": 23,
+      "fn": 10,
+      "precision": 0.7444444444444445,
+      "recall": 0.8701298701298701,
+      "f1": 0.8023952095808383
+    },
+    "strings": {
+      "tp": 124,
+      "fp": 21,
+      "fn": 6,
+      "precision": 0.8551724137931035,
+      "recall": 0.9538461538461539,
+      "f1": 0.9018181818181819
+    },
+    "frets": {
+      "tp": 132,
+      "fp": 1,
+      "fn": 5,
+      "precision": 0.9924812030075187,
+      "recall": 0.9635036496350365,
+      "f1": 0.9777777777777777
+    },
+    "anonymous_finger_locations": {
+      "tp": 70,
+      "fp": 20,
+      "fn": 7,
+      "precision": 0.7777777777777778,
+      "recall": 0.9090909090909091,
+      "f1": 0.8383233532934131
+    },
+    "identified_fingers_quarter_string_gap": {
+      "tp": 21,
+      "fp": 49,
+      "fn": 42,
+      "precision": 0.3,
+      "recall": 0.3333333333333333,
+      "f1": 0.3157894736842105,
+      "scorable_frames": 19
+    },
+    "all_six_identified_strings": {
+      "correct_frames": 19,
+      "scorable_frames": 19,
+      "recall": 1.0
+    }
+  },
+  "chords": {
+    "annotated_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          1,
+          0,
+          18
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 1,
+          "total": 1,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "G": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "D": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown": {
+          "correct": 18,
+          "total": 20,
+          "recall": 0.9,
+          "f1": 0.9473684210526315
+        }
+      },
+      "target_macro_f1": 0.8222222222222223,
+      "target_correct": 5,
+      "target_total": 5,
+      "target_coverage": 1.0,
+      "geometry_available": 24,
+      "frames": 25
+    },
+    "predicted_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          1,
+          7,
+          0,
+          12
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 1,
+          "total": 1,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "G": {
+          "correct": 0,
+          "total": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "D": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown": {
+          "correct": 12,
+          "total": 20,
+          "recall": 0.6,
+          "f1": 0.7272727272727273
+        }
+      },
+      "target_macro_f1": 0.5,
+      "target_correct": 3,
+      "target_total": 5,
+      "target_coverage": 0.8,
+      "geometry_available": 24,
+      "frames": 25
+    },
+    "predicted_points_predicted_references": {
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          6,
+          0,
+          11
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 1,
+          "total": 1,
+          "recall": 1.0,
+          "f1": 0.3333333333333333
+        },
+        "G": {
+          "correct": 0,
+          "total": 2,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "D": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown": {
+          "correct": 11,
+          "total": 20,
+          "recall": 0.55,
+          "f1": 0.6875
+        }
+      },
+      "target_macro_f1": 0.4444444444444444,
+      "target_correct": 3,
+      "target_total": 5,
+      "target_coverage": 0.8,
+      "geometry_available": 23,
+      "frames": 25
+    }
+  },
+  "warning": "Same 25 scene-grouped photos; C1/G2/D2 targets, unknown people. Row identities are provisional; contacts are unverified."
+}

@@ -1,0 +1,240 @@
+{
+  "pose_sha256": "fd39985bb38bb82d354c5a9b4db4e8dc027ad06a8b0c552066c56692d72e0cb9",
+  "head_sha256": "8e07f981cb33289bbb0d8bcf2ebbcc41f87f386b7ac9627a4adbeae66788af62",
+  "selected_pose_epoch": 10,
+  "validation_pose": {
+    "fingers": {
+      "tp": 134,
+      "fp": 54,
+      "fn": 50,
+      "precision": 0.7127659574468085,
+      "recall": 0.7282608695652174,
+      "f1": 0.7204301075268817
+    },
+    "strings": {
+      "tp": 294,
+      "fp": 46,
+      "fn": 44,
+      "precision": 0.8647058823529412,
+      "recall": 0.8698224852071006,
+      "f1": 0.8672566371681416
+    },
+    "frets": {
+      "tp": 249,
+      "fp": 12,
+      "fn": 39,
+      "precision": 0.9540229885057471,
+      "recall": 0.8645833333333334,
+      "f1": 0.907103825136612
+    }
+  },
+  "validation_chords": {
+    "annotated_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          9,
+          0
+        ],
+        [
+          6,
+          3,
+          0,
+          25
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 6,
+          "total": 6,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "G": {
+          "correct": 9,
+          "total": 9,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "D": {
+          "correct": 9,
+          "total": 9,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown": {
+          "correct": 25,
+          "total": 34,
+          "recall": 0.7352941176470589,
+          "f1": 0.847457627118644
+        }
+      },
+      "target_macro_f1": 0.8412698412698413,
+      "target_correct": 24,
+      "target_total": 24,
+      "target_coverage": 1.0,
+      "geometry_available": 58,
+      "frames": 58
+    },
+    "predicted_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          4,
+          0,
+          0,
+          2
+        ],
+        [
+          0,
+          8,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          6,
+          3
+        ],
+        [
+          8,
+          7,
+          1,
+          18
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 4,
+          "total": 6,
+          "recall": 0.6666666666666666,
+          "f1": 0.4444444444444444
+        },
+        "G": {
+          "correct": 8,
+          "total": 9,
+          "recall": 0.8888888888888888,
+          "f1": 0.6666666666666666
+        },
+        "D": {
+          "correct": 6,
+          "total": 9,
+          "recall": 0.6666666666666666,
+          "f1": 0.75
+        },
+        "unknown": {
+          "correct": 18,
+          "total": 34,
+          "recall": 0.5294117647058824,
+          "f1": 0.6206896551724138
+        }
+      },
+      "target_macro_f1": 0.6203703703703703,
+      "target_correct": 18,
+      "target_total": 24,
+      "target_coverage": 0.75,
+      "geometry_available": 56,
+      "frames": 58
+    },
+    "predicted_points_predicted_references": {
+      "confusion_matrix": [
+        [
+          3,
+          0,
+          0,
+          3
+        ],
+        [
+          0,
+          7,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          6,
+          2
+        ],
+        [
+          7,
+          3,
+          1,
+          23
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5,
+          "f1": 0.35294117647058826
+        },
+        "G": {
+          "correct": 7,
+          "total": 9,
+          "recall": 0.7777777777777778,
+          "f1": 0.7368421052631579
+        },
+        "D": {
+          "correct": 6,
+          "total": 9,
+          "recall": 0.6666666666666666,
+          "f1": 0.75
+        },
+        "unknown": {
+          "correct": 23,
+          "total": 34,
+          "recall": 0.6764705882352942,
+          "f1": 0.71875
+        }
+      },
+      "target_macro_f1": 0.6132610939112487,
+      "target_correct": 16,
+      "target_total": 24,
+      "target_coverage": 0.7083333333333334,
+      "geometry_available": 47,
+      "frames": 58
+    }
+  },
+  "head_guard_passed": false,
+  "validation_G_D_floors": {
+    "G": 0.2222222222222222,
+    "D": 0.8888888888888888
+  },
+  "head_training_originals": 455,
+  "head_training_views": 1941,
+  "test_scores_inspected_during_selection": false,
+  "code_sha256": "087ba8be8cfa49aa68e5fec613070609185296f547c080f884b280627021d0f1"
+}

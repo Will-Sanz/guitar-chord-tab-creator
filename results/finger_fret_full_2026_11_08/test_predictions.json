@@ -1,0 +1,977 @@
+[
+  {
+    "image": "0/image17.jpg",
+    "truth": "C",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8145884275436401,
+      0.001068591489456594,
+      0.001344927935861051,
+      0.18299810588359833
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "truth": "D",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.003582581179216504,
+      5.5931886890903115e-05,
+      0.9878485202789307,
+      0.008512874133884907
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "truth": "D",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.00041334229172207415,
+      6.0965750890318304e-05,
+      0.996046245098114,
+      0.003479370381683111
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.15645340085029602,
+      0.29449787735939026,
+      0.0005077099776826799,
+      0.5485410094261169
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.19494003057479858,
+      0.15915942192077637,
+      0.0006560086621902883,
+      0.6452444791793823
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.2656996250152588,
+      0.09654100239276886,
+      0.0003474741824902594,
+      0.6374119520187378
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.28055018186569214,
+      0.09697354584932327,
+      0.0008083698921836913,
+      0.6216679215431213
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0018851251807063818,
+      0.0070221615023911,
+      2.9749413442914374e-05,
+      0.9910629987716675
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.002990246983245015,
+      0.17291317880153656,
+      4.379599431558745e-06,
+      0.8240922689437866
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "truth": "G",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.10604087263345718,
+      0.8310387134552002,
+      0.002154094399884343,
+      0.060766205191612244
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "truth": "G",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.0003863530291710049,
+      0.9650075435638428,
+      3.927370926248841e-05,
+      0.034566979855298996
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.02778749354183674,
+      0.3086645007133484,
+      0.08319910615682602,
+      0.5803489089012146
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.01372662466019392,
+      0.6096864938735962,
+      0.0006941736792214215,
+      0.3758927583694458
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.020641306415200233,
+      0.25942832231521606,
+      0.2473420798778534,
+      0.47258830070495605
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.03446786850690842,
+      0.32086384296417236,
+      0.0042905802838504314,
+      0.6403777599334717
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.5626229047775269,
+      0.0004232778446748853,
+      0.08236049860715866,
+      0.35459327697753906
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.24498096108436584,
+      0.2507270574569702,
+      0.0033890751656144857,
+      0.5009029507637024
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.1110764890909195,
+      0.07357975840568542,
+      0.0424356572329998,
+      0.772908091545105
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      0.13585837185382843,
+      0.045660797506570816,
+      0.005247015506029129,
+      0.8132338523864746
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.20875471830368042,
+      0.3483702540397644,
+      0.0021813316270709038,
+      0.4406936466693878
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.09863697737455368,
+      0.19727449119091034,
+      0.008055267855525017,
+      0.696033239364624
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.29156461358070374,
+      0.05212659016251564,
+      0.006563858594745398,
+      0.6497448682785034
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.31499183177948,
+      0.018665961921215057,
+      0.013120575807988644,
+      0.6532216668128967
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.021383948624134064,
+      0.007976556196808815,
+      0.0005044079734943807,
+      0.9701350927352905
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.05240095034241676,
+      0.013670621439814568,
+      0.006468719337135553,
+      0.927459716796875
+    ]
+  },
+  {
+    "image": "0/image17.jpg",
+    "truth": "C",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8130367994308472,
+      0.0014373728772625327,
+      0.0011773750884458423,
+      0.18434849381446838
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "truth": "D",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.0031507282983511686,
+      4.3862793972948566e-05,
+      0.9891197681427002,
+      0.007685583550482988
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "truth": "D",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.0037096829619258642,
+      0.003978487569838762,
+      0.9634761214256287,
+      0.028835712000727654
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.0008629952208139002,
+      0.9801477193832397,
+      2.1366160581237637e-05,
+      0.01896793395280838
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.23724360764026642,
+      0.14735668897628784,
+      0.00038229397614486516,
+      0.6150173544883728
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.003962413407862186,
+      0.0038377626333385706,
+      0.02779439091682434,
+      0.9644054770469666
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.03190994635224342,
+      0.9245829582214355,
+      7.370138337137178e-05,
+      0.043433450162410736
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.008891010656952858,
+      0.0023359174374490976,
+      0.00010401416511740535,
+      0.9886690974235535
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0004323424946051091,
+      0.02278943359851837,
+      5.015154783905018e-06,
+      0.9767731428146362
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "truth": "G",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.894146203994751,
+      0.09071429818868637,
+      0.0007860318874008954,
+      0.014353512786328793
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "truth": "G",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.22595472633838654,
+      0.023829374462366104,
+      0.08330219984054565,
+      0.666913628578186
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.021034495905041695,
+      0.40247124433517456,
+      0.07222200185060501,
+      0.5042722821235657
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.011268392205238342,
+      0.7185066342353821,
+      0.000626630149781704,
+      0.2695983648300171
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.09000273793935776,
+      0.638510525226593,
+      0.0741681158542633,
+      0.19731855392456055
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0076071592047810555,
+      0.010198641568422318,
+      0.03979312628507614,
+      0.942401111125946
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.4735255241394043,
+      0.0024295204784721136,
+      0.009671281091868877,
+      0.5143736600875854
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.2209976762533188,
+      0.016671741381287575,
+      0.00011396638728911057,
+      0.7622166275978088
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.004041803069412708,
+      0.886166512966156,
+      0.0015097757568582892,
+      0.10828199982643127
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      0.13585837185382843,
+      0.045660797506570816,
+      0.005247015506029129,
+      0.8132338523864746
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.025711217895150185,
+      0.8338929414749146,
+      0.00021461991127580404,
+      0.14018116891384125
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.3042709231376648,
+      0.23521313071250916,
+      2.2635285858996212e-05,
+      0.4604933261871338
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.2766910791397095,
+      0.04307454451918602,
+      0.008086396381258965,
+      0.6721479296684265
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.3513505160808563,
+      0.020759617909789085,
+      0.012015890330076218,
+      0.6158739924430847
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8743237853050232,
+      0.00044497009366750717,
+      0.00024977955035865307,
+      0.12498152256011963
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.13569742441177368,
+      0.8122206926345825,
+      0.019647521898150444,
+      0.03243440389633179
+    ]
+  },
+  {
+    "image": "0/image17.jpg",
+    "truth": "C",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8290606141090393,
+      0.0010060543427243829,
+      0.0030949136707931757,
+      0.16683845221996307
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "truth": "D",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.0019608347211033106,
+      2.9886685297242366e-05,
+      0.9924536347389221,
+      0.005555745679885149
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "truth": "D",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.003952100407332182,
+      0.004360867664217949,
+      0.9560677409172058,
+      0.03561924397945404
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.001094097038730979,
+      0.9769611954689026,
+      3.4526834497228265e-05,
+      0.0219102893024683
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      0.13585837185382843,
+      0.045660797506570816,
+      0.005247015506029129,
+      0.8132338523864746
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.00010193059279117733,
+      0.00017463239782955498,
+      0.013714286498725414,
+      0.9860091805458069
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.04022960737347603,
+      0.9112566709518433,
+      0.00010482659126864746,
+      0.04840895161032677
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.003559167729690671,
+      0.0005011996254324913,
+      4.06855542678386e-05,
+      0.9958989024162292
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.00031548322294838727,
+      0.014956548810005188,
+      4.1463276829745155e-06,
+      0.9847238063812256
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "truth": "G",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.9271331429481506,
+      0.05785355344414711,
+      0.000513009843416512,
+      0.0145002705976367
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "truth": "G",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.19559767842292786,
+      0.015769558027386665,
+      0.17216889560222626,
+      0.6164638996124268
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.02085902914404869,
+      0.38251063227653503,
+      0.08319782465696335,
+      0.513432502746582
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.00014068141172174364,
+      0.9734212756156921,
+      4.451963377505308e-06,
+      0.02643362246453762
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.10176964849233627,
+      0.6109604239463806,
+      0.10665920376777649,
+      0.18061073124408722
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.007674913853406906,
+      0.006494073662906885,
+      0.07862690836191177,
+      0.9072040915489197
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.43924999237060547,
+      0.0018256535986438394,
+      0.006572613026946783,
+      0.5523516535758972
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.15708184242248535,
+      0.003900308394804597,
+      0.011216146871447563,
+      0.8278017044067383
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.001895417459309101,
+      0.936775803565979,
+      0.00024435657542198896,
+      0.06108447536826134
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.9310312271118164,
+      0.003562858561053872,
+      0.002270578173920512,
+      0.06313535571098328
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      0.13585837185382843,
+      0.045660797506570816,
+      0.005247015506029129,
+      0.8132338523864746
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.6236284971237183,
+      0.008386010304093361,
+      1.1183014066773467e-05,
+      0.36797425150871277
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.2728056013584137,
+      0.038961999118328094,
+      0.010670158080756664,
+      0.6775622367858887
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.3303432762622833,
+      0.018810179084539413,
+      0.02420996129512787,
+      0.6266365647315979
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8842994570732117,
+      0.0006755822105333209,
+      0.00033502531005069613,
+      0.1146898865699768
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.2343425750732422,
+      0.6669182181358337,
+      0.055051617324352264,
+      0.043687619268894196
+    ]
+  }
+]

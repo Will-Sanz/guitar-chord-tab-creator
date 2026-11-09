@@ -2,7 +2,7 @@
 
 Proposed direction, November 8, 2026. Initial scope: visible open C/G/D fingerings, standard tuning, no capo, no barre chords, a fixed camera with the nut and first five frets available for calibration. The new output is **which finger contacts which string in which fret interval**. A separate decoder turns that structure into a chord estimate. Images supply localization evidence; room appearance and whole-image embeddings do not enter the chord decoder.
 
-The first deliverable is a manually annotated geometry feasibility test, followed by an assignment-derived U-Net trained on guitar joints and contacts. Board calibration is manual initially and automated after its geometry is validated. This is a new plan, not a trained or measured improvement.
+**Progress update:** the [geometry feasibility test and public-marker prototypes have now been run](results/finger_fret_progress_2026_11_08/README.md). On 593 public annotated photos, assignment-derived and pretrained-encoder U-Nets were trained to localize four finger markers and board references. This is not yet the proposed 21-joint/contact model. Board tracking works on 7/8 closeup transfers, but exact contact mapping remains unverified. External tutorial C improves 1/10→5/10 while G/D regress; Will C stays 0/13. No model is promoted. The design below records the intended complete system and its unmet gates.
 
 ## Why we are changing direction
 
@@ -106,6 +106,6 @@ Old Jo/Megan/Will/HF sets remain exposed regression diagnostics. MB and GuiFiR r
 
 ## Deliverables and boundaries
 
-Create a project-local hand/contact module, a fretboard geometry module and an integrated decoder/evaluator; reuse the existing video, timestamp, output, transform and latest-frame utilities. Save a new annotation protocol, module-level overlays, predicted contact records, independent metric recalculation and runtime logs. Preserve the old models and reports. No new implementation, training, camera activation or slide edits are part of this planning change.
+Create a project-local hand/contact module, a fretboard geometry module and an integrated decoder/evaluator; reuse the existing video, timestamp, output, transform and latest-frame utilities. Save a new annotation protocol, module-level overlays, predicted contact records, independent metric recalculation and runtime logs. Preserve the old models and reports. The original planning change did not implement or train this system. Subsequent authorized component experiments are linked above; live capture, verified contact training and deployment remain uncompleted.
 
 The working demonstration should visibly show the skeleton, calibrated strings/frets, inferred contacts and why the chord is accepted or unknown. Geometry rules are the first semantic baseline. A learned classifier over that structure, automatic board landmarks or a temporal transformer are later experiments only when a measured failure justifies them.

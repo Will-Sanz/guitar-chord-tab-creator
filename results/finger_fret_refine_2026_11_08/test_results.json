@@ -1,0 +1,245 @@
+{
+  "frames": 25,
+  "pose": {
+    "fingers": {
+      "tp": 67,
+      "fp": 11,
+      "fn": 10,
+      "precision": 0.8589743589743589,
+      "recall": 0.8701298701298701,
+      "f1": 0.864516129032258
+    },
+    "frets": {
+      "tp": 132,
+      "fp": 2,
+      "fn": 5,
+      "precision": 0.9850746268656716,
+      "recall": 0.9635036496350365,
+      "f1": 0.974169741697417
+    },
+    "strings": {
+      "tp": 117,
+      "fp": 4,
+      "fn": 13,
+      "precision": 0.9669421487603306,
+      "recall": 0.9,
+      "f1": 0.9322709163346613
+    },
+    "fingers_quarter_string_gap": {
+      "tp": 25,
+      "fp": 35,
+      "fn": 38,
+      "precision": 0.4166666666666667,
+      "recall": 0.3968253968253968,
+      "f1": 0.4065040650406504,
+      "scorable_frames": 19,
+      "warning": "Localization only, on photos with six annotated string references; not press accuracy."
+    },
+    "all_six_strings": {
+      "correct_frames": 11,
+      "scorable_frames": 19,
+      "recall": 0.5789473684210527
+    }
+  },
+  "chords": {
+    "annotated_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          19
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 0,
+          "total": 1,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "G": {
+          "correct": 1,
+          "total": 2,
+          "recall": 0.5,
+          "f1": 0.5
+        },
+        "D": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "unknown": {
+          "correct": 19,
+          "total": 20,
+          "recall": 0.95,
+          "f1": 0.926829268292683
+        }
+      },
+      "target_macro_f1": 0.5,
+      "target_correct": 3,
+      "target_total": 5,
+      "target_coverage": 0.6,
+      "geometry_available": 19,
+      "frames": 25
+    },
+    "predicted_points_annotated_references": {
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          17
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 1,
+          "total": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "G": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "D": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 0.8
+        },
+        "unknown": {
+          "correct": 17,
+          "total": 20,
+          "recall": 0.85,
+          "f1": 0.918918918918919
+        }
+      },
+      "target_macro_f1": 0.8222222222222223,
+      "target_correct": 5,
+      "target_total": 5,
+      "target_coverage": 1.0,
+      "geometry_available": 18,
+      "frames": 25
+    },
+    "predicted_points_predicted_references_with_supplied_order": {
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          20
+        ]
+      ],
+      "labels": [
+        "C",
+        "G",
+        "D",
+        "unknown"
+      ],
+      "per_class": {
+        "C": {
+          "correct": 1,
+          "total": 1,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "G": {
+          "correct": 2,
+          "total": 2,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "D": {
+          "correct": 1,
+          "total": 2,
+          "recall": 0.5,
+          "f1": 0.6666666666666666
+        },
+        "unknown": {
+          "correct": 20,
+          "total": 20,
+          "recall": 1.0,
+          "f1": 0.975609756097561
+        }
+      },
+      "target_macro_f1": 0.8888888888888888,
+      "target_correct": 4,
+      "target_total": 5,
+      "target_coverage": 0.8,
+      "geometry_available": 10,
+      "frames": 25
+    }
+  },
+  "warning": "Same small scene-grouped test; targets only C1/G2/D2, not sufficient for a per-class deployment claim."
+}

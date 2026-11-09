@@ -1,0 +1,11 @@
+{
+  "pose_sha256": "9b70ef285925ca711fc26ae153072ee9ee9609e2073c8bff7c2d71172ed9aac7",
+  "semantic_head_sha256": "786d9691200042489ec2c21ccab2d3e8c718ada03e23f2d880611b685c5f65cc",
+  "pose_code_sha256": "46e55b65555d221dd0e99ceed1a2ebdb83538e8c47c728e3167349871da2d83c",
+  "geometry_code_sha256": "c81cb326d83e08988131a2fc06c64c6f105fa533185f745d7335b207fa789b21",
+  "chord_code_sha256": "d8e984b8d4d8c97f9830d7d2d4272c0cb27fbd58de1f8e8852ed6da721a4c7bc",
+  "runner_sha256": "53b1581e48d82819b1ba13bae8d96a2308ff16af48e8af175af0e15a3172ae2b",
+  "parameters": 488416,
+  "numpy": "2.2.6",
+  "opencv": "5.0.0"
+}

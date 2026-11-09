@@ -1,0 +1,11 @@
+{
+  "iterations": 100,
+  "warmup": 10,
+  "median_ms": 21.31456253118813,
+  "p95_ms": 27.49170832685195,
+  "threads": 4,
+  "torch": "2.14.1",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "includes": "Grayscale, board tracking/RANSAC, ROI conversion/letterbox, named U-Net, subpixel markers, semantic features/head and physical candidate mapping",
+  "excludes": "Camera/video capture, hand detection, calibration startup and temporal smoothing; not capture-to-decision latency."
+}

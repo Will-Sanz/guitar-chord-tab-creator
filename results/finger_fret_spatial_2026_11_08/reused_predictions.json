@@ -1,0 +1,3291 @@
+[
+  {
+    "frame_id": "f0030_v0",
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.9205097556114197,
+      6.451085937442258e-05,
+      0.0007630664040334523,
+      0.07866264134645462
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.03662368282675743,
+      0.26348984241485596,
+      0.6998864412307739
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0031_v0",
+    "hold_id": "jo_bywater_C01",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.9188488125801086,
+      7.006918167462572e-05,
+      0.0008300369954667985,
+      0.0802510604262352
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.14926032721996307,
+      0.13091817498207092,
+      0.7198214530944824
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0032_v0",
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.926815927028656,
+      7.073863525874913e-05,
+      0.0002871175529435277,
+      0.07282622903585434
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.08331423252820969,
+      0.019734099507331848,
+      0.8969516754150391
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0033_v0",
+    "hold_id": "jo_bywater_C02",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.9288829565048218,
+      6.868455238873139e-05,
+      0.0002738258335739374,
+      0.070774607360363
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.023628586903214455,
+      0.06997424364089966,
+      0.9063971638679504
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0034_v0",
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.8879230618476868,
+      0.00010271854989696294,
+      0.0016464728396385908,
+      0.11032774299383163
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.5657249093055725,
+      0.2027982920408249,
+      0.2314767837524414
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0035_v0",
+    "hold_id": "jo_bywater_C03",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.9095640182495117,
+      6.682353705400601e-05,
+      0.0011506208684295416,
+      0.08921849727630615
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.28345686197280884,
+      0.2422618716955185,
+      0.4742812514305115
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0036_v0",
+    "hold_id": "jo_bywater_C04",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.935771644115448,
+      4.783037365996279e-05,
+      0.00032328051747754216,
+      0.06385718286037445
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.08964761346578598,
+      0.25135108828544617,
+      0.6590012907981873
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0037_v0",
+    "hold_id": "jo_bywater_C04",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.9371726512908936,
+      5.095483720651828e-05,
+      0.0002640399616211653,
+      0.06251247227191925
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.046379417181015015,
+      0.2171856164932251,
+      0.7364349365234375
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0038_v0",
+    "hold_id": "jo_bywater_C05",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.8917048573493958,
+      7.771151285851374e-05,
+      0.0017592967487871647,
+      0.10645818710327148
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.19374404847621918,
+      0.154275044798851,
+      0.6519808769226074
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0039_v0",
+    "hold_id": "jo_bywater_C05",
+    "instructor_id": "jo_bywater",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.8859439492225647,
+      7.456411549355835e-05,
+      0.002100847428664565,
+      0.1118806004524231
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.1262238472700119,
+      0.2612522542476654,
+      0.6125239133834839
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0040_v0",
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0014873590553179383,
+      2.4549592126277275e-05,
+      0.9939126372337341,
+      0.004575526341795921
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0003577347961254418,
+      0.006982422899454832,
+      0.992659866809845
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0041_v0",
+    "hold_id": "jo_bywater_D01",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0015622514765709639,
+      2.9401671781670302e-05,
+      0.9931160807609558,
+      0.005292331334203482
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.00031996998586691916,
+      0.025818854570388794,
+      0.9738611578941345
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0042_v0",
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.002261051209643483,
+      7.11730244802311e-05,
+      0.9889523386955261,
+      0.00871542189270258
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.00023453397443518043,
+      0.02294158563017845,
+      0.9768238663673401
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0043_v0",
+    "hold_id": "jo_bywater_D02",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0020809778943657875,
+      4.3779884435934946e-05,
+      0.9910082221031189,
+      0.006867086049169302
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.00012554637214634567,
+      0.005811199080199003,
+      0.9940633177757263
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0044_v0",
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.002471641171723604,
+      6.181604840094224e-05,
+      0.9886338710784912,
+      0.008832563646137714
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0003838344709947705,
+      0.010606532916426659,
+      0.9890096783638
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0045_v0",
+    "hold_id": "jo_bywater_D03",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.001750377006828785,
+      4.745913247461431e-05,
+      0.9915095567703247,
+      0.006692634895443916
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0022992303129285574,
+      0.005731560755521059,
+      0.9919691681861877
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0046_v0",
+    "hold_id": "jo_bywater_D04",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.003228265093639493,
+      3.848196138278581e-05,
+      0.988283097743988,
+      0.008450241759419441
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.001160595566034317,
+      0.004533200990408659,
+      0.9943061470985413
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0047_v0",
+    "hold_id": "jo_bywater_D04",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.002641650615260005,
+      4.115033516427502e-05,
+      0.9891601204872131,
+      0.008157034404575825
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.000428568891948089,
+      0.001983008813112974,
+      0.9975883960723877
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0048_v0",
+    "hold_id": "jo_bywater_D05",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.002970180008560419,
+      9.72154302871786e-05,
+      0.9847438931465149,
+      0.012188722379505634
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.10726507753133774,
+      0.015802161768078804,
+      0.8769327402114868
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0049_v0",
+    "hold_id": "jo_bywater_D05",
+    "instructor_id": "jo_bywater",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0019605481065809727,
+      4.896709288004786e-05,
+      0.9905143976211548,
+      0.007476124446839094
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.12547901272773743,
+      0.001833986840210855,
+      0.872687041759491
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0050_v0",
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.003087613731622696,
+      0.9139132499694824,
+      3.074051346629858e-05,
+      0.08296828716993332
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.009031476452946663,
+      0.8312421441078186,
+      0.1597263514995575
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0051_v0",
+    "hold_id": "jo_bywater_G01",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0018034669337794185,
+      0.9378038644790649,
+      1.6732634321670048e-05,
+      0.06037581339478493
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.02928239479660988,
+      0.32216691970825195,
+      0.6485507488250732
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0052_v0",
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0038195555098354816,
+      0.9098567366600037,
+      2.7988897272734903e-05,
+      0.08629573881626129
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.012519772164523602,
+      0.923845112323761,
+      0.06363506615161896
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0053_v0",
+    "hold_id": "jo_bywater_G02",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.002966476371511817,
+      0.9242772459983826,
+      2.376920383539982e-05,
+      0.07273255288600922
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.003137399675324559,
+      0.9852482080459595,
+      0.01161445863544941
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0054_v0",
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.022760659456253052,
+      0.031917259097099304,
+      0.5294545888900757,
+      0.41586747765541077
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0027718916535377502,
+      0.957944393157959,
+      0.039283692836761475
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0055_v0",
+    "hold_id": "jo_bywater_G03",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.017082393169403076,
+      0.027231309562921524,
+      0.5978794097900391,
+      0.357806921005249
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.016370683908462524,
+      0.8532739877700806,
+      0.13035531342029572
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0056_v0",
+    "hold_id": "jo_bywater_G04",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.002384917577728629,
+      0.9322510957717896,
+      2.32460970437387e-05,
+      0.06534074991941452
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.21711355447769165,
+      0.4942847788333893,
+      0.2886016070842743
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0057_v0",
+    "hold_id": "jo_bywater_G04",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0036288946866989136,
+      0.9020327925682068,
+      6.906106136739254e-05,
+      0.09426920115947723
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.055517058819532394,
+      0.8579405546188354,
+      0.08654238283634186
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0058_v0",
+    "hold_id": "jo_bywater_G05",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0006063884939067066,
+      0.9832947254180908,
+      2.1680941699742107e-06,
+      0.016096843406558037
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.22121360898017883,
+      0.7468536496162415,
+      0.03193274885416031
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0059_v0",
+    "hold_id": "jo_bywater_G05",
+    "instructor_id": "jo_bywater",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0007619675016030669,
+      0.9762564897537231,
+      4.972010174242314e-06,
+      0.022976502776145935
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9632604122161865,
+      0.01307816430926323,
+      0.023661427199840546
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0060_v0",
+    "hold_id": "megan_lesle_C01",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      3.506084613036364e-05,
+      0.9935542345046997,
+      6.818159477006702e-07,
+      0.006410039495676756
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007796703837811947,
+      0.9921051263809204,
+      9.820542618399486e-05
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0061_v0",
+    "hold_id": "megan_lesle_C01",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.00504808034747839,
+      0.9424964785575867,
+      9.619427873985842e-05,
+      0.05235930532217026
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0010207637678831816,
+      0.9988409876823425,
+      0.00013827122165821493
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0062_v0",
+    "hold_id": "megan_lesle_C02",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      6.591140845557675e-05,
+      0.989436149597168,
+      2.137988985850825e-06,
+      0.01049579307436943
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.03749416023492813,
+      0.9622243046760559,
+      0.00028149542049504817
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0063_v0",
+    "hold_id": "megan_lesle_C02",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.024045411497354507,
+      0.9758510589599609,
+      0.00010357174323871732
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0064_v0",
+    "hold_id": "megan_lesle_C03",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0007391697727143764,
+      0.9990962743759155,
+      0.00016460218466818333
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0065_v0",
+    "hold_id": "megan_lesle_C03",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.011605041101574898,
+      0.9879112243652344,
+      0.0004838341847062111
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0066_v0",
+    "hold_id": "megan_lesle_C04",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.04343726113438606,
+      0.9241484999656677,
+      0.032414257526397705
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0067_v0",
+    "hold_id": "megan_lesle_C04",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0001275050890399143,
+      0.9833042621612549,
+      1.0130359441973269e-05,
+      0.016558174043893814
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.08176346868276596,
+      0.906126856803894,
+      0.012109623290598392
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0068_v0",
+    "hold_id": "megan_lesle_C05",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.015197338536381721,
+      0.8468570113182068,
+      0.00026928563602268696,
+      0.1376764178276062
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.026061315089464188,
+      0.9716578722000122,
+      0.0022808320354670286
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0069_v0",
+    "hold_id": "megan_lesle_C05",
+    "instructor_id": "megan_lesle",
+    "chord": "C",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.010990624316036701,
+      0.8861181735992432,
+      0.00012829186744056642,
+      0.10276293754577637
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007861878722906113,
+      0.9903528094291687,
+      0.0017853077733889222
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0070_v0",
+    "hold_id": "megan_lesle_D01",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      8.852633618516847e-05,
+      6.969125388422981e-05,
+      0.9998418092727661
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0071_v0",
+    "hold_id": "megan_lesle_D01",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      1.2460128345992416e-05,
+      3.561298944987357e-05,
+      0.999951958656311
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0072_v0",
+    "hold_id": "megan_lesle_D02",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.009050620719790459,
+      0.0016979514621198177,
+      0.989251434803009
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0073_v0",
+    "hold_id": "megan_lesle_D02",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.011902829632163048,
+      0.005694309249520302,
+      0.9129873514175415,
+      0.06941556930541992
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.015229682438075542,
+      0.004748413804918528,
+      0.9800218939781189
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0074_v0",
+    "hold_id": "megan_lesle_D03",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.08281365036964417,
+      0.003826748114079237,
+      0.6666397452354431,
+      0.24671992659568787
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0008340139174833894,
+      0.0008510171319358051,
+      0.9983149766921997
+    ],
+    "finger_markers": 2,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0075_v0",
+    "hold_id": "megan_lesle_D03",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.003974920604377985,
+      0.006562235299497843,
+      0.9894629120826721
+    ],
+    "finger_markers": 2,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0076_v0",
+    "hold_id": "megan_lesle_D04",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0032547235023230314,
+      0.0016700935084372759,
+      0.9770431518554688,
+      0.01803208701312542
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0002796381013467908,
+      0.0016427879454568028,
+      0.9980775117874146
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0077_v0",
+    "hold_id": "megan_lesle_D04",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0029290763195604086,
+      0.0011891841422766447,
+      0.9803624749183655,
+      0.015519281849265099
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0001456643658457324,
+      0.010931341908872128,
+      0.9889230728149414
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0078_v0",
+    "hold_id": "megan_lesle_D05",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0006554084829986095,
+      0.0001283537712879479,
+      0.9992161989212036
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0079_v0",
+    "hold_id": "megan_lesle_D05",
+    "instructor_id": "megan_lesle",
+    "chord": "D",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.00016835775750223547,
+      0.0001335115812253207,
+      0.9996981620788574
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0080_v0",
+    "hold_id": "megan_lesle_G01",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.00021391306654550135,
+      0.9873753786087036,
+      2.1356634078983916e-06,
+      0.012408625334501266
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.003547494765371084,
+      0.9962934851646423,
+      0.00015902405721135437
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0081_v0",
+    "hold_id": "megan_lesle_G01",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      2.844092159648426e-05,
+      0.9888516068458557,
+      0.00017835843027569354,
+      0.010941664688289165
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0027864384464919567,
+      0.9971875548362732,
+      2.599101935629733e-05
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0082_v0",
+    "hold_id": "megan_lesle_G02",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.07847635447978973,
+      0.9204472303390503,
+      0.0010763822356238961
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0083_v0",
+    "hold_id": "megan_lesle_G02",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.005597597453743219,
+      0.9922216534614563,
+      0.0021807702723890543
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0084_v0",
+    "hold_id": "megan_lesle_G03",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      2.9655117032234557e-05,
+      0.9967568516731262,
+      1.8710622384787712e-08,
+      0.0032134288921952248
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.004539515823125839,
+      0.995408833026886,
+      5.164939648238942e-05
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0085_v0",
+    "hold_id": "megan_lesle_G03",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0003100871108472347,
+      0.9840072989463806,
+      1.3040713611189858e-06,
+      0.015681350603699684
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0024146304931491613,
+      0.9972322583198547,
+      0.00035309529630467296
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0086_v0",
+    "hold_id": "megan_lesle_G04",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      6.22462757746689e-05,
+      0.9896636605262756,
+      2.2616254682361614e-06,
+      0.010271754115819931
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.011996476911008358,
+      0.9878597855567932,
+      0.00014380567881744355
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0087_v0",
+    "hold_id": "megan_lesle_G04",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.040744323283433914,
+      0.957503080368042,
+      0.0017525635194033384
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0088_v0",
+    "hold_id": "megan_lesle_G05",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.00805038120597601,
+      0.9915807843208313,
+      0.0003687707067001611
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0089_v0",
+    "hold_id": "megan_lesle_G05",
+    "instructor_id": "megan_lesle",
+    "chord": "G",
+    "split": "external",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.4090995788574219,
+      0.5905902981758118,
+      0.0003100590838585049
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0162_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0010188370943069458,
+      0.3936626613140106,
+      0.30325135588645935,
+      0.3020670711994171
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.06370969116687775,
+      0.9269391894340515,
+      0.009351031854748726
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0163_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0009717721841298044,
+      0.6256386041641235,
+      0.12495353817939758,
+      0.2484360784292221
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.013711902312934399,
+      0.9825807213783264,
+      0.0037074268329888582
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0164_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0005392041057348251,
+      0.16852693259716034,
+      0.7156307697296143,
+      0.11530310660600662
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.0031396395061165094,
+      0.9845986366271973,
+      0.012261809781193733
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0165_v0",
+    "hold_id": "secondary_G_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0012311702594161034,
+      0.5290974974632263,
+      0.24483761191368103,
+      0.22483377158641815
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007644792553037405,
+      0.968639075756073,
+      0.02371625043451786
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0166_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0007776799029670656,
+      0.5595847368240356,
+      0.24784018099308014,
+      0.1917974203824997
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.054432179778814316,
+      0.9181113243103027,
+      0.027456479147076607
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0167_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.29860469698905945,
+      0.45974433422088623,
+      0.22643913328647614,
+      0.015211867168545723
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.11693732440471649,
+      0.40898388624191284,
+      0.47407880425453186
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0168_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.00020202985615469515,
+      0.09757909923791885,
+      0.8400424718856812,
+      0.06217639520764351
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.014953582547605038,
+      0.37471649050712585,
+      0.6103299260139465
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0169_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.046347640454769135,
+      0.0009971166728064418,
+      0.9519010782241821,
+      0.0007541939266957343
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.31840381026268005,
+      0.5332349538803101,
+      0.14836125075817108
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0170_v0",
+    "hold_id": "secondary_G_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.0007400719332508743,
+      0.04879974201321602,
+      0.874028205871582,
+      0.07643202692270279
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.07527147978544235,
+      0.8725659251213074,
+      0.052162665873765945
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0171_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0007271881331689656,
+      0.40335574746131897,
+      0.3961005210876465,
+      0.19981658458709717
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.06002166494727135,
+      0.9081507921218872,
+      0.03182753920555115
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0172_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.0007459836779162288,
+      0.6972054839134216,
+      0.1352945864200592,
+      0.16675397753715515
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.041384581476449966,
+      0.9459477663040161,
+      0.012667670845985413
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "f0173_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0011002824176102877,
+      0.34197038412094116,
+      0.39996764063835144,
+      0.2569616436958313
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007494725752621889,
+      0.9896181225776672,
+      0.0028871602844446898
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "f0174_v0",
+    "hold_id": "secondary_G_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "G",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.049627866595983505,
+      0.5231120586395264,
+      0.4251241683959961,
+      0.002135937800630927
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.012050935998558998,
+      0.8130365014076233,
+      0.17491257190704346
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0175_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.012724117375910282,
+      0.013923159800469875,
+      0.9733527302742004
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0176_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0043656048364937305,
+      0.026185153052210808,
+      0.9694492220878601
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0177_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0009431716753169894,
+      0.013049818575382233,
+      0.9860069751739502
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0178_v0",
+    "hold_id": "secondary_C_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.003855789080262184,
+      0.13418462872505188,
+      0.8619595766067505
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0179_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.08766227215528488,
+      0.009354869835078716,
+      0.9029828906059265
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0180_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.10017697513103485,
+      0.021846935153007507,
+      0.8779760599136353
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0181_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.022857556119561195,
+      0.02194490097463131,
+      0.9551975727081299
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0182_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.004831277299672365,
+      0.1716928780078888,
+      0.8234758973121643
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0183_v0",
+    "hold_id": "secondary_C_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0011173670645803213,
+      0.1287388950586319,
+      0.8701437711715698
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0184_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0011834834003821015,
+      0.32875198125839233,
+      0.6700645685195923
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0185_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.04056394100189209,
+      0.9330335855484009,
+      0.026402577757835388
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0186_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.22054113447666168,
+      0.7261279225349426,
+      0.0533309243619442
+    ],
+    "finger_markers": 4,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "f0187_v0",
+    "hold_id": "secondary_C_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "C",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.07359110563993454,
+      0.8941571116447449,
+      0.03225182369351387
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0188_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.1541644185781479,
+      0.8432043790817261,
+      0.0005667587975040078,
+      0.0020644820760935545
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0016033923020586371,
+      0.01039101742208004,
+      0.9880055785179138
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0189_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.22551420331001282,
+      0.7718937397003174,
+      0.0003901751770172268,
+      0.002201890805736184
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0007960829534567893,
+      0.009509851224720478,
+      0.9896940588951111
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0190_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.3548536002635956,
+      0.01856812834739685,
+      0.061219993978738785,
+      0.5653582215309143
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.007264637853950262,
+      0.04766549915075302,
+      0.9450698494911194
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0191_v0",
+    "hold_id": "secondary_D_strum1",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0011342171346768737,
+      0.09559524804353714,
+      0.9032704830169678
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0192_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      0.3278852701187134,
+      0.6697201728820801,
+      0.0006310426397249103,
+      0.001763516804203391
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0015483452007174492,
+      0.034415218979120255,
+      0.9640364050865173
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0193_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.057113245129585266,
+      0.13685576617717743,
+      0.8060309886932373
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0194_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.31806495785713196,
+      0.00034458909067325294,
+      0.03818153589963913,
+      0.6434089541435242
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.06083626672625542,
+      0.10141004621982574,
+      0.8377537131309509
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0195_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.002097704680636525,
+      0.10486183315515518,
+      0.8930404782295227
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0196_v0",
+    "hold_id": "secondary_D_strum2",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0012548888335004449,
+      0.014396424405276775,
+      0.984348714351654
+    ],
+    "finger_markers": 4,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "f0197_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.04977327585220337,
+      0.07173601537942886,
+      0.6700218319892883,
+      0.2084689736366272
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.022872786968946457,
+      0.13490676879882812,
+      0.8422204256057739
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0198_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.3338695466518402,
+      0.000393193302443251,
+      0.03704412654042244,
+      0.6286931037902832
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.030054938048124313,
+      0.10475198179483414,
+      0.8651931285858154
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0199_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.27239349484443665,
+      0.0018514846451580524,
+      0.026942668482661247,
+      0.6988123655319214
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.003909877967089415,
+      0.4760660231113434,
+      0.5200240612030029
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0200_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.31817805767059326,
+      0.002039857441559434,
+      0.031347617506980896,
+      0.6484345197677612
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.008472256362438202,
+      0.3559996485710144,
+      0.635528028011322
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "f0201_v0",
+    "hold_id": "secondary_D_strum3",
+    "instructor_id": "will_sanz",
+    "chord": "D",
+    "split": "secondary",
+    "geometry_available": true,
+    "prediction": "unknown",
+    "probabilities": [
+      0.4235965609550476,
+      0.000813328952062875,
+      0.06993566453456879,
+      0.5056544542312622
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0134339714422822,
+      0.1929546296596527,
+      0.793611466884613
+    ],
+    "finger_markers": 4,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "hf_0_v0",
+    "hold_id": "hf_C124_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.000778390618506819,
+      1.3790078801090289e-10,
+      0.9991918206214905,
+      2.9780198019579984e-05
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.7459654211997986,
+      0.002121415687724948,
+      0.2519131898880005
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "hf_1_v0",
+    "hold_id": "hf_C139_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      2.6211157091893256e-05,
+      4.897072747311881e-10,
+      0.9999128580093384,
+      6.096753349993378e-05
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      2.9505260954465484e-06,
+      0.6773544549942017,
+      0.32264256477355957
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "hf_2_v0",
+    "hold_id": "hf_C143_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007425645366311073,
+      0.8237717747688293,
+      0.16880251467227936
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_3_v0",
+    "hold_id": "hf_C28_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9968400001525879,
+      0.0030305013060569763,
+      0.00012951198732480407
+    ],
+    "finger_markers": 3,
+    "string_markers": 1
+  },
+  {
+    "frame_id": "hf_4_v0",
+    "hold_id": "hf_C29_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9924201369285583,
+      0.006695239804685116,
+      0.0008845959091559052
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_5_v0",
+    "hold_id": "hf_C31_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.8778929114341736,
+      0.08442637324333191,
+      0.037680741399526596
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_6_v0",
+    "hold_id": "hf_C41_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.998484194278717,
+      0.0012793656205758452,
+      0.00023650903312955052
+    ],
+    "finger_markers": 2,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_7_v0",
+    "hold_id": "hf_C45_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9404239654541016,
+      0.04724478721618652,
+      0.012331225909292698
+    ],
+    "finger_markers": 3,
+    "string_markers": 0
+  },
+  {
+    "frame_id": "hf_8_v0",
+    "hold_id": "hf_C48_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9927381873130798,
+      0.006478183902800083,
+      0.0007837242446839809
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_9_v0",
+    "hold_id": "hf_C62_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "C",
+    "probabilities": [
+      0.6787400245666504,
+      6.808608759456547e-06,
+      0.0009665262186899781,
+      0.3202866315841675
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9971591234207153,
+      1.568092375237029e-05,
+      0.0028251572512090206
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_10_v0",
+    "hold_id": "hf_C63_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9957841038703918,
+      7.429319521179423e-05,
+      0.00414154352620244
+    ],
+    "finger_markers": 3,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_11_v0",
+    "hold_id": "hf_C66_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9964485168457031,
+      0.00011349569831509143,
+      0.0034379963763058186
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_12_v0",
+    "hold_id": "hf_C74_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9873360991477966,
+      0.004087341018021107,
+      0.008576513268053532
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_13_v0",
+    "hold_id": "hf_C77_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "C",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9859455227851868,
+      0.005437941290438175,
+      0.008616541512310505
+    ],
+    "finger_markers": 3,
+    "string_markers": 0
+  },
+  {
+    "frame_id": "hf_14_v0",
+    "hold_id": "hf_D103_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.9489454030990601,
+      0.005203903652727604,
+      0.04585069790482521
+    ],
+    "finger_markers": 1,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_15_v0",
+    "hold_id": "hf_D120_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      0.07213599979877472,
+      0.0032443846575915813,
+      0.711215615272522,
+      0.21340398490428925
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      4.1262672311859205e-05,
+      0.0010794769041240215,
+      0.9988792538642883
+    ],
+    "finger_markers": 3,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "hf_16_v0",
+    "hold_id": "hf_D125_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0010710654314607382,
+      0.2255246341228485,
+      0.7734043002128601
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_17_v0",
+    "hold_id": "hf_D130_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      3.6550779896060703e-06,
+      0.06882602721452713,
+      0.9311703443527222
+    ],
+    "finger_markers": 3,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_18_v0",
+    "hold_id": "hf_D140_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      6.028161078575067e-05,
+      0.43712860345840454,
+      0.5628110766410828
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "hf_19_v0",
+    "hold_id": "hf_D14_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.2188747227191925,
+      0.06199127063155174,
+      0.7191339731216431
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_20_v0",
+    "hold_id": "hf_D16_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.009855185635387897,
+      0.00015026524488348514,
+      0.9899945855140686
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_21_v0",
+    "hold_id": "hf_D23_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0005635448032990098,
+      0.000481633935123682,
+      0.9989547729492188
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "hf_22_v0",
+    "hold_id": "hf_D29_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.7642121911048889,
+      0.21233226358890533,
+      0.023455582559108734
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_23_v0",
+    "hold_id": "hf_D31_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.045739177614450455,
+      0.2528151273727417,
+      0.7014457583427429
+    ],
+    "finger_markers": 2,
+    "string_markers": 0
+  },
+  {
+    "frame_id": "hf_24_v0",
+    "hold_id": "hf_D34_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.053463827818632126,
+      0.11335495859384537,
+      0.8331812620162964
+    ],
+    "finger_markers": 3,
+    "string_markers": 0
+  },
+  {
+    "frame_id": "hf_25_v0",
+    "hold_id": "hf_D42_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "D",
+    "probabilities": [
+      9.209243785335275e-07,
+      6.602269877475919e-07,
+      0.9999983310699463,
+      1.3634523554628686e-07
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.11116648465394974,
+      0.00016035519365686923,
+      0.8886731266975403
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_26_v0",
+    "hold_id": "hf_D45_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.5827363729476929,
+      0.0024547092616558075,
+      0.4148089587688446
+    ],
+    "finger_markers": 3,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_27_v0",
+    "hold_id": "hf_D85_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0031745408196002245,
+      7.897886825958267e-05,
+      0.9967464208602905
+    ],
+    "finger_markers": 3,
+    "string_markers": 5
+  },
+  {
+    "frame_id": "hf_28_v0",
+    "hold_id": "hf_D95_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "D",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.23869933187961578,
+      0.7562506794929504,
+      0.005049966741353273
+    ],
+    "finger_markers": 2,
+    "string_markers": 6
+  },
+  {
+    "frame_id": "hf_29_v0",
+    "hold_id": "hf_G103_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.004668529611080885,
+      0.993122398853302,
+      0.0022090778220444918
+    ],
+    "finger_markers": 2,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_30_v0",
+    "hold_id": "hf_G108_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      2.511581831399212e-09,
+      0.9999979734420776,
+      7.297206588985361e-11,
+      2.047522684733849e-06
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.056308846920728683,
+      0.7292256355285645,
+      0.21446548402309418
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_31_v0",
+    "hold_id": "hf_G123_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      1.5952421108522685e-06,
+      0.9998636245727539,
+      0.00013477120955940336
+    ],
+    "finger_markers": 1,
+    "string_markers": 1
+  },
+  {
+    "frame_id": "hf_32_v0",
+    "hold_id": "hf_G145_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      1.2284638728488062e-07,
+      0.999822199344635,
+      1.8441559390680595e-08,
+      0.00017774224397726357
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.00653641764074564,
+      0.8578835129737854,
+      0.13558001816272736
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_33_v0",
+    "hold_id": "hf_G150_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": true,
+    "prediction": "G",
+    "probabilities": [
+      6.546591180267569e-07,
+      0.9995688796043396,
+      4.436295785126276e-05,
+      0.0003861656878143549
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.007069573737680912,
+      0.5482829213142395,
+      0.44464752078056335
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_34_v0",
+    "hold_id": "hf_G16_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.14260494709014893,
+      0.028055135160684586,
+      0.8293399214744568
+    ],
+    "finger_markers": 3,
+    "string_markers": 1
+  },
+  {
+    "frame_id": "hf_35_v0",
+    "hold_id": "hf_G26_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.26083776354789734,
+      0.7192591428756714,
+      0.01990308240056038
+    ],
+    "finger_markers": 3,
+    "string_markers": 2
+  },
+  {
+    "frame_id": "hf_36_v0",
+    "hold_id": "hf_G37_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.5257967710494995,
+      0.47316035628318787,
+      0.0010428916430100799
+    ],
+    "finger_markers": 3,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_37_v0",
+    "hold_id": "hf_G40_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "G",
+    "rgb_probabilities": [
+      0.03251331299543381,
+      0.9674143195152283,
+      7.238497346406803e-05
+    ],
+    "finger_markers": 3,
+    "string_markers": 3
+  },
+  {
+    "frame_id": "hf_38_v0",
+    "hold_id": "hf_G54_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.0005004007834941149,
+      0.037950459867715836,
+      0.9615491628646851
+    ],
+    "finger_markers": 3,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_39_v0",
+    "hold_id": "hf_G61_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      1.3933919035480358e-05,
+      0.010836576111614704,
+      0.9891495108604431
+    ],
+    "finger_markers": 3,
+    "string_markers": 1
+  },
+  {
+    "frame_id": "hf_40_v0",
+    "hold_id": "hf_G80_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "C",
+    "rgb_probabilities": [
+      0.5480453968048096,
+      0.0026755090802907944,
+      0.44927912950515747
+    ],
+    "finger_markers": 2,
+    "string_markers": 4
+  },
+  {
+    "frame_id": "hf_41_v0",
+    "hold_id": "hf_G89_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.07296722382307053,
+      0.015452399849891663,
+      0.9115803837776184
+    ],
+    "finger_markers": 3,
+    "string_markers": 0
+  },
+  {
+    "frame_id": "hf_42_v0",
+    "hold_id": "hf_G95_jpg",
+    "instructor_id": "hf_unresolved",
+    "chord": "G",
+    "split": "hf_test",
+    "geometry_available": false,
+    "prediction": "unknown",
+    "probabilities": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "rgb_prediction": "D",
+    "rgb_probabilities": [
+      0.01733984425663948,
+      0.2661021649837494,
+      0.7165579795837402
+    ],
+    "finger_markers": 3,
+    "string_markers": 0
+  }
+]

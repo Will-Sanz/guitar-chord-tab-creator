@@ -1,0 +1,1052 @@
+[
+  {
+    "image": "0/image17.jpg",
+    "scene_group": "16",
+    "truth": "C",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.5322076678276062,
+      0.02005494385957718,
+      1.615640394447837e-05,
+      0.4477212131023407
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "scene_group": "18",
+    "truth": "D",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      2.12813188227301e-06,
+      0.0004135088820476085,
+      0.9992569088935852,
+      0.000327421905240044
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "scene_group": "36",
+    "truth": "D",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.0025676749646663666,
+      0.0023128543980419636,
+      0.9944304823875427,
+      0.0006889876676723361
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      3.3823632747953525e-06,
+      1.7338446923531592e-05,
+      8.909390203371004e-07,
+      0.9999784231185913
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "scene_group": "50",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "scene_group": "51",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      1.2990858522243798e-06,
+      2.2199765226105228e-05,
+      8.08210074865201e-07,
+      0.9999756813049316
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.010439639911055565,
+      0.001636219909414649,
+      2.6795822122949176e-05,
+      0.9878973960876465
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "scene_group": "60",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0007270160131156445,
+      3.820758865913376e-05,
+      3.633012511272682e-06,
+      0.9992311000823975
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "scene_group": "16",
+    "truth": "G",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.007997086271643639,
+      0.5915187001228333,
+      0.0013270254712551832,
+      0.39915719628334045
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "scene_group": "50",
+    "truth": "G",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.00024046377802733332,
+      0.9974645376205444,
+      0.0007919523632153869,
+      0.0015031410148367286
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "scene_group": "18",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0002581625012680888,
+      0.07617265731096268,
+      0.0016591710736975074,
+      0.9219099283218384
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      6.380533886840567e-05,
+      0.09559934586286545,
+      0.00010190551984123886,
+      0.9042348861694336
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.018599482253193855,
+      0.0256289504468441,
+      0.09858374297618866,
+      0.857187807559967
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.000391968380426988,
+      0.16711746156215668,
+      0.013298948295414448,
+      0.8191916942596436
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0006141611374914646,
+      8.552305371267721e-05,
+      0.0022185945417732,
+      0.9970816969871521
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "scene_group": "36",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "scene_group": "130",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.036078911274671555,
+      0.02009710855782032,
+      0.0064804041758179665,
+      0.9373435378074646
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.5006304383277893,
+      0.0009405130986124277,
+      0.008993678726255894,
+      0.4894354045391083
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.005127078853547573,
+      6.758179370081052e-05,
+      0.00014596943219657987,
+      0.9946593642234802
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      8.370303839910775e-05,
+      0.003412217367440462,
+      9.842087820288725e-07,
+      0.9965031147003174
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "scene_group": "177",
+    "truth": "unknown",
+    "condition": "annotated_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      2.4336162823601626e-05,
+      0.8564353585243225,
+      0.09409848600625992,
+      0.0494418740272522
+    ]
+  },
+  {
+    "image": "0/image17.jpg",
+    "scene_group": "16",
+    "truth": "C",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.8222741484642029,
+      0.09242094308137894,
+      0.00019782976596616209,
+      0.08510711044073105
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "scene_group": "18",
+    "truth": "D",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      1.6206936379603576e-06,
+      0.0003295197675470263,
+      0.9992616772651672,
+      0.0004071832518093288
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "scene_group": "36",
+    "truth": "D",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.012167414650321007,
+      0.0007471229182556272,
+      0.9776251912117004,
+      0.009460316970944405
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      4.5325086830416694e-06,
+      3.0150129532557912e-05,
+      1.3198071258102573e-07,
+      0.9999651908874512
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "scene_group": "50",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "scene_group": "51",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.006556864362210035,
+      0.0019337484845891595,
+      0.0011138475965708494,
+      0.9903956055641174
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0034677654039114714,
+      0.008611469529569149,
+      0.08955927193164825,
+      0.8983615040779114
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "scene_group": "60",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      1.8845582872017985e-08,
+      1.387747960990282e-08,
+      2.1207406941670115e-09,
+      1.0
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "scene_group": "16",
+    "truth": "G",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      0.0006853404338471591,
+      0.885299801826477,
+      0.0009556806762702763,
+      0.11305918544530869
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "scene_group": "50",
+    "truth": "G",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.5478741526603699,
+      0.3917190730571747,
+      0.06016818434000015,
+      0.00023859924112912267
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "scene_group": "18",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0006336576188914478,
+      0.1302659660577774,
+      0.0024248850531876087,
+      0.8666754364967346
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.00026896086637862027,
+      0.016027331352233887,
+      2.962919279525522e-05,
+      0.9836740493774414
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.012594482861459255,
+      0.169605553150177,
+      0.061965201050043106,
+      0.7558347582817078
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0014140285784378648,
+      0.00022000570606905967,
+      0.006803779397159815,
+      0.9915621876716614
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "scene_group": "36",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "scene_group": "130",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.08926905691623688,
+      0.0001453994045732543,
+      2.975647475977894e-06,
+      0.9105825424194336
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.2098277062177658,
+      0.00020151969511061907,
+      0.03811197727918625,
+      0.7518587708473206
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.00015939299191813916,
+      3.4378866985207424e-05,
+      8.309457371069584e-06,
+      0.9997978806495667
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      4.80793351016473e-05,
+      0.003499415935948491,
+      9.748728189151734e-06,
+      0.9964427351951599
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "scene_group": "177",
+    "truth": "unknown",
+    "condition": "predicted_points_annotated_references",
+    "prediction": "G",
+    "geometry_available": true,
+    "probabilities": [
+      5.755396614404162e-06,
+      0.9239397644996643,
+      0.0658683329820633,
+      0.01018618792295456
+    ]
+  },
+  {
+    "image": "0/image17.jpg",
+    "scene_group": "16",
+    "truth": "C",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image19.jpg",
+    "scene_group": "18",
+    "truth": "D",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      4.566511506709503e-06,
+      0.0004258381377439946,
+      0.9983776807785034,
+      0.001191937830299139
+    ]
+  },
+  {
+    "image": "0/image37.jpg",
+    "scene_group": "36",
+    "truth": "D",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "D",
+    "geometry_available": true,
+    "probabilities": [
+      0.027071751654148102,
+      0.0013917054748162627,
+      0.9586463570594788,
+      0.01289020013064146
+    ]
+  },
+  {
+    "image": "0/image45.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image51.jpg",
+    "scene_group": "50",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image52.jpg",
+    "scene_group": "51",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image55.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image60.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image61.jpg",
+    "scene_group": "60",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image87.jpg",
+    "scene_group": "16",
+    "truth": "G",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image91.jpg",
+    "scene_group": "50",
+    "truth": "G",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "C",
+    "geometry_available": true,
+    "probabilities": [
+      0.961740255355835,
+      0.025741135701537132,
+      0.010317385196685791,
+      0.0022013033740222454
+    ]
+  },
+  {
+    "image": "0/image97.jpg",
+    "scene_group": "18",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      0.0025722903665155172,
+      0.10036532580852509,
+      0.010218207724392414,
+      0.8868442177772522
+    ]
+  },
+  {
+    "image": "0/image102.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image105.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image110.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image121.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image128.jpg",
+    "scene_group": "36",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image131.jpg",
+    "scene_group": "130",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image136.jpg",
+    "scene_group": "54",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image145.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image154.jpg",
+    "scene_group": "120",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image157.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image164.jpg",
+    "scene_group": "16",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146734765730798,
+      0.986136794090271,
+      0.013297384604811668
+    ]
+  },
+  {
+    "image": "0/image176.jpg",
+    "scene_group": "101",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": true,
+    "probabilities": [
+      2.9995813747518696e-05,
+      0.0025377804413437843,
+      2.213847983512096e-05,
+      0.9974101185798645
+    ]
+  },
+  {
+    "image": "0/image178.jpg",
+    "scene_group": "177",
+    "truth": "unknown",
+    "condition": "predicted_points_predicted_references_with_supplied_order",
+    "prediction": "unknown",
+    "geometry_available": false,
+    "probabilities": [
+      5.116985266795382e-05,
+      0.0005146731855347753,
+      0.986136794090271,
+      0.013297371566295624
+    ]
+  }
+]

@@ -17,6 +17,7 @@ jobs:
       - run: python -B results/supervised_chords_v1/verdict.py
       - run: python -B results/ta_feedback_2026_11_08/recheck.py
       - run: python -B results/transformer_c_2026_11_08/recheck.py
+      - run: python -B results/finger_fret_progress_2026_11_08/recheck.py
   supervised:
     runs-on: ubuntu-latest
     steps:

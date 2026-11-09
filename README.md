@@ -7,11 +7,15 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
-The [new finger and fretboard plan](FINGER_FRETBOARD_PLAN.md) shifts the target to
-visible finger/string/fret contacts. It reuses the assignment U-Net architecture
-with guitar-specific supervision, calibrated fretboard geometry and a separate
-chord decoder. The first milestone is a manual geometry feasibility test; this
-is a proposed direction, not a new trained result.
+The [trained finger/fretboard geometry experiments](results/finger_fret_progress_2026_11_08/README.md)
+use 593 public annotated photos and a coordinate-only chord head. The selected
+prototype improves external tutorial C from **1/10 to 5/10**, but loses G/D
+successes and still gets **0/13 Will C frames**. Precise finger/string mapping
+remains unreliable: strict finger-localization recall is 18/63 on the small
+photo holdout. Processing p95 is 26 ms excluding capture and calibration startup.
+The prototype is rejected as a replacement; defaults remain unchanged. The
+[new plan](FINGER_FRETBOARD_PLAN.md), all trained variants, failures and checks
+are retained; the proposed 21-joint/contact model has not been trained.
 
 The [C-focused pretrained transformer experiment](results/transformer_c_2026_11_08/README.md)
 reviews all 47 exposed C evaluation inputs and trains DINOv2 frozen-feature heads.

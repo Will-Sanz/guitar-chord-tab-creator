@@ -1,0 +1,48 @@
+{
+  "pose_sha256": "9b70ef285925ca711fc26ae153072ee9ee9609e2073c8bff7c2d71172ed9aac7",
+  "head_sha256": "786d9691200042489ec2c21ccab2d3e8c718ada03e23f2d880611b685c5f65cc",
+  "selected_epoch": 15,
+  "validation": {
+    "fingers": {
+      "tp": 153,
+      "fp": 29,
+      "fn": 31,
+      "precision": 0.8406593406593407,
+      "recall": 0.8315217391304348,
+      "f1": 0.8360655737704918
+    },
+    "frets": {
+      "tp": 266,
+      "fp": 23,
+      "fn": 22,
+      "precision": 0.9204152249134948,
+      "recall": 0.9236111111111112,
+      "f1": 0.9220103986135182
+    },
+    "strings": {
+      "tp": 284,
+      "fp": 19,
+      "fn": 54,
+      "precision": 0.9372937293729373,
+      "recall": 0.8402366863905325,
+      "f1": 0.8861154446177847
+    },
+    "fingers_quarter_string_gap": {
+      "tp": 61,
+      "fp": 106,
+      "fn": 108,
+      "precision": 0.3652694610778443,
+      "recall": 0.3609467455621302,
+      "f1": 0.3630952380952381,
+      "scorable_frames": 53,
+      "warning": "Localization only, on photos with six annotated string references; not press accuracy."
+    },
+    "all_six_strings": {
+      "correct_frames": 37,
+      "scorable_frames": 53,
+      "recall": 0.6981132075471698
+    }
+  },
+  "test_scores_inspected_during_selection": false,
+  "code_sha256": "de1f98a076c8d1f8373965ccc904596a450e82a9d18f208422746fdf4cabcfdd"
+}

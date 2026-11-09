@@ -43,6 +43,16 @@ def main():
         root = RESULTS / name
         selection, result = read(root / 'selection.json'), read(root / 'test_results.json')
         ledger = read(root / 'test_predictions.json')
+        head_root = RESULTS / 'finger_fret_2026_11_08' if name == 'finger_fret_refine_2026_11_08' else root
+        threshold = read(head_root / 'head_selection.json')['selected']['threshold']
+        for row in ledger:
+            prob = row['probabilities']
+            assert len(prob) == 4 and all(math.isfinite(p) and 0 <= p <= 1 for p in prob)
+            assert math.isclose(sum(prob), 1, abs_tol=1e-6)
+            best = max(range(4), key=lambda i: prob[i])
+            expected = LABELS[best] if row['geometry_available'] and prob[best] >= threshold else 'unknown'
+            assert row['prediction'] == expected
+
         for condition, metric in result['chords'].items():
             subset = [row for row in ledger if row['condition'] == condition]
             assert len(subset) == 25 and len({r['image'] for r in subset}) == 25
@@ -63,6 +73,10 @@ def main():
             assisted = [{**r, 'prediction': r.get('calibrated_prediction', 'unknown')} for r in existing]
             check(assisted, metrics['calibrated_all_frames'])
             check(assisted[12:21], metrics['calibrated_closeup_subset'])
+        for row in existing:
+            contacts = row.get('physical_candidates', [])
+            for candidate in contacts.values() if isinstance(contacts, dict) else contacts:
+                assert candidate['contact_verified'] is False
         artifacts = read(root / 'artifacts.json')
         pose = root / ('selected_pose.pt' if name in ('finger_fret_2026_11_08', 'finger_fret_refine_2026_11_08') else 'pose.pt')
         assert digest(pose) == artifacts['pose_sha256']
@@ -70,6 +84,11 @@ def main():
         if 'pose_sha256' in selection: assert digest(pose) == selection['pose_sha256']
         assert read(root / 'latency.json')['iterations'] == 100
         verified.append(name)
+    selected = read(RESULTS / freeze['selected'] / 'selection.json')
+    frozen_candidate = next(r for r in freeze['named_candidates'] if r['name'] == freeze['selected'])
+    assert selected['pose_sha256'] == frozen_candidate['pose_sha256']
+    assert selected['head_sha256'] == frozen_candidate['head_sha256']
+    assert freeze['test_scores_inspected_during_selection'] is False and freeze['deployment_approved'] is False
     root = RESULTS / freeze['selected']
     rows = read(root / 'reused_predictions.json'); result = read(root / 'reused_results.json')
     assert len(rows) == 143 and len({r['frame_id'] for r in rows}) == 143
@@ -88,6 +107,8 @@ def main():
                 rgb = [sum(r['rgb_probabilities'][i] for r in values) / 2 for i in range(3)]
                 holds.append({'truth': values[0]['truth'], 'prediction': prediction, 'rgb_prediction': LABELS[max(range(3), key=lambda i: rgb[i])]})
             check(holds, metric['geometry_hold']); check(holds, metric['rgb_hold'], 'rgb_prediction')
+    for split, key, expected in [('external', 'rgb_hold', [1, 9, 10]), ('secondary', 'rgb_frame', [0, 11, 14]), ('hf_test', 'rgb_frame', [12, 7, 11])]:
+        assert [result['partitions'][split][key]['per_class'][s]['correct'] for s in LABELS[:3]] == expected
     assert read(RESULTS / 'finger_fret_full_2026_11_08/assignment_preservation.json')['unchanged']
     print(json.dumps({'ok': True, 'variants': verified, 'public_photos_per_variant': 25, 'design_holds_per_variant': 30, 'reused_development_frames': 143, 'unknowns_retained': True}))
 
