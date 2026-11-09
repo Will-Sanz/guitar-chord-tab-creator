@@ -18,6 +18,22 @@ RESULTS=Path('results/guifir_geometry_2026_11_09')
 ARCHITECTURE='joint_board281_to_string6_fret20_mlp128_v1'
 
 
+def public_audit(audit):
+    result=dict(audit);result['source_families']={s:[hashlib.sha256(name.encode()).hexdigest()for name in names]for s,names in audit['source_families'].items()};result['source_family_ids']='SHA256 of grouping names; raw source metadata stays local'
+    if 'preparation_code_sha256'in result:result['preparation_file_at_completion_sha256']=result.pop('preparation_code_sha256')
+    return result
+
+
+def monitor_confusions(truth,pred,known):
+    if truth.shape!=pred.shape or known.shape!=truth.shape or truth.ndim!=2 or truth.shape[1]!=6:raise ValueError('Invalid monitor shapes')
+    if np.any((pred<-1)|(pred>19)):raise ValueError('Invalid predicted fret')
+    matrix=np.zeros((6,20,21),np.int64)
+    for s in range(6):
+        ids=np.flatnonzero(known[:,s]);np.add.at(matrix[s],(truth[ids,s],np.where(pred[ids,s]<0,20,pred[ids,s])),1)
+    assert int(matrix.sum())==int(known.sum())
+    return matrix
+
+
 def family(clip):
     name,index=clip.rsplit('_',1)
     if not index.isdigit():raise ValueError('Unrecognized source clip naming')
@@ -96,7 +112,7 @@ def prepare():
     (output/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n');(output/'excluded.json').write_text(json.dumps(excluded,indent=2)+'\n')
     audit={'annotation_sha256':sha256(annotation),'archive_sha256':sha256(archive),'features_sha256':sha256(output/'features.npz'),'manifest_sha256':sha256(output/'manifest.json'),'geometry_code_sha256':sha256('guifir_pose.py'),'preparation_code_sha256':sha256(__file__),'selected_native_frames':native,'unavailable_preprocessing_native_frames':len(excluded),'feature_rows':len(xs),'available':sum(available),'roles':dict(Counter(r['split']for r in manifest)),'source_families':{s:sorted({r['family']for r in manifest if r['split']==s})for s in ('train','valid')},'reasons':dict(reasons),'seconds':time.perf_counter()-started,'limits':'Official train only, song-family split; person independence unknown. Sparse pseudo tablature. Source-index strings; physical orientation not independently verified. Relative visible fret intervals are not absolute fret calibration.'}
     assert not(set(audit['source_families']['train'])&set(audit['source_families']['valid']))
-    (output/'audit.json').write_text(json.dumps(audit,indent=2)+'\n');(RESULTS/'data_audit.json').write_text(json.dumps(audit,indent=2)+'\n');print(json.dumps(audit),flush=True)
+    (output/'audit.json').write_text(json.dumps(audit,indent=2)+'\n');(RESULTS/'data_audit.json').write_text(json.dumps(public_audit(audit),indent=2)+'\n');print(json.dumps(public_audit(audit)),flush=True)
 
 
 def network():
@@ -117,7 +133,12 @@ def train():
     seed_all(581);torch.set_num_threads(2);p=WORK/'prepared';audit=json.loads((p/'audit.json').read_text())
     if sha256(p/'features.npz')!=audit['features_sha256']or sha256(p/'manifest.json')!=audit['manifest_sha256']:raise ValueError('Prepared features changed')
     rows=json.loads((p/'manifest.json').read_text())
+    published_audit=public_audit(audit);(RESULTS/'data_audit.json').write_text(json.dumps(published_audit,indent=2)+'\n')
     with np.load(p/'features.npz',allow_pickle=False)as z:x=z['features'];y=z['targets'];known=z['known'];ok=z['available']
+    if x.shape!=(len(rows),FEATURE_SIZE)or y.shape!=(len(rows),6)or known.shape!=y.shape or ok.shape!=(len(rows),)or known.dtype!=bool or ok.dtype!=bool or not np.isfinite(x).all()or np.any((y<0)|(y>19)):raise ValueError('Invalid prepared relationship arrays')
+    import csv
+    official={r['clip_id']:r['split']for r in csv.DictReader(Path('scratch/guifir_access/metadata/split.csv').open())}
+    if any(official.get(r['clip'])!='train'for r in rows):raise ValueError('Official reserve entered training preparation')
     ti=np.array([i for i,r in enumerate(rows)if r['split']=='train'and ok[i]]);vi=np.array([i for i,r in enumerate(rows)if r['split']=='valid'])
     if len(ti)<500 or len(vi)<100:raise ValueError('Insufficient usable training/monitoring geometry')
     mean=x[ti].mean(0);std=x[ti].std(0).clip(.01);features=torch.from_numpy(((x-mean)/std).clip(-12,12).astype(np.float32));truth=torch.from_numpy(y);masks=torch.from_numpy(known)
@@ -125,6 +146,7 @@ def train():
     counts=np.stack([np.bincount(y[ti,s],weights=gw*known[ti,s],minlength=20)for s in range(6)])
     class_weights=np.clip(counts.sum(1,keepdims=True)/(20*np.maximum(counts,1)),.25,4).astype(np.float32)
     train_weights=class_weights[np.arange(6)[None],y[ti]]*gw[:,None];normalizer=float((train_weights*known[ti]).sum()/len(ti));baseline=counts.argmax(1)
+    if normalizer<=0 or not known[vi].any():raise ValueError('No known training/monitoring targets')
     model=network();optimizer=torch.optim.AdamW(model.parameters(),lr=.001,weight_decay=.001);rng=np.random.default_rng(581);history=[];best=float('inf');started=time.perf_counter()
     for epoch in range(1,31):
         model.train();order=rng.permutation(len(ti));total=0.
@@ -142,10 +164,14 @@ def train():
                 error=np.where(ok[vi,None],np.abs(pred-y[vi]),20)
                 record.update(validation_loss=loss,known_string_targets=int(mask.sum()),correct_known_strings=int(correct.sum()),known_string_accuracy=float(correct.sum()/mask.sum()),mean_fret_error_missing_as20=float((error*mask).sum()/mask.sum()),most_common_fret_accuracy=float(((y[vi]==baseline)&mask).sum()/mask.sum()),monitor_geometry_available=int(ok[vi].sum()),monitor_rows=len(vi))
                 if loss<best:
-                    best=loss;meta={'architecture':ARCHITECTURE,'selected_epoch':epoch,'features':FEATURE_SIZE,'mean':mean.tolist(),'std':std.tolist(),'validation':record,'data':audit,'train_usable_views':len(ti),'code_sha256':sha256(__file__),'pose_code_sha256':sha256('guifir_pose.py'),'class_weights':class_weights.tolist(),'seed':581,'limits':'Weak played-string fret labels, unknown unplayed strings; source-index output, not verified contact points or calibrated physical strings.'}
+                    best=loss;meta={'architecture':ARCHITECTURE,'selected_epoch':epoch,'features':FEATURE_SIZE,'mean':mean.tolist(),'std':std.tolist(),'validation':record,'data':published_audit,'train_usable_views':len(ti),'code_sha256':sha256(__file__),'pose_code_sha256':sha256('guifir_pose.py'),'class_weights':class_weights.tolist(),'seed':581,'limits':'Weak played-string fret labels, unknown unplayed strings; source-index output, not verified contact points or calibrated physical strings.'}
                     torch.save({'metadata':meta,'state_dict':cpu_state(model)},RESULTS/'relationships.pt')
-                    ledger=[{**rows[i],'targets':y[i].tolist(),'known':known[i].tolist(),'prediction':pr.tolist(),'baseline':baseline.tolist()}for i,pr in zip(vi,pred)]
-                    (RESULTS/'monitor_predictions.json').write_text(json.dumps(ledger,indent=2)+'\n')
+                    (RESULTS/'relationship_selection.json').write_text(json.dumps({**meta,'checkpoint_sha256':sha256(RESULTS/'relationships.pt'),'official_split_sha256':sha256('scratch/guifir_access/metadata/split.csv')},indent=2)+'\n')
+                    logs=logits.log_softmax(2).gather(2,truth[vi,:,None]).squeeze(2).numpy()
+                    ledger=[{**rows[i],'targets':y[i].tolist(),'known':known[i].tolist(),'prediction':pr.tolist(),'baseline':baseline.tolist(),'true_log_probabilities':lp.tolist()}for i,pr,lp in zip(vi,pred,logs)]
+                    private=WORK/'monitor_predictions.json';private.write_text(json.dumps(ledger,indent=2)+'\n')
+                    # GuiFiR forbids annotation redistribution; publish aggregate counts, retain raw-target ledgers locally.
+                    (RESULTS/'monitor_metrics.json').write_text(json.dumps({'selected_epoch':epoch,'confusions':monitor_confusions(y[vi],pred,known[vi]).tolist(),'true_fret_labels':list(range(20)),'prediction_columns':list(range(20))+['missing'],'baseline_frets':baseline.tolist(),'weighted_loss_numerator':float(num),'weighted_loss_denominator':float(den),'metrics':record,'private_ledger_sha256':sha256(private),'private_ledger_in_git':False},indent=2)+'\n')
         history.append(record);(RESULTS/'relationship_history.json').write_text(json.dumps(history,indent=2)+'\n');print(json.dumps(record),flush=True)
 
 
@@ -154,9 +180,10 @@ class RelationshipPredictor:
         import torch
         payload=torch.load(path,map_location='cpu',weights_only=True);self.metadata=payload['metadata']
         if self.metadata['architecture']!=ARCHITECTURE:raise ValueError('Unsupported relationship checkpoint')
+        if not all(isinstance(v,torch.Tensor)and torch.isfinite(v).all()for v in payload['state_dict'].values()):raise ValueError('Invalid relationship parameters')
         self.model=network();self.model.load_state_dict(payload['state_dict'],strict=True);self.model.eval();self.encoder=GeometryEncoder();self.pose_only=pose_only
         self.mean=np.asarray(self.metadata['mean'],np.float32);self.std=np.asarray(self.metadata['std'],np.float32)
-        if self.mean.shape!=(FEATURE_SIZE,)or not np.isfinite(self.mean).all()or self.std.shape!=self.mean.shape or np.any(self.std<=0):raise ValueError('Invalid feature normalization')
+        if self.mean.shape!=(FEATURE_SIZE,)or not np.isfinite(self.mean).all()or self.std.shape!=self.mean.shape or not np.isfinite(self.std).all()or np.any(self.std<=0):raise ValueError('Invalid feature normalization')
 
     def encode(self,rgb):
         import torch

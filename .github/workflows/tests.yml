@@ -38,3 +38,4 @@ jobs:
       - run: python -B -m unittest discover -s tests -p 'test_finger_fret.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_joint_contact.py' -v
       - run: python -B -m unittest discover -s tests -p 'test_joint_contact_expanded.py' -v
+      - run: python -B -m unittest discover -s tests -p 'test_guifir_relationships.py' -v

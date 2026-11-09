@@ -7,6 +7,41 @@ from guifir_relationships import family,role,targets
 
 
 class GuiFiRDataTests(unittest.TestCase):
+    def test_monitor_aggregates_missing_predictions_without_releasing_rows(self):
+        from guifir_relationships import monitor_confusions,public_audit
+        y=np.zeros((2,6),np.int64);pred=y.copy();pred[1,0]=-1;known=np.zeros((2,6),bool);known[:,0]=True
+        cm=monitor_confusions(y,pred,known);self.assertEqual(int(cm.sum()),2);self.assertEqual(cm[0,0,0],1);self.assertEqual(cm[0,0,20],1)
+        raw={'source_families':{'train':['a'],'valid':['b']}};published=public_audit(raw)
+        self.assertNotEqual(published['source_families']['train'],['a']);self.assertEqual(raw['source_families']['train'],['a'])
+
+    @unittest.skipUnless(importlib.util.find_spec('mediapipe'),'Optional existing evaluation helpers')
+    def test_C_correction_preserves_existing_C_and_rejects_lost_G_D(self):
+        import importlib.util
+        from pathlib import Path
+        spec=importlib.util.spec_from_file_location('guifir_runner',Path('results/guifir_geometry_2026_11_09/run.py'));runner=importlib.util.module_from_spec(spec);spec.loader.exec_module(runner)
+        rgb=np.array([[.1,.1,.8],[.1,.8,.1],[.1,.1,.8],[.51,.49,0]])
+        p=np.array([[.95,.025,.025],[.2,.7,.1],[.1,.1,.8],[0,.5,.5]])
+        result,use=runner.rescue(rgb,p,np.ones(4,bool),.9)
+        self.assertEqual(result.argmax(1).tolist(),[0,1,2,0]);np.testing.assert_array_equal(result[3],rgb[3]);self.assertTrue(runner.guard([0,1,2,0],rgb.argmax(1),result.argmax(1)))
+        p[1]=[.96,.02,.02];result,_=runner.rescue(rgb,p,np.ones(4,bool),.9);self.assertFalse(runner.guard([0,1,2,0],rgb.argmax(1),result.argmax(1)))
+        result,_=runner.rescue(rgb,p,np.zeros(4,bool),.4);np.testing.assert_array_equal(result,rgb)
+
+    @unittest.skipUnless(importlib.util.find_spec('mediapipe'),'Optional existing evaluation helpers')
+    def test_complete_hold_and_partition_aggregation_retains_missing_geometry(self):
+        import importlib.util
+        from pathlib import Path
+        spec=importlib.util.spec_from_file_location('guifir_runner',Path('results/guifir_geometry_2026_11_09/run.py'));runner=importlib.util.module_from_spec(spec);spec.loader.exec_module(runner)
+        rows=[];p=[];rgb=[]
+        for split,repeats in [('external',2),('secondary',1),('hf_test',1)]:
+            for label,name in enumerate(('C','G','D')):
+                for view in range(repeats):
+                    rows.append({'split':split,'chord':name,'hold_id':split+name,'frame_id':split+name+str(view)})
+                    q=np.eye(3)[label];p.append(q);rgb.append(np.eye(3)[2]if label==0 else q)
+        p=np.array(p);rgb=np.array(rgb);out,ledger,holds=runner.summarize(rows,p,np.ones(len(rows),bool),rgb,.9)
+        self.assertTrue(out['guard_passed']);self.assertTrue(out['tutorial_C_improved']);self.assertEqual(len(holds),3);self.assertEqual(len(ledger),12)
+        out,ledger,holds=runner.summarize(rows,p,np.zeros(len(rows),bool),rgb,.9)
+        self.assertFalse(out['tutorial_C_improved']);self.assertTrue(all(r['pure']==3 and r['prediction']==r['baseline']for r in ledger))
+
     def test_source_groups_and_unplayed_strings(self):
         self.assertEqual(family('acoustic_Song_8'),family('Song_1'))
         self.assertEqual(role('acoustic_Song_8'),role('Song_1'))
