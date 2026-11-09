@@ -7,6 +7,11 @@ It reads real guitar video and exports an annotated MP4, a timestamped chord seq
 and **reference fingerings** for G, C, D, Em, and Am (standard tuning, no capo).
 It does not recover the exact notes or voicing played.
 
+The [public-data follow-up](results/public_geometry_sources_2026_11_09/README.md)
+verifies 900 available GuiFiR training clips and 29,051 sparse string/fret labels,
+with a proposed public pretrained joint-model route. No additional user recordings
+are required. This audit adds data-source evidence, not new training results.
+
 The [joint/contact dataset follow-up](results/joint_contact_expanded_2026_11_09/README.md)
 trains a 21-joint/contact U-Net with Contact4D and public guitar press labels,
 then expands to 4,620 training crops. Matched monitoring joint error improves

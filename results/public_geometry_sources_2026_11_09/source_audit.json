@@ -1,0 +1,88 @@
+{
+  "checked_utc": "2026-11-09T04:09:36.771450+00:00",
+  "purpose": "Find a public-data route without requesting user recordings. This is a source audit, not a new training result.",
+  "guifir": {
+    "official": "https://github.com/kmu-ee-ailab/guifir_dataset",
+    "publisher_revision": "e707e5167ec3e495ebffe539c5d6060ec203b9ce",
+    "training_annotations_sha256": "4b50b3983a1222e11e590dda3fd9def1f0d8a6e7c9c010e0656afe9a1a78f3c3",
+    "train_annotations": 29051,
+    "train_clips": 900,
+    "training_clips_present_in_local_archive": 900,
+    "training_media_bytes": 527292895,
+    "strings_observed_per_row": {
+      "1": 24056,
+      "2": 4096,
+      "3": 420,
+      "4": 80,
+      "6": 399
+    },
+    "string_label_value_counts": {
+      "0": 1817,
+      "1": 6511,
+      "2": 8354,
+      "3": 6816,
+      "4": 5803,
+      "5": 2137,
+      "6": 1636,
+      "7": 2605,
+      "8": 178,
+      "9": 205,
+      "10": 93,
+      "11": 7,
+      "12": 48,
+      "13": 6,
+      "14": 4,
+      "18": 2,
+      "20": 138084
+    },
+    "capo_counts": {
+      "0": 10064,
+      "1": 3060,
+      "2": 6209,
+      "3": 4248,
+      "4": 3842,
+      "5": 1043,
+      "6": 355,
+      "7": 230
+    },
+    "no_capo_rows": 10064,
+    "hand_box_rows": 28875,
+    "neck_box_rows": 29049,
+    "joint_gt_training_rows": 0,
+    "semantics": {
+      "0": "Open string according to publisher documentation; initially restrict to no-capo examples",
+      "20": "String not played; unknown physical contact, never use as a negative finger-contact target",
+      "positive": "Played-string fret supervision, not a dense image joint/contact coordinate"
+    },
+    "limits": "Sparse weak music-derived labels; source string order and capo conventions need checking before mapping into a physical grid. Most rows observe one string. No claim of full open-C pose coverage or person independence.",
+    "terms": "Noncommercial research/education/reproducibility, no raw-asset redistribution. Code MIT is separate."
+  },
+  "other_public_sources": [
+    {
+      "name": "HInt",
+      "official": "https://github.com/ddshan/hint",
+      "labels": "21 real-image joint keypoints and occlusion labels",
+      "status": "Primary documentation verified. Partial public release omits Ego4D images requiring separate access. Direct archive check failed TLS validation twice; checks were not disabled and no archive was downloaded.",
+      "guitar_contact_gt": false
+    },
+    {
+      "name": "Rendered Handpose Dataset (RHD)",
+      "official": "https://lmb.informatik.uni-freiburg.de/resources/datasets/RenderedHandposeDataset.en.html",
+      "training_samples": 41258,
+      "labels": "21 joint image/world coordinates, visibility, segmentation/depth/camera intrinsics",
+      "status": "Publisher documentation and research-only terms verified; no new full download or training performed",
+      "guitar_contact_gt": false
+    },
+    {
+      "name": "RTMPose Hand5 pretrained model",
+      "official": "https://github.com/open-mmlab/mmpose/tree/main/projects/rtmpose",
+      "labels": "Public pretrained 21-joint estimator using COCO-WholeBody-Hand, OneHand10K, FreiHand2d, RHD2d, Halpe",
+      "status": "Official checkpoint/ONNX links verified in publisher repository. Not downloaded or evaluated in this audit. No MANO model assets are part of this proposed 2D route."
+    }
+  ],
+  "existing_hf_audit": "results/hf_chords_2026_11_08/README.md",
+  "official_GuiFiR_val_test_opened": false,
+  "MB_used": false,
+  "new_training_performed": false,
+  "app_defaults_changed": false
+}
