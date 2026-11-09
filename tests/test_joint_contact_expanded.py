@@ -1,4 +1,5 @@
 import io
+import importlib.util
 import json
 from pathlib import Path
 import tarfile
@@ -12,6 +13,21 @@ from supervised_model import sha256
 
 
 class ExpandedPreparationTests(unittest.TestCase):
+    @unittest.skipUnless(importlib.util.find_spec('torch'),'Optional training environment')
+    def test_weighted_contacts_are_batch_partition_invariant_and_mask_unknowns(self):
+        import torch
+        from joint_contact_expanded import contact_terms
+        logits=torch.tensor([[0.]*5,[0.]*5,[2.]*5],requires_grad=True);truth=torch.tensor([[1.]*5,[0.]*5,[1.]*5])
+        known=torch.tensor([[.75]*5,[.75]*5,[1.5]*4+[0.]])
+        total,count=contact_terms(logits,truth,known,torch.ones(5))
+        parts=[contact_terms(logits[a:b],truth[a:b],known[a:b],torch.ones(5))for a,b in ((0,2),(2,3))]
+        torch.testing.assert_close(total/count,sum(x for x,_ in parts)/sum(n for _,n in parts))
+        expected=(7.5*torch.log(torch.tensor(2.))+6*torch.nn.functional.softplus(torch.tensor(-2.)))/13.5
+        torch.testing.assert_close(total/count,expected)
+        naive=(2*parts[0][0]/parts[0][1]+parts[1][0]/parts[1][1])/3
+        self.assertGreater(float((total/count-naive).abs().detach()),.01)
+        gradient,=torch.autograd.grad(total,logits);self.assertEqual(float(gradient[2,4]),0.)
+
     def test_whole_capture_role_and_missing_contacts_survive_projection(self):
         with tempfile.TemporaryDirectory()as directory:
             root=Path(directory);archive=root/'source.tar'

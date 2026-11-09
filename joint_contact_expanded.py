@@ -19,6 +19,12 @@ from supervised_model import sha256
 ROOT=Path('scratch/joint_contact_20261109/expanded')
 
 
+def contact_terms(logits,truth,known,positive_weights):
+    import torch
+    values=torch.nn.functional.binary_cross_entropy_with_logits(logits,truth,reduction='none',pos_weight=positive_weights)
+    return (values*known).sum(),known.sum()
+
+
 def prepare_recording(archive,spec,output):
     output=Path(output)
     if output.exists():raise FileExistsError(output)
@@ -113,12 +119,13 @@ def train(data,output,initial):
         if np.any(counts==0):raise ValueError('Both supervised domains are required')
         family_weight[ids]=len(ids)/(2*counts[family[ids]])
     weighted_known=known[ti]*family_weight[ti,None]
+    known_per_training_row=float(weighted_known.sum()/len(ti))
     pos=(contacts[ti]*weighted_known).sum(0);neg=((1-contacts[ti])*weighted_known).sum(0);balance=np.clip(neg/np.maximum(pos,1),.25,4).astype(np.float32)
     weights=torch.from_numpy(balance).to('mps');model=Predictor(initial).model.to('mps');optimizer=torch.optim.AdamW(model.parameters(),lr=.0003,weight_decay=.0001)
     def objective(a,b,p,v,c,k):
         joints=loss(a,b,p,v,c,torch.zeros_like(k))
-        press=torch.nn.functional.binary_cross_entropy_with_logits(b,c,reduction='none',pos_weight=weights)
-        return joints+.2*(press*k).sum()/k.sum().clamp_min(1)
+        press,_=contact_terms(b,c,k,weights)
+        return joints+.2*press/(len(p)*known_per_training_row)
     rng=np.random.default_rng(581);history=[];best=float('inf');started=time.perf_counter()
     for epoch in range(1,7):
         model.train();total=0.;order=rng.permutation(ti)
@@ -133,14 +140,16 @@ def train(data,output,initial):
             value.backward();torch.nn.utils.clip_grad_norm_(model.parameters(),5);optimizer.step();total+=float(value.detach().cpu())*len(ids)
         record={'epoch':epoch,'loss':total/len(ti),'seconds':time.perf_counter()-started}
         if epoch%2==0:
-            model.eval();vl=0.;distances=[];counts=np.zeros(3,int)
+            model.eval();joint_sum=0.;joint_count=0;press_sum=0.;press_count=0.;distances=[];counts=np.zeros(3,int)
             with torch.inference_mode():
                 for s in range(0,len(vi),8):
                     ids=vi[s:s+8];x=torch.from_numpy(images[ids].transpose(0,3,1,2).copy()).float().to('mps')/255
-                    args=[torch.from_numpy(t).to('mps')for t in (points[ids],valid[ids],contacts[ids],known[ids]*family_weight[ids,None])];a,b=model(x);vl+=float(objective(a,b,*args).cpu())*len(ids)
+                    p,v,c,k=[torch.from_numpy(t).to('mps')for t in (points[ids],valid[ids],contacts[ids],known[ids]*family_weight[ids,None])];a,b=model(x)
+                    n=int(v.sum().cpu());joint_sum+=float(loss(a,b,p,v,c,torch.zeros_like(k)).cpu())*n;joint_count+=n
+                    numerator,denominator=contact_terms(b,c,k,weights);press_sum+=float(numerator.cpu());press_count+=float(denominator.cpu())
                     indices=a.flatten(2).argmax(2).cpu().numpy();xy=np.stack((indices%128,indices//128),-1);error=np.linalg.norm(xy-points[ids],axis=2);distances.extend(error[valid[ids]].tolist())
                     predicted=b.sigmoid().cpu().numpy()>=.5;truth=contacts[ids].astype(bool);mask=known[ids];counts+=[np.sum(predicted&truth&mask),np.sum(predicted&~truth&mask),np.sum(~predicted&truth&mask)]
-            d=np.array(distances);record.update(validation_loss=vl/len(vi),joint_error_px=float(d.mean()),joint_hits_5px=int((d<=5).sum()),joint_references=len(d),contact_tp_fp_fn=counts.tolist())
+            d=np.array(distances);record.update(validation_loss=joint_sum/max(joint_count,1)+.2*press_sum/max(press_count,1),joint_error_px=float(d.mean()),joint_hits_5px=int((d<=5).sum()),joint_references=len(d),contact_tp_fp_fn=counts.tolist())
             if record['validation_loss']<best:
                 best=record['validation_loss'];meta={'architecture':ARCHITECTURE,'size':128,'selected_epoch':epoch,'seed':581,'device':'MPS','determinism':'Seeded; unsupported deterministic GPU operations warn rather than fail','data':provenance,'initial_sha256':sha256(initial),'code_sha256':sha256(__file__),'validation':record,'contact_pos_weights':balance.tolist(),'training_rows':len(ti),'validation_rows':len(vi)}
                 torch.save({'metadata':meta,'state_dict':cpu_state(model)},output/'pose.pt')
