@@ -1,11 +1,22 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 import numpy as np
-from joint_graph_experiment import graph_features,weights,distance,fit_state,predict,hold_metrics,rescue,load_state,SIZE
+from joint_graph_experiment import graph_features,weights,distance,fit_state,predict,hold_metrics,rescue,load_state,labeled_photos,photo,SIZE
 
 
 class GraphTests(unittest.TestCase):
+    def test_missing_chord_labels_are_not_negative_examples_and_packs_resolve(self):
+        from PIL import Image
+        rows=[{'split':split,'chord':chord}for split,chord in [('train',None),('train','C'),('train','Am'),('valid','G'),('test','F')]]
+        self.assertEqual([r['chord']for r in labeled_photos(rows)],['C','Am'])
+        seen=[]
+        def digest(p):seen.append(p);return 'expected'
+        with patch('joint_graph_experiment.sha256',side_effect=digest),patch('PIL.Image.open',return_value=Image.fromarray(np.zeros((32,32,3),np.uint8))):
+            for pack in ('original','supplemental'):self.assertEqual(photo({'image':'1/image.jpg','raw_pack':pack,'image_sha256':'expected','crop':[2,3,25,29]}).shape,(224,224,3))
+        self.assertEqual([p.parts[-3]for p in seen],['albert_data','albert_extra'])
+
     def test_similarity_and_reflection_invariance_preserve_bend_changes(self):
         rng=np.random.default_rng(581);p=rng.normal(size=(21,2));p[9]=p[0]+[.2,1]
         angle=.71;rotation=np.array([[np.cos(angle),-np.sin(angle)],[np.sin(angle),np.cos(angle)]])

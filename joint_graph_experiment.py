@@ -63,8 +63,12 @@ def photo(row):
     from PIL import Image
     p=Path('scratch/finger_fret_20261108')/('albert_extra'if row.get('raw_pack')=='supplemental'else'albert_data')/row['image']
     if sha256(p)!=row['image_sha256']:raise ValueError('Public photo changed')
-    image=np.asarray(Image.open(p).convert('RGB'));x0,y0,x1,y1=row['crop']
-    return prepare_rgb(image[y0:y1,x0:x1,::-1].copy())
+    image=Image.open(p).convert('RGB');x0,y0,x1,y1=row['crop']
+    if not(0<=x0<x1<=image.width and 0<=y0<y1<=image.height):raise ValueError('Invalid source crop')
+    return prepare_rgb(np.asarray(image.crop((x0,y0,x1,y1)))[...,::-1].copy())
+
+
+def labeled_photos(rows):return [r for r in rows if r['split']=='train'and isinstance(r['chord'],str)and r['chord']and r['chord']!='unknown']
 
 
 def prepare():
@@ -73,14 +77,21 @@ def prepare():
     assets_check();torch.set_num_threads(2);cv2.setNumThreads(2);encoder=Encoder();reference=ChordPredictor(BASELINE)
     allrows=json.loads(Path('results/finger_fret_full_2026_11_08/manifest.json').read_text());valid=[r for r in allrows if r['split']=='valid'];vimages=np.stack([photo(r)for r in valid]);vhash={hashlib.sha256(i.tobytes()).hexdigest()for i in vimages}
     rows,images,audit=load_inputs(DATA,'train');ids=[i for i,r in enumerate(rows)if r['view']==0];rows=[rows[i]for i in ids];images=list(images[ids]);assert len(rows)==1058
-    negative=[r for r in allrows if r['split']=='train'and r['chord']not in LABELS[:3]];assert len(negative)==355
-    for r in negative:
-        images.append(photo(r));rows.append({'chord':'unknown','corpus':'albert_negative','instructor_id':'unknown_public_person','group':r['scene_group'],'hold_id':'negative:'+r['image'],'frame_id':'negative:'+r['image'],'split':'train'})
-    keep=[i for i,image in enumerate(images)if hashlib.sha256(image.tobytes()).hexdigest()not in vhash];excluded=len(rows)-len(keep);rows=[rows[i]for i in keep];images=np.stack([images[i]for i in keep])
+    extra=labeled_photos(allrows);assert len(extra)==468 and sum(r['chord']not in LABELS[:3]for r in extra)==313
+    for r in extra:
+        identity='albert:'+r.get('raw_pack','original')+':'+r['image'];images.append(photo(r));rows.append({'chord':r['chord']if r['chord']in LABELS[:3]else'unknown','corpus':'albert','instructor_id':'unknown_public_person','group':r['scene_group'],'hold_id':identity,'frame_id':identity,'split':'train'})
+    by_hash=defaultdict(list)
+    for i,image in enumerate(images):by_hash[hashlib.sha256(image.tobytes()).hexdigest()].append(i)
+    keep=[];excluded=duplicates=conflicts=0
+    for digest,ids in by_hash.items():
+        if digest in vhash:excluded+=len(ids)
+        elif len({rows[i]['chord']for i in ids})>1:conflicts+=len(ids)
+        else:keep.append(ids[0]);duplicates+=len(ids)-1
+    keep.sort();rows=[rows[i]for i in keep];images=np.stack([images[i]for i in keep])
     train,ok,_=encode(images,encoder);vx,vok,rgb=encode(vimages,encoder,reference);truth=np.array([LABELS.index(r['chord'])if r['chord']in LABELS else 3 for r in valid]);assert [int(np.sum((truth==i)&(rgb.argmax(1)==i)))for i in range(3)]==[5,2,8]
     WORK.mkdir(parents=True,exist_ok=True);np.savez_compressed(WORK/'features.npz',train=train,train_available=ok,validation=vx,validation_available=vok,validation_rgb=rgb,validation_truth=truth)
     save(WORK/'rows.json',{'train':rows,'valid':[{'chord':LABELS[int(y)],'id':r['image']}for r,y in zip(valid,truth)]})
-    result={'original_chord_fields':1058,'candidate_negative_fields':355,'native_training_fields':len(rows),'usable_training_fields':int(ok.sum()),'class_counts':dict(Counter(r['chord']for r in rows)),'usable_class_counts':dict(Counter(r['chord']for r,a in zip(rows,ok)if a)),'validation_fields':len(valid),'usable_validation_fields':int(vok.sum()),'exact_validation_pixel_overlaps_excluded':excluded,'ta_data':{k:audit[k]for k in ('manifest_sha256','inputs_sha256')},'public_manifest_sha256':sha256('results/finger_fret_full_2026_11_08/manifest.json'),'feature_cache_sha256':sha256(WORK/'features.npz'),'private_rows_sha256':sha256(WORK/'rows.json'),'feature_size':SIZE,'assets':{str(p):sha256(p)for p in ASSETS.glob('*.onnx')},'limits':'Predicted joints, provisional chord labels, unresolved public person/near-duplicate overlap. Unknown negatives are other chords, not hand-removal/transition supervision. No verified physical contacts.'}
+    result={'original_chord_fields':1058,'candidate_extra_known_fields':155,'candidate_negative_fields':313,'missing_chord_labels_excluded':42,'native_training_fields':len(rows),'usable_training_fields':int(ok.sum()),'class_counts':dict(Counter(r['chord']for r in rows)),'usable_class_counts':dict(Counter(r['chord']for r,a in zip(rows,ok)if a)),'validation_fields':len(valid),'usable_validation_fields':int(vok.sum()),'exact_validation_pixel_overlaps_excluded':excluded,'same_label_training_duplicates_removed':duplicates,'contradictory_training_inputs_excluded':conflicts,'ta_data':{k:audit[k]for k in ('manifest_sha256','inputs_sha256')},'public_manifest_sha256':sha256('results/finger_fret_full_2026_11_08/manifest.json'),'feature_cache_sha256':sha256(WORK/'features.npz'),'private_rows_sha256':sha256(WORK/'rows.json'),'feature_size':SIZE,'assets':{str(p):sha256(p)for p in ASSETS.glob('*.onnx')},'limits':'Predicted joints, provisional chord labels, unresolved public person/near-duplicate overlap. Unknown negatives are other chords, not hand-removal/transition supervision. No verified physical contacts.'}
     save(ROOT/'data_audit.json',result);print(json.dumps(result),flush=True)
 
 
