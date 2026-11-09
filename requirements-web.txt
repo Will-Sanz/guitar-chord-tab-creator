@@ -1,0 +1,9 @@
+# Separate environment: do not change the assignment or the original app environment.
+numpy>=2.2,<3
+opencv-python==5.0.0.93
+Pillow==12.3.0
+onnxruntime==1.23.2
+scipy>=1.15,<2
+torch==2.14.1
+torchvision==0.29.2
+ai-edge-litert==2.3.0

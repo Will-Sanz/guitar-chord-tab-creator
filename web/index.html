@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fret / video to guitar tabs</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<header><a class="brand" href="/">fret<span> / </span></a><span class="course">CIS 581 · GROUP 26</span></header>
+<main>
+<section class="intro"><p class="eyebrow">FROM WATCHING TO PLAYING</p><h1>Your video.<br>Your next chord.</h1><p class="lede">Upload a guitar clip. Follow the tabs as it plays.<br>Keep a chord sheet you can play again.</p><p id="vocabulary" class="pill">Loading model…</p></section>
+<section class="workspace" aria-label="Video transcription">
+<div class="player-column">
+<div id="empty" class="drop-zone"><span class="strings" aria-hidden="true">≋</span><h2>Start with a guitar video</h2><p>Keep the fretting hand visible. Standard tuning, no capo.</p><label class="button" for="file">Choose video</label><input id="file" type="file" accept="video/*"><p class="fine">Up to 256 MB · 10 minutes · processed on this computer</p></div>
+<div id="video-area" hidden><div class="video-wrap"><video id="video" controls preload="metadata" playsinline></video><canvas id="crop" hidden tabindex="0" aria-label="Drag a box around the fretting hand. Use full frame if keyboard selection is needed."></canvas></div><div id="crop-actions"><p>Pause on a clear frame, then select the fretting hand and nearby neck.</p><button id="select-hand" class="subtle">Select hand region</button><button id="full-frame" class="subtle">Use full frame</button><button id="analyze" class="button" disabled>Create tabs <span aria-hidden="true">↗</span></button><label class="subtle" for="file">Change video</label></div><p id="crop-note" class="fine">Select a region to continue.</p></div>
+<div id="status" role="status" aria-live="polite"></div><progress id="progress" max="1" value="0" hidden></progress>
+<div class="how"><span>01 / UPLOAD</span><span>02 / SELECT HAND</span><span>03 / PLAY & EXPORT</span></div>
+</div>
+<aside class="tab-panel"><div class="panel-heading"><span class="eyebrow">NOW PLAYING</span><span id="clock">00:00</span></div><div class="chord-name" id="chord-name">—</div><p id="chord-note">Your chord will appear here.</p><pre id="current-tab" aria-label="Current guitar tablature">e |---------|
+B |---------|
+G |---------|
+D |---------|
+A |---------|
+E |---------|</pre><p class="fine">Open-chord reference shapes<br>High e at top · x means do not play</p></aside>
+</section>
+<section id="results" hidden><div class="results-heading"><div><p class="eyebrow">THE WHOLE CLIP</p><h2>Your chord sheet</h2><p>Click a time to seek. Correct any chord before exporting.</p></div><div class="export-actions"><button id="download" class="button">Download .txt</button><button id="print" class="subtle">Print / save PDF</button><button id="reset" class="subtle">New video</button></div></div><div id="segments"></div><p id="summary" class="fine"></p></section>
+<p class="scope">An experimental vision project. Tabs show estimated chord changes and reference fingerings. Exact voicing, strumming and rhythm are not transcribed. Review before sharing.</p>
+</main><footer><span>fret /</span><span>WATCH IT. PLAY IT.</span></footer>
+</body></html>
