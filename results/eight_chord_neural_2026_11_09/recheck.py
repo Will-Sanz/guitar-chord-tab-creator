@@ -39,10 +39,12 @@ def check(root):
     for stage, ledgers in predictions.items():
         for key, records in ledgers.items():
             recount(records, results[stage]['benchmarks'][key])
-        if 'fresh_instructor_holds' in ledgers:
-            assert len(ledgers['fresh_instructor_holds']) == 16
-            assert Counter(r['truth'] for r in ledgers['fresh_instructor_holds']) == dict.fromkeys(LABELS[:-1], 2)
-            for prefix in ('fresh_instructor', 'video_development'):
+        for instructor in ('fresh_instructor', 'repeated_instructor'):
+            if instructor + '_holds' not in ledgers:
+                continue
+            assert len(ledgers[instructor + '_holds']) == 16
+            assert Counter(r['truth'] for r in ledgers[instructor + '_holds']) == dict.fromkeys(LABELS[:-1], 2)
+            for prefix in (instructor, 'video_development'):
                 frames = defaultdict(list)
                 for row in ledgers[prefix + '_frames']:
                     frames[row['hold_id']].append(row['probabilities'])
@@ -51,9 +53,10 @@ def check(root):
                     mean = [sum(p[i] for p in members) / len(members) for i in range(9)]
                     assert row['samples'] == len(members)
                     assert max(abs(a - b) for a, b in zip(mean, row['probabilities'])) < 1e-6
-            score = results[stage]['benchmarks']['fresh_instructor_holds']
+            score = results[stage]['benchmarks'][instructor + '_holds']
             passed = score['correct'] >= 12 and all(score['per_class'][c]['correct'] >= 1 for c in LABELS[:-1])
-            assert passed == results[stage]['fresh_eight_chord_pilot_target_passed']
+            flag = 'fresh_eight_chord_pilot_target_passed' if instructor == 'fresh_instructor' else 'eight_chord_development_target_passed'
+            assert passed == results[stage][flag]
     print(root.name + ': every checkpoint, class/confusion/F1/count and saved decision verified')
 
 
@@ -67,3 +70,6 @@ if __name__ == '__main__':
         receipt = json.loads((teachers / 'model_receipt.json').read_text())
         assert hashlib.sha256((teachers / 'model.npz').read_bytes()).hexdigest() == receipt['sha256']
         check(teachers)
+    centered = Path('results/eight_chord_centered_2026_11_09')
+    if (centered / 'results.json').exists():
+        check(centered)

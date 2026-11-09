@@ -1,0 +1,36 @@
+{
+  "inputs_sha256": "a60cc9290a86778dabcd1ff35d1ea09d316c71d0a3916edba48dcb2492c229ab",
+  "rows_sha256": "705898d2d30024d36d36fd23a21b561c40b117d4411da4d0661b3e550470cf8f",
+  "crop_decisions_sha256": "61c0b6d4415ecd097b5d4f7902c4c306caa78c92df46f7a6be009615c9136a4b",
+  "native_training_fields": 2567,
+  "training_counts": {
+    "C": 531,
+    "G": 479,
+    "Am": 223,
+    "unknown": 223,
+    "D": 358,
+    "A": 270,
+    "Dm": 169,
+    "E": 153,
+    "Em": 161
+  },
+  "exact_duplicates_removed": 0,
+  "missing_hand_training_counts": {
+    "G": 2,
+    "C": 10,
+    "Am": 2,
+    "A": 2,
+    "Dm": 4,
+    "unknown": 101,
+    "D": 2,
+    "Em": 4
+  },
+  "missing_hand_evaluation_counts": {
+    "development": {
+      "D": 1
+    },
+    "new_pilot": {}
+  },
+  "evaluation_frames_never_removed": true,
+  "parent_data_audit_sha256": "09620f444aa5670836bd042763ab9d302f29f2dc6342fe65c7331f399d3120f5"
+}

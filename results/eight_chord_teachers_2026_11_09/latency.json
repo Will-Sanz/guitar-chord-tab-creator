@@ -1,0 +1,16 @@
+{
+  "model6_joints": {
+    "median_ms": 44.0328954719007,
+    "p95_ms": 49.194762198021635,
+    "warmup": 8,
+    "calls": 32,
+    "scope": "CPU preprocessing and prediction, video decode and UI excluded"
+  },
+  "model7_image": {
+    "median_ms": 43.403021001722664,
+    "p95_ms": 48.08895442984067,
+    "warmup": 8,
+    "calls": 32,
+    "scope": "CPU preprocessing and prediction, video decode and UI excluded"
+  }
+}

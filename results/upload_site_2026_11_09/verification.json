@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-09",
+  "site_scope": "Local website, uploaded video followed by synchronized playback tabs; no camera input.",
+  "baseline_checkpoint_sha256": "f9265b43697acec5eb26eb93acd58bd3c2f55d1bf3d5b2081c3a5f509f5032bf",
+  "full_lightweight_suite": {
+    "tests": 150,
+    "skipped_optional_model_checks": 21,
+    "result": "PASS"
+  },
+  "separate_neural_checkpoint_test": "PASS",
+  "clean_checkout": {
+    "source_commit": "faec3b3",
+    "python": "3.10",
+    "platform": "macOS arm64",
+    "new_isolated_environment": ".web-venv",
+    "dependency_resolution_and_install": "PASS",
+    "pinned_asset_restore_from_public_URLs": "PASS",
+    "actual_HTTP_upload_inference_export": "PASS",
+    "fixture": "Previously inspected supplied G/C/D montage; integration only, not unseen accuracy.",
+    "samples": 33,
+    "video_seconds": 6.567008547008547,
+    "processing_seconds": 2.0290588340722024
+  },
+  "browser": {
+    "actual_upload_playback_seek_correction_download": "PASS in earlier baseline check",
+    "screenshot": "Ignored local scratch/upload_site_20261109/site-proof.png"
+  },
+  "limits": [
+    "Other operating systems not verified.",
+    "No public deployment.",
+    "Export contains timed reference open-chord fingerings, not note/strum transcription.",
+    "No model iteration counted for these engineering checks."
+  ]
+}

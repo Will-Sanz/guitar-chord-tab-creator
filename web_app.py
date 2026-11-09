@@ -36,8 +36,11 @@ class Application:
                 self.jobs[identity].update(status='processing')
             if self.predictor is None:
                 if self.model == 'eight':
+                    from eight_chord_neural import Predictor
+                    self.predictor = Predictor(ROOT / 'results/eight_chord_teachers_2026_11_09/finetuned.pt')
+                elif self.model == 'eight-joints':
                     from basic_chords import BasicPredictor
-                    self.predictor = BasicPredictor()
+                    self.predictor = BasicPredictor(ROOT / 'results/eight_chord_teachers_2026_11_09/model.npz')
                 else:
                     self.predictor = HybridPredictor()
             def progress(value):
@@ -95,7 +98,7 @@ class Handler(BaseHTTPRequestHandler):
         path = urlsplit(self.path).path
         app = self.server.app
         if path == '/api/config':
-            labels = list(CHORDS) if app.model == 'eight' else ['C', 'G', 'D']
+            labels = ['C', 'G', 'D'] if app.model == 'hybrid' else list(CHORDS)
             return self.respond(200, {'labels': labels, 'fingerings': FINGERINGS, 'max_bytes': MAX_BYTES, 'model': app.model})
         if re.fullmatch('/api/jobs/[0-9a-f]{32}', path):
             with app.lock:
@@ -183,7 +186,7 @@ def make_server(port=5810, work=ROOT / 'scratch/web_uploads', model='hybrid'):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--port', type=int, default=5810)
-    parser.add_argument('--model', choices=('hybrid', 'eight'), default='hybrid')
+    parser.add_argument('--model', choices=('hybrid', 'eight', 'eight-joints'), default='hybrid')
     args = parser.parse_args()
     if Path.cwd() != ROOT:
         parser.error('Run web_app.py from the repository root')
