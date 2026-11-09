@@ -56,3 +56,7 @@ Detailed chronological report sources for the existing native Google Doc. Each n
 - [51 · 2D + 3D linear3](51.md)
 - [52 · 2D + 3D rbf3 primary](52.md)
 - [53 · 2D + 3D rbf4](53.md)
+- [54 · Augmented linear3](54.md)
+- [55 · Augmented rbf3 primary](55.md)
+- [56 · Augmented rbf4](56.md)
+- [57 · Tutorial C source audit](57.md)

@@ -1,0 +1,22 @@
+{
+  "comparison_is_exposed": true,
+  "tutorial_C_holds": 10,
+  "representative_frames": 10,
+  "source_groups": [
+    {
+      "anonymous_group": 1,
+      "holds": 5,
+      "correct_raw_hybrid_rbf3": 5
+    },
+    {
+      "anonymous_group": 2,
+      "holds": 5,
+      "correct_raw_hybrid_rbf3": 0
+    }
+  ],
+  "private_estimate_ledger_sha256": "39d50215c4d1f16c7dc9792f32ebd16b8cd1b67c5a2d5a75309c533b8d30f0f6",
+  "private_montage_sha256": "2dd969457a45b3612eccb82c507c55b8cbec878d25c3896ea9b14612fcff38dd",
+  "relabeling_performed": false,
+  "joint_or_contact_ground_truth": false,
+  "limits": "Static visual inspection, two source-correlated groups, no controlled cause isolation, no verified finger-pad/string/fret labels."
+}
