@@ -1,0 +1,50 @@
+{
+  "original_chord_fields": 1058,
+  "candidate_extra_known_fields": 155,
+  "candidate_negative_fields": 313,
+  "missing_chord_labels_excluded": 42,
+  "native_training_fields": 1526,
+  "usable_training_fields": 1330,
+  "class_counts": {
+    "C": 466,
+    "D": 362,
+    "G": 385,
+    "unknown": 313
+  },
+  "usable_class_counts": {
+    "C": 417,
+    "D": 264,
+    "G": 358,
+    "unknown": 291
+  },
+  "validation_fields": 58,
+  "usable_validation_fields": 55,
+  "exact_validation_pixel_overlaps_excluded": 0,
+  "same_label_training_duplicates_removed": 0,
+  "contradictory_training_inputs_excluded": 0,
+  "ta_data": {
+    "manifest_sha256": "85249fc90491b80975dd53e11dceaaf9837f78433a1230abae0bfa97c74aa91f",
+    "inputs_sha256": "49c24af73a45200c2a727b75183caff907857cfab31becf6d7f0a61cfaf623e5"
+  },
+  "public_manifest_sha256": "ba0acdd73b8dd3ffa93b8f6d4c52644d2b46035a01a0990dec3009b7c479ee52",
+  "feature_cache_sha256": "dea0e19455319e2c6943ebcd427eed710586094ae335884b39ec8baf532c531f",
+  "private_rows_sha256": "0f90c2e0159738c3e16df42d74191304642d7f0a94d71278531573477c70e945",
+  "feature_size": 220,
+  "assets": {
+    "scratch/guifir_model_20261109/assets/hand5.onnx": "39e858936bca0f94c09847d4e70b68a51d6c0adac61f36b457fcadb54621cd29",
+    "scratch/guifir_model_20261109/assets/detector.onnx": "568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2"
+  },
+  "limits": "Predicted joints, provisional chord labels, unresolved public person/near-duplicate overlap. Unknown negatives are other chords, not hand-removal/transition supervision. No verified physical contacts.",
+  "descriptor": "world3D220_presence_gated_v1",
+  "descriptor_code_sha256": "ca31330c2166114190b435db8cac8d45597b67be57613ac64f1ae6601f67bbe4",
+  "reused_algorithm_sha256": "1361a14aa2ce86bdd860e803be1b6a45463322c8f2069f793591c4065729bf3e",
+  "gated_world_training_counts": {
+    "C": 417,
+    "D": 264,
+    "G": 358,
+    "unknown": 291
+  },
+  "gated_world_validation_fields": 55,
+  "native_rows_and_RGB_controls_verified_unchanged": true,
+  "parent_feature_sha256": "8406aaf6fc6a34ea26bc27640487477e79676195e21fbf721895fd380242dafc"
+}

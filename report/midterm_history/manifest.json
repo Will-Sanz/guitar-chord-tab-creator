@@ -380,6 +380,101 @@
         "results/joint_world_probe_2026_11_09/PROTOCOL.md",
         "joint_world_probe.py"
       ]
+    },
+    {
+      "index": 47,
+      "title": "47 \u00b7 Direct 3D output probe",
+      "sources": [
+        "results/joint_world_direct_2026_11_09/README.md",
+        "results/joint_world_direct_2026_11_09/coverage.json",
+        "results/joint_world_direct_2026_11_09/PROTOCOL.md",
+        "results/joint_world_direct_2026_11_09/runtime_assets.json",
+        "joint_world_direct_probe.py"
+      ]
+    },
+    {
+      "index": 48,
+      "title": "48 \u00b7 3D linear3",
+      "sources": [
+        "results/joint_world_2026_11_09/selection.json",
+        "results/joint_world_2026_11_09/reused_results.json",
+        "results/joint_world_2026_11_09/data_audit.json",
+        "results/joint_world_2026_11_09/latency_all_variants.json",
+        "results/joint_world_2026_11_09/evaluation_freeze.json",
+        "results/joint_world_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 49,
+      "title": "49 \u00b7 3D rbf3",
+      "sources": [
+        "results/joint_world_2026_11_09/selection.json",
+        "results/joint_world_2026_11_09/reused_results.json",
+        "results/joint_world_2026_11_09/data_audit.json",
+        "results/joint_world_2026_11_09/latency_all_variants.json",
+        "results/joint_world_2026_11_09/evaluation_freeze.json",
+        "results/joint_world_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 50,
+      "title": "50 \u00b7 3D rbf4",
+      "sources": [
+        "results/joint_world_2026_11_09/selection.json",
+        "results/joint_world_2026_11_09/reused_results.json",
+        "results/joint_world_2026_11_09/data_audit.json",
+        "results/joint_world_2026_11_09/latency_all_variants.json",
+        "results/joint_world_2026_11_09/evaluation_freeze.json",
+        "results/joint_world_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 51,
+      "title": "51 \u00b7 2D + 3D linear3",
+      "sources": [
+        "results/joint_hybrid_2026_11_09/selection.json",
+        "results/joint_hybrid_2026_11_09/reused_results.json",
+        "results/joint_hybrid_2026_11_09/data_audit.json",
+        "results/joint_hybrid_2026_11_09/latency_all_variants.json",
+        "results/joint_hybrid_2026_11_09/evaluation_freeze.json",
+        "results/joint_hybrid_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 52,
+      "title": "52 \u00b7 2D + 3D rbf3 primary",
+      "sources": [
+        "results/joint_hybrid_2026_11_09/selection.json",
+        "results/joint_hybrid_2026_11_09/reused_results.json",
+        "results/joint_hybrid_2026_11_09/data_audit.json",
+        "results/joint_hybrid_2026_11_09/latency_all_variants.json",
+        "results/joint_hybrid_2026_11_09/evaluation_freeze.json",
+        "results/joint_hybrid_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
+    },
+    {
+      "index": 53,
+      "title": "53 \u00b7 2D + 3D rbf4",
+      "sources": [
+        "results/joint_hybrid_2026_11_09/selection.json",
+        "results/joint_hybrid_2026_11_09/reused_results.json",
+        "results/joint_hybrid_2026_11_09/data_audit.json",
+        "results/joint_hybrid_2026_11_09/latency_all_variants.json",
+        "results/joint_hybrid_2026_11_09/evaluation_freeze.json",
+        "results/joint_hybrid_2026_11_09/recheck.py",
+        "joint_world_experiment.py",
+        "results/joint_world_2026_11_09/PROTOCOL.md"
+      ]
     }
   ],
   "source_sha256": {
@@ -465,7 +560,26 @@
     "joint_affine_experiment.py": "09ec16e7842e6bc835ac248f94525581df390572eb8afc3bc9a672d4647904c5",
     "results/joint_world_probe_2026_11_09/README.md": "cf177ac371d82a0041e88e7392380d1d533d74c9b39303eeb1ce3d52e2ca0caf",
     "results/joint_world_probe_2026_11_09/PROTOCOL.md": "4187f290d39fdba82c80ba66e64ed580be5013d70936558383939926ace7a7b9",
-    "joint_world_probe.py": "01f7412a14a4af2fe118c43a01af289ee997d5fe15fc6c18878bfcafaf8e2ea2"
+    "joint_world_probe.py": "01f7412a14a4af2fe118c43a01af289ee997d5fe15fc6c18878bfcafaf8e2ea2",
+    "results/joint_world_direct_2026_11_09/README.md": "6eeb477dcc32d464b950cdc74005b3688624b553f891dfaba574483ce85d1051",
+    "results/joint_world_direct_2026_11_09/coverage.json": "b34fc60aa21ef784cfa76f790621e52ff0731ffe5723de16b426a4aed0d20a66",
+    "results/joint_world_direct_2026_11_09/PROTOCOL.md": "004f03461aa22f86744490031372fb3313f5b2d39425bb70a828f031970e2fc0",
+    "results/joint_world_direct_2026_11_09/runtime_assets.json": "42d458cbd62028f2395b421abebe623f9ab307630aa7dbc671196db62be1c3b0",
+    "joint_world_direct_probe.py": "d77736008be8bee61385b3f1aca72852e8f6732d3f348e8959342d5204dd8d30",
+    "results/joint_world_2026_11_09/selection.json": "b7c15b4dbbe58f04e7be59729bc01dfd98f0a54eaf4145a9112aca8e51e01272",
+    "results/joint_world_2026_11_09/reused_results.json": "ca27b0af67a374bef3fa8731059c3db9572bb809f622e6de075f40e116444c72",
+    "results/joint_world_2026_11_09/data_audit.json": "d7ff9c73aa7f5abe0cf3b37879637c43a693e55d68876693061ee150298bc797",
+    "results/joint_world_2026_11_09/latency_all_variants.json": "21abcd24a7a66f3c2928632fc311c916d5c673146d45b9f741584db9129a42bb",
+    "results/joint_world_2026_11_09/evaluation_freeze.json": "844f930648007a6e97c18e52a6b3bd9ee4b4ada2b9f66ab8da3fdfc2e4e33ec9",
+    "results/joint_world_2026_11_09/recheck.py": "0530bc54f196abc2900ebe070b610ac660a0ec80ad52a2a337470f134e1ad74d",
+    "joint_world_experiment.py": "ca31330c2166114190b435db8cac8d45597b67be57613ac64f1ae6601f67bbe4",
+    "results/joint_world_2026_11_09/PROTOCOL.md": "41649d188e29a3ddd499e3b357000cebdbd1dc141509edc2b73078ece22bccdc",
+    "results/joint_hybrid_2026_11_09/selection.json": "6890998da0d2d9b04e84153c9171c52441682d5a05d407ff0d6ea02a84ed330f",
+    "results/joint_hybrid_2026_11_09/reused_results.json": "2921d93f6ab9abb687c2cdb723ad964288687515dd77ee9fb82fc41bbbcd56d2",
+    "results/joint_hybrid_2026_11_09/data_audit.json": "b14555947acb8f93ea626e5171655dbd817e8a91c53dc45fc446b3739ffbe1ed",
+    "results/joint_hybrid_2026_11_09/latency_all_variants.json": "d1dc7936ee397ccbfc3daa3c07584387633b59db06c5b870e6276998b6ddbdea",
+    "results/joint_hybrid_2026_11_09/evaluation_freeze.json": "0a7f3970c12eb4f9db9fee104f6bd9a395822ce0cde53c1959ef29c3d328d138",
+    "results/joint_hybrid_2026_11_09/recheck.py": "9a98485d24ded601e564f49e5a773149f1eb3d14e5dfa5c858ebe20796a38bf1"
   },
   "doc_id": "1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q"
 }
