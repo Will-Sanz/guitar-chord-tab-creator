@@ -10,7 +10,12 @@ six-string reference tablature or a printable chord sheet for **G C D A E Em Am 
 (standard tuning, no capo). It does not recover exact played notes, voicings or strum rhythm.
 
 The hosted nine-chord demo keeps the retained experimental image model and adds
-an F-only detector. The [TA edge/line comparison and nine-chord follow-up](results/ta_edges_2026_11_11/README.md)
+an F-only detector. The latest [balanced new-source pilot](results/balanced_nine_2026_11_11/README.md)
+scores **12/18 holds (66.7%)** across all nine chords from two reserved performers;
+**F is 0/2**. A bounded adaptation scores 8/18 and is rejected. This small pilot
+does not establish general website accuracy.
+
+The earlier [TA edge/line comparison and nine-chord follow-up](results/ta_edges_2026_11_11/README.md)
 preserves every existing chord's saved correct counts and recognizes 11/12 reserved
 F holds, with only 1/2 F photographs. Canny/PiDiNet line fitting and a full-network
 replacement did not pass the broad improvement checks. Review remains necessary.

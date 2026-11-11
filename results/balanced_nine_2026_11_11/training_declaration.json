@@ -1,0 +1,31 @@
+{
+  "protocol_sha256": "904785d4dd5c20c9800fe9a2c185bde8ba583945384e28ed12640c0ca474ebfd",
+  "input_freeze_sha256": "1ad8c1cd91b3e75fb642627c869116407fa096ba6bf743ae3023a2af4186fe3f",
+  "parent_sha256": "c000dca65153198f25db9f99e240fab35c9ebaed010a02c46e0612aae4830ce3",
+  "epochs": 4,
+  "seed": 581,
+  "classes": {
+    "C": 546,
+    "G": 486,
+    "Am": 230,
+    "F": 116,
+    "D": 365,
+    "unknown": 140,
+    "A": 277,
+    "Dm": 178,
+    "E": 158,
+    "Em": 170
+  },
+  "training_fields": 2666,
+  "adaptation_fields": 45,
+  "upweighted_failures": [
+    "C",
+    "D",
+    "Em",
+    "Am",
+    "Dm",
+    "F"
+  ],
+  "final_performers_excluded": true,
+  "exact_pixel_overlap_with_final": false
+}

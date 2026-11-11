@@ -1,5 +1,14 @@
 # Uploaded-video project status — November 11, 2026
 
+**Latest balanced new-source pilot:** the deployed model recognizes **12/18
+holds (66.7%)**, with exactly two examples per target chord from two reserved
+teaching performers (6/9 each). **F is 0/2**, despite the earlier 11/12 result on
+another performer. A third new source supplies failure-analysis/adaptation data
+and is excluded from the final score. One 75-second, four-epoch adaptation reaches
+8/18 and is rejected. No website model changed. See the [balanced evaluation,
+per-chord failures and frozen adaptation](results/balanced_nine_2026_11_11/README.md).
+Two final performers do not establish population-level website accuracy.
+
 The hosted demo now supports **G C D A E Em Am Dm F**. It keeps the retained
 eight-chord MobileNetV2 head and adds a validation-selected **F-only route**.
 The TA's Canny/PiDiNet -> Hough -> merge/filter/prune experiments did not beat
