@@ -1,6 +1,6 @@
 # Browser deployment
 
-**Production:** https://guitar-chord-tab-creator.vercel.app · [Observed upload/playback/export check](results/vercel_site_2026_11_09/README.md)
+**Production:** https://guitar-chord-tab-creator.vercel.app · [Nine-chord deployment and live F check](results/ta_edges_2026_11_11/deployment.json) · [Original upload/playback/export check](results/vercel_site_2026_11_09/README.md)
 
 The Vercel build publishes only `dist/`: the interface, retained model 7 plus its
 F-only route exported to ONNX, and pinned ONNX Runtime Web assets. The hosted

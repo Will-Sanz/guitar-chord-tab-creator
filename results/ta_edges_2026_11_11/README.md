@@ -99,6 +99,14 @@ The browser export compares NumPy routing, native Torch and ONNX decisions on
 all 3,157 cached fields; its receipt is `browser_export.json`. Batched native
 inference timings exclude browser scheduling and decoding.
 
+The [production receipt](deployment.json) identifies the published source commit,
+Vercel deployment and model hash. The live site visibly lists all nine chords,
+recognizes the selected two-second F I/O fixture, displays `133211`, and downloads
+the F chord sheet with no console errors. Local playback, seeking and F -> G -> F
+manual correction also pass; see [workflow receipt](browser_workflow.json).
+This successful fixture was selected for workflow verification and adds no
+independent accuracy evidence. Screenshots and test videos remain local.
+
 To repeat fitting, first reconstruct the existing local teaching/Marty/TA input
 caches with their original preparation scripts and audits. Download the pinned
 PiDiNet repository to `scratch/ta_edges_20261111/pidinet-master`, including its
