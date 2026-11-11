@@ -1,0 +1,16 @@
+{
+  "admitted": true,
+  "review": "AI review of source diagrams and demonstrated fingerings plus exact first/last crops; provisional labels, no independent expert annotation",
+  "proposal_corrections": [
+    "Removed Guide24 and90 camera-cut holds",
+    "Jacob D420 moved to424 after fingers settled",
+    "Jacob provisional Dm520 rejected as Am practice progression; replaced with verified Dm486",
+    "Jacob G crop narrowed to exclude full-height diagram"
+  ],
+  "fields": 260,
+  "known_performers": 5,
+  "diagram_pixels_excluded": true,
+  "exact_pixel_overlap_with_old_training_or_validation": false,
+  "equal_expected_class_weight_check_passed": true,
+  "input_sha256": "9ea93ac75660a402c364d60116bb0103895e84b1eac3063972da576c5d4e7f25"
+}

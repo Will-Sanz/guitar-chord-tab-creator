@@ -1,0 +1,10 @@
+[
+  {
+    "epoch": 1,
+    "loss": 0.554480517982373,
+    "validation_correct": 10,
+    "validation_total": 27,
+    "validation_ce": 2.0279369354248047,
+    "seconds": 117.54896712501068
+  }
+]

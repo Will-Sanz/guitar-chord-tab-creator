@@ -1,0 +1,154 @@
+{
+  "andy7": {
+    "id": "R_qmvyUDvEc",
+    "roi": [
+      0.43,
+      0,
+      0.99,
+      0.63
+    ],
+    "holds": [
+      [
+        "E",
+        88
+      ],
+      [
+        "A",
+        180
+      ],
+      [
+        "D",
+        298
+      ],
+      [
+        "G",
+        362
+      ],
+      [
+        "Em",
+        480
+      ],
+      [
+        "Am",
+        510
+      ],
+      [
+        "C",
+        600
+      ]
+    ],
+    "creator": "Andy Guitar",
+    "title": "First 7 Chords To Learn on Guitar",
+    "url": "https://www.youtube.com/watch?v=R_qmvyUDvEc",
+    "channel_id": "UC9cvVvlvr-qBssphm1EdYGQ",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "video_sha256": "3449e54dcd8862ef4f481696ea00fda60e8d22f638c77d03a0855baa9958b58c",
+    "metadata_sha256": "2e171de865d3ad25935c3a10c796cd35230ab58f5bf29857f36c1ebabfcb7239",
+    "role": "training only",
+    "changes": "Temporal sampling, diagram-free crop, resize and padding; training augmentation separately declared"
+  },
+  "jared14": {
+    "id": "T3U71ds0Qp4",
+    "roi": [
+      0.55,
+      0.26,
+      0.99,
+      0.99
+    ],
+    "holds": [
+      [
+        "A",
+        306
+      ],
+      [
+        "C",
+        362
+      ],
+      [
+        "D",
+        380
+      ],
+      [
+        "E",
+        398
+      ],
+      [
+        "F",
+        412
+      ],
+      [
+        "G",
+        430
+      ],
+      [
+        "Am",
+        446
+      ],
+      [
+        "Dm",
+        486
+      ],
+      [
+        "Em",
+        506
+      ]
+    ],
+    "creator": "Sound Guitar Lessons With Jared",
+    "title": "Basic Guitar Chords for Beginners - The 14 Chords to Know",
+    "url": "https://www.youtube.com/watch?v=T3U71ds0Qp4",
+    "channel_id": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "video_sha256": "d0c3c61e6648075557349fdf6d55b42ae8cc8ab835afac1d0b0903a15e4b9f16",
+    "metadata_sha256": "3e48b306a53715c8752335f0362f81062a04e6784ec73fd9609aa8d5f49fccc8",
+    "role": "training only",
+    "changes": "Temporal sampling, diagram-free crop, resize and padding; training augmentation separately declared"
+  },
+  "guideF": {
+    "id": "aKnvuVXAbYM",
+    "roi": [
+      0.25,
+      0.02,
+      0.83,
+      0.98
+    ],
+    "holds": [
+      [
+        "F",
+        70
+      ]
+    ],
+    "creator": "Yourguitarguide",
+    "title": "How to Play F Barre Chord on Guitar - Beginner Guitar Lesson, Tips to Play it Easier",
+    "url": "https://www.youtube.com/watch?v=aKnvuVXAbYM",
+    "channel_id": "UCc9_DXQExN-5JQxtJ0yR2bw",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "video_sha256": "459271c12f77a14fc4b4dc296adb5dfd06b19f05cdb441d95ff8f892fd4555dd",
+    "metadata_sha256": "c30d9e33c4250666b96fc0b10987f420bfb23e202f3f7f86ce98589752955206",
+    "role": "training only",
+    "changes": "Temporal sampling, diagram-free crop, resize and padding; training augmentation separately declared"
+  },
+  "ybF": {
+    "id": "dvtVS7J9QOM",
+    "roi": [
+      0.65,
+      0,
+      0.99,
+      0.32
+    ],
+    "holds": [
+      [
+        "F",
+        120
+      ]
+    ],
+    "creator": "YBPlaysMusic",
+    "title": "GUITAR FOR BEGINNERS | HOW TO PLAY the F-chord (TUTORIAL)",
+    "url": "https://www.youtube.com/watch?v=dvtVS7J9QOM",
+    "channel_id": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "video_sha256": "e4d8555c9822a1ca1a4adaffe22d225170c7ebfbcfb49a986c826b5133d92954",
+    "metadata_sha256": "142cd78c9e7f16dcbf2160fe1a1aa840d6fc78b453bfb757bee654f4b9c304a1",
+    "role": "training only",
+    "changes": "Temporal sampling, diagram-free crop, resize and padding; training augmentation separately declared"
+  }
+}

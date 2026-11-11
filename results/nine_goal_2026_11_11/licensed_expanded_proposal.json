@@ -1,0 +1,18 @@
+{
+  "inputs_sha256": "0b43135ecb659164243e8f61de2c31a7160737615f454ddfd13fef4b4ae8fd4b",
+  "rows_sha256": "9ad1483188632375fb1a57e56477218dbde558f30796ed8073c8c9dafa6b51d8",
+  "code_sha256": "1ae7e865af22d19c2a99b330ae917c8a16ea1ea7403893005ad6dd2269064109",
+  "fields": 260,
+  "class_counts": {
+    "E": 30,
+    "A": 30,
+    "D": 30,
+    "G": 30,
+    "Em": 30,
+    "Am": 30,
+    "C": 30,
+    "F": 30,
+    "Dm": 20
+  },
+  "status": "Exact first/last crop review required before fitting; provisional teacher/demo labels, not independent expert annotations"
+}

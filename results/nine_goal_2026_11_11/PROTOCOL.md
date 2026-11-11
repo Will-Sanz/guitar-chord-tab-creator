@@ -22,6 +22,14 @@ ConvNeXt Tiny, official torchvision ImageNet weights (SHA-256 `983f1562536e84ff7
 
 Local GPU, no paid cloud resource. Hold averaging and 0.4 unknown cutoff match the existing experiment; website sequential behavior still needs separate verification before any release.
 
+### Development update: licensed performers
+
+The first run stopped after eight completed epochs (declared maximum 24), with best development 11/27 at epoch four and no subsequent improvement. Its recorded code is Git commit `224c930`; full history, predictions, stop reason and selected weight hash are retained under `convnext/`. It is rejected for website promotion. No independent final test was opened.
+
+Added 260 fields from 26 holds across **five new licensed performers**: Andy Guitar, Sound Guitar Lessons With Jared, Yourguitarguide, YBPlaysMusic and Jacob Lamb. Each source's metadata explicitly reports `Creative Commons Attribution license (reuse allowed)`. Exact source titles, attribution URLs, channel identities, hashes, sampling times, crops and transformations are in `licensed_expanded_sources.json`; license verification is source-specific. This addition supplies all nine target chords; the native counts differ, while expected training weight remains equal per output class. Camera cuts, incomplete finger placement, and a falsely proposed Dm practice segment were rejected during source/crop review. Diagrams and chord names are excluded from training crops. Labels remain AI-reviewed teacher demonstration labels, not independent expert ground truth.
+
+The expanded-data fit (`convnext_teachers/`) starts from the first run's best checkpoint, trains all layers for a maximum 16 epochs, backbone learning rate 7.5e-5 and classifier 3e-4, with rotations up to 25 degrees. It uses 2,914 training fields; the same exposed 27 development holds stay out of fitting. Its exact declaration precedes training, and development scores are not independent accuracy claims. All weights remain local pending a successful independent evaluation. No paid compute used.
+
 ## Independent evaluation and promotion
 
 Do not open a new final test until development performance makes it useful. Declare final performers, exact crops/holds, balanced supports, labels, exclusions, frozen candidate hashes, and acceptance rules before classifier inference. Every admitted chord must have equal support; failures stay in the denominator. Previously exposed Fitchett/Stuart/Couch and all earlier scored sources cannot count as new final performers.

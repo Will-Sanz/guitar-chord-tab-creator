@@ -1,5 +1,6 @@
 """Stronger nine-chord encoder selected on exposed performers, never a final test."""
 from collections import Counter
+import argparse
 import hashlib
 import json
 from pathlib import Path
@@ -50,7 +51,9 @@ def data():
     return rows, np.stack(images), validation, vimages
 
 
-def train():
+def train(teachers=False):
+    global OUT
+    if teachers: OUT = OUT.parent / 'convnext_teachers'
     OUT.mkdir(parents=True, exist_ok=True)
     if (OUT / 'history.json').exists():
         raise FileExistsError('Preserve recorded experiment; use a new declared run for changes')
@@ -60,33 +63,54 @@ def train():
     if device.type != 'mps':
         raise RuntimeError('Use local GPU to keep training practical')
     rows, images, vrows, vimages = data()
+    if teachers:
+        freeze = json.loads((OUT.parent / 'licensed_expanded_input_freeze.json').read_text())
+        review = json.loads((OUT.parent / 'licensed_expanded_input_review.json').read_text())
+        cache, rowfile = WORK / 'licensed_expanded_inputs.npz', WORK / 'licensed_expanded_rows.json'
+        assert review['admitted'] and review['input_sha256'] == freeze['inputs_sha256'] == sha256(cache)
+        assert sha256(rowfile) == freeze['rows_sha256']
+        extra_rows = json.loads(rowfile.read_text())
+        with np.load(cache, allow_pickle=False) as z: extra_images = z['images']
+        assert len(extra_rows) == len(extra_images) == 260
+        assert not {hashlib.sha256(im.tobytes()).hexdigest() for im in extra_images} & {hashlib.sha256(im.tobytes()).hexdigest() for im in vimages}
+        rows += extra_rows; images = np.concatenate([images, extra_images])
     model = network()
     state = torch.load(WORK / 'convnext_tiny-983f1562.pth', map_location='cpu', weights_only=True)
     state.pop('classifier.2.weight'); state.pop('classifier.2.bias')
     missing = model.load_state_dict(state, strict=False)
     assert set(missing.missing_keys) == {'classifier.2.weight', 'classifier.2.bias'} and not missing.unexpected_keys
+    parent = OUT.parent / 'convnext/selected.pt'
+    if teachers:
+        assert sha256(parent) == json.loads((parent.parent / 'decision.json').read_text())['selected_sha256']
+        model.load_state_dict(torch.load(parent, map_location='cpu', weights_only=True)['state_dict'], strict=True)
     model.to(device)
     targets = np.array([LABELS.index(r['chord']) for r in rows])
     sampling = weights(rows).astype(float); sampling /= sampling.sum()
-    save(OUT / 'declaration.json', {'seed': 581, 'epochs': 24, 'architecture': 'convnext_tiny', 'labels': LABELS,
+    np.testing.assert_allclose([sampling[targets == i].sum() for i in range(10)], np.full(10, .1))
+    epochs = 16 if teachers else 24
+    files = [WORK / 'F_manifest.json', Path('scratch/ta_edges_20261111/inputs.npz'), Path('scratch/balanced_nine_20261111/inputs.npz')]
+    if teachers: files += [cache, rowfile, OUT.parent / 'licensed_expanded_input_review.json', parent]
+    save(OUT / 'declaration.json', {'seed': 581, 'epochs': epochs, 'architecture': 'convnext_tiny', 'labels': LABELS,
         'pretrained_sha256': sha256(WORK / 'convnext_tiny-983f1562.pth'), 'code_sha256': sha256(__file__),
         'training_class_counts': dict(Counter(r['chord'] for r in rows)), 'validation_holds': 27,
         'validation_status': 'Previously exposed three performers, development only; not a new blind test',
         'selection': 'maximum balanced 27-hold accuracy, then lower validation cross entropy',
-        'schedule': '2 head-only epochs, then 22 full-network epochs; AdamW backbone 3e-5 head 3e-4',
-        'data_files': {str(p): sha256(p) for p in [WORK / 'F_manifest.json', Path('scratch/ta_edges_20261111/inputs.npz'), Path('scratch/balanced_nine_20261111/inputs.npz')]}})
+        'schedule': '16 full-network epochs from previous best; AdamW backbone 7.5e-5 head 3e-4' if teachers else '2 head-only epochs, then 22 full-network epochs; AdamW backbone 3e-5 head 3e-4',
+        'rotation_degrees': 25 if teachers else 12,
+        'data_files': {str(p): sha256(p) for p in files}})
     started = time.monotonic(); history = []; best = (-1., -float('inf'))
     optimizer = None
-    for epoch in range(1, 25):
-        if epoch in (1, 3):
-            for p in model.features.parameters(): p.requires_grad_(epoch >= 3)
-            optimizer = torch.optim.AdamW([{'params': model.features.parameters(), 'lr': 3e-5}, {'params': model.classifier.parameters(), 'lr': 3e-4}], weight_decay=.01)
+    for epoch in range(1, epochs + 1):
+        if epoch == 1 or (epoch == 3 and not teachers):
+            for p in model.features.parameters(): p.requires_grad_(teachers or epoch >= 3)
+            optimizer = torch.optim.AdamW([{'params': model.features.parameters(), 'lr': 7.5e-5 if teachers else 3e-5}, {'params': model.classifier.parameters(), 'lr': 3e-4}], weight_decay=.01)
         model.train(); total = 0.
         order = rng.choice(len(rows), len(rows), replace=True, p=sampling)
         for start in range(0, len(order), 16):
             index = order[start:start + 16]; batch = []
             for i in index:
-                im, _ = affine_view(images[i], rng.uniform(-12, 12), rng.uniform(.85, 1), rng.uniform(-1, 1, 2))
+                angle = 25 if teachers else 12
+                im, _ = affine_view(images[i], rng.uniform(-angle, angle), rng.uniform(.85, 1), rng.uniform(-1, 1, 2))
                 im = ((im.astype(np.float32) - 128) * rng.uniform(.75, 1.25) + 128 + rng.uniform(-20, 20)).clip(0, 255).astype(np.uint8)
                 if rng.random() < .2: im = np.repeat(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)[..., None], 3, axis=2)
                 if rng.random() < .5: im = im[:, ::-1].copy()
@@ -111,4 +135,5 @@ def train():
 
 
 if __name__ == '__main__':
-    train()
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--teachers', action='store_true')
+    train(parser.parse_args().teachers)

@@ -4,7 +4,7 @@ User requests openly reusable training data, >90% balanced nine-chord accuracy, 
 
 Current website is model7 + F-only route, known new-source baseline 15/27=55.6%, F0/3; candidate trained 4ep in prior turn rejected8/18 vs12/18control. Prior final Fitchett/Stuart and Couch are now exposed; cannot use as blind >90% test.
 
-Current phase: 24-epoch ConvNeXt Tiny training on local GPU, process session 90162. Audio+vision preference question pending (async); remains vision-only unless user permits. No paid compute. See PROTOCOL.md and convnext/declaration.json. Native Colab was unnecessary for this run.
+Current phase: expanded-data ConvNeXt Tiny training on local GPU, process session 89206. Initial process 90162 stopped after8 completed epochs; best11/27 development, rejected. Expanded fit maximum16epochs, 2,914fields including174F, adds260licensedfields/26holds from5newknownperformers, all9represented. See PROTOCOL.md, licensed_expanded_sources/input_freeze/input_review JSON, and convnext_teachers/declaration.json. Audio+vision preference question pending (async); remains vision-only unless user permits. No paid compute. Native Colab unnecessary for this run.
 
 Downloaded 33 additional native F groups; excluded all published valid/test stems and admitted only one augmentation per original group. Source-provided hashes verified. New model training has 2,654 fields including 144 F, with equal expected mass per output class and source/group balancing. Exposed Couch/Fitchett/Stuart held out from training, used for development selection only. Input integrity/balanced denominators/no exact pixel overlap checks passed; scripts compile. Fresh balanced performer test remains unopened and undeclared until development justifies it. Website unchanged.
 
