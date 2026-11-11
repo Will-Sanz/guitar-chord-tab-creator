@@ -1,0 +1,283 @@
+{
+  "revision": "4781653699f22293e7ee6109871565595737b1a5",
+  "rows": [
+    {
+      "path": "scratch/nine_goal_20261111/F/F100_jpg.rf.12be1367564a583e455c30a00313d73a.jpg",
+      "remote": "train/F/F100_jpg.rf.12be1367564a583e455c30a00313d73a.jpg",
+      "source_group": "F100_jpg",
+      "chord": "F",
+      "sha256": "0c69fe3bf48d36643cdae5c05468d9207b0c7fc6021e0dd3c1fe47f3fcd967d2"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F104_jpg.rf.b7052d7bb2db6f8c648f9e73f3e12340.jpg",
+      "remote": "train/F/F104_jpg.rf.b7052d7bb2db6f8c648f9e73f3e12340.jpg",
+      "source_group": "F104_jpg",
+      "chord": "F",
+      "sha256": "0cf6068d2f770f46644c1845d7d0423a31b382ce3444b43150fe3fc12d6e3c61"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F105_jpg.rf.5aae62df837f4f14e68e21031e7f3a0f.jpg",
+      "remote": "train/F/F105_jpg.rf.5aae62df837f4f14e68e21031e7f3a0f.jpg",
+      "source_group": "F105_jpg",
+      "chord": "F",
+      "sha256": "9a8635b9c20058d7be6608431928beb64a2c30491165e71aebe7ff026d5c6589"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F106_jpg.rf.11cd5cd941e072b2da74edc610b0537e.jpg",
+      "remote": "train/F/F106_jpg.rf.11cd5cd941e072b2da74edc610b0537e.jpg",
+      "source_group": "F106_jpg",
+      "chord": "F",
+      "sha256": "4e0a63a5143c86f72ae242c681ade167611b8963706f016314e8fbd15915d27b"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F108_jpg.rf.5b969f29f956cd43da18881aa181af1a.jpg",
+      "remote": "train/F/F108_jpg.rf.5b969f29f956cd43da18881aa181af1a.jpg",
+      "source_group": "F108_jpg",
+      "chord": "F",
+      "sha256": "1528b803ee647cb968516f1f90bd964cf32425d1ebf7bd889af1a173e693ab39"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F109_jpg.rf.515434270a46d3baeeab5784d5f81780.jpg",
+      "remote": "train/F/F109_jpg.rf.515434270a46d3baeeab5784d5f81780.jpg",
+      "source_group": "F109_jpg",
+      "chord": "F",
+      "sha256": "3e641f8b96d92ae54222d08940b8d42f3a8c655a2d50f8a84116f8e983404fce"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F10_jpg.rf.2c446cfeb64d398fd24707d38b13b6be.jpg",
+      "remote": "train/F/F10_jpg.rf.2c446cfeb64d398fd24707d38b13b6be.jpg",
+      "source_group": "F10_jpg",
+      "chord": "F",
+      "sha256": "f6f05c08fd85057a004b9a3d2938e052db136f18203093f0c892186956c8aab0"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F111_jpg.rf.6e74902a356ff0a7b0cb9380ab8273c7.jpg",
+      "remote": "train/F/F111_jpg.rf.6e74902a356ff0a7b0cb9380ab8273c7.jpg",
+      "source_group": "F111_jpg",
+      "chord": "F",
+      "sha256": "4a834007904f0023e457abeb0a23384d1f73c5de4706b278b50d991060b70545"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F112_jpg.rf.10899c21381580dfed932464a36a2458.jpg",
+      "remote": "train/F/F112_jpg.rf.10899c21381580dfed932464a36a2458.jpg",
+      "source_group": "F112_jpg",
+      "chord": "F",
+      "sha256": "a1f15a247cd2b831db467dbb64433e6645ccc9e1690288c92643a65f67341642"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F113_jpg.rf.7131e77ed3bb729c0a67afdde7d79905.jpg",
+      "remote": "train/F/F113_jpg.rf.7131e77ed3bb729c0a67afdde7d79905.jpg",
+      "source_group": "F113_jpg",
+      "chord": "F",
+      "sha256": "13a77125ea048d246f23da06fd6635fb9ac128610a3dbe754ee3c1404c83e960"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F115_jpg.rf.32257bf7c01db2ac27ebd22708a0f84c.jpg",
+      "remote": "train/F/F115_jpg.rf.32257bf7c01db2ac27ebd22708a0f84c.jpg",
+      "source_group": "F115_jpg",
+      "chord": "F",
+      "sha256": "0572bcec95b79a51c3043fbebcec16736afeeb0cf9595520aeb2c3f18c9651c2"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F116_jpg.rf.51430605c8f293514ec4f1c820e40f2c.jpg",
+      "remote": "train/F/F116_jpg.rf.51430605c8f293514ec4f1c820e40f2c.jpg",
+      "source_group": "F116_jpg",
+      "chord": "F",
+      "sha256": "7eec76429f5edd48996589fa687a974ceae7191f521acf8a37a19eab7a0f8831"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F117_jpg.rf.6b9c8ed5a30ca60540b7fd62724b86a3.jpg",
+      "remote": "train/F/F117_jpg.rf.6b9c8ed5a30ca60540b7fd62724b86a3.jpg",
+      "source_group": "F117_jpg",
+      "chord": "F",
+      "sha256": "2ccc9025f374e9203e209d685afa1fe443327e59851f4c2897d90b72b36b2e98"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F118_jpg.rf.417e8ee3b73cdcaab501d345b814942a.jpg",
+      "remote": "train/F/F118_jpg.rf.417e8ee3b73cdcaab501d345b814942a.jpg",
+      "source_group": "F118_jpg",
+      "chord": "F",
+      "sha256": "595354edff1827708e71ea4c59ec62946cd4c45ea7c18b99c21b67f0439bdfd9"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F119_jpg.rf.55cd6b52b602a6855687f527c44bc965.jpg",
+      "remote": "train/F/F119_jpg.rf.55cd6b52b602a6855687f527c44bc965.jpg",
+      "source_group": "F119_jpg",
+      "chord": "F",
+      "sha256": "d679f2e11a85e36b8a194aef9098651f2ad6348638540b12c6d8af6f81a1830a"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F11_jpg.rf.4b9d867f36cf8a865a2da466e9f7ab01.jpg",
+      "remote": "train/F/F11_jpg.rf.4b9d867f36cf8a865a2da466e9f7ab01.jpg",
+      "source_group": "F11_jpg",
+      "chord": "F",
+      "sha256": "9050506b5c4a1632de10e0b39de84b8360449453e76825a706b67a0aee651f04"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F122_jpg.rf.b9973d234efa9e21851805eb778ea6ad.jpg",
+      "remote": "train/F/F122_jpg.rf.b9973d234efa9e21851805eb778ea6ad.jpg",
+      "source_group": "F122_jpg",
+      "chord": "F",
+      "sha256": "d42bb80444e3054aa2deaa81c1160cad0f952bb276eef94486f67cc9de81ff0b"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F124_jpg.rf.450eb192f763d27f29d8f9407376ff95.jpg",
+      "remote": "train/F/F124_jpg.rf.450eb192f763d27f29d8f9407376ff95.jpg",
+      "source_group": "F124_jpg",
+      "chord": "F",
+      "sha256": "232f2912564287fe57d8bc89f94f5fba9606f54a158568184b7a9484bf4d9876"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F126_jpg.rf.0921802566d12db1de5afc1394cce025.jpg",
+      "remote": "train/F/F126_jpg.rf.0921802566d12db1de5afc1394cce025.jpg",
+      "source_group": "F126_jpg",
+      "chord": "F",
+      "sha256": "1a827ef70194e55543a0c300117bbb430c20222667557acf74246c0636ab48c5"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F127_jpg.rf.27e74a7bd71d110ae90f3f7f07f8a256.jpg",
+      "remote": "train/F/F127_jpg.rf.27e74a7bd71d110ae90f3f7f07f8a256.jpg",
+      "source_group": "F127_jpg",
+      "chord": "F",
+      "sha256": "6399f468ce971032683c518d00fcd0c83a33cce8a1aafd93e7456c588423d8a7"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F129_jpg.rf.37a44f117afa9d86feb618b04936e476.jpg",
+      "remote": "train/F/F129_jpg.rf.37a44f117afa9d86feb618b04936e476.jpg",
+      "source_group": "F129_jpg",
+      "chord": "F",
+      "sha256": "979d8ea1318f0ecef7297858856b0c9a1bf67664e846efe0fd413529651e76c4"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F12_jpg.rf.4c9af9cb2e3a4c7151c133c88eeae957.jpg",
+      "remote": "train/F/F12_jpg.rf.4c9af9cb2e3a4c7151c133c88eeae957.jpg",
+      "source_group": "F12_jpg",
+      "chord": "F",
+      "sha256": "a40252e3350fa4b44bcc7742efdf825d26dfa8a4443de84d339a3152198857f3"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F130_jpg.rf.31b31f59c0e568507cb99c9bf251237a.jpg",
+      "remote": "train/F/F130_jpg.rf.31b31f59c0e568507cb99c9bf251237a.jpg",
+      "source_group": "F130_jpg",
+      "chord": "F",
+      "sha256": "4183a174195ad2772879da489659599c30453e565a373cd561295e86dbabf7d1"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F131_jpg.rf.1ae1d3ad250bcf524dc3e00d7348fc66.jpg",
+      "remote": "train/F/F131_jpg.rf.1ae1d3ad250bcf524dc3e00d7348fc66.jpg",
+      "source_group": "F131_jpg",
+      "chord": "F",
+      "sha256": "7ddd33215202e1f59022de95d11c0a9830b7e64d7ff21a986b1af1d2b2c16178"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F132_jpg.rf.6464f60788da36ee82066649b84c6d17.jpg",
+      "remote": "train/F/F132_jpg.rf.6464f60788da36ee82066649b84c6d17.jpg",
+      "source_group": "F132_jpg",
+      "chord": "F",
+      "sha256": "ba675a0322be54703a816a53251be4068ed61d8e989534a520ca3a8faa493b66"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F133_jpg.rf.a5dfac54618b254151d2d563e9589f2c.jpg",
+      "remote": "train/F/F133_jpg.rf.a5dfac54618b254151d2d563e9589f2c.jpg",
+      "source_group": "F133_jpg",
+      "chord": "F",
+      "sha256": "52601590ca0b939177305d609084c44db1c3f7885cc1cb4ceea295a11f1a9e1f"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F136_jpg.rf.4b0d950667780a06ba264fc6c5dc11e7.jpg",
+      "remote": "train/F/F136_jpg.rf.4b0d950667780a06ba264fc6c5dc11e7.jpg",
+      "source_group": "F136_jpg",
+      "chord": "F",
+      "sha256": "0b9e0dfa85d8aa49aca96b369f98dd81e3efbe643ac4cb9814ad5e3842296876"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F138_jpg.rf.a48cbc7e868aede6cc36504109d0ff00.jpg",
+      "remote": "train/F/F138_jpg.rf.a48cbc7e868aede6cc36504109d0ff00.jpg",
+      "source_group": "F138_jpg",
+      "chord": "F",
+      "sha256": "7015981e42ef1796e4e990e5fdf09e8e400ba0d704157f78e8e0262cc5015140"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F139_jpg.rf.01119c9c8632076c298f147bba985bda.jpg",
+      "remote": "train/F/F139_jpg.rf.01119c9c8632076c298f147bba985bda.jpg",
+      "source_group": "F139_jpg",
+      "chord": "F",
+      "sha256": "fb15c5153b521a0a328c70843720fec783bb00e871bd147aa4d8fa9a9c725ef3"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F140_jpg.rf.035cda1892a01018b3ffd62e9887c85c.jpg",
+      "remote": "train/F/F140_jpg.rf.035cda1892a01018b3ffd62e9887c85c.jpg",
+      "source_group": "F140_jpg",
+      "chord": "F",
+      "sha256": "7e151087a6abd1c24fb9a627273ad78009dda1636f035678d495dd5a996652de"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F141_jpg.rf.0e5832c7ccdb79fc5fd6ad20a2f0d8ff.jpg",
+      "remote": "train/F/F141_jpg.rf.0e5832c7ccdb79fc5fd6ad20a2f0d8ff.jpg",
+      "source_group": "F141_jpg",
+      "chord": "F",
+      "sha256": "d429ad706805014b31058f8df4497896e373ead27a038479cb4d7b59ba73aa36"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F142_jpg.rf.0dca5773edcf9d588f791c175f9b69fc.jpg",
+      "remote": "train/F/F142_jpg.rf.0dca5773edcf9d588f791c175f9b69fc.jpg",
+      "source_group": "F142_jpg",
+      "chord": "F",
+      "sha256": "584f104c09eb43b934801a802c1cf817c98ce81f907f38c6ec1b5246215b4309"
+    },
+    {
+      "path": "scratch/nine_goal_20261111/F/F143_jpg.rf.00d0eda68006c470f0ef499ec380848e.jpg",
+      "remote": "train/F/F143_jpg.rf.00d0eda68006c470f0ef499ec380848e.jpg",
+      "source_group": "F143_jpg",
+      "chord": "F",
+      "sha256": "818660cff10f7f37b2be82f5d65762523be73b222e82c8bce8f7faf241221440"
+    }
+  ],
+  "blocked_groups": [
+    "F101_jpg",
+    "F102_jpg",
+    "F103_jpg",
+    "F107_jpg",
+    "F110_jpg",
+    "F114_jpg",
+    "F120_jpg",
+    "F121_jpg",
+    "F123_jpg",
+    "F125_jpg",
+    "F128_jpg",
+    "F134_jpg",
+    "F135_jpg",
+    "F137_jpg",
+    "F13_jpg",
+    "F145_jpg",
+    "F148_jpg",
+    "F15_jpg",
+    "F17_jpg",
+    "F22_jpg",
+    "F32_jpg",
+    "F35_jpg",
+    "F42_jpg",
+    "F45_jpg",
+    "F48_jpg",
+    "F56_jpg",
+    "F5_jpg",
+    "F61_jpg",
+    "F62_jpg",
+    "F67_jpg",
+    "F68_jpg",
+    "F6_jpg",
+    "F70_jpg",
+    "F71_jpg",
+    "F73_jpg",
+    "F74_jpg",
+    "F76_jpg",
+    "F79_jpg",
+    "F7_jpg",
+    "F92_jpg",
+    "F95_jpg",
+    "F96_jpg",
+    "F97_jpg",
+    "F98_jpg",
+    "F99_jpg"
+  ]
+}

@@ -1,5 +1,11 @@
 # Uploaded-video project status — November 11, 2026
 
+**Active improvement work:** a local-GPU ConvNeXt experiment adds 33 pinned,
+deduplicated F image groups from the public dataset. All nine chords have equal
+expected training weight. The three exposed performers are development validation;
+no new independent >90% result or website promotion is claimed. See the
+[ongoing protocol and data attribution](results/nine_goal_2026_11_11/PROTOCOL.md).
+
 **Latest balanced new-source audit:** the unchanged website model scores **15/27
 holds (55.6%)** across three new known video performers, three holds per chord;
 F is 0/3. One source later trains only the candidate and is excluded from its

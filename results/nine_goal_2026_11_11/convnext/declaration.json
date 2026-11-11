@@ -1,0 +1,40 @@
+{
+  "seed": 581,
+  "epochs": 24,
+  "architecture": "convnext_tiny",
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "unknown"
+  ],
+  "pretrained_sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+  "code_sha256": "7ac76b01693332289da41dbb2557e4680dfd502b78f430a722c4a3ba2106e36b",
+  "training_class_counts": {
+    "C": 541,
+    "G": 481,
+    "Am": 225,
+    "F": 144,
+    "D": 360,
+    "unknown": 140,
+    "A": 272,
+    "Dm": 173,
+    "E": 153,
+    "Em": 165
+  },
+  "validation_holds": 27,
+  "validation_status": "Previously exposed three performers, development only; not a new blind test",
+  "selection": "maximum balanced 27-hold accuracy, then lower validation cross entropy",
+  "schedule": "2 head-only epochs, then 22 full-network epochs; AdamW backbone 3e-5 head 3e-4",
+  "data_files": {
+    "scratch/nine_goal_20261111/F_manifest.json": "8cdff3d6672e3ed69ecb8c84df75d461ac386bff8db94c3785bf37dde7271498",
+    "scratch/ta_edges_20261111/inputs.npz": "de4dbc34d1afe3692a1524441fb92acda29a4ed89a6be96241558488126f02e6",
+    "scratch/balanced_nine_20261111/inputs.npz": "e99d8f48acc51573319eaa69365cd893a3a5ea75ec0a078880a65c7b7872953a"
+  }
+}
