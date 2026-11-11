@@ -1,0 +1,19 @@
+{
+  "classifier_inference_before_corrections": false,
+  "corrections": [
+    "Earlier Mark G/Am/Dm/F timestamps to avoid chart dissolves",
+    "Couch A shifted past camera cut; close-up crops moved below chord diagrams",
+    "Stuart Am moved before camera cut; C moved to a completed held shape"
+  ],
+  "prior_preparation_receipt": {
+    "inputs_sha256": "699917b8d44c93760c380b37f1b9d5cb9b35ac172edc7d5b92b613f8cbb2528c",
+    "rows_sha256": "fe0824c5354333881b74dc89b1efded110977c0562a339a126b3e2aac7e937f6",
+    "sources_sha256": "8168e455a7be8ecba3b70a0d0cfc2adc10b3fe34a5c73f3af9e144a6482773f8",
+    "protocol_sha256": "9e21b45cab79c11a6bebf713b17304c5c913c003eb15f9266507a4bac883c53c",
+    "frames": 135,
+    "holds": 27,
+    "final_holds": 18,
+    "exact_overlap_with_existing_cache": false,
+    "review_status": "Review exact crop gallery before scoring"
+  }
+}

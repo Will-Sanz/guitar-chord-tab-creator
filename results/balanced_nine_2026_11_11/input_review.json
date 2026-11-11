@@ -1,0 +1,20 @@
+{
+  "admitted": true,
+  "input_freeze_sha256": "1ad8c1cd91b3e75fb642627c869116407fa096ba6bf743ae3023a2af4186fe3f",
+  "review": "First and last exact model-input crops inspected for all 27 holds before classifier inference; completed shapes, no chart transitions or hand releases.",
+  "known_training_instructor_ids_checked": [
+    "dave_ruchpaul",
+    "hal_stead",
+    "hf_unresolved",
+    "justin_sandercoe",
+    "keck_unresolved",
+    "owen_gmm",
+    "rob_swift",
+    "tom_godfrey",
+    "tony_valley",
+    "video_player_1",
+    "video_player_2"
+  ],
+  "source_ids_not_found_in_prior_results": true,
+  "identity_limit": "Anonymous public-photo person overlap unresolved"
+}

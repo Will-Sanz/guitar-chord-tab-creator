@@ -1,0 +1,11 @@
+{
+  "inputs_sha256": "e99d8f48acc51573319eaa69365cd893a3a5ea75ec0a078880a65c7b7872953a",
+  "rows_sha256": "874f2f51104088373c4b130f839c030573b87e86c2f42c24d8018a3765a9c177",
+  "sources_sha256": "d6fc80e2abcb319efc5b39d64c737007dd8589c778d09a2169b79e5fce5682dd",
+  "protocol_sha256": "9e21b45cab79c11a6bebf713b17304c5c913c003eb15f9266507a4bac883c53c",
+  "frames": 135,
+  "holds": 27,
+  "final_holds": 18,
+  "exact_overlap_with_existing_cache": false,
+  "review_status": "Review exact crop gallery before scoring"
+}

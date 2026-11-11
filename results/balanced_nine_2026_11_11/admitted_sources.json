@@ -1,0 +1,59 @@
+{
+  "couch": {
+    "video_id": "Qan-YF9vXbc",
+    "role": "adaptation",
+    "performer": "Guitar Couch Lessons",
+    "windows": {
+      "G": 1000.0,
+      "C": 410.0,
+      "D": 750.0,
+      "A": 866.5,
+      "E": 245.0,
+      "Em": 299.0,
+      "Am": 90.0,
+      "Dm": 615.0,
+      "F": 1117.0
+    },
+    "url": "https://www.youtube.com/watch?v=Qan-YF9vXbc",
+    "video_sha256": "b98e899f67db83fe2f66d6c9e52182cfe57f423bd21a1a84037488f290d22260",
+    "metadata_sha256": "f92d1c912147641597a24fbc0650f36c65b1b8234d00b8ae4ea9786e6c151618"
+  },
+  "fitchett": {
+    "video_id": "-qCZ222hZa8",
+    "role": "final",
+    "performer": "Mark Fitchett",
+    "windows": {
+      "G": 175.0,
+      "C": 58.0,
+      "D": 86.0,
+      "A": 32.0,
+      "E": 116.0,
+      "Em": 253.0,
+      "Am": 201.0,
+      "Dm": 230.0,
+      "F": 145.0
+    },
+    "url": "https://www.youtube.com/watch?v=-qCZ222hZa8",
+    "video_sha256": "df18cbcba48a36bf67a64ad985f18ac65b26e3a2dc56a75d55ad7a18433ee015",
+    "metadata_sha256": "0029198510f0407b95165adc2fa010f7bf57b6ee4bfc5f4c54ff3e43c25409ba"
+  },
+  "nutrition": {
+    "video_id": "E0IwtVlRDcw",
+    "role": "final",
+    "performer": "Matthew Stuart",
+    "windows": {
+      "G": 820.0,
+      "C": 760.0,
+      "D": 290.0,
+      "A": 130.0,
+      "E": 246.0,
+      "Em": 439.0,
+      "Am": 416.0,
+      "Dm": 495.0,
+      "F": 1130.0
+    },
+    "url": "https://www.youtube.com/watch?v=E0IwtVlRDcw",
+    "video_sha256": "9f9891a80f7d428b67370b8223948316b1f477083fd4b864e861f61dbc696bc3",
+    "metadata_sha256": "d6be29278ddcf699d1884c7a92796d2059981cf4af240d1fcc4025a98ea02ec1"
+  }
+}
