@@ -1,6 +1,9 @@
 # Uploaded-video project status — November 11, 2026
 
-**Latest balanced new-source pilot:** the deployed model recognizes **12/18
+**Latest balanced new-source audit:** the unchanged website model scores **15/27
+holds (55.6%)** across three new known video performers, three holds per chord;
+F is 0/3. One source later trains only the candidate and is excluded from its
+final comparison. On that reserved comparison, the deployed model recognizes **12/18
 holds (66.7%)**, with exactly two examples per target chord from two reserved
 teaching performers (6/9 each). **F is 0/2**, despite the earlier 11/12 result on
 another performer. A third new source supplies failure-analysis/adaptation data

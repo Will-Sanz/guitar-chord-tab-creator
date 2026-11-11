@@ -1,0 +1,51 @@
+{
+  "tested_commit": "e5bc83c19ea3dc00d408897a0ed5963ce2d80ffa",
+  "site_model_changed": false,
+  "workflows": [
+    {
+      "name": "Balanced nine-chord evidence",
+      "run_id": 43113686030,
+      "conclusion": "success",
+      "url": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/43113686030"
+    },
+    {
+      "name": "Eight-chord checks",
+      "run_id": 43113686043,
+      "conclusion": "success",
+      "url": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/43113686043"
+    },
+    {
+      "name": "Hosted site",
+      "run_id": 43113686118,
+      "conclusion": "success",
+      "url": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/43113686118"
+    },
+    {
+      "name": "Tests including supervised",
+      "run_id": 43113686036,
+      "conclusion": "success",
+      "url": "https://github.com/Will-Sanz/guitar-chord-tab-creator/actions/runs/43113686036"
+    }
+  ],
+  "combined_control_audit": {
+    "correct": 15,
+    "holds": 27,
+    "performers": 3,
+    "holds_per_chord": 3,
+    "F_correct": 0,
+    "F_total": 3
+  },
+  "candidate_final_test": {
+    "control_correct": 12,
+    "adapted_correct": 8,
+    "holds": 18,
+    "performers": 2,
+    "holds_per_chord": 2
+  },
+  "budget": {
+    "fits": 1,
+    "fixed_epochs": 4,
+    "local_gpu_seconds": 75.03,
+    "paid_cloud_compute": false
+  }
+}

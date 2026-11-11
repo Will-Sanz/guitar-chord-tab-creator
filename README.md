@@ -11,8 +11,9 @@ six-string reference tablature or a printable chord sheet for **G C D A E Em Am 
 
 The hosted nine-chord demo keeps the retained experimental image model and adds
 an F-only detector. The latest [balanced new-source pilot](results/balanced_nine_2026_11_11/README.md)
-scores **12/18 holds (66.7%)** across all nine chords from two reserved performers;
-**F is 0/2**. A bounded adaptation scores 8/18 and is rejected. This small pilot
+scores **15/27 holds (55.6%)** for the unchanged website model across three new
+known performers, three holds per chord; **F is 0/3**. On the two-performer final
+subset, the website scores 12/18 versus 8/18 for the rejected adaptation. This small pilot
 does not establish general website accuracy.
 
 The earlier [TA edge/line comparison and nine-chord follow-up](results/ta_edges_2026_11_11/README.md)

@@ -1,6 +1,13 @@
 # Balanced nine-chord new-source pilot — November 11, 2026
 
-**Current website model: 12/18 holds correct (66.7%).** The balanced final set
+**Current website model across all three new-source performers: 15/27 holds
+correct (55.6%), with exactly three holds per chord; F is 0/3.** The unchanged
+control scores 3/9 on Couch and 6/9 each on Fitchett/Stuart. The combined baseline
+is recorded in [baseline_all_new_sources.json](baseline_all_new_sources.json).
+Couch later trains only the candidate, so its examples are excluded from the
+paired candidate final test, never counted as new candidate successes.
+
+**On the reserved before/after comparison, the website model is 12/18 (66.7%).** The balanced final set
 contains all nine chords, exactly two holds per chord, from two reserved teaching
 performers. One additional new performer supplied failure-analysis/adaptation
 examples and is excluded from this final score. **F is 0/2 on the final sources.**
