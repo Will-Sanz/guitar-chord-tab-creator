@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/hellozhuo/pidinet",
+  "revision": "d21aa881ed9c628571636fad39acfe1fad517ebd",
+  "checkpoint": "trained_models/table5_pidinet.pth",
+  "checkpoint_sha256": "80860ac267258b5f27486e0ef152a211d0b08120f62aeb185a050acc30da486c",
+  "source_hashes": {
+    "models/__init__.py": "73b52a42ef8f3d0d70d3e6e69f065d18eaa9e67d0f66ae1618c0f9608d73e0b5",
+    "models/config.py": "6c27da794ff832de01f0b6066718b4a306ac740e3252cdac96240ff3b2add827",
+    "models/convert_pidinet.py": "91eb119bbefab286d5ee0b71b497e20c78ef63e4f37e6b6026a61252fdb45002",
+    "models/hed_fps.py": "78ae74f47b0561b8c26854dc2d2855243ce9f807a4a60f4db46527875ab57213",
+    "models/ops.py": "6336de7811099bb64b54c71f8b5414a6a567a6ab961c649e1cb66fc1f70bd8eb",
+    "models/ops_theta.py": "3cf534e5e81e556a600df045474cd94a537b6ff8109ccdf328ade1e1d22872cf",
+    "models/pidinet.py": "3adc1931e74df2d6d5def463f332098efd4ee06f5183d5b80cabeebb86bf7fef"
+  },
+  "license_url": "https://github.com/hellozhuo/pidinet/blob/d21aa881ed9c628571636fad39acfe1fad517ebd/LICENSE",
+  "conversion": "Official convert_pidinet; original/converted CPU outputs asserted within atol 1e-5, rtol 1e-4 before MPS use",
+  "purpose": "Academic research comparison; upstream research-use notice retained locally"
+}

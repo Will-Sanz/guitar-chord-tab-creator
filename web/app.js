@@ -35,7 +35,7 @@ function current() {
   const label = index >= 0 ? segments[index].chord : 'unknown';
   $('clock').textContent = clock(t);
   $('chord-name').textContent = label === 'unknown' ? '—' : label;
-  $('chord-note').textContent = label === 'unknown' ? 'No stable chord estimate.' : 'Reference open-chord fingering';
+  $('chord-note').textContent = label === 'unknown' ? 'No stable chord estimate.' : label === 'F' ? 'Reference F barre fingering' : 'Reference chord fingering';
   $('current-tab').textContent = tab(label);
   document.querySelectorAll('.segment').forEach((card, i) => card.classList.toggle('active', i === index));
 }

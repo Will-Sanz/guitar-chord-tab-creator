@@ -1,4 +1,4 @@
-export const FINGERINGS = { G: '320003', C: 'x32010', D: 'xx0232', A: 'x02220', E: '022100', Em: '022000', Am: 'x02210', Dm: 'xx0231' };
+export const FINGERINGS = { G: '320003', C: 'x32010', D: 'xx0232', A: 'x02220', E: '022100', Em: '022000', Am: 'x02210', Dm: 'xx0231', F: '133211' };
 export const LABELS = [...Object.keys(FINGERINGS), 'unknown'];
 const roundEven = x => x % 1 === .5 ? 2 * Math.round(x / 2) : Math.round(x);
 
@@ -73,7 +73,7 @@ export function tabText(segments, duration, title) {
     previous = s.end;
   }
   if (Math.abs(previous - duration) > .001) throw Error('Incomplete timeline');
-  const lines = [String(title).replace(/\s+/g, ' ').trim().slice(0, 160), 'TIMED GUITAR CHORD TAB', 'Standard tuning: E A D G B e (low to high). No capo.', 'Reference open-chord arrangement; review the estimates before sharing.', 'Each column is a chord change, not a strum. Follow timestamps for duration.', 'x = do not play; 0 = open string; ? = unrecognized.', ''];
+  const lines = [String(title).replace(/\s+/g, ' ').trim().slice(0, 160), 'TIMED GUITAR CHORD TAB', 'Standard tuning: E A D G B e (low to high). No capo.', 'Reference chord arrangement; F uses a barre shape. Review the estimates before sharing.', 'Each column is a chord change, not a strum. Follow timestamps for duration.', 'x = do not play; 0 = open string; ? = unrecognized.', ''];
   for (const s of segments) {
     lines.push(`${s.start.toFixed(2)} - ${s.end.toFixed(2)} s | ${s.chord}${s.manually_edited ? ' (reviewed)' : ''}`);
     const shape = FINGERINGS[s.chord];

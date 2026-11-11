@@ -2,7 +2,20 @@
 
 **Production:** https://guitar-chord-tab-creator.vercel.app · [Observed upload/playback/export check](results/vercel_site_2026_11_09/README.md)
 
-The Vercel build publishes only `dist/`: the interface, retained model 7 exported to ONNX, and pinned ONNX Runtime Web assets. Videos stay in the browser. No Python server, database, account, or video storage service is required. The local Python interface remains available independently.
+The Vercel build publishes only `dist/`: the interface, retained model 7 plus its
+F-only route exported to ONNX, and pinned ONNX Runtime Web assets. The hosted
+vocabulary is G C D A E Em Am Dm F. Videos stay in the browser. No Python server,
+database, account, or video storage service is required. The local Python
+interface retains its historical eight-chord and C/G/D profiles independently.
+
+The November 11 export uses `scripts/export_nine_browser_model.py`; see
+[experiment, routing, and parity evidence](results/ta_edges_2026_11_11/README.md).
+`web/model.json` pins the current ten-output artifact (nine chords plus unknown) and its
+original eight-chord checkpoint and F detector hashes. All 3,157 cached decisions
+are checked against the NumPy route and native Torch before promotion. F uses a
+barre reference shape; its routed score is categorical, not calibrated confidence.
+The export instructions and measurements below describe the original November 9
+eight-chord export and remain historical reproduction information.
 
 ```sh
 npm ci

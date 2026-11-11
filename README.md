@@ -6,10 +6,16 @@ CIS 5810 · Group 26 · Amiel Shah, Sachith Mankala, Will Sanz
 
 An experimental vision-only chord recognizer. The **[uploaded-video website](WEB_APP.md)**
 shows tabs synchronized with playback, supports chord corrections, and exports timed
-six-string reference tablature or a printable chord sheet for **G C D A E Em Am Dm**
+six-string reference tablature or a printable chord sheet for **G C D A E Em Am Dm F**
 (standard tuning, no capo). It does not recover exact played notes, voicings or strum rhythm.
 
-The automatic eight-chord demo uses the retained experimental image model;
+The hosted nine-chord demo keeps the retained experimental image model and adds
+an F-only detector. The [TA edge/line comparison and nine-chord follow-up](results/ta_edges_2026_11_11/README.md)
+preserves every existing chord's saved correct counts and recognizes 11/12 reserved
+F holds, with only 1/2 F photographs. Canny/PiDiNet line fitting and a full-network
+replacement did not pass the broad improvement checks. Review remains necessary.
+
+The local Python eight-chord profile uses the historical image model;
 the stronger C/G/D baseline is also available. See **[current project status](PROJECT_STATUS.md)**
 for active demo behavior, measured model changes and remaining limits. Start the site
 with `web_app.py` using the verified fresh-environment instructions in [WEB_APP.md](WEB_APP.md).

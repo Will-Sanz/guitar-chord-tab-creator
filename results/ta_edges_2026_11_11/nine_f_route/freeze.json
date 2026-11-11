@@ -1,0 +1,67 @@
+{
+  "selected": {
+    "threshold": 0.5,
+    "preserved": true,
+    "f_correct": 3,
+    "overrides": 3
+  },
+  "validation_candidates": [
+    {
+      "threshold": 0.4,
+      "preserved": true,
+      "f_correct": 3,
+      "overrides": 3
+    },
+    {
+      "threshold": 0.5,
+      "preserved": true,
+      "f_correct": 3,
+      "overrides": 3
+    },
+    {
+      "threshold": 0.6,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 0.7,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 0.8,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 0.9,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 0.95,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 0.99,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    },
+    {
+      "threshold": 1.01,
+      "preserved": true,
+      "f_correct": 0,
+      "overrides": 0
+    }
+  ],
+  "f_detector_sha256": "e1e635a138f73db48ef68ebf9bf3bf4788734e986869457a83ab8071e2567be2",
+  "baseline_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+  "code_sha256": "b495af41446bab12a810af8b997bb4a80f0d01c7b260dd90928a1cb029933202"
+}

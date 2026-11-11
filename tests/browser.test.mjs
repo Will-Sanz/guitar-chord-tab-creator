@@ -16,8 +16,8 @@ test('preprocessing matches Pillow fixtures including non-square up/downsampling
 });
 
 test('prediction handles all model classes, low confidence and bad values', () => {
-  LABELS.forEach((label, i) => { const logits = Array(9).fill(-3); logits[i] = 3; assert.equal(prediction(logits).chord, label); });
-  assert.equal(prediction(Array(9).fill(0)).chord, 'unknown');
+  LABELS.forEach((label, i) => { const logits = Array(LABELS.length).fill(-3); logits[i] = 3; assert.equal(prediction(logits).chord, label); });
+  assert.equal(prediction(Array(LABELS.length).fill(0)).chord, 'unknown');
   assert.throws(() => prediction([NaN]));
 });
 
@@ -28,11 +28,13 @@ test('timeline confirms two samples, backdates, clears unknown and covers the vi
   assert.throws(() => segmentSamples([{ chord: 'G', seconds: 1 }, { chord: 'G', seconds: 0 }], 2));
 });
 
-test('export covers all eight open shapes, unknowns and reviewed edits', () => {
+test('export covers nine shapes including F barre, unknowns and reviewed edits', () => {
   const segments = LABELS.map((chord, i) => ({ chord, start: i, end: i + 1, manually_edited: i === 0 }));
-  const text = tabText(segments, 9, 'test\nvideo');
+  const text = tabText(segments, LABELS.length, 'test\nvideo');
   assert.ok(text.startsWith('test video\nTIMED GUITAR CHORD TAB\n'));
   assert.ok(text.includes('(reviewed)'));
+  assert.equal(FINGERINGS.F, '133211');
+  assert.ok(text.includes('F uses a barre shape'));
   for (const [chord, shape] of Object.entries(FINGERINGS)) assert.ok(text.includes(chord) && text.includes(`e |----${shape[5]}----|`));
   assert.ok(text.includes('e |----?----|'));
   assert.throws(() => tabText([{ start: 1, end: 2, chord: 'G' }], 2, 'bad'));

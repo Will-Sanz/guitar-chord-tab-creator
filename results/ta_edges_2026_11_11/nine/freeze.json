@@ -1,0 +1,19 @@
+{
+  "checkpoints": {
+    "rgb.npz": "d84afe5ee33689957f5a22c1aeb344930288f8f67817794619d52637c4b02fdc",
+    "model7_features.npz": "e1e635a138f73db48ef68ebf9bf3bf4788734e986869457a83ab8071e2567be2"
+  },
+  "selection_sha256": "8eab1793b4f213578cf3cd5d5ac3436eadfd49b480d19413ed37ab75b2bbaa59",
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "unknown"
+  ]
+}

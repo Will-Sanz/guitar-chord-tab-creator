@@ -1,4 +1,25 @@
-# Uploaded-video project status — November 9, 2026
+# Uploaded-video project status — November 11, 2026
+
+The hosted demo now supports **G C D A E Em Am Dm F**. It keeps the retained
+eight-chord MobileNetV2 head and adds a validation-selected **F-only route**.
+The TA's Canny/PiDiNet -> Hough -> merge/filter/prune experiments did not beat
+that head across sources. A separate full-network nine-chord fit improved Will
+to 27/40 but regressed elsewhere, so it is not deployed.
+
+The selected route preserves all existing chord correct counts on every saved
+benchmark: Good Guitarist 9/16, Marty 14/16, tutorial 24/30, Will 2/40 and HF
+22/43. With F restored in the original performer labels, the matched released
+performer score improves **57/80 -> 68/80**, including **11/12 F holds**. Reserved
+F photographs score 1/2. These are small, exposed development comparisons; F
+support does not establish dependable arbitrary-video transcription.
+
+See the [complete experiment and promotion evidence](results/ta_edges_2026_11_11/README.md).
+Browser inference, correction, playback and export include the F barre reference
+`133211`. The local Python `--model eight` and default C/G/D profiles remain the
+historical models documented below. The midterm PDF remains the dated November 9
+report, not a report of these new experiments.
+
+## November 9 snapshot and local Python profiles
 
 ## Working demo and assessment
 

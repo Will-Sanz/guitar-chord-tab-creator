@@ -1,0 +1,38 @@
+{
+  "rows_sha256": "9b4d5420feda5959daf4960a9e85a6ede255d02ca8f66a998288029a520a6da1",
+  "inputs_sha256": "de4dbc34d1afe3692a1524441fb92acda29a4ed89a6be96241558488126f02e6",
+  "features_sha256": "cbeebfa16dee99efb2573d8b2e9d721b6fa3052cff6c7adf321ac287c6c80763",
+  "counts": {
+    "train": 2593,
+    "released": 320,
+    "good_guitarist": 32,
+    "marty": 32,
+    "tutorial": 60,
+    "will": 40,
+    "hf": 43,
+    "f_photo_valid": 7,
+    "f_photo_test": 2,
+    "f_photo_train": 28
+  },
+  "f_source_labels": {
+    "train": 79,
+    "released": 48
+  },
+  "seconds": 388.054185667017,
+  "device": "mps",
+  "protocol_sha256": "ce17510750eecbfb978bf97164c5b26fe736191c58a27ac3fbcc1e63d7cd7137",
+  "pidinet_sha256": "80860ac267258b5f27486e0ef152a211d0b08120f62aeb185a050acc30da486c",
+  "imagenet_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
+  "line_counts": {
+    "canny": {
+      "raw": 71.71048463731391,
+      "merged": 45.73899271460247,
+      "retained": 41.605004751346215
+    },
+    "pidinet": {
+      "raw": 207.2749445676275,
+      "merged": 74.03420969274627,
+      "retained": 67.08457396262274
+    }
+  }
+}

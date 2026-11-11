@@ -25,3 +25,7 @@ dist/
 
 tmp/
 output/
+
+# Rejected kernel fits stay local; publish their hashes, predictions and reproduction code.
+results/ta_edges_2026_11_11/eight/*.npz
+results/ta_edges_2026_11_11/nine/rgb.npz

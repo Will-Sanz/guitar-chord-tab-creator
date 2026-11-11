@@ -1,0 +1,27 @@
+{
+  "target": "http://127.0.0.1:5811",
+  "fixture": "Local two-second F positive I/O fixture, selected known success; not an accuracy benchmark",
+  "visible_vocabulary": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F"
+  ],
+  "automatic_prediction": "F",
+  "playback_observed": {
+    "paused": false,
+    "currentTime": 0.0822,
+    "duration": 2
+  },
+  "seek_to_start": true,
+  "correction_F_to_G_to_F": true,
+  "downloaded_f_barre_shape": "133211",
+  "reviewed_export_checked": true,
+  "console_errors": [],
+  "export_sha256": "96e625369b93364fcc50f1db4352bf53092eb0922147d7bd707b8aa17ab8becd"
+}

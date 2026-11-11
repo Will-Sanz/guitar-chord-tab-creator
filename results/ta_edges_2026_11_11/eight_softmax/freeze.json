@@ -1,0 +1,11 @@
+{
+  "checkpoints": {
+    "rgb.npz": "0a6f711e0a9fe2136bf694e115afc69b00bcf756036dd06522949fabb76efc46",
+    "rgb_pidinet.npz": "a09bd322f8f3ea6c5717aa2e781d420a19f192289e38225284fbd8bff62aea83",
+    "canny_lines.npz": "20cec374be6c440e28e9a8e0b53f44657c70ae2164913a5b11270d0e21c561f4",
+    "rgb_canny.npz": "2a2c0c463f39b95f5401dfd77c3032e2a06946ff91a625ed55a82de87847112e",
+    "pidinet_lines.npz": "a21d3fb47b5b86f2c2fe2853474d761583244023a3eab700578e8579614f0b5a"
+  },
+  "selection_sha256": "325bf9c911b3a02b594aa3a5808c24fff90af8cd4e205da641de863e6045d7b6",
+  "code_sha256": "26b573bb12bca3c7097a72aa6f3ed23c591ad36ac520a937aa617536c922ec7f"
+}
