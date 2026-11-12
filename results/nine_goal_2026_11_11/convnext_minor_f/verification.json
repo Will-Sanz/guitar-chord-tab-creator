@@ -1,0 +1,10 @@
+{
+  "selected_sha256": "7508edba659b1a201897a45f9d373c7998231799d5928d80e412a82f4490b319",
+  "strict_reload": true,
+  "labels_verified": true,
+  "cpu_vs_saved_mps_max_abs_probability_error": 2.652406692504883e-06,
+  "checked_frames": 135,
+  "recomputed_development_correct": 15,
+  "development_holds": 27,
+  "website_parity_tested": false
+}

@@ -13,7 +13,7 @@
 | Cross-performer contrastive ConvNeXt | 16/27 | Completed 10 epochs; rejected |
 | ConvNeXt with grouped public photos | 16/27 | Completed 8 epochs; rejected |
 | Fine-tuned DINOv2 with corrected minor/F data | 13/27 | Completed 10 epochs; rejected |
-| Retained ConvNeXt with corrected licensed minor/F data | Running | No promotion |
+| Retained ConvNeXt with corrected licensed minor/F data | 15/27 | Completed 8 epochs; rejected |
 | Estimated 2D/3D hand relationships | 9/27 | Rejected |
 | Frozen DINOv2 features | 2/27 | Rejected |
 | Frozen DINOv2 with canonical hand crops | 4/27 | Rejected |
@@ -62,4 +62,6 @@ A further127fields from13reviewed holds add licensed Tamil Guitar Lessons minor/
 
 The transformer checkpoint strictly reloads, verifies the ten-label order, and matches saved MPS probabilities on eight CPU-recomputed fields (maximum absolute difference2.95e-6). A fixed equal-weight average of the three frozen ConvNeXt candidates scores16/27; no ensemble weights or per-case routes were tuned. Removing the unknown cutoff alone gives only18/27 for the retained canonical candidate, so confidence calibration alone cannot meet the target.
 
-A targeted eight-epoch comparison (`nine_goal_contrastive.py --minor-f`) uses3,131fields: the prior3,004-field reviewed base plus127corrected licensed minor/F fields. It excludes the additional1,475-photo collection, trains only the last ConvNeXt stage and classifier at low learning rates, and gives each output class exactly the same number of draws. Same27developmentholds; independent final remains unopened.
+The completed targeted eight-epoch comparison (`nine_goal_contrastive.py --minor-f`) uses3,131fields: the prior3,004-field reviewed base plus127corrected licensed minor/F fields. It excludes the additional1,475-photo collection, trains only the last ConvNeXt stage and classifier at low learning rates, and gives each output class exactly the same number of draws. Same27developmentholds; independent final remains unopened.
+
+No currently evaluated candidate reaches the target. The next identified data route, Michael Tenoyo’s FretboardNet release, lists an unknown reuse license and lacks an established image-to-performer map. An exact permission/mapping request is awaiting the user’s approval before any external email is sent. No raw FretboardNet data has entered training.
