@@ -1,0 +1,25 @@
+{
+  "source": "https://www.kaggle.com/datasets/nathansmallcalder/guitar-chords-dataset",
+  "version": 1,
+  "zip_sha256": "257f37df3702498117998e076db35e78b90191d8f92d013a6585655ce203aa1c",
+  "images": 4732,
+  "existing_photos_compared": 496,
+  "near_match_phash_threshold": 6,
+  "near_match_counts": {},
+  "unique_phashes": 3860,
+  "examples": [],
+  "admitted": false,
+  "reason": "Not admitted yet: missing Em/Dm, anonymous actors, and unverified per-image provenance. Visual sample has repeated/filtered variants; 1,616 filename groups include B and are not independent performer counts. No model training or final evaluation used this collection.",
+  "limitations": "Perceptual matches are screening evidence, not proof of exact duplicate or performer identity; visual sample reviewed.",
+  "perceptual_screen_result": "No pHash distance<=6 match against the 496 existing native photos. This does not establish non-overlap after crop, rotation or augmentation.",
+  "class_counts": {
+    "A": 698,
+    "Am": 131,
+    "B": 608,
+    "C": 656,
+    "D": 668,
+    "E": 596,
+    "F": 660,
+    "G": 715
+  }
+}

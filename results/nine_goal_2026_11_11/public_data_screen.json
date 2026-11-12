@@ -1,0 +1,47 @@
+{
+  "prediction_input": "vision only",
+  "roboflow": "User declined login/export; no further attempts",
+  "datasets": [
+    {
+      "ref": "nathansmallcalder/guitar-chords-dataset",
+      "status": "Downloaded v1; training admission pending; see kaggle_nathan_screen.json",
+      "license_reported": "ODbL/DbCL",
+      "missing_targets": [
+        "Em",
+        "Dm"
+      ]
+    },
+    {
+      "ref": "michaeltenoyo/fretboardnet",
+      "status": "Not admitted: reported license Unknown; visibility is not a reuse grant"
+    },
+    {
+      "ref": "jasraj312/guitar-chords-fretboard-crop-dataset-5-classes",
+      "status": "Reported CC BY-SA4; five classes; incomplete target coverage and existing teacher identities require audit"
+    },
+    {
+      "ref": "fabianavinci/guitar-chords-v3",
+      "status": "Audio only; excluded"
+    },
+    {
+      "ref": "reeyanxc/combined-chords-guitar-only",
+      "status": "Audio only; excluded"
+    },
+    {
+      "ref": "nael005/testmodelver1",
+      "status": "Audio only; excluded"
+    },
+    {
+      "ref": "piervalencise/oifssdf",
+      "status": "Audio only; excluded"
+    }
+  ],
+  "additional_model": {
+    "ref": "yigitkucuk/ChorDetector-CNN-V0.1",
+    "revision": "b53a63c4d744d223be6e80add099f4c52f836cf6",
+    "license": "MIT",
+    "status": "Not evaluated: published code assigns class order from unsorted directory enumeration independently per split; no stable class map supplied in documentation. No accuracy claim."
+  },
+  "final_test_opened": false,
+  "website_changed": false
+}
