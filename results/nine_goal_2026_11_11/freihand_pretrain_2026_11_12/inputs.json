@@ -1,0 +1,17 @@
+{
+  "url": "https://lmb.informatik.uni-freiburg.de/data/freihand/FreiHAND_pub_v2.zip",
+  "archive_size": 3881833583,
+  "range_bytes_downloaded": 94377071,
+  "download_cap_bytes": 100663296,
+  "unique_training_samples": 512,
+  "selection": "Eight fixed windows of64 across archive-offset-sorted auto-variant members;512 distinct training IDs, no official evaluation data",
+  "prior_attempt": "Original ID-spaced subset hit160MiB retrieval cap because archive storage order is scattered. No dataset/checkpoint saved; retry96MiB, cumulative upper bound256MiB.",
+  "mapping": "Project with official K; index/middle/ring/little tips at8/12/16/20. No fret/string labels, no availability/visibility supervision.",
+  "license": "Official research-only, noncommercial, cite Zimmermann et al. ICCV2019. Raw data/weights local.",
+  "xyz_json_sha256": "a81fa216a316cfeedd3d8fd3dc74f2bd935a5aeb01bdd09c3274a08efd69f57c",
+  "K_json_sha256": "4489ebaabfdb699225e659a99477fd908575a895b4dab5ccc7f32c59dcc9035b",
+  "inputs_sha256": "8ad7167a30d8f4106a77dc3d42115a703a4b063e51095d9371b592d77ea67238",
+  "rows_sha256": "e40b04a7d881d08d98dee1e8889e494b1497f9af9489b553653996a69c89b58e",
+  "code_sha256": "0cc11de60f08e878cc4b9120c64f5c31678837120ac483b5ba3673d351b703d0",
+  "limits": "Eight windows are not verified distinct performers; no guitar/press-contact labels. Projected anatomical tips differ from Albert marker convention."
+}
