@@ -1,4 +1,4 @@
-# Active nine-chord goal — November11,2026
+# Nine-chord goal — awaiting data access, November11,2026
 
 Target remains strictly >90% on a balanced fresh-performer test, vision only, then website update, low budget and GitHub current. User confirmed vision only and no Roboflow. Goal NOT achieved. No paid cloud compute. No live training jobs remain. No independent final test opened; website unchanged.
 
@@ -12,4 +12,6 @@ DINO strictreload,labelorder,8frameCPU/MPSparity maxerror2.95e-6 verified. Targe
 
 Next identified route requires external information: FretboardNet14-chord dataset (MichaelTenoyo, Kaggle) reportslicenseUnknown and lacksverifiedpersonmapping. Do not train on it or inferpersonIDsfromsequentialfilenames. Userapprovalpending for exact email askingreuse/publicdemoweightpermission andperformerIDmapping. Reviewablemessage is scratch/nine_goal_20261111/author_permission_request.json, addressverifiedinpaperpage1. NOemail sent. Do notsendwithout explicitapproval. Otherpendingcalibrationpreferenceoptional; defaultno-setup remains.
 
-Availablepubliccandidates screened in public_data_screen.json; audio-only sources excluded; GuiFiR hasweakplayed-string fretannotations andunresolved personIDs, not independent nine-chordGT. No newqualifyinglicensedperson-attributedcohortavailableyet. Moreblindarchitecturesearch is not supported bycurrentresults; resolvingdata/license/performerlabels is thenextcredible route. Keeporiginalgoalactive pendingexternaldata/permission; do not claimcompletion or deployfailedmodel. PaulBurkeK9W369plz3w remains unscoredmetadataonly, possiblefinal source aftermodeljustifiesnewfinal.
+Availablepubliccandidates screened in public_data_screen.json; audio-only sources excluded; GuiFiR hasweakplayed-string fretannotations andunresolved personIDs, not independent nine-chordGT. No newqualifyinglicensedperson-attributedcohortavailableyet. Moreblindarchitecturesearch is not supported bycurrentresults; resolvingdata/license/performerlabels is thenextcredible route. The original objective is unfinished. Resume substantive model work when a suitable licensed performer-labelled cohort becomes available, or the prepared author request is authorized and yields the needed data terms/mapping. Do not claim completion or deploy a failed model. PaulBurkeK9W369plz3w remains unscoredmetadataonly, possiblefinal source aftermodeljustifiesnewfinal.
+
+Data-access requirement rechecked: FretboardNet v1 still reports licenseUnknown. No author outreach has been authorized or sent. All fits are terminal; current best remains17/27development, belowtarget. GitHub experiment evidence is current.
