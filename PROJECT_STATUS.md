@@ -1,4 +1,6 @@
-# Uploaded-video project status — November 11, 2026
+# Uploaded-video project status — November 12, 2026
+
+**Next-step review (November 12):** the original joint-based C/G/D specialist retains8/9 on the current development C/G/D subset, but directly expanding the matched RBF head scores5/27 acrossninechords. The next comparison will preserve the specialist and validate routing/smaller chord models with held-instructor training folds. [Concrete scaling plan and evidence](CGD_SCALE_PLAN.md). No website change.
 
 **Active improvement work:** the strongest candidate reaches **17/27 (63.0%)** on the exposed balanced development set. Expanded licensed data, native crops, a spatial head, cross-performer contrastive training, grouped public photos and transformer fine-tuning have not met the >90% goal. The latest targeted fit uses 3,131 RGB fields, including 477 reviewed Creative Commons video fields from 48 holds across six known creators. No independent final test has opened and the website model is unchanged. Recognition remains vision only; no paid cloud training was used. See the [results, protocol and data attribution](results/nine_goal_2026_11_11/README.md).
 

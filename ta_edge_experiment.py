@@ -150,23 +150,24 @@ def extract():
         'line_counts': {k: {q: float(np.mean([r[q] for r in v])) for q in ('raw', 'merged', 'retained')} for k, v in diagnostics.items()}})
 
 
-def fit(x, rows, labels, regularization):
+def fit(x, rows, labels, regularization, gamma=1.):
     from scipy.linalg import cho_factor, cho_solve
     from joint_graph_experiment import weights, distance
+    if not np.isfinite(gamma) or gamma <= 0: raise ValueError('Expected positive finite kernel width')
     w = weights(rows); mean = np.average(x, axis=0, weights=w)
     std = np.sqrt(np.average((x - mean) ** 2, axis=0, weights=w)).clip(.05)
     z = ((x - mean) / std).clip(-12, 12).astype(np.float64)
     target = np.eye(len(labels))[[labels.index(r['chord']) for r in rows]]
-    kernel = np.exp(-distance(z, z)); kernel.flat[::len(z) + 1] += regularization / w
+    kernel = np.exp(-gamma * distance(z, z)); kernel.flat[::len(z) + 1] += regularization / w
     coef = cho_solve(cho_factor(kernel, lower=True), target)
     assert np.isfinite(coef).all()
-    return {'mean': mean, 'std': std, 'centers': z, 'coef': coef, 'labels': np.array(labels), 'regularization': np.array(regularization)}
+    return {'mean': mean, 'std': std, 'centers': z, 'coef': coef, 'labels': np.array(labels), 'regularization': np.array(regularization), 'gamma': np.array(gamma)}
 
 
 def predict(x, state):
     from joint_graph_experiment import distance
     z = ((x - state['mean']) / state['std']).clip(-12, 12)
-    p = np.maximum(np.exp(-distance(z, state['centers'])) @ state['coef'], 0)
+    p = np.maximum(np.exp(-float(state.get('gamma', 1.)) * distance(z, state['centers'])) @ state['coef'], 0)
     p[p.sum(1) == 0] = 1
     return p / p.sum(1, keepdims=True)
 

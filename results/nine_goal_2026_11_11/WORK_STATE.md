@@ -19,3 +19,9 @@ Data-access requirement rechecked: FretboardNet v1 still reports licenseUnknown.
 ## User decision: no author contact
 
 The user explicitly declined sending the prepared author email. No email was sent. Do not contact the author or repeat the permission request unless the user changes this instruction. The data-access requirement remains unresolved; any further route must use different suitably licensed, performer-labelled data. No new training or website change follows this decision.
+
+## Latest steering — November12 C/G/D process scaling
+
+User asked to revisit documented C/G/D improvements and scale that same process. Read originalhybrid rbf3 report:441D normalized2D/3D fingerrelationships, GaussianRBF gamma.25/reg1, known-only3head, held-instructorCV+separateG/Dsafeguard. EarliernineposewasalsoRBF, fixedgamma1,10outputsincludingunknown, withoutsameCV. Newdeclaredmatched9head5/27(controls5/27), rawargmax9/27; originalfrozenCGD8/9 oncurrentCGDsubset. All development, nofreshfinal. See pose_cgd_transfer_2026_11_12 and rootCGD_SCALE_PLAN.md.
+
+New actionable next step uses EXISTING data: consistentjointfeaturesforreviewedholds, whole-instructorselection, smallerchordspecialists+routerwithCGDregressionguard, thenpair-specificjoint/fretfailureaudit. Do not treat authoraccess as the only next step; userstilldeclinescontact. No paidcompute/downloads/newimage-networkfit inthisreview. Sevenfocusedtests passed. Sharedta_edge fit/predict now optionallyserializegamma, legacydefault1compatible. No websitechanges. No livejobs remain.
