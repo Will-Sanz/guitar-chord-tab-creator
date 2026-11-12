@@ -1,0 +1,6 @@
+{
+  "policy": "One fixed alternative: prefer standard0.5 when it has zero false positives and no fewer target detections than the original threshold on the SAME adaptation-validation holds. Otherwise retain original threshold. No27hold labels used for this choice.",
+  "checkpoint_sha256": "f020f0531539538dbf3df002cebeac4bc5932d9cd7a67bee1260509ee0d4f52f",
+  "diagnostic_status": "Follow-up after17/27 pilot; exposed development, not independent confirmation",
+  "code_sha256": "ed21158d811f68b8daca4b67953c17865fc3fb13353f870628c03b4155d4ca4c"
+}

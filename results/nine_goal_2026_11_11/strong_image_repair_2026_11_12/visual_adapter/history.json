@@ -1,0 +1,74 @@
+[
+  {
+    "step": 40,
+    "loss": 0.06123776733875275,
+    "thresholds": {
+      "F": 0.85,
+      "Dm": 0.85
+    },
+    "calibration": {
+      "F": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      },
+      "Dm": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      }
+    },
+    "BCE": 0.24112904311671932,
+    "seconds": 9.02493204100756
+  },
+  {
+    "step": 80,
+    "loss": 0.015086944214999676,
+    "thresholds": {
+      "F": 0.85,
+      "Dm": 0.85
+    },
+    "calibration": {
+      "F": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      },
+      "Dm": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      }
+    },
+    "BCE": 0.19810529277209651,
+    "seconds": 15.99565104098292
+  },
+  {
+    "step": 120,
+    "loss": 0.01485341414809227,
+    "thresholds": {
+      "F": 0.85,
+      "Dm": 0.85
+    },
+    "calibration": {
+      "F": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      },
+      "Dm": {
+        "true_positives": 1,
+        "false_positives": 0,
+        "positive_holds": 2,
+        "negative_holds": 16
+      }
+    },
+    "BCE": 0.18838014415402238,
+    "seconds": 22.79282499998226
+  }
+]

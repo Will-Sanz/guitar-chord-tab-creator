@@ -1,0 +1,246 @@
+{
+  "unit": "27 exposed development holds, exactly3perchord; unchanged labels/inputs",
+  "baseline_correct": 17,
+  "baseline_per_class": {
+    "G": {
+      "correct": 3,
+      "total": 3
+    },
+    "C": {
+      "correct": 1,
+      "total": 3
+    },
+    "D": {
+      "correct": 3,
+      "total": 3
+    },
+    "A": {
+      "correct": 3,
+      "total": 3
+    },
+    "E": {
+      "correct": 2,
+      "total": 3
+    },
+    "Em": {
+      "correct": 2,
+      "total": 3
+    },
+    "Am": {
+      "correct": 2,
+      "total": 3
+    },
+    "Dm": {
+      "correct": 1,
+      "total": 3
+    },
+    "F": {
+      "correct": 0,
+      "total": 3
+    },
+    "unknown": {
+      "correct": 0,
+      "total": 0
+    }
+  },
+  "failures": [
+    {
+      "hold_id": "couch_C",
+      "truth": "C",
+      "prediction": "unknown",
+      "top3": [
+        {
+          "chord": "D",
+          "probability": 0.3299664855003357
+        },
+        {
+          "chord": "G",
+          "probability": 0.2768886089324951
+        },
+        {
+          "chord": "Am",
+          "probability": 0.1879047453403473
+        }
+      ]
+    },
+    {
+      "hold_id": "couch_E",
+      "truth": "E",
+      "prediction": "Am",
+      "top3": [
+        {
+          "chord": "Am",
+          "probability": 0.4341760277748108
+        },
+        {
+          "chord": "D",
+          "probability": 0.42310935258865356
+        },
+        {
+          "chord": "A",
+          "probability": 0.05969284847378731
+        }
+      ]
+    },
+    {
+      "hold_id": "couch_Dm",
+      "truth": "Dm",
+      "prediction": "D",
+      "top3": [
+        {
+          "chord": "D",
+          "probability": 0.8844929933547974
+        },
+        {
+          "chord": "Dm",
+          "probability": 0.029368411749601364
+        },
+        {
+          "chord": "C",
+          "probability": 0.025491386651992798
+        }
+      ]
+    },
+    {
+      "hold_id": "couch_F",
+      "truth": "F",
+      "prediction": "C",
+      "top3": [
+        {
+          "chord": "C",
+          "probability": 0.7972794771194458
+        },
+        {
+          "chord": "Am",
+          "probability": 0.07519019395112991
+        },
+        {
+          "chord": "G",
+          "probability": 0.04872266203165054
+        }
+      ]
+    },
+    {
+      "hold_id": "fitchett_Em",
+      "truth": "Em",
+      "prediction": "unknown",
+      "top3": [
+        {
+          "chord": "Em",
+          "probability": 0.2889356017112732
+        },
+        {
+          "chord": "D",
+          "probability": 0.1844685673713684
+        },
+        {
+          "chord": "Am",
+          "probability": 0.16759265959262848
+        }
+      ]
+    },
+    {
+      "hold_id": "fitchett_F",
+      "truth": "F",
+      "prediction": "C",
+      "top3": [
+        {
+          "chord": "C",
+          "probability": 0.8368226885795593
+        },
+        {
+          "chord": "Dm",
+          "probability": 0.0665789470076561
+        },
+        {
+          "chord": "G",
+          "probability": 0.03364795446395874
+        }
+      ]
+    },
+    {
+      "hold_id": "nutrition_C",
+      "truth": "C",
+      "prediction": "Em",
+      "top3": [
+        {
+          "chord": "Em",
+          "probability": 0.5088204145431519
+        },
+        {
+          "chord": "F",
+          "probability": 0.19101384282112122
+        },
+        {
+          "chord": "C",
+          "probability": 0.12516507506370544
+        }
+      ]
+    },
+    {
+      "hold_id": "nutrition_Am",
+      "truth": "Am",
+      "prediction": "unknown",
+      "top3": [
+        {
+          "chord": "E",
+          "probability": 0.3393717408180237
+        },
+        {
+          "chord": "D",
+          "probability": 0.21684937179088593
+        },
+        {
+          "chord": "Em",
+          "probability": 0.19655640423297882
+        }
+      ]
+    },
+    {
+      "hold_id": "nutrition_Dm",
+      "truth": "Dm",
+      "prediction": "F",
+      "top3": [
+        {
+          "chord": "F",
+          "probability": 0.4382111430168152
+        },
+        {
+          "chord": "Em",
+          "probability": 0.31926488876342773
+        },
+        {
+          "chord": "G",
+          "probability": 0.11418779194355011
+        }
+      ]
+    },
+    {
+      "hold_id": "nutrition_F",
+      "truth": "F",
+      "prediction": "C",
+      "top3": [
+        {
+          "chord": "C",
+          "probability": 0.916281521320343
+        },
+        {
+          "chord": "G",
+          "probability": 0.01829039491713047
+        },
+        {
+          "chord": "Em",
+          "probability": 0.01595555804669857
+        }
+      ]
+    }
+  ],
+  "priority": "F0/3, all3 confidently C; Dm1/3, errorsD/F. C also1/3 but mistakesunknown/Em; G/D/A already3/3.",
+  "visual_review": "Reviewed original/canonical C/F andD/Dm first-frame grids for all3performers; no relabeling. Several views have little detail; partial F voicings cannot be reduced to a generic full-barre label.",
+  "adapter_F_probabilities_on_true_F_hold_means": {
+    "couch": 0.002,
+    "fitchett": 0.001,
+    "nutrition": 0.006
+  },
+  "interpretation": "Even standard0.5 calibration is far above failed-F scores. A confidence-cutoff change alone does not fix the observed errors. Cause is not fully isolated; no90%ceiling claim."
+}

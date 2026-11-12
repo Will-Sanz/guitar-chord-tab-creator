@@ -1,0 +1,26 @@
+{
+  "targets": [
+    "F",
+    "Dm"
+  ],
+  "features": [
+    "global",
+    "spatial"
+  ],
+  "gamma": 1,
+  "ridge": 1,
+  "thresholds": [
+    0.5,
+    0.7,
+    0.85,
+    1.01
+  ],
+  "selection": "Per target: require zero false-positive non-target holds in whole-known-creator head OOF predictions; maximize target recall, then higher threshold, global feature on tie. Threshold1.01 disables.",
+  "routing": "Only original strong-model C may become F; only original D/F may become Dm. Original base decisions define gates, so corrections cannot cascade.",
+  "backbone_frozen": true,
+  "development_selection": false,
+  "code_sha256": "97c8f541d2ed738d84d8e953ac19b2a1f1d7cbc818cdd0e80e6bc45954aee9a1",
+  "input_sha256": "77e716f58f7b60f0c854f71de83ac932cd81a33631f2fe3d0b22f251aa70cc4d",
+  "limits": "Frozen backbone already trained on some training-side held creators; folds select correction heads only, not a fully unseen-person backbone test. Anonymous photo people unresolved; no new media/labels.",
+  "paid_compute": false
+}

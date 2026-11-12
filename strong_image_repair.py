@@ -47,10 +47,7 @@ def fit_binary(x,rows,target):
     return {'mean':mean,'std':std,'centers':z,'coef':coef,'gamma':np.array(1.),'regularization':np.array(1.),'labels':np.array(['not_'+target,target])}
 
 
-def prepare():
-    OUT.mkdir(exist_ok=True);CACHE.mkdir(exist_ok=True)
-    if (OUT/'inputs.json').exists():raise FileExistsError('Preserve first preparation')
-    torch.set_num_threads(2);started=time.monotonic()
+def training_data():
     rows,images,validation,vimages=dataset(); files={}
     for prefix,input_key in [('andy_F','inputs_sha256'),('minor_F','input_sha256')]:
         receipt=json.loads((ROOT/(prefix+'_freeze.json')).read_text());review=json.loads((ROOT/(prefix+'_review.json')).read_text())
@@ -60,6 +57,14 @@ def prepare():
         with np.load(cache,allow_pickle=False) as z:images=np.concatenate([images,z['images'][ids]])
         rows.extend(extra[i] for i in ids);files[str(cache)]=sha256(cache);files[str(rowfile)]=sha256(rowfile)
     assert len(rows)==len(images)==3131
+    return rows,images,validation,vimages,files
+
+
+def prepare():
+    OUT.mkdir(exist_ok=True);CACHE.mkdir(exist_ok=True)
+    if (OUT/'inputs.json').exists():raise FileExistsError('Preserve first preparation')
+    torch.set_num_threads(2);started=time.monotonic()
+    rows,images,validation,vimages,files=training_data()
     assert sha256(PARENT)==json.loads((PARENT.parent/'freeze.json').read_text())['selected_sha256']
     payload=torch.load(PARENT,map_location='cpu',weights_only=True);assert tuple(payload['metadata']['labels'])==LABELS
     model=network();model.load_state_dict(payload['state_dict'],strict=True);model.eval()

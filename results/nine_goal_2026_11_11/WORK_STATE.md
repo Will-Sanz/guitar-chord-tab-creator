@@ -1,5 +1,14 @@
 # Nine-chord work state — November 12, 2026
 
+Latest request focused on strongest image model. Completed strong_image_repair_2026_11_12: baseline17/27 reproduced from2219dbfa. All9 analysis: G/D/A3/3, E/Em/Am2/3, C/Dm1/3,F0/3; all3 F confidently C, Dm errorsD/F. Reviewed raw/canonical C/F,D/Dm3performer galleries; no labels/membership changed.
+
+3131existing native fields, frozen strongestCNN global/spatial feature correction headsF,Dm; restricted gatesoriginalC→F/originalD,F→Dm only, no cascades.6knowncreatorhead-fold selection(global/spatial,gamma1/ridge1,zeroFPthresholdguard) selectsF.7global (3/6TP),Dm.85global(2/5TP), developmentstill17.
+
+One targeted visual adapter copiesstrongmodel, freezesfirst6featuremodules, trainslaststageand2conditionalheads(initialF-C,Dm-D odds),120steps×6,24seconds inclchecks/cap240. Sampling2F/2Dm/1C,D/1other, BCEposweight2, held-from-adaptationJared/YB180fields18holds, somebackboneexposure acknowledged. Choosesstep120/.85both, calibration1/2TPeachzeroFP. No27holdgradient/selection. Development17. Singlevalidation-equivalentstandard.5tiecheck also17; all135frame labels unchanged. FailedFexpertprobabilities.002/.001/.006, not a confidence-cutoff-only issue. No larger runs launched.
+
+Verification: hash/safecheckpointreload/coldall135predictionsforeachvariant;4realframes across3people CPU/MPSerror3.8743e-7.3focusedtests pass inclfallback/noncascade andpairwise-odds initialization. Feature extraction33s, CPUheads10s, neuraladapter24s. InitialpreparationGPUadaptivepoolunsupported fixedCPUbeforefitting. No downloads/audio/paidcompute/website changes/freshfinal. Inputs/histories/declarations/predictions/decisionREADME retained; rawimages/weights/arraysignored. Userclearedgoal stayscleared. No livejobsremain.
+
+
 Latest user asked why fingertip gains fail, fix largest issue, retest allnine; challenged60%ceiling. Completed chord_context_repair_2026_11_12. Diagnosis: prior classifier has441joint+62coordinate features, NO RGB. Prior477field head fits48/48 training holds, only4/27dev and8/27raw,18unknown-at-cutoff. Photo strict29%tiprecall is not verified video improvement/contact GT. Do not call60%a ceiling.
 
 Repair reuses2514legacyknown+477CC=2991training fields, fixed frozen model7RGBfeatures plussamegeometry. Three fixedgamma1/ridge1 kernel controls,6knowncreatorheadfolds withanonymousphotooverlap caveat; candidateRGB/additive chosen fromtrainingCV, no devselection. Broadgeometry6/27, RGB10/27, additive10/27(selected). StrongexistingalignedConvNeXt checkpoint2219dbfa andinputcache hash reproduced17/27; one predeclared80/20latefusion16/27, no weight sweep. Allcases unchanged3/chord. Rejectpromotion; websiteunchanged. No neuralnetworkfit/newdownload/audio/paidcompute. Extraction21seconds, CPUfit6.8seconds, strongcontrol inferenceonly.

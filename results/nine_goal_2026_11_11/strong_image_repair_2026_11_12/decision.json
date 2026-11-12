@@ -1,0 +1,13 @@
+{
+  "promote": false,
+  "baseline_correct": 17,
+  "frozen_corrections_correct": 17,
+  "visual_finetune_correct": 17,
+  "standard_calibration_correct": 17,
+  "total_holds": 27,
+  "per_chord_support": 3,
+  "reason": "Neither small targeted heads nor the bounded visual fine-tune resolves F/C or Dm errors; no score gain, so retain original model and website.",
+  "website_changed": false,
+  "final_test_opened": false,
+  "paid_compute": false
+}

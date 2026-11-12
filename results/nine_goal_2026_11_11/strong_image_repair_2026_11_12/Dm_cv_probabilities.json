@@ -1,0 +1,2864 @@
+[
+  {
+    "hold_id": "andy7_0",
+    "seconds": 88.0,
+    "truth": "E",
+    "probability": 0.010940893321833216
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 88.2,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 88.4,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 88.6,
+    "truth": "E",
+    "probability": 0.00263370399343502
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 88.8,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 89.0,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 89.2,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 89.4,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 89.6,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_0",
+    "seconds": 89.8,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 180.0,
+    "truth": "A",
+    "probability": 0.03507619559248581
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 180.2,
+    "truth": "A",
+    "probability": 0.03698329005556249
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 180.4,
+    "truth": "A",
+    "probability": 0.03507516791025675
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 180.6,
+    "truth": "A",
+    "probability": 0.047669455538183886
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 180.8,
+    "truth": "A",
+    "probability": 0.03801845421525444
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 181.0,
+    "truth": "A",
+    "probability": 0.036282507757275144
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 181.2,
+    "truth": "A",
+    "probability": 0.03144038221209681
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 181.4,
+    "truth": "A",
+    "probability": 0.14961196281841405
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 181.6,
+    "truth": "A",
+    "probability": 0.039709153145172364
+  },
+  {
+    "hold_id": "andy7_1",
+    "seconds": 181.8,
+    "truth": "A",
+    "probability": 0.054089333843232626
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 298.0,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 298.2,
+    "truth": "D",
+    "probability": 0.005033988162401854
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 298.4,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 298.6,
+    "truth": "D",
+    "probability": 0.012908998041095484
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 298.8,
+    "truth": "D",
+    "probability": 0.03311964837430462
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 299.0,
+    "truth": "D",
+    "probability": 0.021694257128843937
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 299.2,
+    "truth": "D",
+    "probability": 0.0392324599204552
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 299.4,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 299.6,
+    "truth": "D",
+    "probability": 0.04957361568809725
+  },
+  {
+    "hold_id": "andy7_2",
+    "seconds": 299.8,
+    "truth": "D",
+    "probability": 0.06225743535751256
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 362.0,
+    "truth": "G",
+    "probability": 0.10350103301547349
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 362.2,
+    "truth": "G",
+    "probability": 0.10298032909983909
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 362.4,
+    "truth": "G",
+    "probability": 0.08936464948446682
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 362.6,
+    "truth": "G",
+    "probability": 0.08268109305838824
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 362.8,
+    "truth": "G",
+    "probability": 0.10235938777295987
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 363.0,
+    "truth": "G",
+    "probability": 0.13209857975126932
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 363.2,
+    "truth": "G",
+    "probability": 0.13856035952693205
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 363.4,
+    "truth": "G",
+    "probability": 0.05699016609119529
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 363.6,
+    "truth": "G",
+    "probability": 0.12225035241006103
+  },
+  {
+    "hold_id": "andy7_3",
+    "seconds": 363.8,
+    "truth": "G",
+    "probability": 0.14239756725426908
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 480.0,
+    "truth": "Em",
+    "probability": 0.052006181789791585
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 480.2,
+    "truth": "Em",
+    "probability": 0.02268985258124328
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 480.4,
+    "truth": "Em",
+    "probability": 0.056310567309626504
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 480.6,
+    "truth": "Em",
+    "probability": 0.02939467121877629
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 480.8,
+    "truth": "Em",
+    "probability": 0.06266695292833176
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 481.0,
+    "truth": "Em",
+    "probability": 0.02648324032944817
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 481.2,
+    "truth": "Em",
+    "probability": 0.04355486564427402
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 481.4,
+    "truth": "Em",
+    "probability": 0.03737286467391587
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 481.6,
+    "truth": "Em",
+    "probability": 0.05234833874709966
+  },
+  {
+    "hold_id": "andy7_4",
+    "seconds": 481.8,
+    "truth": "Em",
+    "probability": 0.04877272196501443
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 510.0,
+    "truth": "Am",
+    "probability": 0.008240704402959981
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 510.2,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 510.4,
+    "truth": "Am",
+    "probability": 0.0029920175795021446
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 510.6,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 510.8,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 511.0,
+    "truth": "Am",
+    "probability": 0.0035810505644049365
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 511.2,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 511.4,
+    "truth": "Am",
+    "probability": 0.01583993919546779
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 511.6,
+    "truth": "Am",
+    "probability": 0.06529860151345018
+  },
+  {
+    "hold_id": "andy7_5",
+    "seconds": 511.8,
+    "truth": "Am",
+    "probability": 0.03161210052007894
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 600.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 600.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 600.4,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 600.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 600.8,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 601.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 601.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 601.4,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 601.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "andy7_6",
+    "seconds": 601.8,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 306.0,
+    "truth": "A",
+    "probability": 0.018547277929751662
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 306.2,
+    "truth": "A",
+    "probability": 0.009192686768630148
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 306.4,
+    "truth": "A",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 306.6,
+    "truth": "A",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 306.8,
+    "truth": "A",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 307.0,
+    "truth": "A",
+    "probability": 0.0041448198854957125
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 307.2,
+    "truth": "A",
+    "probability": 0.012062897050468405
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 307.4,
+    "truth": "A",
+    "probability": 0.020248016479809384
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 307.6,
+    "truth": "A",
+    "probability": 0.023171678735872055
+  },
+  {
+    "hold_id": "jared14_0",
+    "seconds": 307.8,
+    "truth": "A",
+    "probability": 0.022905364851111647
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 362.0,
+    "truth": "C",
+    "probability": 0.0329148052623874
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 362.2,
+    "truth": "C",
+    "probability": 0.037981933083353375
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 362.4,
+    "truth": "C",
+    "probability": 0.032673294858192904
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 362.6,
+    "truth": "C",
+    "probability": 0.028712665016269536
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 362.8,
+    "truth": "C",
+    "probability": 0.0396273822845473
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 363.0,
+    "truth": "C",
+    "probability": 0.033523451155546356
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 363.2,
+    "truth": "C",
+    "probability": 0.038751467765348636
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 363.4,
+    "truth": "C",
+    "probability": 0.03139069529842599
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 363.6,
+    "truth": "C",
+    "probability": 0.037122198200159426
+  },
+  {
+    "hold_id": "jared14_1",
+    "seconds": 363.8,
+    "truth": "C",
+    "probability": 0.034226059951962415
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 380.0,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 380.2,
+    "truth": "D",
+    "probability": 0.0034006177444545556
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 380.4,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 380.6,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 380.8,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 381.0,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 381.2,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 381.4,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 381.6,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_2",
+    "seconds": 381.8,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 398.0,
+    "truth": "E",
+    "probability": 0.050094880178201844
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 398.2,
+    "truth": "E",
+    "probability": 0.04874146992219441
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 398.4,
+    "truth": "E",
+    "probability": 0.04448901220743493
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 398.6,
+    "truth": "E",
+    "probability": 0.04349294014154135
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 398.8,
+    "truth": "E",
+    "probability": 0.0475743901006269
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 399.0,
+    "truth": "E",
+    "probability": 0.04722704035845468
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 399.2,
+    "truth": "E",
+    "probability": 0.039758202863636696
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 399.4,
+    "truth": "E",
+    "probability": 0.041778307417185453
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 399.6,
+    "truth": "E",
+    "probability": 0.04514218257888753
+  },
+  {
+    "hold_id": "jared14_3",
+    "seconds": 399.8,
+    "truth": "E",
+    "probability": 0.04647423631747118
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 412.0,
+    "truth": "F",
+    "probability": 0.011172883446720499
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 412.2,
+    "truth": "F",
+    "probability": 0.00963731864888329
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 412.4,
+    "truth": "F",
+    "probability": 0.009411962285123915
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 412.6,
+    "truth": "F",
+    "probability": 0.008985361933927986
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 412.8,
+    "truth": "F",
+    "probability": 0.00634782191810863
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 413.0,
+    "truth": "F",
+    "probability": 0.03169369992770588
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 413.2,
+    "truth": "F",
+    "probability": 0.02568555864637813
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 413.4,
+    "truth": "F",
+    "probability": 0.02849714991852834
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 413.6,
+    "truth": "F",
+    "probability": 0.020252390941960987
+  },
+  {
+    "hold_id": "jared14_4",
+    "seconds": 413.8,
+    "truth": "F",
+    "probability": 0.028646547594005898
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 430.0,
+    "truth": "G",
+    "probability": 0.00037463768786653027
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 430.2,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 430.4,
+    "truth": "G",
+    "probability": 0.006118716101914501
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 430.6,
+    "truth": "G",
+    "probability": 0.005320798045989976
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 430.8,
+    "truth": "G",
+    "probability": 0.005422372761429268
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 431.0,
+    "truth": "G",
+    "probability": 0.008665065246922015
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 431.2,
+    "truth": "G",
+    "probability": 0.010336492457790688
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 431.4,
+    "truth": "G",
+    "probability": 0.01998604470078357
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 431.6,
+    "truth": "G",
+    "probability": 0.009304898534410822
+  },
+  {
+    "hold_id": "jared14_5",
+    "seconds": 431.8,
+    "truth": "G",
+    "probability": 0.0033817285665191875
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 446.0,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 446.2,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 446.4,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 446.6,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 446.8,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 447.0,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 447.2,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 447.4,
+    "truth": "Am",
+    "probability": 0.0014390933250790123
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 447.6,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_6",
+    "seconds": 447.8,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 486.0,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 486.2,
+    "truth": "Dm",
+    "probability": 0.9982440187104612
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 486.4,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 486.6,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 486.8,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 487.0,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 487.2,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 487.4,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 487.6,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jared14_7",
+    "seconds": 487.8,
+    "truth": "Dm",
+    "probability": 0.982215283296035
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 506.0,
+    "truth": "Em",
+    "probability": 0.035000235457431216
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 506.2,
+    "truth": "Em",
+    "probability": 0.022070858157195193
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 506.4,
+    "truth": "Em",
+    "probability": 0.07468178674916938
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 506.6,
+    "truth": "Em",
+    "probability": 0.03874709385413561
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 506.8,
+    "truth": "Em",
+    "probability": 0.0031509723534243433
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 507.0,
+    "truth": "Em",
+    "probability": 0.019310235189463447
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 507.2,
+    "truth": "Em",
+    "probability": 0.08098884645099312
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 507.4,
+    "truth": "Em",
+    "probability": 0.04203363099455683
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 507.6,
+    "truth": "Em",
+    "probability": 0.03712945292988065
+  },
+  {
+    "hold_id": "jared14_8",
+    "seconds": 507.8,
+    "truth": "Em",
+    "probability": 0.01818395047874764
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 70.0,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 70.2,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 70.4,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 70.6,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 70.8,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 71.0,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 71.2,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 71.4,
+    "truth": "F",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 71.6,
+    "truth": "F",
+    "probability": 0.0016680091249862384
+  },
+  {
+    "hold_id": "guideF_0",
+    "seconds": 71.8,
+    "truth": "F",
+    "probability": 0.002772012204921947
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 120.0,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 120.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 120.4,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 120.6,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 120.8,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 121.0,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 121.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 121.4,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 121.6,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_0",
+    "seconds": 121.8,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 145.0,
+    "truth": "E",
+    "probability": 0.0032192042044722254
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 145.2,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 145.4,
+    "truth": "E",
+    "probability": 0.016002772638316003
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 145.6,
+    "truth": "E",
+    "probability": 0.01894108207592675
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 145.8,
+    "truth": "E",
+    "probability": 0.02055006924279271
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 146.0,
+    "truth": "E",
+    "probability": 0.013677814377311595
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 146.2,
+    "truth": "E",
+    "probability": 0.006282397703645016
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 146.4,
+    "truth": "E",
+    "probability": 0.017256246197303
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 146.6,
+    "truth": "E",
+    "probability": 0.023605776712279942
+  },
+  {
+    "hold_id": "jacob_1",
+    "seconds": 146.8,
+    "truth": "E",
+    "probability": 0.021106022438953025
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 245.0,
+    "truth": "A",
+    "probability": 0.032151080948914834
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 245.2,
+    "truth": "A",
+    "probability": 0.016696940314231343
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 245.4,
+    "truth": "A",
+    "probability": 0.02546775059380528
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 245.6,
+    "truth": "A",
+    "probability": 0.017031726945554004
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 245.8,
+    "truth": "A",
+    "probability": 0.02935520760610396
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 246.0,
+    "truth": "A",
+    "probability": 0.02932075260019065
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 246.2,
+    "truth": "A",
+    "probability": 0.08603933906602518
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 246.4,
+    "truth": "A",
+    "probability": 0.017069689783949234
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 246.6,
+    "truth": "A",
+    "probability": 0.024192515346740627
+  },
+  {
+    "hold_id": "jacob_2",
+    "seconds": 246.8,
+    "truth": "A",
+    "probability": 0.019461111975786913
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 295.0,
+    "truth": "Am",
+    "probability": 0.09397855460393217
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 295.2,
+    "truth": "Am",
+    "probability": 0.08426334608519165
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 295.4,
+    "truth": "Am",
+    "probability": 0.10897213266456533
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 295.6,
+    "truth": "Am",
+    "probability": 0.08852393762034441
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 295.8,
+    "truth": "Am",
+    "probability": 0.11332782021693244
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 296.0,
+    "truth": "Am",
+    "probability": 0.11489038231267154
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 296.2,
+    "truth": "Am",
+    "probability": 0.0981707457174817
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 296.4,
+    "truth": "Am",
+    "probability": 0.09217309262746581
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 296.6,
+    "truth": "Am",
+    "probability": 0.10413830069026042
+  },
+  {
+    "hold_id": "jacob_3",
+    "seconds": 296.8,
+    "truth": "Am",
+    "probability": 0.08687454849144222
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 424.0,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 424.2,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 424.4,
+    "truth": "D",
+    "probability": 0.0004739523515076344
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 424.6,
+    "truth": "D",
+    "probability": 0.0034354215536818774
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 424.8,
+    "truth": "D",
+    "probability": 0.02172774930333844
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 425.0,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 425.2,
+    "truth": "D",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 425.4,
+    "truth": "D",
+    "probability": 0.010952745185872078
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 425.6,
+    "truth": "D",
+    "probability": 0.021766907411008625
+  },
+  {
+    "hold_id": "jacob_4",
+    "seconds": 425.8,
+    "truth": "D",
+    "probability": 0.008073022111095961
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 486.0,
+    "truth": "Dm",
+    "probability": 0.9841550041382852
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 486.2,
+    "truth": "Dm",
+    "probability": 0.9975374680353979
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 486.4,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 486.6,
+    "truth": "Dm",
+    "probability": 0.9885235864102077
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 486.8,
+    "truth": "Dm",
+    "probability": 1.0
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 487.0,
+    "truth": "Dm",
+    "probability": 0.9824521418891576
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 487.2,
+    "truth": "Dm",
+    "probability": 0.9910351788424572
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 487.4,
+    "truth": "Dm",
+    "probability": 0.9847173063964084
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 487.6,
+    "truth": "Dm",
+    "probability": 0.9785904187940229
+  },
+  {
+    "hold_id": "jacob_5",
+    "seconds": 487.8,
+    "truth": "Dm",
+    "probability": 0.9937008417973052
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 670.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 670.2,
+    "truth": "C",
+    "probability": 0.006156564873483125
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 670.4,
+    "truth": "C",
+    "probability": 0.002134627321666147
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 670.6,
+    "truth": "C",
+    "probability": 0.0199389741100372
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 670.8,
+    "truth": "C",
+    "probability": 0.009190965264724377
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 671.0,
+    "truth": "C",
+    "probability": 0.07480462676396098
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 671.2,
+    "truth": "C",
+    "probability": 0.20696149395683414
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 671.4,
+    "truth": "C",
+    "probability": 0.09601335202990284
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 671.6,
+    "truth": "C",
+    "probability": 0.09406369206781429
+  },
+  {
+    "hold_id": "jacob_6",
+    "seconds": 671.8,
+    "truth": "C",
+    "probability": 0.15802194127814745
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 820.0,
+    "truth": "G",
+    "probability": 0.015296985839103642
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 820.2,
+    "truth": "G",
+    "probability": 0.017620472256728578
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 820.4,
+    "truth": "G",
+    "probability": 0.020176613217989588
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 820.6,
+    "truth": "G",
+    "probability": 0.003330626848656595
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 820.8,
+    "truth": "G",
+    "probability": 0.017619552172135018
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 821.0,
+    "truth": "G",
+    "probability": 0.006263830561318881
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 821.2,
+    "truth": "G",
+    "probability": 0.015451044282160807
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 821.4,
+    "truth": "G",
+    "probability": 0.004810598684213279
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 821.6,
+    "truth": "G",
+    "probability": 0.014350248030334668
+  },
+  {
+    "hold_id": "jacob_7",
+    "seconds": 821.8,
+    "truth": "G",
+    "probability": 0.012740646406536476
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 62.0,
+    "truth": "G",
+    "probability": 0.01253462863302836
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 62.2,
+    "truth": "G",
+    "probability": 0.005627843089684033
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 62.4,
+    "truth": "G",
+    "probability": 0.021360444649412405
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 62.6,
+    "truth": "G",
+    "probability": 0.017978177621125777
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 62.8,
+    "truth": "G",
+    "probability": 0.01641123398419995
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 63.0,
+    "truth": "G",
+    "probability": 0.015575191367566351
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 63.2,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 63.4,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 63.6,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_G",
+    "seconds": 63.8,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 65.0,
+    "truth": "C",
+    "probability": 0.0022054946682795295
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 65.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 65.4,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 65.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 65.8,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 66.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 66.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 66.4,
+    "truth": "C",
+    "probability": 0.0032913676714880556
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 66.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_C",
+    "seconds": 66.8,
+    "truth": "C",
+    "probability": 0.0014245627479151394
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 67.0,
+    "truth": "D",
+    "probability": 0.08474684495461031
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 67.2,
+    "truth": "D",
+    "probability": 0.08985135307373206
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 67.4,
+    "truth": "D",
+    "probability": 0.09245922320879855
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 67.6,
+    "truth": "D",
+    "probability": 0.06062132877704602
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 67.8,
+    "truth": "D",
+    "probability": 0.06243057135401604
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 68.0,
+    "truth": "D",
+    "probability": 0.042589114707113754
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 68.2,
+    "truth": "D",
+    "probability": 0.07119604274078664
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 68.4,
+    "truth": "D",
+    "probability": 0.06922765267236657
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 68.6,
+    "truth": "D",
+    "probability": 0.06510614916292035
+  },
+  {
+    "hold_id": "yb_complete_D",
+    "seconds": 68.8,
+    "truth": "D",
+    "probability": 0.058253787901997166
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 136.0,
+    "truth": "A",
+    "probability": 0.015830877369767526
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 136.2,
+    "truth": "A",
+    "probability": 0.026859227198635555
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 136.4,
+    "truth": "A",
+    "probability": 0.00328217633360937
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 136.6,
+    "truth": "A",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 136.8,
+    "truth": "A",
+    "probability": 0.010924182748287003
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 137.0,
+    "truth": "A",
+    "probability": 0.009266410635598759
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 137.2,
+    "truth": "A",
+    "probability": 0.010049701444823957
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 137.4,
+    "truth": "A",
+    "probability": 0.02059648515188396
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 137.6,
+    "truth": "A",
+    "probability": 0.02346579317666921
+  },
+  {
+    "hold_id": "yb_complete_A",
+    "seconds": 137.8,
+    "truth": "A",
+    "probability": 0.01372750010857309
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 62.0,
+    "truth": "E",
+    "probability": 0.047546056409546726
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 62.2,
+    "truth": "E",
+    "probability": 0.04137324108843771
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 62.4,
+    "truth": "E",
+    "probability": 0.04883467003569962
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 62.6,
+    "truth": "E",
+    "probability": 0.0631100803501762
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 62.8,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 63.0,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 63.2,
+    "truth": "E",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 63.4,
+    "truth": "E",
+    "probability": 0.02586444547984864
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 63.6,
+    "truth": "E",
+    "probability": 0.0006467867886290983
+  },
+  {
+    "hold_id": "yb_complete_E",
+    "seconds": 63.8,
+    "truth": "E",
+    "probability": 0.003722178452460345
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 49.0,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 49.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 49.4,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 49.6,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 49.8,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 50.0,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 50.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 50.4,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 50.6,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Em",
+    "seconds": 50.8,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 65.0,
+    "truth": "Am",
+    "probability": 0.11791286813380238
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 65.2,
+    "truth": "Am",
+    "probability": 0.011814996395541167
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 65.4,
+    "truth": "Am",
+    "probability": 0.07065462797894617
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 65.6,
+    "truth": "Am",
+    "probability": 0.08988664278514576
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 65.8,
+    "truth": "Am",
+    "probability": 0.13198850262694406
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 66.0,
+    "truth": "Am",
+    "probability": 0.1301403269022764
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 66.2,
+    "truth": "Am",
+    "probability": 0.10047445992525009
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 66.4,
+    "truth": "Am",
+    "probability": 0.1066148955538439
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 66.6,
+    "truth": "Am",
+    "probability": 0.11067731762818132
+  },
+  {
+    "hold_id": "yb_complete_Am",
+    "seconds": 66.8,
+    "truth": "Am",
+    "probability": 0.130983881975938
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 63.0,
+    "truth": "Dm",
+    "probability": 0.21776781331561074
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 63.2,
+    "truth": "Dm",
+    "probability": 0.22306491743567614
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 63.4,
+    "truth": "Dm",
+    "probability": 0.23852443583904465
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 63.6,
+    "truth": "Dm",
+    "probability": 0.2204534318971416
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 63.8,
+    "truth": "Dm",
+    "probability": 0.4947017187921248
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 64.0,
+    "truth": "Dm",
+    "probability": 0.49215466352570403
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 64.2,
+    "truth": "Dm",
+    "probability": 0.4670586346501838
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 64.4,
+    "truth": "Dm",
+    "probability": 0.20750672014346663
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 64.6,
+    "truth": "Dm",
+    "probability": 0.21689955640542552
+  },
+  {
+    "hold_id": "yb_complete_Dm",
+    "seconds": 64.8,
+    "truth": "Dm",
+    "probability": 0.3294430703727304
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 76.0,
+    "truth": "F",
+    "probability": 0.07693471074201244
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 76.2,
+    "truth": "F",
+    "probability": 0.13492711954567194
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 76.4,
+    "truth": "F",
+    "probability": 0.12383336924096623
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 76.6,
+    "truth": "F",
+    "probability": 0.1520113928042528
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 76.8,
+    "truth": "F",
+    "probability": 0.08526696342939392
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 77.0,
+    "truth": "F",
+    "probability": 0.21396272491941795
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 77.2,
+    "truth": "F",
+    "probability": 0.10851454989826974
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 77.4,
+    "truth": "F",
+    "probability": 0.11096786924363249
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 77.6,
+    "truth": "F",
+    "probability": 0.1624300609631243
+  },
+  {
+    "hold_id": "yb_complete_F",
+    "seconds": 77.8,
+    "truth": "F",
+    "probability": 0.16901135639190734
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 55.0,
+    "truth": "F",
+    "probability": 0.021994973264922446
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 55.2,
+    "truth": "F",
+    "probability": 0.013228048356709508
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 55.4,
+    "truth": "F",
+    "probability": 0.028922321766174805
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 55.6,
+    "truth": "F",
+    "probability": 0.03629038564086889
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 55.8,
+    "truth": "F",
+    "probability": 0.019876302261087588
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 56.0,
+    "truth": "F",
+    "probability": 0.09267901141413244
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 56.2,
+    "truth": "F",
+    "probability": 0.05031980074378646
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 56.4,
+    "truth": "F",
+    "probability": 0.01936631581071686
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 56.6,
+    "truth": "F",
+    "probability": 0.011732094650043181
+  },
+  {
+    "hold_id": "andy_added_F",
+    "seconds": 56.8,
+    "truth": "F",
+    "probability": 0.028201393508907716
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 30.0,
+    "truth": "Em",
+    "probability": 0.006923987935475022
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 30.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 30.4,
+    "truth": "Em",
+    "probability": 0.0057337366370682945
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 30.6,
+    "truth": "Em",
+    "probability": 0.0054368837166047165
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 30.8,
+    "truth": "Em",
+    "probability": 0.007319988239187815
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 31.0,
+    "truth": "Em",
+    "probability": 0.009220823869621276
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 31.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 31.4,
+    "truth": "Em",
+    "probability": 0.00723481074897806
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 31.6,
+    "truth": "Em",
+    "probability": 0.0218721987719428
+  },
+  {
+    "hold_id": "tamil_Em_0",
+    "seconds": 31.8,
+    "truth": "Em",
+    "probability": 0.06707282787833209
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 150.0,
+    "truth": "Em",
+    "probability": 0.3496445550845494
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 150.2,
+    "truth": "Em",
+    "probability": 0.37333455649053504
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 150.4,
+    "truth": "Em",
+    "probability": 0.1965091486179816
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 150.6,
+    "truth": "Em",
+    "probability": 0.026059904306624432
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 150.8,
+    "truth": "Em",
+    "probability": 0.03700944574141217
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 151.0,
+    "truth": "Em",
+    "probability": 0.019495495961287697
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 151.2,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 151.4,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 151.6,
+    "truth": "Em",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Em_1",
+    "seconds": 151.8,
+    "truth": "Em",
+    "probability": 0.032455857970484774
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 70.0,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 70.2,
+    "truth": "Am",
+    "probability": 0.06805397415044914
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 70.4,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 70.6,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 70.8,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 71.0,
+    "truth": "Am",
+    "probability": 0.005162042218198417
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 71.2,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 71.4,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 71.6,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_0",
+    "seconds": 71.8,
+    "truth": "Am",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 110.0,
+    "truth": "Am",
+    "probability": 0.15359926295342577
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 110.2,
+    "truth": "Am",
+    "probability": 0.15115263605889256
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 110.4,
+    "truth": "Am",
+    "probability": 0.20838966367138284
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 110.6,
+    "truth": "Am",
+    "probability": 0.19422014275948532
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 110.8,
+    "truth": "Am",
+    "probability": 0.12353944876782817
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 111.0,
+    "truth": "Am",
+    "probability": 0.26134367782344775
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 111.2,
+    "truth": "Am",
+    "probability": 0.16460622696810834
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 111.4,
+    "truth": "Am",
+    "probability": 0.26513634667353436
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 111.6,
+    "truth": "Am",
+    "probability": 0.23871292289500523
+  },
+  {
+    "hold_id": "tamil_Am_1",
+    "seconds": 111.8,
+    "truth": "Am",
+    "probability": 0.2511291054328957
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 55.0,
+    "truth": "Dm",
+    "probability": 0.2090775786296298
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 55.2,
+    "truth": "Dm",
+    "probability": 0.19674780829170077
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 55.4,
+    "truth": "Dm",
+    "probability": 0.06847127506088638
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 55.6,
+    "truth": "Dm",
+    "probability": 0.21624477235268075
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 55.8,
+    "truth": "Dm",
+    "probability": 0.22553235699936822
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 56.0,
+    "truth": "Dm",
+    "probability": 0.154231568626782
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 56.2,
+    "truth": "Dm",
+    "probability": 0.13875349906000417
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 56.4,
+    "truth": "Dm",
+    "probability": 0.3003347810369998
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 56.6,
+    "truth": "Dm",
+    "probability": 0.43788781351384537
+  },
+  {
+    "hold_id": "tamil_Dm_0",
+    "seconds": 56.8,
+    "truth": "Dm",
+    "probability": 0.3308024754368498
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 85.0,
+    "truth": "Dm",
+    "probability": 0.4799873416735763
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 85.2,
+    "truth": "Dm",
+    "probability": 0.4538749894463398
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 85.4,
+    "truth": "Dm",
+    "probability": 0.5367161370729194
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 85.6,
+    "truth": "Dm",
+    "probability": 0.4480373668199524
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 85.8,
+    "truth": "Dm",
+    "probability": 0.522681938207015
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 86.0,
+    "truth": "Dm",
+    "probability": 0.5124853914507536
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 86.2,
+    "truth": "Dm",
+    "probability": 0.49759709027292426
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 86.4,
+    "truth": "Dm",
+    "probability": 0.3777541894181406
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 86.6,
+    "truth": "Dm",
+    "probability": 0.2874427274733952
+  },
+  {
+    "hold_id": "tamil_Dm_1",
+    "seconds": 86.8,
+    "truth": "Dm",
+    "probability": 0.3712345536701443
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 25.0,
+    "truth": "G",
+    "probability": 0.005915557107395202
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 25.2,
+    "truth": "G",
+    "probability": 0.014204668718231664
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 25.4,
+    "truth": "G",
+    "probability": 0.013863809733002403
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 25.6,
+    "truth": "G",
+    "probability": 0.023814377997825667
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 25.8,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 26.0,
+    "truth": "G",
+    "probability": 0.006680296767908935
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 26.2,
+    "truth": "G",
+    "probability": 0.009697476089576107
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 26.4,
+    "truth": "G",
+    "probability": 0.008480637738156764
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 26.6,
+    "truth": "G",
+    "probability": 0.005939349451973791
+  },
+  {
+    "hold_id": "tamil_G_0",
+    "seconds": 26.8,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 110.0,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 110.2,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 110.4,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 110.6,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 110.8,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 111.0,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 111.2,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 111.4,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 111.6,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_G_1",
+    "seconds": 111.8,
+    "truth": "G",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 80.0,
+    "truth": "C",
+    "probability": 0.010334937243485321
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 80.2,
+    "truth": "C",
+    "probability": 0.021501616357517208
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 80.4,
+    "truth": "C",
+    "probability": 0.023569963300034476
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 80.6,
+    "truth": "C",
+    "probability": 0.009769987151817715
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 80.8,
+    "truth": "C",
+    "probability": 0.008799905017575965
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 81.0,
+    "truth": "C",
+    "probability": 0.007468117993027896
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 81.2,
+    "truth": "C",
+    "probability": 0.010958484274380067
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 81.4,
+    "truth": "C",
+    "probability": 0.004437472646661106
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 81.6,
+    "truth": "C",
+    "probability": 0.012067140562464121
+  },
+  {
+    "hold_id": "tamil_C_0",
+    "seconds": 81.8,
+    "truth": "C",
+    "probability": 0.013551254548646103
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 130.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 130.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 130.4,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 130.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 130.8,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 131.0,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 131.2,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 131.4,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 131.6,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_C_1",
+    "seconds": 131.8,
+    "truth": "C",
+    "probability": 0.0
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 55.0,
+    "truth": "D",
+    "probability": 0.23535915534766055
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 55.2,
+    "truth": "D",
+    "probability": 0.21465174558796926
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 55.4,
+    "truth": "D",
+    "probability": 0.25232585857641254
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 55.6,
+    "truth": "D",
+    "probability": 0.2255259383792701
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 55.8,
+    "truth": "D",
+    "probability": 0.22718931593322952
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 56.0,
+    "truth": "D",
+    "probability": 0.2703172671382347
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 56.2,
+    "truth": "D",
+    "probability": 0.22594615066948903
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 56.4,
+    "truth": "D",
+    "probability": 0.24219924697002415
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 56.6,
+    "truth": "D",
+    "probability": 0.23604476702008748
+  },
+  {
+    "hold_id": "tamil_D_0",
+    "seconds": 56.8,
+    "truth": "D",
+    "probability": 0.22808441834423854
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 240.6,
+    "truth": "F",
+    "probability": 0.13266628136882466
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 240.8,
+    "truth": "F",
+    "probability": 0.1791134738838358
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 241.0,
+    "truth": "F",
+    "probability": 0.16749295959971194
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 241.2,
+    "truth": "F",
+    "probability": 0.12221481256272121
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 241.4,
+    "truth": "F",
+    "probability": 0.16596484029445915
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 241.6,
+    "truth": "F",
+    "probability": 0.17938117982582166
+  },
+  {
+    "hold_id": "guideF5_0",
+    "seconds": 241.8,
+    "truth": "F",
+    "probability": 0.16044510814963853
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 330.0,
+    "truth": "F",
+    "probability": 0.08424371151480413
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 330.2,
+    "truth": "F",
+    "probability": 0.10224287181318151
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 330.4,
+    "truth": "F",
+    "probability": 0.10595765792635703
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 330.6,
+    "truth": "F",
+    "probability": 0.09780118740432774
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 330.8,
+    "truth": "F",
+    "probability": 0.09660509764725209
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 331.0,
+    "truth": "F",
+    "probability": 0.12909546279515044
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 331.2,
+    "truth": "F",
+    "probability": 0.10258591990654492
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 331.4,
+    "truth": "F",
+    "probability": 0.10678852024701878
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 331.6,
+    "truth": "F",
+    "probability": 0.2103720956322792
+  },
+  {
+    "hold_id": "guideF5_1",
+    "seconds": 331.8,
+    "truth": "F",
+    "probability": 0.2673852586097306
+  }
+]

@@ -1,5 +1,7 @@
 # Nine-chord improvement work, ongoing
 
+Latest: [target the strongest image model's F/C and Dm failures](strong_image_repair_2026_11_12/README.md). Narrow correction heads, one actual visual fine-tune and one calibration-tie diagnostic all retain17/27. No improvement or website change; all9 chords/per-class supports preserved. No paid compute.
+
 Latest: [pipeline diagnosis and context repair](chord_context_repair_2026_11_12/README.md). Restoring discarded RGB and broader training improves the weak landmark path4→10/27; data-only geometry control6/27. Strong image control17/27, fixed blend16/27. Rejected for website promotion; no fresh performer test or paid compute.
 
 Latest experiment: [bounded FreiHAND pretraining](freihand_pretrain_2026_11_12/README.md), 512 distinct training samples versus matched extra guitar training. Both score4/27. Strict photo localization improves but nine-chord accuracy does not; no website promotion. Combined local training136seconds, paid compute zero.

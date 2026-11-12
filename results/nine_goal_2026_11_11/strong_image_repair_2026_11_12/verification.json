@@ -1,0 +1,43 @@
+{
+  "models": {
+    "baseline": {
+      "correct": 17,
+      "holds": 27,
+      "recomputed_frames": 135,
+      "changed_frame_labels": 0
+    },
+    "corrected": {
+      "correct": 17,
+      "holds": 27,
+      "recomputed_frames": 135,
+      "changed_frame_labels": 0
+    },
+    "visual_adapter": {
+      "correct": 17,
+      "holds": 27,
+      "recomputed_frames": 135,
+      "changed_frame_labels": 0
+    },
+    "standard_calibration": {
+      "correct": 17,
+      "holds": 27,
+      "recomputed_frames": 135,
+      "changed_frame_labels": 0
+    }
+  },
+  "hashes_checked": true,
+  "safe_checkpoint_reload": true,
+  "adapter_cpu_mps_parity": {
+    "checked": true,
+    "real_fields": 4,
+    "indices": [
+      0,
+      45,
+      90,
+      134
+    ],
+    "max_probability_error": 3.8743019104003906e-07
+  },
+  "website_changed": false,
+  "final_test_opened": false
+}
