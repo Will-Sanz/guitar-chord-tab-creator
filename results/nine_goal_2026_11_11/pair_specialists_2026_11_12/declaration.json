@@ -1,0 +1,58 @@
+{
+  "configs": [
+    [
+      220,
+      0.25
+    ],
+    [
+      220,
+      1.0
+    ],
+    [
+      441,
+      0.25
+    ],
+    [
+      441,
+      1.0
+    ]
+  ],
+  "ridge": 1.0,
+  "thresholds": [
+    0.55,
+    0.7,
+    0.85,
+    0.95,
+    1.01
+  ],
+  "temperatures": [
+    0.1,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "coupling": "Complete-graph least-squares log odds: sum_j logit(p_i_given_i_or_j)/9, then softmax",
+  "temperature_selection": "Minimum class/source/hold-weighted OOF log loss; never development accuracy",
+  "model_selection": "Preserve every OOF correct C/G/D hold, then nine-class balanced accuracy; prefer higher safeguard threshold",
+  "training_fields": 2991,
+  "oof_fields": 477,
+  "oof_holds": 48,
+  "held_creators": [
+    "UC9cvVvlvr-qBssphm1EdYGQ",
+    "UCXXQ3tERFmoYgybIvI-cU_g",
+    "UCc9_DXQExN-5JQxtJ0yR2bw",
+    "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "UCnUY8fpcfUduR-x34hQf8Hw",
+    "UCwrXscqilnNYGsFdtIP6bIw"
+  ],
+  "folds": "Exclude all known rows of held creator; legacy photos remain training background, as in original C/G/D procedure",
+  "limits": "Unresolved person identities in legacy photos preclude a global person-independence claim; CV is known-source held-out, not fresh final",
+  "code_sha256": "10cab198bdf7f4b533af4204ab1a525ddf0d56ed86f2c1ce4d9002d8491eccac",
+  "kernel_sha256": "849a705651c71b760e8f12b6295d0b259dff2a03cc58819dfa8e8e5a1b746965",
+  "source_cache_sha256": "425fb1d0a0fb32b00a3fcd276b7e985e36373e61003aa5fe4c0b2af51aeb0851",
+  "licensed_cache_sha256": "20ba9a4561655464eb8d2b30e675fe29cd5e80c0c86936a1cce08790db82a5f6",
+  "frozen_cgd_sha256": "f9265b43697acec5eb26eb93acd58bd3c2f55d1bf3d5b2081c3a5f509f5032bf",
+  "final_test_opened": false,
+  "paid_compute": false
+}

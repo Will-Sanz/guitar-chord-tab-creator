@@ -1,0 +1,121 @@
+{
+  "configs": [
+    [
+      "hybrid",
+      0.25,
+      0.1
+    ],
+    [
+      "hybrid",
+      0.25,
+      1.0
+    ],
+    [
+      "hybrid",
+      1.0,
+      0.1
+    ],
+    [
+      "hybrid",
+      1.0,
+      1.0
+    ],
+    [
+      "hybrid",
+      4.0,
+      0.1
+    ],
+    [
+      "hybrid",
+      4.0,
+      1.0
+    ],
+    [
+      "native_joints",
+      0.25,
+      0.1
+    ],
+    [
+      "native_joints",
+      0.25,
+      1.0
+    ],
+    [
+      "native_joints",
+      1.0,
+      0.1
+    ],
+    [
+      "native_joints",
+      1.0,
+      1.0
+    ],
+    [
+      "native_joints",
+      4.0,
+      0.1
+    ],
+    [
+      "native_joints",
+      4.0,
+      1.0
+    ],
+    [
+      "native_board",
+      0.25,
+      0.1
+    ],
+    [
+      "native_board",
+      0.25,
+      1.0
+    ],
+    [
+      "native_board",
+      1.0,
+      0.1
+    ],
+    [
+      "native_board",
+      1.0,
+      1.0
+    ],
+    [
+      "native_board",
+      4.0,
+      0.1
+    ],
+    [
+      "native_board",
+      4.0,
+      1.0
+    ]
+  ],
+  "routing_thresholds": [
+    0.2,
+    0.35,
+    0.5,
+    0.65,
+    0.8
+  ],
+  "abstention_cutoff": 0.4,
+  "folds": "Leave each of six known creators out of learned router/remaining-head/direct-head fitting; all sibling frames stay together",
+  "selection": "Routed: preserve every OOF correct C/G/D hold from frozen expert, then maximum nine-class balanced accuracy, stronger regularization, smaller gamma. Direct: maximum OOF balanced accuracy.",
+  "original_expert_sha256": "f9265b43697acec5eb26eb93acd58bd3c2f55d1bf3d5b2081c3a5f509f5032bf",
+  "input_sha256": "8aa6b723c18e4c47744f0bd339321ddbd5882f9e3927b5635b88cc65ea4ed531",
+  "code_sha256": "0eb60b07b03eeda7df19c48a0abd0097a85f647c44014345c0e605f6b44aae36",
+  "training_fields": 477,
+  "cv_fields": 477,
+  "cv_people": [
+    "UC9cvVvlvr-qBssphm1EdYGQ",
+    "UCXXQ3tERFmoYgybIvI-cU_g",
+    "UCc9_DXQExN-5JQxtJ0yR2bw",
+    "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "UCnUY8fpcfUduR-x34hQf8Hw",
+    "UCwrXscqilnNYGsFdtIP6bIw"
+  ],
+  "kernel_code_sha256": "849a705651c71b760e8f12b6295d0b259dff2a03cc58819dfa8e8e5a1b746965",
+  "development": "Existing exposed27holds scored only after CV selection; not a fresh final",
+  "oracle": "Truth-selected family is a diagnostic upper bound only, never a deployable accuracy claim",
+  "paid_compute": false
+}

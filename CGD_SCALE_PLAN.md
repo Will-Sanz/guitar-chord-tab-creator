@@ -18,7 +18,11 @@ The ORIGINAL frozen C/G/D head scores 8/9 on just the C/G/D subset of those same
 
 Exact declarations, hashes, per-chord scores and predictions: [transfer evidence](results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12/results.json), [original C/G/D control](results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12/original_cgd_control.json).
 
-## Next experiments, in order
+## Execution update
+
+The selection, specialist/router and failure-audit steps below were completed without improving the nine-chord control. Routed variants score 7–9/27; a released MIT CNN 4/27. The authorized approximate outer-string pilot stays 5/10 for E/Am; exact nut/third-fret calibration remains untested. [Results, published-model research and next decision](results/nine_goal_2026_11_11/RESEARCH_AND_SPECIALISTS_2026_11_12.md). Final testing and website promotion remain gated on an improving candidate.
+
+## Original experiment order
 
 1. **Repeat the successful selection process on the reviewed training data.** Add joint features for the recently reviewed licensed examples using consistent preprocessing. Hold out each known instructor's complete captures during selection; keep sibling frames together and balance class/source/hold influence. Anonymous photo identities remain an explicit limitation. Freeze settings before the 27-hold development comparison.
 2. **Preserve C/G/D as a specialist.** Use training-fold confusion patterns to choose small joint-based classifiers for the remaining chords and a router. Select routing/abstention on held-instructor training predictions, not by memorizing the 27 development cases. Compare a router against a single nine-way head. Count routing errors in overall accuracy and require C/G/D preservation on existing benchmarks; do not force C/G/D predictions onto the other six chords.

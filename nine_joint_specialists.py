@@ -137,7 +137,8 @@ def prepare_board():
 
 
 def feature_columns(name):
-    return slice(0, {'2d': 220, 'hybrid': 441, 'board': 723}[name])
+    return {'2d': slice(0, 220), 'hybrid': slice(0, 441), 'board': slice(0, 723),
+            'native_joints': slice(441, 882), 'native_board': slice(441, 1164)}[name]
 
 
 def prepare_neck():
@@ -169,23 +170,27 @@ def prepare_neck():
     print('Wire-bound references', sum(r is not None for r in references[:477]), '/477train,', sum(r is not None for r in references[477:]), '/135development', flush=True)
 
 
-def train(board=False, neck=False):
+def train(board=False, neck=False, featurefile=None, descriptors=None, cv_people=None, rowfile=None):
     if (OUT / 'declaration.json').exists(): raise FileExistsError('Preserve first specialist comparison')
     selfcheck(); audit = json.loads((OUT / 'inputs.json').read_text())
-    featurefile = WORK / ('neck_features.npz' if neck else 'board_features.npz' if board else 'features.npz')
-    assert sha256(featurefile) == audit['feature_sha256'] and sha256(WORK / 'rows.json') == audit['rows_sha256']
-    rows = json.loads((WORK / 'rows.json').read_text()); validation, _ = inputs()
+    featurefile = featurefile or WORK / ('neck_features.npz' if neck else 'board_features.npz' if board else 'features.npz')
+    rowfile = rowfile or WORK / 'rows.json'
+    assert sha256(featurefile) == audit['feature_sha256'] and sha256(rowfile) == audit['rows_sha256']
+    rows = json.loads(rowfile.read_text()); validation, _ = inputs()
     with np.load(featurefile, allow_pickle=False) as z:
         x, available, vx, vok = z['train'], z['available'], z['development'], z['development_available']
-    people = sorted({r['instructor_id'] for r in rows}); person = np.array([r['instructor_id'] for r in rows])
+    people = cv_people or sorted({r['instructor_id'] for r in rows}); person = np.array([r['instructor_id'] for r in rows])
+    cv_mask = np.isin(person, people); cv_rows = [r for r, keep in zip(rows, cv_mask) if keep]
+    cv_score = lambda p: score(cv_rows, p[cv_mask])
     family = np.array([r['chord'] in ('C', 'G', 'D') for r in rows]); mapped = [{**r, 'chord': 'cgd' if inside else 'other'} for r, inside in zip(rows, family)]
-    base = cgd_probabilities(x, available); base_holds = score(rows, base)[1]['holds']
-    configs = list(itertools.product(('hybrid', 'board') if board else ('2d', 'hybrid'), (.25, 1., 4.), (.1, 1.)))
+    base = cgd_probabilities(x, available); base_holds = cv_score(base)[1]['holds']
+    configs = list(itertools.product(descriptors or (('hybrid', 'board') if board else ('2d', 'hybrid')), (.25, 1., 4.), (.1, 1.)))
     thresholds = (.2, .35, .5, .65, .8)
     save(OUT / 'declaration.json', {'configs': configs, 'routing_thresholds': thresholds, 'abstention_cutoff': .4,
         'folds': 'Leave each of six known creators out of learned router/remaining-head/direct-head fitting; all sibling frames stay together',
         'selection': 'Routed: preserve every OOF correct C/G/D hold from frozen expert, then maximum nine-class balanced accuracy, stronger regularization, smaller gamma. Direct: maximum OOF balanced accuracy.',
         'original_expert_sha256': sha256(CGD), 'input_sha256': audit['feature_sha256'], 'code_sha256': sha256(__file__),
+        'training_fields': len(rows), 'cv_fields': len(cv_rows), 'cv_people': people,
         'kernel_code_sha256': sha256('ta_edge_experiment.py'), 'development': 'Existing exposed27holds scored only after CV selection; not a fresh final',
         'oracle': 'Truth-selected family is a diagnostic upper bound only, never a deployable accuracy claim', 'paid_compute': False})
     started = time.monotonic(); candidates = []; best_route = None; best_direct = None
@@ -199,10 +204,10 @@ def train(board=False, neck=False):
             direct = fit(x[ti, columns], [rows[i] for i in ti], LABELS[:-1], ridge, gamma)
             qgate[vi] = predict(x[vi, columns], gate); qother[vi] = predict(x[vi, columns], other); qdirect[vi, :9] = predict(x[vi, columns], direct)
         qdirect[~available] = np.eye(10)[9]
-        dm, dl = score(rows, qdirect); dkey = (dm['holds']['balanced_accuracy'], ridge, -gamma)
+        dm, dl = cv_score(qdirect); dkey = (dm['holds']['balanced_accuracy'], ridge, -gamma)
         if best_direct is None or dkey > best_direct[0]: best_direct = (dkey, (descriptor, gamma, ridge), qdirect.copy())
         for threshold in thresholds:
-            p = route(base, qother, qgate, available, threshold); m, ledger = score(rows, p); guard = hold_guard(base_holds, ledger['holds'])
+            p = route(base, qother, qgate, available, threshold); m, ledger = cv_score(p); guard = hold_guard(base_holds, ledger['holds'])
             item = {'descriptor': descriptor, 'gamma': gamma, 'ridge': ridge, 'threshold': threshold, 'balanced_accuracy': m['holds']['balanced_accuracy'],
                 'correct': m['holds']['correct'], 'holds': 48, 'preserves_cgd': guard, 'direct_balanced_accuracy': dm['holds']['balanced_accuracy']}
             candidates.append(item); key = (guard, m['holds']['balanced_accuracy'], ridge, -gamma, threshold)
@@ -220,9 +225,9 @@ def train(board=False, neck=False):
     dp = np.c_[predict(vx[:, columns], direct), np.zeros(len(vx))]; dp[~vok] = np.eye(10)[9]
     dm, dl = score(validation, dp); save(OUT / 'direct_development_predictions.json', dl)
     oracle = base.copy(); oracle[~family] = np.c_[np.zeros((int((~family).sum()), 3)), best_route[3][~family], np.zeros((int((~family).sum()), 1))]; oracle[~available] = np.eye(10)[9]
-    save(OUT / 'cv_predictions.json', score(rows, best_route[2])[1])
+    save(OUT / 'cv_predictions.json', cv_score(best_route[2])[1])
     save(OUT / 'selection.json', {'candidates': candidates, 'routed': selected, 'direct_config': config,
-        'routed_cv': score(rows, best_route[2])[0], 'direct_cv': score(rows, best_direct[2])[0], 'oracle_family_cv_diagnostic': score(rows, oracle)[0],
+        'routed_cv': cv_score(best_route[2])[0], 'direct_cv': cv_score(best_direct[2])[0], 'oracle_family_cv_diagnostic': cv_score(oracle)[0],
         'routed_development': metrics, 'direct_development': dm, 'seconds': time.monotonic() - started,
         'model_hashes': {p.name: sha256(p) for p in OUT.glob('*.npz')}, 'final_test_opened': False, 'website_changed': False})
     print('Frozen selections: routed', metrics['holds']['correct'], '/27;direct', dm['holds']['correct'], '/27', flush=True)

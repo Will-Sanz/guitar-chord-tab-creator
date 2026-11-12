@@ -2,6 +2,8 @@
 
 **The >90% target has not been reached. No independent final test has opened and the website model has not changed.** All results below use the previously exposed three-performer development set: 27 holds, exactly three per chord. Training accuracy and these development scores are not representative website guarantees.
 
+November 12: [completed C/G/D scaling, manual-reference pilot and pretrained-model research](RESEARCH_AND_SPECIALISTS_2026_11_12.md). New routed approaches score 7–9/27; released visual CNN 4/27. None qualifies for promotion. Approximate manual references do not improve the small training-only E/Am diagnostic; precise nut/third-fret calibration remains untested.
+
 | Approach | Development result | Decision |
 |---|---:|---|
 | Unchanged website control | 15/27 | Retained |

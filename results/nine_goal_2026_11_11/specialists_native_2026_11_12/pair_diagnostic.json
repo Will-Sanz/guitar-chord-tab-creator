@@ -1,0 +1,137 @@
+{
+  "settings": "Matched gamma.25/ridge1, held-known-creator folds; pair subset diagnostics only",
+  "pairs": {
+    "E/Am": {
+      "native_joints": {
+        "E": [
+          1,
+          4
+        ],
+        "Am": [
+          2,
+          6
+        ]
+      },
+      "native_board": {
+        "E": [
+          2,
+          4
+        ],
+        "Am": [
+          3,
+          6
+        ]
+      }
+    },
+    "E/Em": {
+      "native_joints": {
+        "E": [
+          0,
+          4
+        ],
+        "Em": [
+          4,
+          6
+        ]
+      },
+      "native_board": {
+        "E": [
+          0,
+          4
+        ],
+        "Em": [
+          5,
+          6
+        ]
+      }
+    },
+    "A/Am": {
+      "native_joints": {
+        "A": [
+          1,
+          4
+        ],
+        "Am": [
+          3,
+          6
+        ]
+      },
+      "native_board": {
+        "A": [
+          0,
+          4
+        ],
+        "Am": [
+          3,
+          6
+        ]
+      }
+    },
+    "C/F": {
+      "native_joints": {
+        "C": [
+          3,
+          6
+        ],
+        "F": [
+          4,
+          6
+        ]
+      },
+      "native_board": {
+        "C": [
+          4,
+          6
+        ],
+        "F": [
+          4,
+          6
+        ]
+      }
+    },
+    "D/Dm": {
+      "native_joints": {
+        "D": [
+          2,
+          5
+        ],
+        "Dm": [
+          3,
+          5
+        ]
+      },
+      "native_board": {
+        "D": [
+          3,
+          5
+        ],
+        "Dm": [
+          4,
+          5
+        ]
+      }
+    },
+    "F/Dm": {
+      "native_joints": {
+        "F": [
+          4,
+          6
+        ],
+        "Dm": [
+          4,
+          5
+        ]
+      },
+      "native_board": {
+        "F": [
+          4,
+          6
+        ],
+        "Dm": [
+          4,
+          5
+        ]
+      }
+    }
+  }
+}

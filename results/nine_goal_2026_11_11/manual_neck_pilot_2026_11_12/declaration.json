@@ -1,0 +1,220 @@
+{
+  "scope": "100 training frames, 10 E/Am holds, five known creators; NOT an all-nine result",
+  "protocol": "Fixed gamma .25 ridge 1; whole-known-creator folds. Original441D vs original441D+21 manual string coordinates. No development/final fields.",
+  "references": [
+    {
+      "hold_id": "andy7_0",
+      "quad": [
+        [
+          0,
+          108
+        ],
+        [
+          8,
+          163
+        ],
+        [
+          86,
+          146
+        ],
+        [
+          77,
+          96
+        ]
+      ]
+    },
+    {
+      "hold_id": "andy7_5",
+      "quad": [
+        [
+          0,
+          125
+        ],
+        [
+          8,
+          181
+        ],
+        [
+          106,
+          163
+        ],
+        [
+          100,
+          102
+        ]
+      ]
+    },
+    {
+      "hold_id": "jared14_3",
+      "quad": [
+        [
+          120,
+          24
+        ],
+        [
+          151,
+          48
+        ],
+        [
+          77,
+          144
+        ],
+        [
+          45,
+          120
+        ]
+      ]
+    },
+    {
+      "hold_id": "jared14_6",
+      "quad": [
+        [
+          121,
+          24
+        ],
+        [
+          154,
+          50
+        ],
+        [
+          78,
+          147
+        ],
+        [
+          46,
+          121
+        ]
+      ]
+    },
+    {
+      "hold_id": "jacob_1",
+      "quad": [
+        [
+          173,
+          70
+        ],
+        [
+          176,
+          91
+        ],
+        [
+          22,
+          109
+        ],
+        [
+          20,
+          80
+        ]
+      ]
+    },
+    {
+      "hold_id": "jacob_3",
+      "quad": [
+        [
+          165,
+          69
+        ],
+        [
+          168,
+          92
+        ],
+        [
+          22,
+          110
+        ],
+        [
+          20,
+          82
+        ]
+      ]
+    },
+    {
+      "hold_id": "yb_complete_E",
+      "quad": [
+        [
+          89,
+          82
+        ],
+        [
+          90,
+          103
+        ],
+        [
+          9,
+          101
+        ],
+        [
+          9,
+          83
+        ]
+      ]
+    },
+    {
+      "hold_id": "yb_complete_Am",
+      "quad": [
+        [
+          126,
+          97
+        ],
+        [
+          127,
+          123
+        ],
+        [
+          17,
+          122
+        ],
+        [
+          17,
+          97
+        ]
+      ]
+    },
+    {
+      "hold_id": "tamil_Am_0",
+      "quad": [
+        [
+          106,
+          74
+        ],
+        [
+          107,
+          110
+        ],
+        [
+          13,
+          119
+        ],
+        [
+          13,
+          78
+        ]
+      ]
+    },
+    {
+      "hold_id": "tamil_Am_1",
+      "quad": [
+        [
+          100,
+          73
+        ],
+        [
+          101,
+          110
+        ],
+        [
+          13,
+          114
+        ],
+        [
+          13,
+          77
+        ]
+      ]
+    }
+  ],
+  "limitations": "AI approximate outer-string references, not precise nut/third-fret points; static first-frame reference within each short hold, possible drift. No contact labels. Selected confused pair is diagnostic only.",
+  "code_sha256": "34cf50ee6b616fc6f0ed957f2e7c20e8ddd9f8254a1a3a7f96f1dce04d7f6dd9",
+  "features_sha256": "20ba9a4561655464eb8d2b30e675fe29cd5e80c0c86936a1cce08790db82a5f6",
+  "points_sha256": "1513e3e8e44d0aded427e75b17d80c816aaac24b6c6eba0a6231646202b4c97b"
+}

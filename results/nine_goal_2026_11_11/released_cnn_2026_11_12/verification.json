@@ -1,0 +1,10 @@
+{
+  "correct": 4,
+  "holds": 27,
+  "recomputed_frames": 135,
+  "max_probability_error": 0.0,
+  "safe_checkpoint_reload": true,
+  "cpu_mps_frames": 8,
+  "cpu_mps_max_probability_error": 6.556510925292969e-07,
+  "checkpoint_hash_checked": true
+}
