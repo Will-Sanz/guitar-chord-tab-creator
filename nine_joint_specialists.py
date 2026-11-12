@@ -140,10 +140,39 @@ def feature_columns(name):
     return slice(0, {'2d': 220, 'hybrid': 441, 'board': 723}[name])
 
 
-def train(board=False):
+def prepare_neck():
+    from guifir_grid import hand_fret_profile
+    from neck_reference import wire_bounds, update_features
+    audit = json.loads((ROOT / 'specialists_board_2026_11_12/inputs.json').read_text())
+    if (OUT / 'inputs.json').exists(): raise FileExistsError('Preserve neck-reference preparation')
+    assert sha256(WORK / 'board_features.npz') == audit['feature_sha256'] and sha256(WORK / 'images.npz') == audit['images_sha256']
+    with np.load(WORK / 'board_features.npz', allow_pickle=False) as z: arrays = {k: z[k] for k in z.files}
+    with np.load(WORK / 'images.npz', allow_pickle=False) as z: images = np.concatenate([z['train'], z['development']])
+    details = json.loads((WORK / 'board_details.json').read_text()); fields = np.concatenate([arrays['train'], arrays['development']]); references = []
+    for i, (image, detail) in enumerate(zip(images, details)):
+        bounds = None
+        if detail.get('hand_points') is not None and 'axis' in detail:
+            points = np.array(detail['hand_points']); profile = hand_fret_profile(image, points) or detail
+            bounds = wire_bounds(image, points, profile)
+            if bounds is not None:
+                try: fields[i, 441:722] = update_features(fields[i, 441:722], points, bounds)
+                except ValueError: bounds = None
+        if bounds is None: fields[i, 441:722] = 0
+        fields[i, 722] = float(bounds is not None); references.append(bounds)
+    arrays['train'], arrays['development'] = fields[:477], fields[477:]
+    np.savez_compressed(WORK / 'neck_features.npz', **arrays); save(WORK / 'neck_references.json', references)
+    OUT.mkdir(exist_ok=True); save(OUT / 'inputs.json', {**audit, 'feature_sha256': sha256(WORK / 'neck_features.npz'),
+        'code_sha256': sha256(__file__), 'neck_code_sha256': sha256('neck_reference.py'),
+        'neck_reference_training': sum(r is not None for r in references[:477]), 'neck_reference_development': sum(r is not None for r in references[477:]),
+        'fallback': 'Missing wire-bound reference zeroes board block/flag only; original joint441 and all denominators retained',
+        'limits': audit['limits'] + ' Neck-border fit is geometric evidence, not a verified string/contact annotation.'})
+    print('Wire-bound references', sum(r is not None for r in references[:477]), '/477train,', sum(r is not None for r in references[477:]), '/135development', flush=True)
+
+
+def train(board=False, neck=False):
     if (OUT / 'declaration.json').exists(): raise FileExistsError('Preserve first specialist comparison')
     selfcheck(); audit = json.loads((OUT / 'inputs.json').read_text())
-    featurefile = WORK / ('board_features.npz' if board else 'features.npz')
+    featurefile = WORK / ('neck_features.npz' if neck else 'board_features.npz' if board else 'features.npz')
     assert sha256(featurefile) == audit['feature_sha256'] and sha256(WORK / 'rows.json') == audit['rows_sha256']
     rows = json.loads((WORK / 'rows.json').read_text()); validation, _ = inputs()
     with np.load(featurefile, allow_pickle=False) as z:
@@ -200,7 +229,8 @@ def train(board=False):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('action', choices=('prepare', 'train', 'prepare-board', 'train-board'))
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('action', choices=('prepare', 'train', 'prepare-board', 'train-board', 'prepare-neck', 'train-neck'))
     action = parser.parse_args().action
     if action.endswith('board'): OUT = ROOT / 'specialists_board_2026_11_12'
-    {'prepare': prepare, 'train': train, 'prepare-board': prepare_board, 'train-board': lambda: train(True)}[action]()
+    if action.endswith('neck'): OUT = ROOT / 'specialists_neck_2026_11_12'
+    {'prepare': prepare, 'train': train, 'prepare-board': prepare_board, 'train-board': lambda: train(True), 'prepare-neck': prepare_neck, 'train-neck': lambda: train(True, True)}[action]()
