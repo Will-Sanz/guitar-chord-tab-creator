@@ -94,5 +94,37 @@
     "validation_total": 27,
     "validation_ce": 1.9022691249847412,
     "seconds": 1387.353244708007
+  },
+  {
+    "epoch": 13,
+    "loss": 0.3021916048569309,
+    "validation_correct": 16,
+    "validation_total": 27,
+    "validation_ce": 1.8561068773269653,
+    "seconds": 1502.9613127080083
+  },
+  {
+    "epoch": 14,
+    "loss": 0.30416730588318636,
+    "validation_correct": 15,
+    "validation_total": 27,
+    "validation_ce": 1.8838831186294556,
+    "seconds": 1615.0504904580011
+  },
+  {
+    "epoch": 15,
+    "loss": 0.3065604382822918,
+    "validation_correct": 14,
+    "validation_total": 27,
+    "validation_ce": 2.0442514419555664,
+    "seconds": 1726.606226917007
+  },
+  {
+    "epoch": 16,
+    "loss": 0.3100357113959614,
+    "validation_correct": 12,
+    "validation_total": 27,
+    "validation_ce": 2.010223150253296,
+    "seconds": 1837.9777977500053
   }
 ]

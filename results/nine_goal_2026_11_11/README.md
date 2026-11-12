@@ -6,9 +6,11 @@
 |---|---:|---|
 | Unchanged website control | 15/27 | Retained |
 | ConvNeXt with additional native F photographs | 11/27 | Stopped after 8 completed epochs; rejected |
-| ConvNeXt with five additional licensed performers | In progress; see `convnext_teachers/history.json` | No promotion |
+| ConvNeXt with five additional licensed performers | 16/27 | Completed 16 epochs; rejected |
+| ConvNeXt with canonical hand crops | In progress; see `convnext_aligned/history.json` | No promotion |
 | Estimated 2D/3D hand relationships | 9/27 | Rejected |
 | Frozen DINOv2 features | 2/27 | Rejected |
+| Frozen DINOv2 with canonical hand crops | 4/27 | Rejected |
 
 The hand-feature and frozen-transformer comparisons took approximately 140 and 92 seconds on local CPU, respectively. Local GPU handles neural-network training. No paid cloud training was used.
 
@@ -19,6 +21,8 @@ The hand-feature and frozen-transformer comparisons took approximately 140 and 9
 - Expected training sampling mass is equal per output class (nine target chords plus unknown), with balancing inside each class by corpus and group. Native field counts differ; the balanced development evaluation has equal observed supports.
 
 Published diagrams, chord-name overlays, camera cuts and incomplete finger-placement examples are excluded. Labels are provisional AI-reviewed teacher demonstration labels, not independent expert annotations. Anonymous legacy public-photo identities remain unresolved; this does not establish global person independence. Original media and candidate weights remain local; GitHub records code, hashes, predictions and decisions.
+
+An independent, untrained audio-template diagnostic supports 12 of the 26 admitted training holds and supplies no strong contradictory candidates. Speech/silence leaves the other holds unconfirmed, not disproven. Audio is annotation screening only and does not enter prediction. A complete nine-lesson Creative Commons series from YBPlaysMusic has also been acquired; candidate frames still require visual admission before use. These additions cannot be counted as new training examples yet.
 
 ## Reproduction
 

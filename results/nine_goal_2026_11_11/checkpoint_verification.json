@@ -1,0 +1,9 @@
+{
+  "expanded_checkpoint_hash_and_label_order_verified": true,
+  "strict_reload_passed": true,
+  "cpu_vs_saved_mps_probability_max_error": 1.1920928955078125e-06,
+  "parity_fields": 8,
+  "historical_training_source_hashes_verified_from_git": true,
+  "committed_json_files_parsed": 29,
+  "website_not_changed": true
+}
