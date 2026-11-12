@@ -1,0 +1,9 @@
+{
+  "selected_checkpoint_sha256": "2b456cbec2f9afe031a10d1e0065675f3d6fedb6dab8ab1e6808f903f5f034a5",
+  "completed_epochs": 12,
+  "processed_epochs": 12,
+  "seconds": 361.0282056249853,
+  "selected_mean_f1": 0.842773708184191,
+  "paid_compute": false,
+  "website_changed": false
+}

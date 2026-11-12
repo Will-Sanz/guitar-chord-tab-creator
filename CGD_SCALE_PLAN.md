@@ -1,5 +1,7 @@
 # Scale the C/G/D process to nine chords — November 12, 2026
 
+**Latest execution:** [our two-stage joint marker detector](results/nine_goal_2026_11_11/finger_string_fret_2026_11_12/README.md) improves validation finger F1 .709→.741 but scores5/27, matching the old-detector chord control. Twelve local epochs, rejected; website unchanged. String-scale localization remains weak even after refinement.
+
 The target remains >90% on a balanced nine-chord test with held-out performers, followed by website promotion only after regression and browser checks. Vision only; no author contact or Roboflow account. The target is not achieved.
 
 ## What actually improved C/G/D

@@ -11,3 +11,14 @@ Research: finger/string/fret multi-task hourglass checkpoint download inaccessib
 Manual training-only diagnostic: ten E/Am holds,100fields,five creators; approximate visible outer-string quadrilaterals, some nuts cropped/hidden. FixedRBF.25/ridge1, whole-creator folds5/10 with or without reference. NOT precise nut/third-fret calibration and NOT all-nine accuracy. No evaluation membership/labels changed.
 
 See RESEARCH_AND_SPECIALISTS_2026_11_12.md for results/sources/next decision. Supported direction: reusable explicit finger/string/fret supervision plus automatic board reference, demonstrate held-creator localization improvement before another large fit. Do not repeat blind classifier sweeps or claim marker metrics establish90% chords. Fresh balanced final/historical guards/browser checks remain required after a candidate improves. No paid compute; raw media/private overlays/checkpoints ignored.
+
+
+## Own detector trained after user authorization
+
+User requested trying joint finger/string/fret detection, training our own if upstream weights unavailable. Implemented compact two-stage refinement of existing spatial U-Net, not exact upstream hourglass reproduction. New stage consumes image features and first-stage heatmaps; joint/intermediate spatial supervision. 510Albert train/58exposedphoto validation, no test inference, source hashes unchanged. Prior upstream weights still inaccessible; reuse terms unresolved, so local research only. No new dependencies, contacts, audio inference, paid compute or website changes.
+
+Initial22.6second attempt failed before any optimizer step on strict deterministic MPS backward. Protocol/failure retained; same run restarted warn-only with reduced540second cap. Twelve complete epochs361seconds, best epoch4. Validation F1 fingers.709→.741, strings.859→.873, frets.911→.914. Strict quarter-string-gap hits26/169→39/169 on53validationphotos, still23.1%recall, not contact accuracy.
+
+Same six-known-creator RBF selection for old/new62Dmarker descriptor or62+441Dhybrid; gamma.25/1,ridge1, cutoff.4. Both selecthybrid/gamma1 and score5/27: G2,C0,D1,A0,E0,Em1,Am0,Dm1,F0 (eachdenominator3). Allcases kept. Head selections saved before development labels scored. No improvement overwebsite15/27 orolder17/27. Detectorselectionbasedonlyexistingphoto validation, never27development.
+
+verification.json: checkpoint/hashrestrictedreload, all135probabilitiesforeachhead recomputed,4photoCPU/MPSheatmaperror1.2934e-5. Twentyfocusedtests pass. No browsercheckneededforunchangedwebsite. Results/protocol/history/predictions/decision in finger_string_fret_2026_11_12; .pt/.npz ignored. No livejobsremain. Supportednextstep is string-scale localization and photo-to-video transfer with reusable supervision, not another broadclassifiersearch. Original90%goalunfinished.
