@@ -22,6 +22,11 @@
       "safe_array_loading": true
     }
   },
+  "strong_context": {
+    "strong_control_correct": 17,
+    "fixed_blend_correct": 16,
+    "recomputed_blend_frames": 135
+  },
   "prior_head_hash_checked": true,
   "all135frame_probabilities_recomputed": true,
   "website_changed": false,

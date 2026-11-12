@@ -47,7 +47,8 @@ def main():
         selected=results['selected']
         read=lambda name:np.array([r['probabilities'] for r in json.loads((OUT/(name+'_development_predictions.json')).read_text())['frames']])
         primary,secondary,blended=read('strong_RGB_control'),read(selected),read('fixed_late_fusion')
-        np.testing.assert_allclose(.8*primary+.2*secondary,blended,atol=1e-10,rtol=1e-10)
+        # Reproduce the original float32 image-model multiplication before fusion.
+        np.testing.assert_allclose(.8*primary.astype(np.float32)+.2*secondary,blended,atol=1e-10,rtol=1e-10)
         assert score(validation,primary)[0]['holds']['correct']==17
         assert score(validation,blended)[0]['holds']['correct']==16
         strong={'strong_control_correct':17,'fixed_blend_correct':16,'recomputed_blend_frames':135}
