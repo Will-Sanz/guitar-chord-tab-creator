@@ -1,0 +1,19 @@
+{
+  "checkpoint_sha256": "2219dbfac3fe10cb805c7f16da847a735c184668cf757bbfcb84c7f8d7d826c2",
+  "feature_sha256": "77e716f58f7b60f0c854f71de83ac932cd81a33631f2fe3d0b22f251aa70cc4d",
+  "rows_sha256": "317642b7f92c9bcd10cc3675b9a20edd9c6e932cc54d81c50b38cc2129f1edf1",
+  "training_fields": 3131,
+  "development_fields": 135,
+  "development_holds": 27,
+  "baseline_correct": 17,
+  "native_dataset_helper": "nine_goal_spatial.dataset + reviewed AndyF/minorF",
+  "additional_inputs": {
+    "scratch/nine_goal_20261111/andy_F_inputs.npz": "e37cffc06301e9fa51adf83d09b4a4fc85235898a91d2184dedb3491bd1a1e09",
+    "scratch/nine_goal_20261111/andy_F_rows.json": "e8dbcd09fc33ddb21298defe7a71092621a88ac04ccbcec697ee2415da0f51a0",
+    "scratch/nine_goal_20261111/minor_F_inputs.npz": "997517aa7d9f59a10d1bbe850624be7d580f236b7eedc7cc8d28882713037e42",
+    "scratch/nine_goal_20261111/minor_F_rows.json": "8bcd9a90c0a4d73e55ea54bf4dff926749ff09dc7927747dad5b6f2cb65d6df1"
+  },
+  "code_sha256": "97c8f541d2ed738d84d8e953ac19b2a1f1d7cbc818cdd0e80e6bc45954aee9a1",
+  "seconds": 33.13072104100138,
+  "limits": "Frozen backbone already trained on some training-side held creators; folds select correction heads only, not a fully unseen-person backbone test. Anonymous photo people unresolved; no new media/labels."
+}
