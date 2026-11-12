@@ -1,5 +1,7 @@
 # Better annotation search — November 12, 2026
 
+**Subsequent authorized experiment:** the user requested a small FreiHAND trial after this search. [512 training samples were acquired and tested](../freihand_pretrain_2026_11_12/README.md); both transfer and matched guitar-only control score4/27. The search-time no-acquisition statement below is historical. No website change.
+
 **Found better-matched annotation leads, but no new guitar-specific training export was obtained or admitted.** No new fit, paid compute, accuracy claim, final-test opening or website change. This search does not establish that advertised labels are more precise than our existing labels. Machine-readable coverage, access checks and pinned repository revisions are in [screen.json](screen.json).
 
 The immediate problem is precision, not just chord image count: the last refined detector located only 39/169 identified fingertips within a quarter of local string spacing on reused validation photos. Its all-nine pipeline scored 5/27, below the website's 15/27. New sources must supply camera-space localization supervision, not just folder names or symbolic fingerings.

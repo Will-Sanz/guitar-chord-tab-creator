@@ -1,0 +1,37 @@
+[
+  {
+    "epoch": 1,
+    "source": "guitar",
+    "batches": 64,
+    "loss": 5.40583673492074,
+    "seconds_total": 11.444854458008194
+  },
+  {
+    "epoch": 2,
+    "source": "guitar",
+    "batches": 64,
+    "loss": 5.39574034884572,
+    "seconds_total": 21.050151542003732
+  },
+  {
+    "epoch": 3,
+    "source": "guitar",
+    "batches": 64,
+    "loss": 5.374384548515081,
+    "seconds_total": 30.68395495801815
+  },
+  {
+    "epoch": 4,
+    "source": "guitar",
+    "batches": 64,
+    "loss": 5.386418834328651,
+    "seconds_total": 40.34925679201842
+  },
+  {
+    "epoch": 5,
+    "source": "guitar",
+    "batches": 64,
+    "loss": 5.3890221156179905,
+    "seconds_total": 50.07974212500267
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "promote": false,
+  "reason": "FreiHAND and matched control both4/27; below website15/27 and previous joint5/27. Strict photo localization gain does not establish chord improvement.",
+  "correct": 4,
+  "holds": 27,
+  "supports_per_chord": 3,
+  "website_changed": false,
+  "final_test_opened": false,
+  "paid_compute": false
+}
