@@ -73,6 +73,8 @@ def train():
     OUT.mkdir(exist_ok=True)
     if (OUT/'protocol.json').exists(): raise FileExistsError('Preserve original run')
     seed_all(581); torch.set_num_threads(2); cv2.setNumThreads(2)
+    # MPS scatter backward lacks a deterministic kernel; keep the fixed seed.
+    torch.use_deterministic_algorithms(True, warn_only=True)
     images,points,valid,rows,provenance=markers.load(DATA,PARENT)
     ti=np.array([i for i,r in enumerate(rows) if r['split']=='train'])
     vi=np.array([i for i,r in enumerate(rows) if r['split']=='valid'])
@@ -82,7 +84,8 @@ def train():
     model=RefinedDetector().to(device)
     save(OUT/'protocol.json',{'method':'Original compact two-stage joint finger/string/fret heatmap refinement; warm-start previous spatial detector, not upstream weights or exact paper reproduction',
         'base_sha256':sha256(BASE),'code_sha256':sha256(__file__),'data':provenance,'train_fields':510,'validation_fields':58,'test_fields_used':0,
-        'budget':{'max_epochs':12,'max_training_seconds':600,'paid_compute':False},'device':str(device),'seed':581,
+        'budget':{'max_epochs':12,'max_training_seconds':540,'paid_compute':False},'device':str(device),'seed':581,
+        'repeatability':'Fixed seed; deterministic algorithms warn-only because MPS scatter backward has no deterministic implementation. Prior interrupted attempt failed before any optimizer step.',
         'selection':'Highest mean finger/string/fret F1 on existing exposed 58-photo validation, calibrate thresholds there; never nine-chord development selection',
         'nine_chord_plan':'Same training-only held-creator RBF selection for old/new detectors: descriptor62 or descriptor62+frozen441D joints; gamma .25/1, ridge1; unknown cutoff .4. All 27 development holds retained.',
         'limits':'Albert reuse terms unresolved; local research only, no raw media or weights redistributed. Provisional marker row identities, not physical contacts; anonymous photo person identities unresolved.'})
@@ -98,7 +101,7 @@ def train():
     for epoch in range(1,13):
         model.train(); order=rng.permutation(len(ti)); losses=[]
         for start in range(0,len(order),8):
-            if time.monotonic()-started>600: break
+            if time.monotonic()-started>540: break
             slots=order[start:start+8]; ids=ti[slots]; xs=[]; ps=[]
             for i in ids:
                 rgb,matrix=affine_view(images[i],rng.uniform(-15,15),rng.uniform(.9,1),rng.uniform(-1,1,2))
@@ -127,7 +130,7 @@ def train():
         if value>best:
             best=value; torch.save({'state_dict':cpu_state(model),'thresholds':thresholds,'fret_distance':distance,'epoch':epoch},OUT/'detector.pt')
         print('epoch',epoch,'mean F1',round(value,3),'seconds',round(entry['seconds']),flush=True)
-        if time.monotonic()-started>600: break
+        if time.monotonic()-started>540: break
     assert trained and best>=0
     save(OUT/'training_result.json',{'selected_checkpoint_sha256':sha256(OUT/'detector.pt'),'completed_epochs':sum(r['batches']==64 for r in history),
         'processed_epochs':len(history),'seconds':time.monotonic()-started,'selected_mean_f1':best,'paid_compute':False,'website_changed':False})

@@ -1,7 +1,7 @@
 {
   "method": "Original compact two-stage joint finger/string/fret heatmap refinement; warm-start previous spatial detector, not upstream weights or exact paper reproduction",
   "base_sha256": "8e19681bb18bf30e0f1ab2a997cb122ce88842471168ffc7561653b7398ecdb4",
-  "code_sha256": "24b350d920de485c59b708df2a4c76407b2dcbf98816e7779ed8bc61dee0a676",
+  "code_sha256": "4ad08532a27bbd4d6bf7007acc22bd9fcdab04e0c4ae1ad1f94309fcf196467f",
   "data": {
     "base": {
       "source": "https://github.com/LincLabUCCS/Albert",
@@ -51,11 +51,12 @@
   "test_fields_used": 0,
   "budget": {
     "max_epochs": 12,
-    "max_training_seconds": 600,
+    "max_training_seconds": 540,
     "paid_compute": false
   },
   "device": "mps",
   "seed": 581,
+  "repeatability": "Fixed seed; deterministic algorithms warn-only because MPS scatter backward has no deterministic implementation. Prior interrupted attempt failed before any optimizer step.",
   "selection": "Highest mean finger/string/fret F1 on existing exposed 58-photo validation, calibrate thresholds there; never nine-chord development selection",
   "nine_chord_plan": "Same training-only held-creator RBF selection for old/new detectors: descriptor62 or descriptor62+frozen441D joints; gamma .25/1, ridge1; unknown cutoff .4. All 27 development holds retained.",
   "limits": "Albert reuse terms unresolved; local research only, no raw media or weights redistributed. Provisional marker row identities, not physical contacts; anonymous photo person identities unresolved."
