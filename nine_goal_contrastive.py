@@ -1,4 +1,4 @@
-"""Cross-performer training of the retained encoder; inference remains RGB only."""
+"""Balanced training of the retained encoder; inference remains RGB only."""
 from collections import Counter
 import argparse
 import hashlib
@@ -42,9 +42,12 @@ def selfcheck():
     assert torch.isfinite(contrastive_loss(torch.ones_like(ideal), target))
 
 
-def main(public_photos=False):
+def main(public_photos=False, minor_f=False):
     global OUT
+    assert not (public_photos and minor_f)
+    ce_only = public_photos or minor_f
     if public_photos: OUT = OUT.parent / 'convnext_public_photos'
+    if minor_f: OUT = OUT.parent / 'convnext_minor_f'
     OUT.mkdir(exist_ok=True)
     if (OUT / 'history.json').exists(): raise FileExistsError('Preserve first cross-performer fit')
     selfcheck(); torch.set_num_threads(2); cv2.setNumThreads(2); torch.manual_seed(581)
@@ -63,19 +66,22 @@ def main(public_photos=False):
     digest = lambda fields: {hashlib.sha256(im.tobytes()).hexdigest() for im in fields}
     assert len(rows) == len(images) == 3004 and not digest(images) & digest(vimages)
     public_paths = []
-    if public_photos:
-        cache, rowfile = WORK / 'public_photo_inputs.npz', WORK / 'public_photo_rows.json'
-        receipt = json.loads((OUT.parent / 'public_photo_freeze.json').read_text())
-        review = json.loads((OUT.parent / 'public_photo_review.json').read_text())
+    if ce_only:
+        prefix = 'public_photo' if public_photos else 'minor_F'
+        cache, rowfile = WORK / (prefix + '_inputs.npz'), WORK / (prefix + '_rows.json')
+        receiptfile, reviewfile = OUT.parent / (prefix + '_freeze.json'), OUT.parent / (prefix + '_review.json')
+        receipt = json.loads(receiptfile.read_text()); review = json.loads(reviewfile.read_text())
         assert review['admitted_for_training'] and review['input_sha256'] == receipt['input_sha256'] == sha256(cache)
         assert receipt['rows_sha256'] == sha256(rowfile)
         extra = json.loads(rowfile.read_text())
         with np.load(cache, allow_pickle=False) as z: new = z['images']
         assert len(extra) == len(new) == receipt['fields']
         assert not digest(new) & digest(vimages)
-        existing = digest(images); keep = [i for i, im in enumerate(new) if hashlib.sha256(im.tobytes()).hexdigest() not in existing]
+        admitted = review.get('admitted_indices', list(range(len(extra))))
+        assert len(set(admitted)) == len(admitted) and all(0 <= i < len(extra) for i in admitted)
+        existing = digest(images); keep = [i for i in admitted if hashlib.sha256(new[i].tobytes()).hexdigest() not in existing]
         rows += [extra[i] for i in keep]; images = np.concatenate([images, new[keep]])
-        public_paths = [cache, rowfile, OUT.parent / 'public_photo_freeze.json', OUT.parent / 'public_photo_review.json']
+        public_paths = [cache, rowfile, receiptfile, reviewfile]
     source = json.loads((OUT.parent / 'licensed_expanded_sources.json').read_text())
     yb = json.loads((OUT.parent / 'yb_series_sources.json').read_text())[0]['channel_id']
     actors = [source['jared14']['channel_id'], yb]
@@ -91,18 +97,18 @@ def main(public_photos=False):
     frozen = 4 if public_photos else 6
     for p in model.features[:frozen].parameters(): p.requires_grad_(False)
     model.to(device)
-    optimizer = torch.optim.AdamW([{'params': model.features[frozen:].parameters(), 'lr': 3e-5 if public_photos else 7.5e-5},
-        {'params': model.classifier.parameters(), 'lr': 1e-4 if public_photos else 3e-4}], weight_decay=.01)
+    optimizer = torch.optim.AdamW([{'params': model.features[frozen:].parameters(), 'lr': 3e-5 if ce_only else 7.5e-5},
+        {'params': model.classifier.parameters(), 'lr': 1e-4 if ce_only else 3e-4}], weight_decay=.01)
     paths = [WORK / 'native_inputs.npz', WORK / 'yb_inputs.npz', WORK / 'yb_rows.json', andy_cache, andy_rowfile, parent,
         OUT.parent / 'yb_input_review.json', OUT.parent / 'andy_F_review.json', Path('nine_goal_spatial.py'), Path('nine_goal_native.py')] + public_paths
     steps = math.ceil(len(rows) / 20); rng = np.random.default_rng(581)
-    epochs = 8 if public_photos else 10
+    epochs = 8 if ce_only else 10
     save(OUT / 'declaration.json', {'architecture': 'convnext_tiny.linear10', 'labels': LABELS, 'epochs': epochs, 'seed': 581,
-        'objective': 'CE(label_smoothing=.05)' if public_photos else 'CE(label_smoothing=.05) +.1 supervised contrastive loss, temperature.1; unknown has no contrastive positives',
-        'sampler': 'Exactly two weighted examples per output class per batch' if public_photos else 'Each batch:one example per target chord from one complete performer, cross-performer same-chord pairs, plus two unknowns',
-        'anchor_people': actors, 'batch_size': 20, 'examples_per_class_per_epoch': 2 * steps,
+        'objective': 'CE(label_smoothing=.05)' if ce_only else 'CE(label_smoothing=.05) +.1 supervised contrastive loss, temperature.1; unknown has no contrastive positives',
+        'sampler': 'Exactly two weighted examples per output class per batch' if ce_only else 'Each batch:one example per target chord from one complete performer, cross-performer same-chord pairs, plus two unknowns',
+        'anchor_people': [] if ce_only else actors, 'batch_size': 20, 'examples_per_class_per_epoch': 2 * steps,
         'frozen_features': f'features0..{frozen-1}; train features{frozen}..7 and existing classifier only; no runtime architecture change',
-        'backbone_lr': 3e-5 if public_photos else 7.5e-5, 'head_lr': 1e-4 if public_photos else 3e-4,
+        'backbone_lr': 3e-5 if ce_only else 7.5e-5, 'head_lr': 1e-4 if ce_only else 3e-4,
         'training_class_counts': dict(Counter(r['chord'] for r in rows)), 'training_fields': len(rows),
         'development_holds': 27, 'development_status': 'Previously exposed three performers, never fitting examples; not an independent final test',
         'code_sha256': sha256(__file__), 'input_files': {str(p): sha256(p) for p in paths}, 'prediction_input': 'RGB3 only, no audio or person identity',
@@ -113,7 +119,7 @@ def main(public_photos=False):
         for _ in range(steps):
             actor = actors[int(rng.integers(2))]; index = []
             for c in range(9):
-                if public_photos:
+                if ce_only:
                     index.extend(rng.choice(groups[c], 2, replace=True, p=w[groups[c]] / w[groups[c]].sum()).tolist())
                 else:
                     a = int(rng.choice(anchor[actor, c])); pool = groups[c][person[groups[c]] != actor]
@@ -131,7 +137,7 @@ def main(public_photos=False):
             optimizer.zero_grad(set_to_none=True)
             embedding = model.classifier[:-1](model.avgpool(model.features(x))); logits = model.classifier[-1](embedding)
             ce = torch.nn.functional.cross_entropy(logits, y, label_smoothing=.05)
-            con = embedding.sum() * 0 if public_photos else contrastive_loss(embedding, y); loss = ce + .1 * con
+            con = embedding.sum() * 0 if ce_only else contrastive_loss(embedding, y); loss = ce + .1 * con
             if not torch.isfinite(loss): raise ValueError('Nonfinite cross-performer loss')
             loss.backward(); torch.nn.utils.clip_grad_norm_(model.parameters(), 5.); optimizer.step()
             total += loss.item(); ce_total += ce.item(); con_total += con.item()
@@ -150,5 +156,6 @@ def main(public_photos=False):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--public-photos', action='store_true')
-    main(parser.parse_args().public_photos)
+    parser = argparse.ArgumentParser(description=__doc__); mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--public-photos', action='store_true'); mode.add_argument('--minor-f', action='store_true')
+    args = parser.parse_args(); main(args.public_photos, args.minor_f)

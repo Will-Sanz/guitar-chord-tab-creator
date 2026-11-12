@@ -1,6 +1,6 @@
 # Uploaded-video project status — November 11, 2026
 
-**Active improvement work:** the strongest candidate reaches **17/27 (63.0%)** on the exposed balanced development set. Expanded licensed data, native crops, a spatial head and cross-performer contrastive training have not met the >90% goal. The latest fit uses 3,004 RGB fields, including 350 reviewed Creative Commons video fields from 35 holds across five known creators. No independent final test has opened and the website model is unchanged. Recognition remains vision only; no paid cloud training was used. See the [results, protocol and data attribution](results/nine_goal_2026_11_11/README.md).
+**Active improvement work:** the strongest candidate reaches **17/27 (63.0%)** on the exposed balanced development set. Expanded licensed data, native crops, a spatial head, cross-performer contrastive training, grouped public photos and transformer fine-tuning have not met the >90% goal. The latest targeted fit uses 3,131 RGB fields, including 477 reviewed Creative Commons video fields from 48 holds across six known creators. No independent final test has opened and the website model is unchanged. Recognition remains vision only; no paid cloud training was used. See the [results, protocol and data attribution](results/nine_goal_2026_11_11/README.md).
 
 **Latest balanced new-source audit:** the unchanged website model scores **15/27
 holds (55.6%)** across three new known video performers, three holds per chord;
