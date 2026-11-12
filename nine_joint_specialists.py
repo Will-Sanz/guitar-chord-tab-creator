@@ -38,7 +38,7 @@ def cgd_probabilities(x, available):
     receipt = json.loads(Path('results/joint_hybrid_2026_11_09/selection.json').read_text())['variants']['rbf3']
     assert sha256(CGD) == receipt['model_sha256']
     with np.load(CGD, allow_pickle=False) as z: state = {k: z[k] for k in z.files}
-    p = np.zeros((len(x), 10)); p[:, [1, 0, 2]] = predict(x, state)
+    p = np.zeros((len(x), 10)); p[:, [1, 0, 2]] = predict(x[:, :441], state)
     p[~available] = np.eye(10)[9]
     return p
 
@@ -107,17 +107,51 @@ def hold_guard(reference, candidate):
     return all(candidate[r['id']]['prediction'] == r['truth'] for r in reference if r['truth'] in ('C', 'G', 'D') and r['prediction'] == r['truth'])
 
 
-def train():
+def prepare_board():
+    from guifir_pose import GeometryEncoder
+    from guifir_grid import refined_features
+    parent = ROOT / 'specialists_2026_11_12'; audit = json.loads((parent / 'inputs.json').read_text())
+    if (OUT / 'inputs.json').exists(): raise FileExistsError('Preserve board preparation')
+    assert sha256(WORK / 'images.npz') == audit['images_sha256'] and sha256(WORK / 'features.npz') == audit['feature_sha256']
+    with np.load(WORK / 'images.npz', allow_pickle=False) as z: images = np.concatenate([z['train'], z['development']])
+    with np.load(WORK / 'features.npz', allow_pickle=False) as z: arrays = {k: z[k] for k in z.files}
+    assets_check(); cv2.setNumThreads(2); encoder = GeometryEncoder(); values = []; availability = []; details = []
+    for image in images:
+        value, available, detail = encoder.encode(image)
+        if available: value, _ = refined_features(image, value, detail)
+        values.append(value); availability.append(available); details.append(detail)
+    board = np.stack(values); availability = np.array(availability, bool)
+    assert board.shape == (612, 281) and np.isfinite(board).all()
+    arrays['train'] = np.c_[arrays['train'], board[:477], availability[:477]]
+    arrays['development'] = np.c_[arrays['development'], board[477:], availability[477:]]
+    assert arrays['train'].shape == (477, 723) and arrays['development'].shape == (135, 723)
+    np.savez_compressed(WORK / 'board_features.npz', **arrays); save(WORK / 'board_details.json', details)
+    OUT.mkdir(exist_ok=True)
+    save(OUT / 'inputs.json', {**audit, 'feature_sha256': sha256(WORK / 'board_features.npz'),
+        'parent_features_sha256': audit['feature_sha256'], 'code_sha256': sha256(__file__),
+        'board_code_hashes': {p: sha256(p) for p in ('guifir_pose.py', 'guifir_grid.py')},
+        'board_available_training': int(availability[:477].sum()), 'board_available_development': int(availability[477:].sum()),
+        'fallback': 'Joint441features always retained; unavailable281boardfeatures zero with explicit availability flag; no cases removed',
+        'limits': audit['limits'] + ' Board axes/string coordinates and visible fret intervals are estimates, not verified absolute fret numbers or physical contacts.'})
+    print('Prepared joint+board723D;board availability', int(availability[:477].sum()), '/477train,', int(availability[477:].sum()), '/135development', flush=True)
+
+
+def feature_columns(name):
+    return slice(0, {'2d': 220, 'hybrid': 441, 'board': 723}[name])
+
+
+def train(board=False):
     if (OUT / 'declaration.json').exists(): raise FileExistsError('Preserve first specialist comparison')
     selfcheck(); audit = json.loads((OUT / 'inputs.json').read_text())
-    assert sha256(WORK / 'features.npz') == audit['feature_sha256'] and sha256(WORK / 'rows.json') == audit['rows_sha256']
+    featurefile = WORK / ('board_features.npz' if board else 'features.npz')
+    assert sha256(featurefile) == audit['feature_sha256'] and sha256(WORK / 'rows.json') == audit['rows_sha256']
     rows = json.loads((WORK / 'rows.json').read_text()); validation, _ = inputs()
-    with np.load(WORK / 'features.npz', allow_pickle=False) as z:
+    with np.load(featurefile, allow_pickle=False) as z:
         x, available, vx, vok = z['train'], z['available'], z['development'], z['development_available']
     people = sorted({r['instructor_id'] for r in rows}); person = np.array([r['instructor_id'] for r in rows])
     family = np.array([r['chord'] in ('C', 'G', 'D') for r in rows]); mapped = [{**r, 'chord': 'cgd' if inside else 'other'} for r, inside in zip(rows, family)]
     base = cgd_probabilities(x, available); base_holds = score(rows, base)[1]['holds']
-    configs = list(itertools.product(('2d', 'hybrid'), (.25, 1., 4.), (.1, 1.)))
+    configs = list(itertools.product(('hybrid', 'board') if board else ('2d', 'hybrid'), (.25, 1., 4.), (.1, 1.)))
     thresholds = (.2, .35, .5, .65, .8)
     save(OUT / 'declaration.json', {'configs': configs, 'routing_thresholds': thresholds, 'abstention_cutoff': .4,
         'folds': 'Leave each of six known creators out of learned router/remaining-head/direct-head fitting; all sibling frames stay together',
@@ -127,7 +161,7 @@ def train():
         'oracle': 'Truth-selected family is a diagnostic upper bound only, never a deployable accuracy claim', 'paid_compute': False})
     started = time.monotonic(); candidates = []; best_route = None; best_direct = None
     for descriptor, gamma, ridge in configs:
-        columns = slice(0, 220 if descriptor == '2d' else 441); qgate = np.zeros((len(rows), 2)); qother = np.zeros((len(rows), 6)); qdirect = np.zeros((len(rows), 10))
+        columns = feature_columns(descriptor); qgate = np.zeros((len(rows), 2)); qother = np.zeros((len(rows), 6)); qdirect = np.zeros((len(rows), 10))
         for held in people:
             ti = np.flatnonzero((person != held) & available); vi = np.flatnonzero(person == held); oi = ti[~family[ti]]
             assert not set(person[ti]) & set(person[vi]) and set(rows[i]['chord'] for i in ti) == set(LABELS[:-1])
@@ -145,14 +179,14 @@ def train():
             candidates.append(item); key = (guard, m['holds']['balanced_accuracy'], ridge, -gamma, threshold)
             if best_route is None or key > best_route[0]: best_route = (key, item, p.copy(), qother.copy())
         print(descriptor, gamma, ridge, 'CVbest', best_route[1]['correct'], '/48;guard', best_route[1]['preserves_cgd'], flush=True)
-    selected = best_route[1]; descriptor, gamma, ridge = selected['descriptor'], selected['gamma'], selected['ridge']; columns = slice(0, 220 if descriptor == '2d' else 441)
+    selected = best_route[1]; descriptor, gamma, ridge = selected['descriptor'], selected['gamma'], selected['ridge']; columns = feature_columns(descriptor)
     ti = np.flatnonzero(available); oi = ti[~family[ti]]
     gate = fit(x[ti, columns], [mapped[i] for i in ti], ('cgd', 'other'), ridge, gamma)
     other = fit(x[oi, columns], [rows[i] for i in oi], LABELS[3:9], ridge, gamma)
     np.savez_compressed(OUT / 'router.npz', **gate); np.savez_compressed(OUT / 'remaining.npz', **other)
     p = route(cgd_probabilities(vx, vok), predict(vx[:, columns], other), predict(vx[:, columns], gate), vok, selected['threshold'])
     metrics, ledger = score(validation, p); save(OUT / 'development_predictions.json', ledger)
-    config = best_direct[1]; columns = slice(0, 220 if config[0] == '2d' else 441)
+    config = best_direct[1]; columns = feature_columns(config[0])
     direct = fit(x[ti, columns], [rows[i] for i in ti], LABELS[:-1], config[2], config[1]); np.savez_compressed(OUT / 'direct.npz', **direct)
     dp = np.c_[predict(vx[:, columns], direct), np.zeros(len(vx))]; dp[~vok] = np.eye(10)[9]
     dm, dl = score(validation, dp); save(OUT / 'direct_development_predictions.json', dl)
@@ -166,5 +200,7 @@ def train():
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('action', choices=('prepare', 'train'))
-    {'prepare': prepare, 'train': train}[parser.parse_args().action]()
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('action', choices=('prepare', 'train', 'prepare-board', 'train-board'))
+    action = parser.parse_args().action
+    if action.endswith('board'): OUT = ROOT / 'specialists_board_2026_11_12'
+    {'prepare': prepare, 'train': train, 'prepare-board': prepare_board, 'train-board': lambda: train(True)}[action]()
