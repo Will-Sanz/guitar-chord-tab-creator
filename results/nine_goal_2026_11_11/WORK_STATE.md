@@ -15,3 +15,7 @@ Next identified route requires external information: FretboardNet14-chord datase
 Availablepubliccandidates screened in public_data_screen.json; audio-only sources excluded; GuiFiR hasweakplayed-string fretannotations andunresolved personIDs, not independent nine-chordGT. No newqualifyinglicensedperson-attributedcohortavailableyet. Moreblindarchitecturesearch is not supported bycurrentresults; resolvingdata/license/performerlabels is thenextcredible route. The original objective is unfinished. Resume substantive model work when a suitable licensed performer-labelled cohort becomes available, or the prepared author request is authorized and yields the needed data terms/mapping. Do not claim completion or deploy a failed model. PaulBurkeK9W369plz3w remains unscoredmetadataonly, possiblefinal source aftermodeljustifiesnewfinal.
 
 Data-access requirement rechecked: FretboardNet v1 still reports licenseUnknown. No author outreach has been authorized or sent. All fits are terminal; current best remains17/27development, belowtarget. GitHub experiment evidence is current.
+
+## User decision: no author contact
+
+The user explicitly declined sending the prepared author email. No email was sent. Do not contact the author or repeat the permission request unless the user changes this instruction. The data-access requirement remains unresolved; any further route must use different suitably licensed, performer-labelled data. No new training or website change follows this decision.
