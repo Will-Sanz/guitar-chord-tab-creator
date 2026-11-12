@@ -1,5 +1,7 @@
 # Nine-chord improvement work, ongoing
 
+Latest research: [better annotation-source search](annotated_data_search_2026_11_12/README.md) identifies task-matched CC BY fingertip/grid candidates but no new anonymous guitar export; generic FreiHAND is available with research-only terms. No new data admitted, fit or accuracy gain in this search. No website change.
+
 Latest: [our trained two-stage finger/string/fret detector](finger_string_fret_2026_11_12/README.md) improves photo localization but stays5/27 on the nine-chord comparison, matching its old-detector control. Twelve local epochs, no paid cloud compute; rejected for website promotion.
 
 **The >90% target has not been reached. No independent final test has opened and the website model has not changed.** All results below use the previously exposed three-performer development set: 27 holds, exactly three per chord. Training accuracy and these development scores are not representative website guarantees.

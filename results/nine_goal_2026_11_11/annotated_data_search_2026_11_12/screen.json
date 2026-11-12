@@ -1,0 +1,210 @@
+{
+  "checked_at": "2026-11-12",
+  "scope": "Find better annotated data for nine target chords, vision-only, low budget",
+  "constraints": {
+    "no_roboflow_login": true,
+    "no_author_contact": true,
+    "no_audio_inference": true,
+    "website_only_after_improvement": true
+  },
+  "target_chords": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F"
+  ],
+  "candidates": [
+    {
+      "id": "tasneemdzk_fingertips",
+      "url": "https://universe.roboflow.com/tasneemdzk/guitar-chord-fingertips",
+      "task_reported": "Keypoint Detection",
+      "images_reported": 1749,
+      "license_reported": "CC BY 4.0",
+      "chords_listed": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "target_chords_not_listed": [
+        "Em",
+        "Am",
+        "Dm"
+      ],
+      "label_schema_verified": false,
+      "precision_verified": false,
+      "performer_ids_verified": false,
+      "admitted_training_images": 0,
+      "access": "No unauthenticated export obtained; no Roboflow login/account requested or used",
+      "decision": "Best new guitar-specific fingertip lead, pending actual schema/export/quality/overlap audit. Major-only labels do not preclude localization transfer; they do not establish nine-chord coverage."
+    },
+    {
+      "id": "s_workspace_fret6pt",
+      "url": "https://universe.roboflow.com/s-workspace-y3mjn/guitar-fret-6pt/dataset/1",
+      "images_reported": 926,
+      "split_reported": {
+        "train": 710,
+        "valid": 144,
+        "test": 72
+      },
+      "license_reported": "CC BY 4.0",
+      "task_reported": "Keypoint Detection",
+      "annotation_detail": "Secondary export audit reports six wire/string intersections per fret/nut; actual exported schema not inspected here",
+      "label_schema_verified": false,
+      "precision_verified": false,
+      "performer_ids_verified": false,
+      "admitted_training_images": 0,
+      "access": "Browser download page visibly opens 'Login or create a free account'",
+      "decision": "Previously screened lead, rechecked; not newly acquired data. Complements fingertips, no chord/contact labels established."
+    },
+    {
+      "id": "freihand",
+      "url": "https://lmb.informatik.uni-freiburg.de/resources/datasets/FreihandDataset.en.html",
+      "download": "https://lmb.informatik.uni-freiburg.de/data/freihand/FreiHAND_pub_v2.zip",
+      "unique_training_samples_reported": 32560,
+      "processed_training_samples_reported": 130240,
+      "training_archive_size_reported": "3.7 GB",
+      "labels_reported": [
+        "RGB224x224",
+        "hand segmentation",
+        "camera intrinsic K",
+        "3D21joint coordinates",
+        "hand scale",
+        "hand shape"
+      ],
+      "license_reported": "Research only, no commercial use, cite paper",
+      "guitar_specific": false,
+      "chord_labels_available": false,
+      "admitted_training_images": 0,
+      "access": "Official direct download link is published; archive not downloaded",
+      "decision": "Strong generic anatomical supervision fallback; no frets/strings/press contacts or nine-chord evidence. Do not count four variants as independent captures. Deferred bulk download/fit under low-budget instruction."
+    },
+    {
+      "id": "guifir",
+      "url": "https://github.com/kmu-ee-ailab/guifir_dataset",
+      "training_fields_reported": 29051,
+      "training_clips_reported": 900,
+      "strong_pose_training_labels": false,
+      "strong_pose_validation_fields_reported": 543,
+      "strong_pose_test_fields_reported": 2048,
+      "license_reported": "Noncommercial research/education, third-party terms apply; no dataset redistribution",
+      "access": "Existing local archive and prior training annotation audit reused; current upstream README checked",
+      "admitted_new_training_images": 0,
+      "decision": "Not a newly released dense-keypoint training set; no separate Synth download located in checked repository. Keep official validation/test reserved; do not silently convert them into training."
+    },
+    {
+      "id": "mmip",
+      "url": "https://mmip.cs.ucy.ac.cy/",
+      "publication_url": "https://zenodo.org/records/15830081",
+      "labels_reported": "Synchronized 3D body/finger/instrument mocap, multiangle video, audio/MIDI",
+      "guitar_specific": true,
+      "license_verified_for_training": false,
+      "projection_calibration_verified": false,
+      "nine_chord_coverage_verified": false,
+      "access": "Dataset portal timed out; cited Zenodo record contains the paper, not a training archive",
+      "admitted_training_images": 0,
+      "decision": "Promising later mocap lead; RGB projection/synchronization/hand accuracy/reuse terms need verification. No large downloads or audio inference."
+    },
+    {
+      "id": "waseda_2018",
+      "url": "https://library.imaging.org/admin/apis/public/api/ist/website/downloadArticle/ei/30/9/art00007",
+      "doi": "10.2352/ISSN.2470-1173.2018.09.IRIACV-204",
+      "images_reported_approximately": 8000,
+      "videos_reported": 70,
+      "labels_reported": "RGB/depth, expert hand segmentation, 16 hand joints, exercise assessment",
+      "actual_pose_experiment_images_reported": 524,
+      "download_located": false,
+      "license_verified_for_training": false,
+      "nine_chord_coverage_verified": false,
+      "admitted_training_images": 0,
+      "decision": "Relevant precise-pose paper, not a verified obtainable training release; depth-input model differs from RGB inference. No author contact."
+    },
+    {
+      "id": "robot_physical_augmentation",
+      "url": "https://github.com/gerelmaab/Physically_augmented_guitar_chord_dataset",
+      "classes_reported": 97,
+      "license_verified_for_training": false,
+      "human_fingertip_labels_verified": false,
+      "admitted_training_images": 0,
+      "decision": "Robot chord recordings are not established human fingertip/string-grid ground truth; do not treat chord count as suitable visual data."
+    },
+    {
+      "id": "multimodal_electric_guitar",
+      "url": "https://zenodo.org/records/6470236",
+      "performers_reported": 36,
+      "archive_size_reported": "32.5 GB",
+      "labels_reported": "EMG, motion capture, video and sound",
+      "dense_camera_fingertip_labels_verified": false,
+      "nine_chord_coverage_verified": false,
+      "admitted_training_images": 0,
+      "decision": "No verified camera-space dense fingertip/grid schema; bulk download not justified. Performer count alone is insufficient."
+    }
+  ],
+  "github_source_pins": [
+    {
+      "repository": "pgil256/tab_vision",
+      "revision": "c2f4832b558386f16e62225e780fb1f0c91f1d99",
+      "paths": [
+        {
+          "path": "LICENSES.md",
+          "blob_sha": "d2e9ad3daa6b303f99762e38f2d840e6cb47b2f5",
+          "size": 30207
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "d4ddf73b82d08617bd7cd56bfe821421c93aa59e",
+          "size": 17540
+        }
+      ]
+    },
+    {
+      "repository": "gerelmaab/Physically_augmented_guitar_chord_dataset",
+      "revision": "c5b19e8c75b058e1e0e6391f4d144d896a05921e",
+      "paths": [
+        {
+          "path": "README.md",
+          "blob_sha": "33ddf4704f1d8cfd69871af5404c57169a5b6ef8",
+          "size": 437
+        }
+      ]
+    },
+    {
+      "repository": "kmu-ee-ailab/guifir_dataset",
+      "revision": "e707e5167ec3e495ebffe539c5d6060ec203b9ce",
+      "paths": [
+        {
+          "path": "DATASET_TERMS.md",
+          "blob_sha": "fb08b6b699d187d91ca806d2db302e7a56e05885",
+          "size": 1240
+        },
+        {
+          "path": "LICENSE",
+          "blob_sha": "0b8ce7fbcbee800fe79e3c59da302a32cef04c3e",
+          "size": 1204
+        },
+        {
+          "path": "README.md",
+          "blob_sha": "7ed5f60a8fcff16931e4c0a4cc2cc308930a26ac",
+          "size": 7649
+        }
+      ]
+    }
+  ],
+  "result": {
+    "new_training_images_admitted": 0,
+    "new_fits": 0,
+    "paid_compute": 0,
+    "website_changed": false,
+    "accuracy_improvement_claimed": false,
+    "final_test_opened": false
+  },
+  "verification": "Metadata/primary-source review only; advertised precision and identity splits not treated as verified"
+}
