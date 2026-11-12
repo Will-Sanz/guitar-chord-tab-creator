@@ -11,6 +11,8 @@
 | Same checkpoint with native-resolution crops | 16/27 | Rejected |
 | Spatial ConvNeXt head | 7/27 | Completed 12 epochs; rejected |
 | Cross-performer contrastive ConvNeXt | 16/27 | Completed 10 epochs; rejected |
+| ConvNeXt with grouped public photos | 16/27 | Completed 8 epochs; rejected |
+| Fine-tuned DINOv2 with corrected minor/F data | Running | No promotion |
 | Estimated 2D/3D hand relationships | 9/27 | Rejected |
 | Frozen DINOv2 features | 2/27 | Rejected |
 | Frozen DINOv2 with canonical hand crops | 4/27 | Rejected |
@@ -48,3 +50,11 @@ python nine_goal_dino.py
 ```
 
 These commands refuse to overwrite recorded experiments. The first neural run intentionally stopped early; its original declared maximum 24 epochs should not be mistaken for 24 completed epochs. [Protocol and promotion conditions](PROTOCOL.md) govern any new independent evaluation and website release.
+
+## Latest additions and verification
+
+The public Nathan Smallcalder Kaggle v1 collection reports ODbL/Database Contents licensing. Its 4,732 files yield 1,475 training candidates after one variant per filename group and exact prepared-pixel deduplication; B is excluded and Em/Dm are absent. Three seeded contact sheets (126 fields) were reviewed. Actor identities and individual original image provenance remain unresolved, so these photos cannot establish performer independence. Raw images are not redistributed. See `public_photo_freeze.json` and `public_photo_review.json`. The eight-epoch comparison uses 4,479 fields and equal observed class counts in every training batch; best16/27 is rejected.
+
+A further127fields from13reviewed holds add licensed Tamil Guitar Lessons minor/major examples and Yourguitarguide partial F variants. Source-specific licenses, exact hashes/crops, all admitted indices and rejected proposals are retained in `minor_F_*`. In particular, two proposed F holds were excluded after counting frets: the F-shaped barre was at the third fret (G major). Released-finger practice frames were also excluded. Evaluation labels/membership were unchanged. Total available training input is4,606fields, including477licensedvideo fields from48holds across6knowncreators.
+
+`nine_goal_dino_finetune.py` compares the cached Apache-2.0 DINOv2 ViT-S/14 model with its last four blocks fine-tuned after two head-only epochs. This differs from the earlier frozen-feature probes. Ten declared epochs, one example per output class per batch, RGB-only inference, source/input/code hashes, gradient-freeze assertions and all27developmentholds are retained. No independent final or website promotion yet.
