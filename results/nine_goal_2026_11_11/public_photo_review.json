@@ -1,0 +1,9 @@
+{
+  "admitted_for_training": true,
+  "input_sha256": "dc5923087a5e7ab760d479d23eaf812a5613c335db319498d86f3dc5a49f94ac",
+  "review": "Three deterministic 42-field contact sheets inspected (126 sampled fields). Real fretting hands and intended major/minor folder shapes; no diagrams-only fields in sample. Not a complete expert label audit.",
+  "label_status": "Provider labels, provisional visual spot-check; noisy training only, never evaluation ground truth.",
+  "license_basis": "Nathan Smallcalder public Kaggle version1 reports Open Database License / Database Contents License. Original per-image copyright and actor identities not independently verified. Raw photos are not redistributed.",
+  "grouping": "One file per filename variant stem, then exact prepared-pixel deduplication. No independent performer counts inferred.",
+  "evaluation": "Existing135developmentframes remain frozen and all27holds scored; no fresh final opened."
+}

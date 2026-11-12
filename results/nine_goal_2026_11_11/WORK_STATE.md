@@ -13,3 +13,7 @@ Next: inspect newly found Kaggle public visual datasets, license/coverage/duplic
 Pending optional user question: no-setup recognition versus explicit per-player calibration. No answer means continue no-setup. Never call calibrated/support-example performance unseen-player zero-shot. PaulBurkeK9W369plz3w metadata only remains possible unscored fresh source; do not open final until justified and protocol frozen.
 
 24 targeted tests passed earlier; benchmark controls/input hashes/source integrity checked. New scripts contain assertions. No website tests rerun because no website change. Preserve source hashes/history; no silent relabeling of evaluation failures. Partial F versus full barre variants observed but no confirmed incorrect ground truth.
+
+## Current continuation
+
+Public-photo prep completed:1475candidatefields, seven target classes, one variant/filenamegroup plus exactprepared dedup. Three seeded42field sheets visually reviewed; provider labels/provenance limits recorded. Training-only admitted in public_photo_review.json; anonymous identities are not independent test performers. LocalGPU session12976 running `.web-venv/bin/python nine_goal_contrastive.py --public-photos`:4479fields,8epochs, exactly2weightedexamples/class/batch, CEonly, features0..3frozen. Parentcanonicalbest17/27; sameall27developmentholds, nofreshfinal. Publicdata outputdirectoryconvnext_public_photos. Sourcecodehash frozen in declaration. Rawdata/weights ignored.

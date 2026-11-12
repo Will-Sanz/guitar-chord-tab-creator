@@ -1,0 +1,63 @@
+{
+  "architecture": "convnext_tiny.linear10",
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "unknown"
+  ],
+  "epochs": 8,
+  "seed": 581,
+  "objective": "CE(label_smoothing=.05)",
+  "sampler": "Exactly two weighted examples per output class per batch",
+  "anchor_people": [
+    "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "UCXXQ3tERFmoYgybIvI-cU_g"
+  ],
+  "batch_size": 20,
+  "examples_per_class_per_epoch": 448,
+  "frozen_features": "features0..3; train features4..7 and existing classifier only; no runtime architecture change",
+  "backbone_lr": 3e-05,
+  "head_lr": 0.0001,
+  "training_class_counts": {
+    "C": 817,
+    "G": 818,
+    "Am": 396,
+    "F": 380,
+    "D": 636,
+    "unknown": 140,
+    "A": 551,
+    "Dm": 203,
+    "E": 333,
+    "Em": 205
+  },
+  "training_fields": 4479,
+  "development_holds": 27,
+  "development_status": "Previously exposed three performers, never fitting examples; not an independent final test",
+  "code_sha256": "67f3cad62b40245eb3816323e7e54c87223556c24b033103309d6024d3213352",
+  "input_files": {
+    "scratch/nine_goal_20261111/native_inputs.npz": "cc3b7ead2f57dbcfcfc16957d1d1fb61f9e1004c21f80f3e10c8eba1eaf6eada",
+    "scratch/nine_goal_20261111/yb_inputs.npz": "0639228739fd8dae533d68359a60176d08948287d2ed1e2e78f2e4f8d3b6871b",
+    "scratch/nine_goal_20261111/yb_rows.json": "638a611085e844ebaf861e60165f2aa0a48c51148f1ce08d89f21df3ef578e95",
+    "scratch/nine_goal_20261111/andy_F_inputs.npz": "e37cffc06301e9fa51adf83d09b4a4fc85235898a91d2184dedb3491bd1a1e09",
+    "scratch/nine_goal_20261111/andy_F_rows.json": "e8dbcd09fc33ddb21298defe7a71092621a88ac04ccbcec697ee2415da0f51a0",
+    "results/nine_goal_2026_11_11/convnext_aligned/selected.pt": "2219dbfac3fe10cb805c7f16da847a735c184668cf757bbfcb84c7f8d7d826c2",
+    "results/nine_goal_2026_11_11/yb_input_review.json": "158db1d798fbab0d431b1aeacdd96536fba31bff4b367d0aa3c842145cd6e25d",
+    "results/nine_goal_2026_11_11/andy_F_review.json": "edcf38a05ee1ad3f7f652c240d8e4c4d19682d494fd02c0b88cad11ba513b6df",
+    "nine_goal_spatial.py": "47a468605d2e0751e31f867c69cc340e5f1f191bc82ae5e5de736b68872a0af9",
+    "nine_goal_native.py": "1a1bc79060b7f0fcc62ebf1a076bae24c1097a1f8b00fc5a3ad8fca5cd5a8820",
+    "scratch/nine_goal_20261111/public_photo_inputs.npz": "dc5923087a5e7ab760d479d23eaf812a5613c335db319498d86f3dc5a49f94ac",
+    "scratch/nine_goal_20261111/public_photo_rows.json": "fbd67f6cd6635f1e31ac789cf1feaaee367f77b0deedb16364377e76e26fc3b2",
+    "results/nine_goal_2026_11_11/public_photo_freeze.json": "16d726798aba376b2ca1576feeec31514fb9535deda8a16d57cbabe85b399a01",
+    "results/nine_goal_2026_11_11/public_photo_review.json": "971789679c507f6cbd3bcaf6dcbd58492085c4c6b4ee18cba2a6b95e84b45c6b"
+  },
+  "prediction_input": "RGB3 only, no audio or person identity",
+  "selection": "Maximum balanced development accuracy, then lower cross entropy",
+  "preprocessing": "native_hand_field_v1 with original-field fallback"
+}
