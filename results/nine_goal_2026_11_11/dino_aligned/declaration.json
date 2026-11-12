@@ -1,0 +1,17 @@
+{
+  "encoder_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "code_sha256": "b28f6f27dd70fa3ef4134a7924f94338d8ac92f9fdf028863060a389aea37faa",
+  "input_identity": "9ea93ac75660a402c364d60116bb0103895e84b1eac3063972da576c5d4e7f25de4dbc34d1afe3692a1524441fb92acda29a4ed89a6be96241558488126f02e6e99d8f48acc51573319eaa69365cd893a3a5ea75ec0a078880a65c7b7872953a738a400ae60f27d24a01d25ad04e33be670ea4050e1a61cd73ad54b6ffa6f12a",
+  "features": [
+    "cls",
+    "cls_patch_mean",
+    "cls_spatial2x2"
+  ],
+  "ridge_candidates": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "selection": "maximum 27-hold development balanced accuracy; deterministic first tie",
+  "final_test_opened": false
+}

@@ -51,9 +51,11 @@ def data():
     return rows, np.stack(images), validation, vimages
 
 
-def train(teachers=False):
+def train(teachers=False, aligned=False):
     global OUT
-    if teachers: OUT = OUT.parent / 'convnext_teachers'
+    if aligned:
+        teachers = True; OUT = OUT.parent / 'convnext_aligned'
+    elif teachers: OUT = OUT.parent / 'convnext_teachers'
     OUT.mkdir(parents=True, exist_ok=True)
     if (OUT / 'history.json').exists():
         raise FileExistsError('Preserve recorded experiment; use a new declared run for changes')
@@ -74,29 +76,40 @@ def train(teachers=False):
         assert len(extra_rows) == len(extra_images) == 260
         assert not {hashlib.sha256(im.tobytes()).hexdigest() for im in extra_images} & {hashlib.sha256(im.tobytes()).hexdigest() for im in vimages}
         rows += extra_rows; images = np.concatenate([images, extra_images])
+    if aligned:
+        aligned_cache = WORK / 'aligned_inputs.npz'
+        alignment = json.loads((OUT.parent / 'alignment.json').read_text())
+        assert sha256(aligned_cache) == alignment['cache_sha256']
+        with np.load(aligned_cache, allow_pickle=False) as z:
+            assert int(z['training_fields']) == len(images) and str(z['identity']) == alignment['input_identity']
+            fields = z['images']; assert len(fields) == len(images) + len(vimages)
+            images, vimages = fields[:len(images)], fields[len(images):]
     model = network()
     state = torch.load(WORK / 'convnext_tiny-983f1562.pth', map_location='cpu', weights_only=True)
     state.pop('classifier.2.weight'); state.pop('classifier.2.bias')
     missing = model.load_state_dict(state, strict=False)
     assert set(missing.missing_keys) == {'classifier.2.weight', 'classifier.2.bias'} and not missing.unexpected_keys
-    parent = OUT.parent / 'convnext/selected.pt'
+    parent = OUT.parent / ('convnext_teachers/selected.pt' if aligned else 'convnext/selected.pt')
     if teachers:
-        assert sha256(parent) == json.loads((parent.parent / 'decision.json').read_text())['selected_sha256']
+        receipt = parent.parent / ('freeze.json' if aligned else 'decision.json')
+        assert sha256(parent) == json.loads(receipt.read_text())['selected_sha256']
         model.load_state_dict(torch.load(parent, map_location='cpu', weights_only=True)['state_dict'], strict=True)
     model.to(device)
     targets = np.array([LABELS.index(r['chord']) for r in rows])
     sampling = weights(rows).astype(float); sampling /= sampling.sum()
     np.testing.assert_allclose([sampling[targets == i].sum() for i in range(10)], np.full(10, .1))
-    epochs = 16 if teachers else 24
+    epochs = 8 if aligned else 16 if teachers else 24
     files = [WORK / 'F_manifest.json', Path('scratch/ta_edges_20261111/inputs.npz'), Path('scratch/balanced_nine_20261111/inputs.npz')]
     if teachers: files += [cache, rowfile, OUT.parent / 'licensed_expanded_input_review.json', parent]
+    if aligned: files += [aligned_cache, OUT.parent / 'alignment.json']
     save(OUT / 'declaration.json', {'seed': 581, 'epochs': epochs, 'architecture': 'convnext_tiny', 'labels': LABELS,
         'pretrained_sha256': sha256(WORK / 'convnext_tiny-983f1562.pth'), 'code_sha256': sha256(__file__),
         'training_class_counts': dict(Counter(r['chord'] for r in rows)), 'validation_holds': 27,
         'validation_status': 'Previously exposed three performers, development only; not a new blind test',
         'selection': 'maximum balanced 27-hold accuracy, then lower validation cross entropy',
-        'schedule': '16 full-network epochs from previous best; AdamW backbone 7.5e-5 head 3e-4' if teachers else '2 head-only epochs, then 22 full-network epochs; AdamW backbone 3e-5 head 3e-4',
-        'rotation_degrees': 25 if teachers else 12,
+        'schedule': f'{epochs} full-network epochs from previous best; AdamW backbone 7.5e-5 head 3e-4' if teachers else '2 head-only epochs, then 22 full-network epochs; AdamW backbone 3e-5 head 3e-4',
+        'rotation_degrees': 12 if aligned else 25 if teachers else 12,
+        'preprocessing': 'canonical_hand' if aligned else 'original_roi',
         'data_files': {str(p): sha256(p) for p in files}})
     started = time.monotonic(); history = []; best = (-1., -float('inf'))
     optimizer = None
@@ -109,7 +122,7 @@ def train(teachers=False):
         for start in range(0, len(order), 16):
             index = order[start:start + 16]; batch = []
             for i in index:
-                angle = 25 if teachers else 12
+                angle = 12 if aligned else 25 if teachers else 12
                 im, _ = affine_view(images[i], rng.uniform(-angle, angle), rng.uniform(.85, 1), rng.uniform(-1, 1, 2))
                 im = ((im.astype(np.float32) - 128) * rng.uniform(.75, 1.25) + 128 + rng.uniform(-20, 20)).clip(0, 255).astype(np.uint8)
                 if rng.random() < .2: im = np.repeat(cv2.cvtColor(im, cv2.COLOR_RGB2GRAY)[..., None], 3, axis=2)
@@ -127,7 +140,7 @@ def train(teachers=False):
         key = (metric['holds']['balanced_accuracy'], -ce)
         if key > best:
             best = key
-            torch.save({'metadata': {'architecture': 'convnext_tiny.linear10', 'labels': LABELS, 'epoch': epoch}, 'state_dict': cpu_state(model)}, OUT / 'selected.pt')
+            torch.save({'metadata': {'architecture': 'convnext_tiny.linear10', 'labels': LABELS, 'epoch': epoch, 'preprocessing': 'canonical_hand' if aligned else 'original_roi'}, 'state_dict': cpu_state(model)}, OUT / 'selected.pt')
             save(OUT / 'selected_validation.json', {'epoch': epoch, 'metrics': metric, 'predictions': predictions})
         history.append({'epoch': epoch, 'loss': total / len(rows), 'validation_correct': metric['holds']['correct'], 'validation_total': 27, 'validation_ce': ce, 'seconds': time.monotonic() - started})
         save(OUT / 'history.json', history); print(history[-1], flush=True)
@@ -135,5 +148,5 @@ def train(teachers=False):
 
 
 if __name__ == '__main__':
-    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--teachers', action='store_true')
-    train(parser.parse_args().teachers)
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('--teachers', action='store_true'); parser.add_argument('--aligned', action='store_true')
+    args = parser.parse_args(); train(args.teachers, args.aligned)

@@ -1,0 +1,41 @@
+# Nine-chord improvement work, ongoing
+
+**The >90% target has not been reached. No independent final test has opened and the website model has not changed.** All results below use the previously exposed three-performer development set: 27 holds, exactly three per chord. Training accuracy and these development scores are not representative website guarantees.
+
+| Approach | Development result | Decision |
+|---|---:|---|
+| Unchanged website control | 15/27 | Retained |
+| ConvNeXt with additional native F photographs | 11/27 | Stopped after 8 completed epochs; rejected |
+| ConvNeXt with five additional licensed performers | In progress; see `convnext_teachers/history.json` | No promotion |
+| Estimated 2D/3D hand relationships | 9/27 | Rejected |
+| Frozen DINOv2 features | 2/27 | Rejected |
+
+The hand-feature and frozen-transformer comparisons took approximately 140 and 92 seconds on local CPU, respectively. Local GPU handles neural-network training. No paid cloud training was used.
+
+## Data actually added
+
+- 33 original F photo groups from the pinned public mirror, excluding all published valid/test groups and keeping only one augmented file per original stem. Source content hashes verified; upstream CC BY/Public Domain provenance and its limitations are in [PROTOCOL.md](PROTOCOL.md).
+- 260 video frames from **26 holds across five additional known performers**, explicitly marked Creative Commons Attribution / reuse allowed on their video metadata. All nine target chords are represented. See [exact source attribution, sampling and crops](licensed_expanded_sources.json) and [admission review/corrections](licensed_expanded_input_review.json). These are correlated frames, not 260 independent demonstrations.
+- Expected training sampling mass is equal per output class (nine target chords plus unknown), with balancing inside each class by corpus and group. Native field counts differ; the balanced development evaluation has equal observed supports.
+
+Published diagrams, chord-name overlays, camera cuts and incomplete finger-placement examples are excluded. Labels are provisional AI-reviewed teacher demonstration labels, not independent expert annotations. Anonymous legacy public-photo identities remain unresolved; this does not establish global person independence. Original media and candidate weights remain local; GitHub records code, hashes, predictions and decisions.
+
+## Reproduction
+
+Use the existing Torch/torchvision/OpenCV/SciPy training environment. The media downloader additionally needs `yt-dlp==2026.10.26` and Node for YouTube extraction. Acquisition/preparation precedes fitting:
+
+```sh
+python scripts/download_nine_goal_assets.py
+python licensed_teacher_data.py download
+python licensed_teacher_data.py prepare
+```
+
+Exact pixel cache review and `licensed_expanded_input_review.json` are required before fitting. Do not manufacture an admission receipt for changed inputs. The original ConvNeXt run's immutable implementation is Git commit `224c930`; the expanded implementation/declaration starts at `f53cb21`. Prior experiment preparation is required for the legacy inputs.
+
+```sh
+python nine_goal_train.py --teachers
+python nine_goal_pose.py
+python nine_goal_dino.py
+```
+
+These commands refuse to overwrite recorded experiments. The first neural run intentionally stopped early; its original declared maximum 24 epochs should not be mistaken for 24 completed epochs. [Protocol and promotion conditions](PROTOCOL.md) govern any new independent evaluation and website release.

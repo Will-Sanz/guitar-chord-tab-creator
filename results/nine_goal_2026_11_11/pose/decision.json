@@ -1,0 +1,8 @@
+{
+  "website_promoted": false,
+  "final_test_opened": false,
+  "development_correct": 9,
+  "development_total": 27,
+  "reason": "Fails development target and unchanged deployed control15/27; reject replacement",
+  "selected_sha256": "26fec4e92c74509028ae78971ef1d315125723665f0aa5e74c1b2b1a49f41cfc"
+}

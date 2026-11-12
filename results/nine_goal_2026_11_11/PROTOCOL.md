@@ -30,6 +30,14 @@ Added 260 fields from 26 holds across **five new licensed performers**: Andy Gui
 
 The expanded-data fit (`convnext_teachers/`) starts from the first run's best checkpoint, trains all layers for a maximum 16 epochs, backbone learning rate 7.5e-5 and classifier 3e-4, with rotations up to 25 degrees. It uses 2,914 training fields; the same exposed 27 development holds stay out of fitting. Its exact declaration precedes training, and development scores are not independent accuracy claims. All weights remain local pending a successful independent evaluation. No paid compute used.
 
+### Camera normalization comparison
+
+`nine_goal_align.py` applies the existing RTMPose hand estimator and `align_hand` affine transform to normalize hand scale and orientation without consulting chord labels. Missing/degenerate pose falls back to the original field; no evaluation fields leave the denominator. Of 2,914 training and 135 development fields, 2,737 and 135 were aligned, respectively. Source pixels remain the cached 224-resolution inputs; enlargement does not restore detail. The exact cache hash and source/code identity are in `alignment.json`. Original versus transformed examples were visually inspected before classifier scoring.
+
+Frozen DINOv2 on canonical inputs reaches only 4/27 development holds and is rejected. The unaligned frozen DINOv2 (2/27) and estimated-pose classifier (9/27) are also rejected, with full variant scores/predictions retained. Both use all 27 development units, including missing detections as unknown failures.
+
+A further ConvNeXt comparison (`--aligned`, `convnext_aligned/`) may start **only after the expanded run freezes**. It uses that run's best checkpoint, unchanged training/validation membership, eight full-network epochs, backbone 7.5e-5 and classifier 3e-4, rotations up to 12 degrees, and the same development-only selection rule. This isolates the preprocessing change from adding more examples. No fresh final test or website promotion is authorized by a development score alone.
+
 ## Independent evaluation and promotion
 
 Do not open a new final test until development performance makes it useful. Declare final performers, exact crops/holds, balanced supports, labels, exclusions, frozen candidate hashes, and acceptance rules before classifier inference. Every admitted chord must have equal support; failures stay in the denominator. Previously exposed Fitchett/Stuart/Couch and all earlier scored sources cannot count as new final performers.

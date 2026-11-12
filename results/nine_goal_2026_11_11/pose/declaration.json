@@ -1,0 +1,17 @@
+{
+  "descriptor_variants": [
+    "2d220",
+    "3d220_presence_gated",
+    "hybrid441"
+  ],
+  "ridge_candidates": [
+    0.1,
+    1,
+    10
+  ],
+  "selection": "maximum balanced accuracy over all27exposed development holds; deterministic first tie",
+  "missing_hand_behavior": "unknown, included in evaluation denominator",
+  "code_sha256": "123d41ab60a362d2c362c9f546a6fce7905f3c4dd039a660962f2f3d6a9aa281",
+  "validation_only": true,
+  "final_test_opened": false
+}

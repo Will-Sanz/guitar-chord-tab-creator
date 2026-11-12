@@ -1,5 +1,6 @@
 """Prepare reviewed Creative Commons teaching holds, with all diagrams excluded."""
 from collections import Counter
+import argparse
 import json
 from pathlib import Path
 import cv2
@@ -22,6 +23,23 @@ SOURCES = {
         'hold_rois': {'G': (.55, .70, .83, .99)},
         'holds': [('Em', 120), ('E', 145), ('A', 245), ('Am', 295), ('D', 424), ('Dm', 486), ('C', 670), ('G', 820)]},
 }
+
+
+def download():
+    import yt_dlp
+    WORK.mkdir(exist_ok=True)
+    for name, source in SOURCES.items():
+        metadata = WORK / (name + '.info.json')
+        options = {'quiet': True, 'noprogress': True, 'js_runtimes': {'node': {}}, 'remote_components': {'ejs:github'}}
+        url = 'https://www.youtube.com/watch?v=' + source['id']
+        with yt_dlp.YoutubeDL(options) as downloader:
+            meta = json.loads(metadata.read_text()) if metadata.exists() else downloader.extract_info(url, download=False)
+        if meta.get('id') != source['id'] or meta.get('license') != 'Creative Commons Attribution license (reuse allowed)':
+            raise ValueError('Do not admit sources without verified reuse permission')
+        if not metadata.exists(): metadata.write_text(json.dumps(meta))
+        if not (WORK / (name + '.mp4')).exists():
+            options.update(format='bestvideo[height<=720][ext=mp4]/best[height<=720]', outtmpl=str(WORK / (name + '.%(ext)s')))
+            with yt_dlp.YoutubeDL(options) as downloader: downloader.download([url])
 
 
 def prepare():
@@ -61,4 +79,6 @@ def prepare():
     print('Prepared 260 fields / 26 licensed training holds; review before fitting.', flush=True)
 
 
-if __name__ == '__main__': prepare()
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__); parser.add_argument('command', nargs='?', default='prepare', choices=('download', 'prepare'))
+    {'download': download, 'prepare': prepare}[parser.parse_args().command]()

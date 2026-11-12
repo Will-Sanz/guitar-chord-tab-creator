@@ -1,0 +1,8 @@
+{
+  "website_promoted": false,
+  "final_test_opened": false,
+  "development_correct": 4,
+  "development_total": 27,
+  "reason": "Frozen aligned transformer remains below control and target; reject replacement",
+  "selected_sha256": "7087334dd61c34d227f53d92badbc47287a78d49f2f9d68df5b735b324c8c037"
+}
