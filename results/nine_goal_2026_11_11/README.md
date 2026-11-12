@@ -1,5 +1,7 @@
 # Nine-chord improvement work, ongoing
 
+Latest: [pipeline diagnosis and context repair](chord_context_repair_2026_11_12/README.md). Restoring discarded RGB and broader training improves the weak landmark path4→10/27; data-only geometry control6/27. Strong image control17/27, fixed blend16/27. Rejected for website promotion; no fresh performer test or paid compute.
+
 Latest experiment: [bounded FreiHAND pretraining](freihand_pretrain_2026_11_12/README.md), 512 distinct training samples versus matched extra guitar training. Both score4/27. Strict photo localization improves but nine-chord accuracy does not; no website promotion. Combined local training136seconds, paid compute zero.
 
 Latest research: [better annotation-source search](annotated_data_search_2026_11_12/README.md) identifies task-matched CC BY fingertip/grid candidates but no new anonymous guitar export; generic FreiHAND is available with research-only terms. No new data admitted, fit or accuracy gain in this search. No website change.

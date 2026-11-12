@@ -1,0 +1,29 @@
+{
+  "models": {
+    "geometry": {
+      "correct": 6,
+      "total": 27,
+      "recomputed_frames": 135,
+      "hash_checked": true,
+      "safe_array_loading": true
+    },
+    "RGB": {
+      "correct": 10,
+      "total": 27,
+      "recomputed_frames": 135,
+      "hash_checked": true,
+      "safe_array_loading": true
+    },
+    "additive_RGB_geometry": {
+      "correct": 10,
+      "total": 27,
+      "recomputed_frames": 135,
+      "hash_checked": true,
+      "safe_array_loading": true
+    }
+  },
+  "prior_head_hash_checked": true,
+  "all135frame_probabilities_recomputed": true,
+  "website_changed": false,
+  "final_test_opened": false
+}
