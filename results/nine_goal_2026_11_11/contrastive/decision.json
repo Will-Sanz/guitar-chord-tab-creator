@@ -1,0 +1,9 @@
+{
+  "promote": false,
+  "development_correct": 16,
+  "development_total": 27,
+  "completed_epochs": 10,
+  "reason": "Below >90% target and below retained development best17/27; gains on E/F do not offset other regressions.",
+  "final_test_opened": false,
+  "website_changed": false
+}

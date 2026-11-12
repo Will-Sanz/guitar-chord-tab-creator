@@ -25,10 +25,10 @@ SOURCES = {
 }
 
 
-def download():
+def download(sources=SOURCES):
     import yt_dlp
     WORK.mkdir(exist_ok=True)
-    for name, source in SOURCES.items():
+    for name, source in sources.items():
         metadata = WORK / (name + '.info.json')
         options = {'quiet': True, 'noprogress': True, 'js_runtimes': {'node': {}}, 'remote_components': {'ejs:github'}}
         url = 'https://www.youtube.com/watch?v=' + source['id']

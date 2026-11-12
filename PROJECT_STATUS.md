@@ -1,11 +1,6 @@
 # Uploaded-video project status — November 11, 2026
 
-**Active improvement work:** local-GPU ConvNeXt experiments add 33 pinned,
-deduplicated F image groups and 260 reviewed frames from 26 holds across five newly
-added Creative Commons performers. All nine chords have equal expected training
-weight. The three exposed evaluation performers are development validation;
-no new independent >90% result or website promotion is claimed. See the
-[ongoing results, protocol and data attribution](results/nine_goal_2026_11_11/README.md).
+**Active improvement work:** the strongest candidate reaches **17/27 (63.0%)** on the exposed balanced development set. Expanded licensed data, native crops, a spatial head and cross-performer contrastive training have not met the >90% goal. The latest fit uses 3,004 RGB fields, including 350 reviewed Creative Commons video fields from 35 holds across five known creators. No independent final test has opened and the website model is unchanged. Recognition remains vision only; no paid cloud training was used. See the [results, protocol and data attribution](results/nine_goal_2026_11_11/README.md).
 
 **Latest balanced new-source audit:** the unchanged website model scores **15/27
 holds (55.6%)** across three new known video performers, three holds per chord;

@@ -1,0 +1,24 @@
+{
+  "cache_sha256": "1331d7188dd33792f0d39d417cf898413b2144429e56f97a8a798fc087d93a01",
+  "rows_sha256": "2fd1bc8bca1a11d7ea0acdb121d6c43d801c93d362cb0bd94054303c67c12168",
+  "sources_sha256": "f973a16cd8846c65f97db8fb86bbea36fa5517351d91b891a399b63f8bc6e8f4",
+  "code_sha256": "de3e566c044641273f23b1a6120ab198a0114fb5e52165f8c35782ebc3886f1c",
+  "fields": 90,
+  "holds": 9,
+  "class_counts": {
+    "G": 10,
+    "C": 10,
+    "D": 10,
+    "A": 10,
+    "E": 10,
+    "Em": 10,
+    "Am": 10,
+    "Dm": 10,
+    "F": 10
+  },
+  "aligned_fields": 64,
+  "status": "Review exact first/last crops before admission; provisional teacher labels, not90 independent examples",
+  "scope": "Eight first-position open chord shapes plus first-position F; no alternative-position barre examples admitted",
+  "admitted": false,
+  "review_reason": "F inset disappears during second second; some hands lack visible wrist. Switch to actual main-view fretting hand for a synchronized complete-performer cohort."
+}

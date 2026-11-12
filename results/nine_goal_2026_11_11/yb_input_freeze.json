@@ -1,0 +1,22 @@
+{
+  "cache_sha256": "0639228739fd8dae533d68359a60176d08948287d2ed1e2e78f2e4f8d3b6871b",
+  "rows_sha256": "638a611085e844ebaf861e60165f2aa0a48c51148f1ce08d89f21df3ef578e95",
+  "sources_sha256": "f973a16cd8846c65f97db8fb86bbea36fa5517351d91b891a399b63f8bc6e8f4",
+  "code_sha256": "54833dc91c5d02b57c64692e79b77bec4e3f67dfee606131f56f371f027c83ea",
+  "fields": 90,
+  "holds": 9,
+  "class_counts": {
+    "G": 10,
+    "C": 10,
+    "D": 10,
+    "A": 10,
+    "E": 10,
+    "Em": 10,
+    "Am": 10,
+    "Dm": 10,
+    "F": 10
+  },
+  "aligned_fields": 82,
+  "status": "Review exact first/last crops before admission; provisional teacher labels, not90 independent examples",
+  "scope": "Eight first-position open chord shapes plus first-position F; no alternative-position barre examples admitted"
+}

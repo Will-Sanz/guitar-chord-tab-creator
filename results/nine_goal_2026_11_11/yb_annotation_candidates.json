@@ -1,5 +1,7 @@
 {
-  "purpose": "Annotation screening only; prediction stays vision-only",
+  "purpose": "Broad annotation shortlist only; prediction stays vision-only",
+  "criteria": "Best template is intended chord, cosine>=.68, margin>=.005; at most3 windows separated4s. Exact visual review required.",
+  "revision_reason": "Initial .85/.05screen left six classes empty due to low real-guitar template cosine scores; strict result retained. No model scores used to change screening.",
   "holds": [
     {
       "chord": "G",
@@ -59,7 +61,56 @@
     {
       "chord": "C",
       "video_id": "VWt9_S8aQtA",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 127,
+          "end_seconds": 128,
+          "estimate": "C",
+          "best_candidate": "C",
+          "runner_up": "C7",
+          "cosine_score": 0.8162240781352766,
+          "margin": 0.05207196478703102,
+          "strongest_pitch_classes": [
+            "C",
+            "G",
+            "B",
+            "E"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 162,
+          "end_seconds": 163,
+          "estimate": "C",
+          "best_candidate": "C",
+          "runner_up": "Cm",
+          "cosine_score": 0.803660599726446,
+          "margin": 0.03756395113554323,
+          "strongest_pitch_classes": [
+            "C",
+            "G",
+            "E",
+            "C#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 65,
+          "end_seconds": 66,
+          "estimate": "C",
+          "best_candidate": "C",
+          "runner_up": "Cm",
+          "cosine_score": 0.786803019982353,
+          "margin": 0.03559586831595696,
+          "strongest_pitch_classes": [
+            "C",
+            "G",
+            "B",
+            "C#"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
@@ -81,6 +132,38 @@
             "F#"
           ],
           "quiet": false
+        },
+        {
+          "start_seconds": 153,
+          "end_seconds": 154,
+          "estimate": "D",
+          "best_candidate": "D",
+          "runner_up": "Dm",
+          "cosine_score": 0.8223178118411545,
+          "margin": 0.05310332223534142,
+          "strongest_pitch_classes": [
+            "D",
+            "A",
+            "D#",
+            "C#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 67,
+          "end_seconds": 68,
+          "estimate": "D",
+          "best_candidate": "D",
+          "runner_up": "Dm",
+          "cosine_score": 0.8000706909537167,
+          "margin": 0.03152943425788679,
+          "strongest_pitch_classes": [
+            "D",
+            "A",
+            "C#",
+            "A#"
+          ],
+          "quiet": false
         }
       ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
@@ -88,31 +171,276 @@
     {
       "chord": "A",
       "video_id": "NWDxKtmkNhg",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 157,
+          "end_seconds": 158,
+          "estimate": "A",
+          "best_candidate": "A",
+          "runner_up": "A7",
+          "cosine_score": 0.8066043960684607,
+          "margin": 0.06610370379031394,
+          "strongest_pitch_classes": [
+            "A",
+            "E",
+            "G#",
+            "C#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 283,
+          "end_seconds": 284,
+          "estimate": "A",
+          "best_candidate": "A",
+          "runner_up": "A7",
+          "cosine_score": 0.7667425502434766,
+          "margin": 0.05889717902694103,
+          "strongest_pitch_classes": [
+            "A",
+            "A#",
+            "E",
+            "C#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 348,
+          "end_seconds": 349,
+          "estimate": "unknown",
+          "best_candidate": "A",
+          "runner_up": "A7",
+          "cosine_score": 0.7484927421640604,
+          "margin": 0.009181888980790864,
+          "strongest_pitch_classes": [
+            "A",
+            "E",
+            "C#",
+            "A#"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
       "chord": "E",
       "video_id": "ECgPAAp3iho",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 125,
+          "end_seconds": 126,
+          "estimate": "E",
+          "best_candidate": "E",
+          "runner_up": "G#m",
+          "cosine_score": 0.8255368844352491,
+          "margin": 0.03397635231917484,
+          "strongest_pitch_classes": [
+            "B",
+            "E",
+            "G#",
+            "D#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 105,
+          "end_seconds": 106,
+          "estimate": "E",
+          "best_candidate": "E",
+          "runner_up": "E7",
+          "cosine_score": 0.8213679164901951,
+          "margin": 0.07027259173548017,
+          "strongest_pitch_classes": [
+            "E",
+            "B",
+            "D#",
+            "G#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 62,
+          "end_seconds": 63,
+          "estimate": "unknown",
+          "best_candidate": "E",
+          "runner_up": "Em",
+          "cosine_score": 0.786266421851443,
+          "margin": 0.027933074168486227,
+          "strongest_pitch_classes": [
+            "B",
+            "E",
+            "C#",
+            "C"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
       "chord": "Em",
       "video_id": "HY2SFb8cNIA",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 80,
+          "end_seconds": 81,
+          "estimate": "unknown",
+          "best_candidate": "Em",
+          "runner_up": "E",
+          "cosine_score": 0.7849239285541945,
+          "margin": 0.016606796772310473,
+          "strongest_pitch_classes": [
+            "B",
+            "E",
+            "C",
+            "F"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 203,
+          "end_seconds": 204,
+          "estimate": "Em",
+          "best_candidate": "Em",
+          "runner_up": "G",
+          "cosine_score": 0.7182065816951649,
+          "margin": 0.032157939186041484,
+          "strongest_pitch_classes": [
+            "B",
+            "C",
+            "G",
+            "A#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 49,
+          "end_seconds": 50,
+          "estimate": "unknown",
+          "best_candidate": "Em",
+          "runner_up": "G",
+          "cosine_score": 0.7133880084244891,
+          "margin": 0.013565341325520786,
+          "strongest_pitch_classes": [
+            "B",
+            "C",
+            "G",
+            "A#"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
       "chord": "Am",
       "video_id": "idBDln3Tmeo",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 111,
+          "end_seconds": 112,
+          "estimate": "Am",
+          "best_candidate": "Am",
+          "runner_up": "A7",
+          "cosine_score": 0.7229614096337851,
+          "margin": 0.036554648225932906,
+          "strongest_pitch_classes": [
+            "A",
+            "E",
+            "B",
+            "G#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 214,
+          "end_seconds": 215,
+          "estimate": "unknown",
+          "best_candidate": "Am",
+          "runner_up": "A7",
+          "cosine_score": 0.7119379967673828,
+          "margin": 0.015440548978667423,
+          "strongest_pitch_classes": [
+            "E",
+            "A",
+            "C",
+            "A#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 158,
+          "end_seconds": 159,
+          "estimate": "unknown",
+          "best_candidate": "Am",
+          "runner_up": "A",
+          "cosine_score": 0.6911907086070201,
+          "margin": 0.005771071086436819,
+          "strongest_pitch_classes": [
+            "A",
+            "C",
+            "C#",
+            "G#"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
       "chord": "Dm",
       "video_id": "4gCp4DOTRjk",
-      "candidates": [],
+      "candidates": [
+        {
+          "start_seconds": 81,
+          "end_seconds": 82,
+          "estimate": "Dm",
+          "best_candidate": "Dm",
+          "runner_up": "D",
+          "cosine_score": 0.818961131232183,
+          "margin": 0.03814038257119745,
+          "strongest_pitch_classes": [
+            "D",
+            "A",
+            "D#",
+            "C#"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 103,
+          "end_seconds": 104,
+          "estimate": "Dm",
+          "best_candidate": "Dm",
+          "runner_up": "D",
+          "cosine_score": 0.8016680064201835,
+          "margin": 0.047902300631102346,
+          "strongest_pitch_classes": [
+            "D",
+            "A",
+            "D#",
+            "F"
+          ],
+          "quiet": false
+        },
+        {
+          "start_seconds": 63,
+          "end_seconds": 64,
+          "estimate": "Dm",
+          "best_candidate": "Dm",
+          "runner_up": "D",
+          "cosine_score": 0.7872643229994023,
+          "margin": 0.03416912398465466,
+          "strongest_pitch_classes": [
+            "A",
+            "D",
+            "A#",
+            "G#"
+          ],
+          "quiet": false
+        }
+      ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     },
     {
@@ -150,10 +478,26 @@
             "A#"
           ],
           "quiet": false
+        },
+        {
+          "start_seconds": 129,
+          "end_seconds": 130,
+          "estimate": "F",
+          "best_candidate": "F",
+          "runner_up": "F7",
+          "cosine_score": 0.831524153671974,
+          "margin": 0.08823959106933477,
+          "strongest_pitch_classes": [
+            "A",
+            "F",
+            "A#",
+            "C"
+          ],
+          "quiet": false
         }
       ],
       "status": "Not ground truth; exact video crop/shape review required before training admission"
     }
   ],
-  "code_sha256": "ea8413fe469083d201869794958f734eb9043e814ca30b14196f86a5c4b410c2"
+  "code_sha256": "d1fe71739126fedbce7ff40037e9491328e3013985a142859922cbefd41e34f5"
 }

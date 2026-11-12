@@ -1,0 +1,19 @@
+{
+  "source": {
+    "id": "qX1V3PEEwzs",
+    "creator": "Andy Guitar",
+    "title": "How to play an F Barre chord | Weird quick tip that works!",
+    "license": "Creative Commons Attribution license (reuse allowed)",
+    "url": "https://www.youtube.com/watch?v=qX1V3PEEwzs",
+    "video_sha256": "89a04e4daca2fb52245f86a373289eabac6868112167cfa8692d29f0ab262383",
+    "metadata_sha256": "e2134800cf05c5f278d5452635a2fd9a8ce67476ae106d209755de3c4c44f207"
+  },
+  "inputs_sha256": "e37cffc06301e9fa51adf83d09b4a4fc85235898a91d2184dedb3491bd1a1e09",
+  "rows_sha256": "e8dbcd09fc33ddb21298defe7a71092621a88ac04ccbcec697ee2415da0f51a0",
+  "code_sha256": "4b259db3736cd40924892869fbd986f7ce3968931f9070bdaec82240d503ced6",
+  "native_preprocessor_sha256": "1a1bc79060b7f0fcc62ebf1a076bae24c1097a1f8b00fc5a3ad8fca5cd5a8820",
+  "fields": 10,
+  "holds": 1,
+  "aligned_fields": 10,
+  "review_status": "Review exact first/last first-position F barre crops before fitting"
+}

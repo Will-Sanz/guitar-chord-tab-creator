@@ -7,7 +7,10 @@
 | Unchanged website control | 15/27 | Retained |
 | ConvNeXt with additional native F photographs | 11/27 | Stopped after 8 completed epochs; rejected |
 | ConvNeXt with five additional licensed performers | 16/27 | Completed 16 epochs; rejected |
-| ConvNeXt with canonical hand crops | In progress; see `convnext_aligned/history.json` | No promotion |
+| ConvNeXt with canonical hand crops | 17/27 (63.0%) | Stopped after 5 completed epochs; retained for research only |
+| Same checkpoint with native-resolution crops | 16/27 | Rejected |
+| Spatial ConvNeXt head | 7/27 | Completed 12 epochs; rejected |
+| Cross-performer contrastive ConvNeXt | 16/27 | Completed 10 epochs; rejected |
 | Estimated 2D/3D hand relationships | 9/27 | Rejected |
 | Frozen DINOv2 features | 2/27 | Rejected |
 | Frozen DINOv2 with canonical hand crops | 4/27 | Rejected |
@@ -22,7 +25,9 @@ The hand-feature and frozen-transformer comparisons took approximately 140 and 9
 
 Published diagrams, chord-name overlays, camera cuts and incomplete finger-placement examples are excluded. Labels are provisional AI-reviewed teacher demonstration labels, not independent expert annotations. Anonymous legacy public-photo identities remain unresolved; this does not establish global person independence. Original media and candidate weights remain local; GitHub records code, hashes, predictions and decisions.
 
-An independent, untrained audio-template diagnostic supports 12 of the 26 admitted training holds and supplies no strong contradictory candidates. Speech/silence leaves the other holds unconfirmed, not disproven. Audio is annotation screening only and does not enter prediction. A complete nine-lesson Creative Commons series from YBPlaysMusic has also been acquired; candidate frames still require visual admission before use. These additions cannot be counted as new training examples yet.
+An independent, untrained audio-template diagnostic supports 12 of the 26 admitted training holds and supplies no strong contradictory candidates. Speech/silence leaves the other holds unconfirmed, not disproven. Audio is annotation screening only and does not enter prediction. A complete nine-lesson Creative Commons series from YBPlaysMusic supplies 90 admitted RGB fields from nine reviewed holds, exactly ten per target chord. These replace the earlier ten-frame F-only seed in subsequent fits. An additional Andy Guitar F demonstration supplies ten fields from one hold. The latest fit therefore uses 3,004 training fields, including 350 licensed video fields from 35 holds across five known creators. Admission receipts preserve crops, timestamps, hashes and review decisions. Audio never enters prediction.
+
+The user confirmed vision-only recognition and continuation without Roboflow. Public no-login image sources are being screened; no new data is admitted solely on a provider label or model agreement.
 
 ## Reproduction
 

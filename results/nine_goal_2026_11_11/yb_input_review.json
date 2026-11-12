@@ -1,0 +1,25 @@
+{
+  "admitted": true,
+  "input_sha256": "0639228739fd8dae533d68359a60176d08948287d2ed1e2e78f2e4f8d3b6871b",
+  "fields": 90,
+  "holds": 9,
+  "observed_class_counts": {
+    "G": 10,
+    "C": 10,
+    "D": 10,
+    "A": 10,
+    "E": 10,
+    "Em": 10,
+    "Am": 10,
+    "Dm": 10,
+    "F": 10
+  },
+  "aligned_fields": 82,
+  "review": "Exact first/last main-view hand crops inspected. Teacher-intended first-position shapes and provisional visible fingerings; audio only screens candidates. Not independent expert ground truth.",
+  "inset_proposal_rejected": "F camera cut and incomplete hand views; main view is synchronized with actual performance",
+  "other_candidate_exclusions": "Branding clips, absent hands, alternate-position barres outside this added cohort",
+  "no_chord_names_or_diagrams_in_input": true,
+  "no_exact_pixel_overlap_with_previous_training_or_development": true,
+  "prediction_vision_only": true,
+  "native_preprocessor_sha256": "1a1bc79060b7f0fcc62ebf1a076bae24c1097a1f8b00fc5a3ad8fca5cd5a8820"
+}
