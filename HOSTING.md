@@ -1,5 +1,8 @@
 # Browser deployment
 
+**Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
+
+
 **Production:** https://guitar-chord-tab-creator.vercel.app · [Nine-chord deployment and live F check](results/ta_edges_2026_11_11/deployment.json) · [Original upload/playback/export check](results/vercel_site_2026_11_09/README.md)
 
 The Vercel build publishes only `dist/`: the interface, retained model 7 plus its
@@ -56,3 +59,5 @@ The hosted export writes each estimated section as a six-string reference shape 
 `npm test` checks pixel/tensor fixtures, every output class, low-confidence rejection, timeline confirmation/clearing/coverage, and validated export. The separate hosted-site GitHub workflow runs those tests and the production build. Existing Python upload checks still exercise HTTP processing and correction/export. Browser end-to-end evidence is recorded separately after deployment; corrected clips are never counted as raw model successes.
 
 No maximum-duration stress test, mobile-device test or multi-browser accuracy study is claimed.
+
+The public `/research.html` page is a curated research summary and complete evidence index; linked GitHub evidence requires repository access. Raw research media and private reports are not copied into the public build. Regenerate this page and `report/RESEARCH_LOG.md` together with `python3 scripts/build_research.py` before `npm run build`. Recognition model files are unchanged by this documentation update.

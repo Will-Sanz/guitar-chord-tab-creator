@@ -1,5 +1,8 @@
 # Uploaded-video project status — November 12, 2026
 
+**Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
+
+
 **Latest strongest-image experiment:** analyzed all9 chords: F0/3 (all confidently C), C/Dm1/3, G/D/A3/3. Preserved the frozen17/27 model and tested narrow F/Dm image corrections, a120-step final-stage visual fine-tune, and one validation-equivalent standard calibration. All remain17/27; all135 frame labels unchanged. [Full per-chord failure analysis and verification](results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/README.md). No website promotion, new data download or paid compute; neural fit24seconds.
 
 **Latest pipeline diagnosis and repair:** the previous coordinate-only head fit48/48 training holds but only4/27 development (8/27 raw argmax); photo fingertip gains were not established on video. Restoring RGB evidence and reusing2,991 existing known-chord fields improves that path to10/27; broader geometry alone6/27. The stronger image control remains17/27; a fixed blend regresses to16/27. [Diagnosis, controlled all-nine retest and checks](results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/README.md). No website promotion, new data, neural-network fit or paid compute. These results do not establish a60% ceiling.

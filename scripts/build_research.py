@@ -1,0 +1,43 @@
+"""Render the shared research update for the repository and public information page."""
+import html
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'report/research_updates_2026_11_18'
+content = json.loads((DATA / 'content.json').read_text())
+catalog = json.loads((DATA / 'catalog.json').read_text())
+repo = content['repo_url']
+esc = html.escape
+md = ['# Research and experiment history', '', content['status'], '', '[Live demo](https://guitar-chord-tab-creator.vercel.app) · [Detailed Google Doc](' + content['doc_url'] + ')', '']
+page = ['<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Research history · fret /</title><link rel="stylesheet" href="/style.css"></head><body><header><a class="brand" href="/">fret /</a><a href="/">Back to video-to-tabs demo</a></header><main class="research"><h1>Research &amp; experiment history</h1>']
+for line in content['status'].strip().split('\n'):
+    page.append('<p>' + esc(line) + '</p>')
+page.append('<nav aria-label="Research sections"><ul>')
+for phase in content['phases']:
+    page.append(f'<li><a href="#phase-{phase["index"]}">{esc(phase["title"])}</a></li>')
+page.append('<li><a href="#evidence">Complete evidence index</a></li></ul></nav>')
+for phase in content['phases']:
+    md += ['## ' + phase['title'], '', phase['text'], '']
+    page.append(f'<section id="phase-{phase["index"]}"><h2>{esc(phase["title"])}</h2>')
+    page.extend('<p>' + esc(p) + '</p>' for p in phase['text'].split('\n'))
+    page.append('</section>')
+md += ['## Complete evidence index', '', f'{len(catalog)} evidence directories; this is not a model-iteration count. Raw media stay private. Repository links require access to the private GitHub repository.', '']
+page.append(f'<section id="evidence"><h2>Complete evidence index</h2><p>{len(catalog)} evidence directories, including rejected experiments and engineering/data investigations. This is not a count of trained models. Evidence links require access to the private GitHub repository; raw media are not hosted here.</p><ol>')
+paths = set()
+for entry in catalog:
+    assert entry['path'] not in paths
+    paths.add(entry['path'])
+    for evidence in entry['evidence']:
+        assert (ROOT / evidence).is_file(), evidence
+    target = entry['evidence'][0]
+    url = repo + '/blob/main/' + target
+    md.append(f'- [{entry["title"]}]({url}) — `{entry["path"]}`')
+    page.append(f'<li><a href="{esc(url, quote=True)}">{esc(entry["title"])}</a><small>{esc(entry["path"])}</small></li>')
+tracked = __import__('subprocess').check_output(['git', 'ls-files', 'results'], cwd=ROOT, text=True).splitlines()
+required = {str(Path(p).parent) for p in tracked if Path(p).name in {'README.md', 'selection.json', 'declaration.json', 'decision.json', 'history.json', 'results.json', 'comparison.json'}}
+assert paths == required, 'Refresh the evidence catalog when new investigations are added'
+page.append('</ol></section></main><footer><span>fret /</span><span>Updated November 18, 2026 · Model unchanged</span></footer></body></html>')
+(ROOT / 'report/RESEARCH_LOG.md').write_text('\n'.join(md) + '\n')
+(ROOT / 'web/research.html').write_text('\n'.join(page) + '\n')
+print(f'Rendered {len(content["phases"])} update sections and {len(catalog)} evidence entries')

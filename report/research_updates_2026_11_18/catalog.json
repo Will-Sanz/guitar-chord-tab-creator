@@ -1,0 +1,691 @@
+[
+  {
+    "title": "Separate audio reference, not visual accuracy",
+    "path": "results/audio_reference_diagnostic",
+    "evidence": [
+      "results/audio_reference_diagnostic/README.md"
+    ]
+  },
+  {
+    "title": "Balanced nine-chord new-source pilot \u2014 November 11, 2026",
+    "path": "results/balanced_nine_2026_11_11",
+    "evidence": [
+      "results/balanced_nine_2026_11_11/README.md",
+      "results/balanced_nine_2026_11_11/decision.json"
+    ]
+  },
+  {
+    "title": "Eight-chord expansion: model changes 1\u20132 rejected",
+    "path": "results/basic_chords_2026_11_09",
+    "evidence": [
+      "results/basic_chords_2026_11_09/README.md",
+      "results/basic_chords_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "Image + joint eight-chord corrective fit \u2014 rejected",
+    "path": "results/basic_chords_rgb_2026_11_09",
+    "evidence": [
+      "results/basic_chords_rgb_2026_11_09/README.md",
+      "results/basic_chords_rgb_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "Model change 5 \u2014 broader photographs and full-network training",
+    "path": "results/eight_chord_broad_2026_11_09",
+    "evidence": [
+      "results/eight_chord_broad_2026_11_09/README.md",
+      "results/eight_chord_broad_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "Model 8 and the final new-source comparison",
+    "path": "results/eight_chord_centered_2026_11_09",
+    "evidence": [
+      "results/eight_chord_centered_2026_11_09/README.md",
+      "results/eight_chord_centered_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "Eight-chord neural fits: model changes 3 and 4",
+    "path": "results/eight_chord_neural_2026_11_09",
+    "evidence": [
+      "results/eight_chord_neural_2026_11_09/README.md",
+      "results/eight_chord_neural_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "Model changes 6 and 7 \u2014 explicit eight-chord teaching supervision",
+    "path": "results/eight_chord_teachers_2026_11_09",
+    "evidence": [
+      "results/eight_chord_teachers_2026_11_09/README.md",
+      "results/eight_chord_teachers_2026_11_09/results.json"
+    ]
+  },
+  {
+    "title": "finger fret 2026 11 08",
+    "path": "results/finger_fret_2026_11_08",
+    "evidence": [
+      "results/finger_fret_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "assignment init",
+    "path": "results/finger_fret_2026_11_08/assignment_init",
+    "evidence": [
+      "results/finger_fret_2026_11_08/assignment_init/history.json"
+    ]
+  },
+  {
+    "title": "random init",
+    "path": "results/finger_fret_2026_11_08/random_init",
+    "evidence": [
+      "results/finger_fret_2026_11_08/random_init/history.json"
+    ]
+  },
+  {
+    "title": "finger fret full 2026 11 08",
+    "path": "results/finger_fret_full_2026_11_08",
+    "evidence": [
+      "results/finger_fret_full_2026_11_08/history.json",
+      "results/finger_fret_full_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "finger fret mobile 2026 11 08",
+    "path": "results/finger_fret_mobile_2026_11_08",
+    "evidence": [
+      "results/finger_fret_mobile_2026_11_08/history.json",
+      "results/finger_fret_mobile_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "finger fret named 2026 11 08",
+    "path": "results/finger_fret_named_2026_11_08",
+    "evidence": [
+      "results/finger_fret_named_2026_11_08/history.json",
+      "results/finger_fret_named_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "finger fret named assignment 2026 11 08",
+    "path": "results/finger_fret_named_assignment_2026_11_08",
+    "evidence": [
+      "results/finger_fret_named_assignment_2026_11_08/history.json",
+      "results/finger_fret_named_assignment_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "Finger / fretboard geometry results \u2014 November 8\u20139, 2026",
+    "path": "results/finger_fret_progress_2026_11_08",
+    "evidence": [
+      "results/finger_fret_progress_2026_11_08/README.md"
+    ]
+  },
+  {
+    "title": "finger fret refine 2026 11 08",
+    "path": "results/finger_fret_refine_2026_11_08",
+    "evidence": [
+      "results/finger_fret_refine_2026_11_08/history.json",
+      "results/finger_fret_refine_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "finger fret spatial 2026 11 08",
+    "path": "results/finger_fret_spatial_2026_11_08",
+    "evidence": [
+      "results/finger_fret_spatial_2026_11_08/history.json",
+      "results/finger_fret_spatial_2026_11_08/selection.json"
+    ]
+  },
+  {
+    "title": "GuiFiR uniform-reference control",
+    "path": "results/guifir_geometry_2026_11_09",
+    "evidence": [
+      "results/guifir_geometry_2026_11_09/README.md",
+      "results/guifir_geometry_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "GuiFiR + pretrained joints: completed comparison",
+    "path": "results/guifir_grid_geometry_2026_11_09",
+    "evidence": [
+      "results/guifir_grid_geometry_2026_11_09/README.md",
+      "results/guifir_grid_geometry_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Hugging Face C/G/D model trained \u2014 November 8, 2026",
+    "path": "results/hf_chords_2026_11_08",
+    "evidence": [
+      "results/hf_chords_2026_11_08/README.md"
+    ]
+  },
+  {
+    "title": "fit",
+    "path": "results/hf_chords_2026_11_08/fit",
+    "evidence": [
+      "results/hf_chords_2026_11_08/fit/selection.json"
+    ]
+  },
+  {
+    "title": "Source-label follow-up",
+    "path": "results/joint_C_source_audit_2026_11_09",
+    "evidence": [
+      "results/joint_C_source_audit_2026_11_09/README.md"
+    ]
+  },
+  {
+    "title": "Palm-affine joint normalization \u2014 rejected",
+    "path": "results/joint_affine_2026_11_09",
+    "evidence": [
+      "results/joint_affine_2026_11_09/README.md",
+      "results/joint_affine_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "augmented finger-relationship models",
+    "path": "results/joint_augmented_2026_11_09",
+    "evidence": [
+      "results/joint_augmented_2026_11_09/README.md",
+      "results/joint_augmented_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Initial paired joint/contact pilot",
+    "path": "results/joint_contact_2026_11_09",
+    "evidence": [
+      "results/joint_contact_2026_11_09/README.md",
+      "results/joint_contact_2026_11_09/history.json",
+      "results/joint_contact_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Joint/contact data search and C improvement test",
+    "path": "results/joint_contact_expanded_2026_11_09",
+    "evidence": [
+      "results/joint_contact_expanded_2026_11_09/README.md",
+      "results/joint_contact_expanded_2026_11_09/history.json",
+      "results/joint_contact_expanded_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Fixed-field fallback ablation",
+    "path": "results/joint_contact_field_2026_11_09",
+    "evidence": [
+      "results/joint_contact_field_2026_11_09/README.md",
+      "results/joint_contact_field_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "fingers_four finger-relationship models",
+    "path": "results/joint_fingers_four_2026_11_09",
+    "evidence": [
+      "results/joint_fingers_four_2026_11_09/README.md",
+      "results/joint_fingers_four_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "fingers_three finger-relationship models",
+    "path": "results/joint_fingers_three_2026_11_09",
+    "evidence": [
+      "results/joint_fingers_three_2026_11_09/README.md",
+      "results/joint_fingers_three_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Joint-distance and finger-bend classifiers \u2014 completed",
+    "path": "results/joint_graph_2026_11_09",
+    "evidence": [
+      "results/joint_graph_2026_11_09/README.md",
+      "results/joint_graph_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "hybrid finger-relationship models",
+    "path": "results/joint_hybrid_2026_11_09",
+    "evidence": [
+      "results/joint_hybrid_2026_11_09/README.md",
+      "results/joint_hybrid_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "world finger-relationship models",
+    "path": "results/joint_world_2026_11_09",
+    "evidence": [
+      "results/joint_world_2026_11_09/README.md",
+      "results/joint_world_2026_11_09/selection.json"
+    ]
+  },
+  {
+    "title": "Direct pretrained landmark-network probe \u2014 coverage gate passed",
+    "path": "results/joint_world_direct_2026_11_09",
+    "evidence": [
+      "results/joint_world_direct_2026_11_09/README.md"
+    ]
+  },
+  {
+    "title": "Pretrained3D hand-output availability \u2014 gate failed",
+    "path": "results/joint_world_probe_2026_11_09",
+    "evidence": [
+      "results/joint_world_probe_2026_11_09/README.md"
+    ]
+  },
+  {
+    "title": "Landmark detector context diagnostic",
+    "path": "results/landmark_context_diagnostic",
+    "evidence": [
+      "results/landmark_context_diagnostic/README.md"
+    ]
+  },
+  {
+    "title": "Bounded model failure diagnostics",
+    "path": "results/model_audit_diagnostics",
+    "evidence": [
+      "results/model_audit_diagnostics/README.md"
+    ]
+  },
+  {
+    "title": "Nine-chord improvement work, ongoing",
+    "path": "results/nine_goal_2026_11_11",
+    "evidence": [
+      "results/nine_goal_2026_11_11/README.md"
+    ]
+  },
+  {
+    "title": "Better annotation search \u2014 November 12, 2026",
+    "path": "results/nine_goal_2026_11_11/annotated_data_search_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/annotated_data_search_2026_11_12/README.md"
+    ]
+  },
+  {
+    "title": "Why fingertip gains did not improve chords \u2014 November 12, 2026",
+    "path": "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/README.md",
+      "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/comparison.json",
+      "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/chord_context_repair_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "contrastive",
+    "path": "results/nine_goal_2026_11_11/contrastive",
+    "evidence": [
+      "results/nine_goal_2026_11_11/contrastive/decision.json",
+      "results/nine_goal_2026_11_11/contrastive/declaration.json",
+      "results/nine_goal_2026_11_11/contrastive/history.json"
+    ]
+  },
+  {
+    "title": "convnext",
+    "path": "results/nine_goal_2026_11_11/convnext",
+    "evidence": [
+      "results/nine_goal_2026_11_11/convnext/decision.json",
+      "results/nine_goal_2026_11_11/convnext/declaration.json",
+      "results/nine_goal_2026_11_11/convnext/history.json"
+    ]
+  },
+  {
+    "title": "convnext aligned",
+    "path": "results/nine_goal_2026_11_11/convnext_aligned",
+    "evidence": [
+      "results/nine_goal_2026_11_11/convnext_aligned/decision.json",
+      "results/nine_goal_2026_11_11/convnext_aligned/declaration.json",
+      "results/nine_goal_2026_11_11/convnext_aligned/history.json"
+    ]
+  },
+  {
+    "title": "convnext minor f",
+    "path": "results/nine_goal_2026_11_11/convnext_minor_f",
+    "evidence": [
+      "results/nine_goal_2026_11_11/convnext_minor_f/decision.json",
+      "results/nine_goal_2026_11_11/convnext_minor_f/declaration.json",
+      "results/nine_goal_2026_11_11/convnext_minor_f/history.json"
+    ]
+  },
+  {
+    "title": "convnext public photos",
+    "path": "results/nine_goal_2026_11_11/convnext_public_photos",
+    "evidence": [
+      "results/nine_goal_2026_11_11/convnext_public_photos/decision.json",
+      "results/nine_goal_2026_11_11/convnext_public_photos/declaration.json",
+      "results/nine_goal_2026_11_11/convnext_public_photos/history.json"
+    ]
+  },
+  {
+    "title": "convnext teachers",
+    "path": "results/nine_goal_2026_11_11/convnext_teachers",
+    "evidence": [
+      "results/nine_goal_2026_11_11/convnext_teachers/decision.json",
+      "results/nine_goal_2026_11_11/convnext_teachers/declaration.json",
+      "results/nine_goal_2026_11_11/convnext_teachers/history.json"
+    ]
+  },
+  {
+    "title": "dino",
+    "path": "results/nine_goal_2026_11_11/dino",
+    "evidence": [
+      "results/nine_goal_2026_11_11/dino/decision.json",
+      "results/nine_goal_2026_11_11/dino/declaration.json",
+      "results/nine_goal_2026_11_11/dino/selection.json"
+    ]
+  },
+  {
+    "title": "dino aligned",
+    "path": "results/nine_goal_2026_11_11/dino_aligned",
+    "evidence": [
+      "results/nine_goal_2026_11_11/dino_aligned/decision.json",
+      "results/nine_goal_2026_11_11/dino_aligned/declaration.json",
+      "results/nine_goal_2026_11_11/dino_aligned/selection.json"
+    ]
+  },
+  {
+    "title": "dino finetuned",
+    "path": "results/nine_goal_2026_11_11/dino_finetuned",
+    "evidence": [
+      "results/nine_goal_2026_11_11/dino_finetuned/decision.json",
+      "results/nine_goal_2026_11_11/dino_finetuned/declaration.json",
+      "results/nine_goal_2026_11_11/dino_finetuned/history.json"
+    ]
+  },
+  {
+    "title": "Joint finger, string and fret detection experiment",
+    "path": "results/nine_goal_2026_11_11/finger_string_fret_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/finger_string_fret_2026_11_12/README.md",
+      "results/nine_goal_2026_11_11/finger_string_fret_2026_11_12/comparison.json",
+      "results/nine_goal_2026_11_11/finger_string_fret_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/finger_string_fret_2026_11_12/history.json"
+    ]
+  },
+  {
+    "title": "Small FreiHAND transfer trial \u2014 November 12, 2026",
+    "path": "results/nine_goal_2026_11_11/freihand_pretrain_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/freihand_pretrain_2026_11_12/README.md",
+      "results/nine_goal_2026_11_11/freihand_pretrain_2026_11_12/comparison.json",
+      "results/nine_goal_2026_11_11/freihand_pretrain_2026_11_12/decision.json"
+    ]
+  },
+  {
+    "title": "manual neck pilot 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/manual_neck_pilot_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/manual_neck_pilot_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/manual_neck_pilot_2026_11_12/results.json"
+    ]
+  },
+  {
+    "title": "native preprocess",
+    "path": "results/nine_goal_2026_11_11/native_preprocess",
+    "evidence": [
+      "results/nine_goal_2026_11_11/native_preprocess/results.json"
+    ]
+  },
+  {
+    "title": "pair specialists 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/pair_specialists_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/pair_specialists_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/pair_specialists_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/pair_specialists_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "pose",
+    "path": "results/nine_goal_2026_11_11/pose",
+    "evidence": [
+      "results/nine_goal_2026_11_11/pose/decision.json",
+      "results/nine_goal_2026_11_11/pose/declaration.json",
+      "results/nine_goal_2026_11_11/pose/selection.json"
+    ]
+  },
+  {
+    "title": "pose cgd transfer 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/pose_cgd_transfer_2026_11_12/results.json"
+    ]
+  },
+  {
+    "title": "released cnn 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/released_cnn_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/released_cnn_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/released_cnn_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/released_cnn_2026_11_12/results.json"
+    ]
+  },
+  {
+    "title": "spatial",
+    "path": "results/nine_goal_2026_11_11/spatial",
+    "evidence": [
+      "results/nine_goal_2026_11_11/spatial/decision.json",
+      "results/nine_goal_2026_11_11/spatial/declaration.json",
+      "results/nine_goal_2026_11_11/spatial/history.json"
+    ]
+  },
+  {
+    "title": "specialists 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/specialists_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/specialists_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/specialists_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/specialists_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "specialists board 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/specialists_board_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/specialists_board_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/specialists_board_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/specialists_board_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "specialists native 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/specialists_native_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/specialists_native_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/specialists_native_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/specialists_native_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "specialists neck 2026 11 12",
+    "path": "results/nine_goal_2026_11_11/specialists_neck_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/specialists_neck_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/specialists_neck_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/specialists_neck_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "Strongest image-model failure repair \u2014 November 12, 2026",
+    "path": "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12",
+    "evidence": [
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/README.md",
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/comparison.json",
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/decision.json",
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/declaration.json",
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/selection.json"
+    ]
+  },
+  {
+    "title": "visual adapter",
+    "path": "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/visual_adapter",
+    "evidence": [
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/visual_adapter/comparison.json",
+      "results/nine_goal_2026_11_11/strong_image_repair_2026_11_12/visual_adapter/history.json"
+    ]
+  },
+  {
+    "title": "Fretboard alignment experiment and next steps",
+    "path": "results/online_pilot_v3",
+    "evidence": [
+      "results/online_pilot_v3/README.md",
+      "results/online_pilot_v3/comparison.json"
+    ]
+  },
+  {
+    "title": "Invalid data-preparation attempt",
+    "path": "results/online_pilot_v4",
+    "evidence": [
+      "results/online_pilot_v4/README.md"
+    ]
+  },
+  {
+    "title": "Continued model experiments and decisions",
+    "path": "results/online_pilot_v6",
+    "evidence": [
+      "results/online_pilot_v6/README.md",
+      "results/online_pilot_v6/comparison.json"
+    ]
+  },
+  {
+    "title": "Third instructor, fixed model: the added data hurts overall",
+    "path": "results/online_pilot_v7",
+    "evidence": [
+      "results/online_pilot_v7/README.md",
+      "results/online_pilot_v7/comparison.json"
+    ]
+  },
+  {
+    "title": "Frozen assignment checkpoint versus MediaPipe",
+    "path": "results/pose_checkpoint_diagnostic",
+    "evidence": [
+      "results/pose_checkpoint_diagnostic/README.md",
+      "results/pose_checkpoint_diagnostic/decision.json"
+    ]
+  },
+  {
+    "title": "Frozen MobileNet visual feature diagnostic",
+    "path": "results/pretrained_visual_diagnostic",
+    "evidence": [
+      "results/pretrained_visual_diagnostic/README.md"
+    ]
+  },
+  {
+    "title": "Public-data route for the next geometry experiment",
+    "path": "results/public_geometry_sources_2026_11_09",
+    "evidence": [
+      "results/public_geometry_sources_2026_11_09/README.md"
+    ]
+  },
+  {
+    "title": "Supervised C/G/D pilot: bounded cycle complete, performance target unmet",
+    "path": "results/supervised_chords_v1",
+    "evidence": [
+      "results/supervised_chords_v1/README.md"
+    ]
+  },
+  {
+    "title": "crop fit",
+    "path": "results/supervised_chords_v1/crop_fit",
+    "evidence": [
+      "results/supervised_chords_v1/crop_fit/selection.json"
+    ]
+  },
+  {
+    "title": "initial fit",
+    "path": "results/supervised_chords_v1/initial_fit",
+    "evidence": [
+      "results/supervised_chords_v1/initial_fit/selection.json"
+    ]
+  },
+  {
+    "title": "TA edge/line experiment and nine-chord follow-up \u2014 November 11, 2026",
+    "path": "results/ta_edges_2026_11_11",
+    "evidence": [
+      "results/ta_edges_2026_11_11/README.md"
+    ]
+  },
+  {
+    "title": "eight",
+    "path": "results/ta_edges_2026_11_11/eight",
+    "evidence": [
+      "results/ta_edges_2026_11_11/eight/results.json",
+      "results/ta_edges_2026_11_11/eight/selection.json"
+    ]
+  },
+  {
+    "title": "eight softmax",
+    "path": "results/ta_edges_2026_11_11/eight_softmax",
+    "evidence": [
+      "results/ta_edges_2026_11_11/eight_softmax/results.json",
+      "results/ta_edges_2026_11_11/eight_softmax/selection.json"
+    ]
+  },
+  {
+    "title": "nine",
+    "path": "results/ta_edges_2026_11_11/nine",
+    "evidence": [
+      "results/ta_edges_2026_11_11/nine/results.json",
+      "results/ta_edges_2026_11_11/nine/selection.json"
+    ]
+  },
+  {
+    "title": "nine f route",
+    "path": "results/ta_edges_2026_11_11/nine_f_route",
+    "evidence": [
+      "results/ta_edges_2026_11_11/nine_f_route/results.json"
+    ]
+  },
+  {
+    "title": "nine finetune",
+    "path": "results/ta_edges_2026_11_11/nine_finetune",
+    "evidence": [
+      "results/ta_edges_2026_11_11/nine_finetune/history.json",
+      "results/ta_edges_2026_11_11/nine_finetune/results.json",
+      "results/ta_edges_2026_11_11/nine_finetune/selection.json"
+    ]
+  },
+  {
+    "title": "TA-guided model update \u2014 November 8, 2026",
+    "path": "results/ta_feedback_2026_11_08",
+    "evidence": [
+      "results/ta_feedback_2026_11_08/README.md"
+    ]
+  },
+  {
+    "title": "chord fit",
+    "path": "results/ta_feedback_2026_11_08/chord_fit",
+    "evidence": [
+      "results/ta_feedback_2026_11_08/chord_fit/selection.json"
+    ]
+  },
+  {
+    "title": "pose fit",
+    "path": "results/ta_feedback_2026_11_08/pose_fit",
+    "evidence": [
+      "results/ta_feedback_2026_11_08/pose_fit/history.json"
+    ]
+  },
+  {
+    "title": "C audit and pretrained transformer \u2014 November 8, 2026",
+    "path": "results/transformer_c_2026_11_08",
+    "evidence": [
+      "results/transformer_c_2026_11_08/README.md"
+    ]
+  },
+  {
+    "title": "fit",
+    "path": "results/transformer_c_2026_11_08/fit",
+    "evidence": [
+      "results/transformer_c_2026_11_08/fit/selection.json"
+    ]
+  },
+  {
+    "title": "Production hosting and report verification",
+    "path": "results/vercel_site_2026_11_09",
+    "evidence": [
+      "results/vercel_site_2026_11_09/README.md"
+    ]
+  }
+]

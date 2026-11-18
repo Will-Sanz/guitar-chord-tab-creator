@@ -1,5 +1,8 @@
 # Guitar Chord Tab Creator
 
+**Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
+
+
 CIS 5810 · Group 26 · Amiel Shah, Sachith Mankala, Will Sanz
 
 **[Open the hosted video-to-tabs demo](https://guitar-chord-tab-creator.vercel.app)** · [Deployment and verification](HOSTING.md) · [Midterm report PDF](report/midterm_review_2026_11_09.pdf)

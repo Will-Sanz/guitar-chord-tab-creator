@@ -1,10 +1,15 @@
 # Uploaded video → synchronized guitar tabs
 
-The static browser build can be hosted on Vercel with `npm ci && npm run build`; see [hosting and verification](HOSTING.md). It runs the retained eight-chord model on the viewer's computer and keeps videos in the browser. The Python setup below remains available for the stronger historical C/G/D baseline and local eight-chord comparison.
+**Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
 
-The website accepts a video, lets you select the fretting-hand region, analyzes it, and follows the estimated chord timeline during playback and seeking. The original browser video/audio is preserved. Correct any segment's chord, download its timed six-string `.txt` arrangement, or print/save the chord sheet as PDF. The server deletes the uploaded media after processing; derived results remain in ignored `scratch/web_uploads` and old job folders are cleaned after 24 hours on startup.
+
+The static browser build can be hosted on Vercel with `npm ci && npm run build`; see [hosting and verification](HOSTING.md). It runs the retained image model plus the F-only route for all nine chords on the viewer's computer and keeps videos in the browser. The Python setup below remains available for the stronger historical C/G/D baseline and local eight-chord comparison.
+
+The website accepts a video, lets you select the fretting-hand region, analyzes it, and follows the estimated chord timeline during playback and seeking. The original browser video/audio is preserved. Correct any segment's chord, download its timed six-string `.txt` arrangement, or print/save the chord sheet as PDF. In the optional local Python server, the server deletes the uploaded media after processing; derived results remain in ignored `scratch/web_uploads` and old job folders are cleaned after 24 hours on startup.
 
 The experimental eight-class profile recognizes **G C D A E Em Am Dm** and supports corrections/export for all eight. It uses model 7, retained after the final comparison; the later model 8 is rejected. Model 7 gets 14/16 short teaching windows on the new Marty source but 9/16 on Good Guitarist, and regresses on the old C/G/D audit. These small, correlated checks do not establish arbitrary-video accuracy. See [current status and all failures](PROJECT_STATUS.md). The stronger C/G/D baseline remains available with `--model hybrid` and remains the command-line default.
+
+The public browser build supports **G C D A E Em Am Dm F**, keeps uploads on the viewer’s computer, and uses no audio for recognition. The eight-class descriptions and commands below refer to the optional historical Python server.
 
 ## Start on this prepared computer
 
@@ -31,7 +36,7 @@ The setup helper restores and verifies Google's landmark asset and two OpenMMLab
 
 ## Scope and hosting
 
-This is a working **local website**, with its source in GitHub. It is not a public internet deployment. The Python/PyTorch/ONNX/LiteRT model cannot run in the Sites plugin's JavaScript Worker runtime; public hosting needs a Python-capable server. The application deliberately binds only to loopback and checks origin/host; do not expose this demonstration server directly to the internet.
+This is a working **local website**, with its source in GitHub. It is the optional local Python deployment. The Python/PyTorch/ONNX/LiteRT model cannot run in the Sites plugin's JavaScript Worker runtime; public hosting needs a Python-capable server. The application deliberately binds only to loopback and checks origin/host; do not expose this demonstration server directly to the internet.
 
 The export is a **timed reference open-chord arrangement**, standard tuning/no capo, suitable for following the chord changes. It does not transcribe individual strums, melodic notes, exact played voicings or hidden/muted-string contacts. Unknown regions are marked `?`. Review estimates and corrections before sharing. Shifting a hand shape up the neck can change its pitch without changing relative finger relationships.
 

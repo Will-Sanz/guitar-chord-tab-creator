@@ -7,7 +7,7 @@ const bytes = await readFile(`web/${model.file}`);
 if (createHash('sha256').update(bytes).digest('hex') !== model.onnx_sha256) throw Error('Browser model checksum changed');
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist/runtime', { recursive: true });
-for (const name of ['index.html', 'style.css', 'model.json', model.file]) await copyFile(`web/${name}`, `dist/${name}`);
+for (const name of ['index.html', 'research.html', 'style.css', 'model.json', model.file]) await copyFile(`web/${name}`, `dist/${name}`);
 for (const name of ['ort-wasm-simd-threaded.wasm', 'ort-wasm-simd-threaded.mjs']) await copyFile(`node_modules/onnxruntime-web/dist/${name}`, `dist/runtime/${name}`);
 await copyFile('node_modules/onnxruntime-web/dist/ort.wasm.min.js', 'dist/runtime/ort.wasm.min.js');
 await copyFile('web/ONNXRUNTIME-LICENSE', 'dist/runtime/LICENSE');

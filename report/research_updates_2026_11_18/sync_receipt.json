@@ -1,0 +1,51 @@
+{
+  "updated": "2026-11-18",
+  "latest_completed_experiments": "2026-11-12",
+  "main_document_id": "1ip5qwj2XIlcdsgVCFGWnRH73giovuEPSHfQSSwpKh1Q",
+  "shared_document_id": "1PyuEK0w0yXXHQb6nceV0HTV46z08qA8ci_ZEeBX9aGU",
+  "new_tabs": [
+    {
+      "tabId": "t.tc98p382kya",
+      "title": "64 · TA edges and nine-chord website",
+      "index": 64
+    },
+    {
+      "tabId": "t.tm3ljvjnt3zg",
+      "title": "65 · Nine-chord image models and data",
+      "index": 65
+    },
+    {
+      "tabId": "t.p2ypvv3g7m9",
+      "title": "66 · C/G/D scaling and released weights",
+      "index": 66
+    },
+    {
+      "tabId": "t.k0y5xdzck7p8",
+      "title": "67 · Finger, string, fret and FreiHAND",
+      "index": 67
+    },
+    {
+      "tabId": "t.yso004jzx40j",
+      "title": "68 · Pipeline and strongest image repairs",
+      "index": 68
+    },
+    {
+      "tabId": "t.ujk88yt0g9c5",
+      "title": "69 · Current status and complete evidence",
+      "index": 69
+    }
+  ],
+  "main_and_new_tabs_verified": true,
+  "shared_document_verified": true,
+  "historical_document_text_preserved": true,
+  "evidence_directories": 86,
+  "recognition_model_changed": false,
+  "model_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+  "checks": [
+    "Shared report/site generation: full catalog coverage and existing evidence paths asserted",
+    "Browser unit tests: 4 passed",
+    "Production build succeeded",
+    "Local browser research page reviewed",
+    "Native Google Doc readbacks matched inserted content and preserved historical text (whitespace normalized)"
+  ]
+}

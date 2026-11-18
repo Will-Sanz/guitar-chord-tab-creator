@@ -1,5 +1,8 @@
 # Midterm experiment history
 
+**Updated November 18, 2026:** [Complete research history](../RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
+
+
 Detailed chronological report sources for the existing native Google Doc. Each numbered Markdown/JSON pair corresponds to one tab; the manifest pins original evidence bytes. Machine predictions/checkpoints remain in their original result directories. Entries are historical snapshots, not new blind results or verified human contributions.
 
 - [00 · Midterm report draft](00.md)
@@ -66,3 +69,14 @@ Detailed chronological report sources for the existing native Google Doc. Each n
 - [61 · Three fingers linear3](61.md)
 - [62 · Three fingers rbf3](62.md)
 - [63 · Three fingers rbf4](63.md)
+
+## November 18 supplement
+
+Tabs 64–69 add the post-midterm work; tab 00 now begins with current status. Original numbered sources 00–63 and their pinned manifest remain historical snapshots, so tab 00’s live preface is newer than its archived source.
+
+- [64 · Eight to nine chords and the TA edge approach](64.md)
+- [65 · Nine-chord image models and more training data](65.md)
+- [66 · Scaling C/G/D, specialists and released weights](66.md)
+- [67 · Finger, string and fret training; FreiHAND transfer](67.md)
+- [68 · Pipeline diagnosis and strongest-image repairs](68.md)
+- [69 · Current status, data decisions and evidence index](69.md)
