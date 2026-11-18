@@ -36,7 +36,7 @@ The setup helper restores and verifies Google's landmark asset and two OpenMMLab
 
 ## Scope and hosting
 
-This is a working **local website**, with its source in GitHub. It is the optional local Python deployment. The Python/PyTorch/ONNX/LiteRT model cannot run in the Sites plugin's JavaScript Worker runtime; public hosting needs a Python-capable server. The application deliberately binds only to loopback and checks origin/host; do not expose this demonstration server directly to the internet.
+This section describes the optional **local Python website**, with its source in GitHub. The public browser build is available at https://guitar-chord-tab-creator.vercel.app. The Python/PyTorch/ONNX/LiteRT model cannot run in the Sites plugin's JavaScript Worker runtime; public hosting needs a Python-capable server. The application deliberately binds only to loopback and checks origin/host; do not expose this demonstration server directly to the internet.
 
 The export is a **timed reference open-chord arrangement**, standard tuning/no capo, suitable for following the chord changes. It does not transcribe individual strums, melodic notes, exact played voicings or hidden/muted-string contacts. Unknown regions are marked `?`. Review estimates and corrections before sharing. Shifting a hand shape up the neck can change its pitch without changing relative finger relationships.
 

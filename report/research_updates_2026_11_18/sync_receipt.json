@@ -6,32 +6,32 @@
   "new_tabs": [
     {
       "tabId": "t.tc98p382kya",
-      "title": "64 · TA edges and nine-chord website",
+      "title": "64 \u00b7 TA edges and nine-chord website",
       "index": 64
     },
     {
       "tabId": "t.tm3ljvjnt3zg",
-      "title": "65 · Nine-chord image models and data",
+      "title": "65 \u00b7 Nine-chord image models and data",
       "index": 65
     },
     {
       "tabId": "t.p2ypvv3g7m9",
-      "title": "66 · C/G/D scaling and released weights",
+      "title": "66 \u00b7 C/G/D scaling and released weights",
       "index": 66
     },
     {
       "tabId": "t.k0y5xdzck7p8",
-      "title": "67 · Finger, string, fret and FreiHAND",
+      "title": "67 \u00b7 Finger, string, fret and FreiHAND",
       "index": 67
     },
     {
       "tabId": "t.yso004jzx40j",
-      "title": "68 · Pipeline and strongest image repairs",
+      "title": "68 \u00b7 Pipeline and strongest image repairs",
       "index": 68
     },
     {
       "tabId": "t.ujk88yt0g9c5",
-      "title": "69 · Current status and complete evidence",
+      "title": "69 \u00b7 Current status and complete evidence",
       "index": 69
     }
   ],
@@ -46,6 +46,14 @@
     "Browser unit tests: 4 passed",
     "Production build succeeded",
     "Local browser research page reviewed",
-    "Native Google Doc readbacks matched inserted content and preserved historical text (whitespace normalized)"
-  ]
+    "Native Google Doc readbacks matched inserted content and preserved historical text (whitespace normalized)",
+    "Production promoted; unauthenticated home/research/model.json byte comparison passed; published research page verified in browser"
+  ],
+  "source_commit": "d6e5e50f36a575a47dd8024604f719cc3c43d223",
+  "deployment_id": "dpl_654y6vemfSUAhSYJwPPiyKcdLJMZ",
+  "deployment_url": "https://guitar-chord-tab-creator-4ddxwxkcv-will-sanzs-projects.vercel.app",
+  "public_url": "https://guitar-chord-tab-creator.vercel.app/research.html",
+  "public_home_research_model_manifest_match_build": true,
+  "public_browser_verified": true,
+  "temporary_cli_created_bypass_revoked": true
 }
