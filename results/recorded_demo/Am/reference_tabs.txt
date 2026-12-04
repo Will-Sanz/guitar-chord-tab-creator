@@ -1,9 +1,0 @@
-Reference fingerings, not recovered note-level tablature. Standard tuning; no capo.
-
-0.00s Am
-e|--0--
-B|--1--
-G|--2--
-D|--2--
-A|--0--
-E|--x--

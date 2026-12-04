@@ -1,9 +1,0 @@
-{
-  "promote": false,
-  "development_correct": 13,
-  "development_total": 27,
-  "completed_epochs": 10,
-  "reason": "Below >90% target and retained17/27 development result.",
-  "final_test_opened": false,
-  "website_changed": false
-}

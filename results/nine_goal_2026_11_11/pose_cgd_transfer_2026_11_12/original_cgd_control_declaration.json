@@ -1,7 +1,0 @@
-{
-  "model_sha256": "f9265b43697acec5eb26eb93acd58bd3c2f55d1bf3d5b2081c3a5f509f5032bf",
-  "method": "Frozen original C/G/D head on same cached441D features, subset only C/G/D; no retraining or selection",
-  "development_only": true,
-  "expected_holds": 9,
-  "final_test_opened": false
-}

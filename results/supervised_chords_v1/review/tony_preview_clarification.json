@@ -1,5 +1,0 @@
-{
-  "finding": "T3 in tony_initial_data_review.json",
-  "resolution": "Closed: author clarified preview uses second sample *_2_raw.png, not first. Reviewer independently verified all30 previews are pixel-exact second-sample crops. Initial mismatch attribution was reviewer assumption, not implementation error. Both samples still require canonical model-input review.",
-  "all_30_second_sample_previews_exact": true
-}

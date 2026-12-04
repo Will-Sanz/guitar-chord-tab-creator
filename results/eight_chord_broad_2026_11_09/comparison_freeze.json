@@ -1,9 +1,0 @@
-{
-  "models": {
-    "model4_control": "865c902d69f8349c43c0d5e3945011c7f1a765276e14feeb132a506be811ca7a",
-    "model5_primary": "1e46d1ad7e22a217b25d217414f5c170ad523cfcb7bdf8264493735b8937fb2b"
-  },
-  "fresh_instructor_inputs": "d14127ce3956a96f7ca621d60ff95cfcc173af44fb3a07f962907fc95dfadb7e",
-  "fresh_labels_before_model_scores": true,
-  "both_models_frozen_before_new_instructor_forward_passes": true
-}

@@ -1,9 +1,0 @@
-# Source attribution and research-checkpoint terms
-
-This experiment and the preceding `joint_contact_2026_11_09` pilot use:
-
-- **Contact4D**, Jyun-Ting Song, JungEun Kim, Jinkun Cao, Yu Lei, Takuma Yagi and Kris Kitani, 3DV 2026. [Project](https://jyuntins.github.io/Contact4D/), [publisher dataset card](https://huggingface.co/datasets/Jyun-Ting/Contact4D). The pinned card lists MIT; the toolkit's separate MIT code license alone does not license dataset or body-model assets. No SMPL/SMPL-X/MANO assets were needed or redistributed.
-- **Guitar Transcription Dataset**, Jackson Lightfoot and Dhiren Wijesinghe, version 1. [Publisher](https://www.kaggle.com/datasets/jacksonlightfoot/guitar-transcription-dataset), [CC BY-NC-SA 4.0 terms](https://creativecommons.org/licenses/by-nc-sa/4.0/). This source permits noncommercial use with attribution and share-alike obligations; it is not an unrestricted open-source dataset. Press labels were converted to masked binary targets and successful assisted hand crops were resized/augmented, as documented in the source audit.
-- The course hand-pose assignment architecture and checkpoint, used locally as an initialization. Its original notebook, helper files, checkpoint and environment were left unchanged. The source inventory and hashes are recorded in this repository's assignment preservation reports.
-
-The new joint/contact `pose.pt` checkpoints and derived `chord_head.npz` artifacts are shared here as **noncommercial, share-alike research artifacts under CC BY-NC-SA 4.0**, subject also to any applicable assignment/source rights. This statement does not change the terms of historical models or unrelated project code. Raw source videos, photos and joint/contact annotation arrays remain outside Git. Public availability of an archive does not replace its publisher's terms.

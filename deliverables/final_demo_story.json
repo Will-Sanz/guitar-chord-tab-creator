@@ -1,0 +1,98 @@
+{
+  "history": {
+    "title": "What changed after the midterm?",
+    "subtitle": "Each row compares models on the same recordings. The two rows use different guitarists",
+    "table": [
+      [
+        "Training change",
+        "Website",
+        "New model"
+      ],
+      [
+        "Add B minor (10 chords)",
+        "18/60",
+        "15/60"
+      ],
+      [
+        "Add six players (5 chords)",
+        "14/30",
+        "22/30"
+      ]
+    ],
+    "number": "15/27",
+    "number_label": "Midterm website on nine chords",
+    "detail": "On the same 30 holds, paired training crops scored 20/30. Six more guitarists brought that to 22/30 (73.3%)."
+  },
+  "final": {
+    "title": "A closer crop recovered one more chord",
+    "subtitle": "We chose the closer crop on development, then tested all five chords on ten new guitarists",
+    "table": [
+      [
+        "Same five-chord model",
+        "Development",
+        "Fresh test"
+      ],
+      [
+        "Original view",
+        "16/31",
+        "12/25"
+      ],
+      [
+        "Add a closer crop",
+        "17/31",
+        "13/25"
+      ],
+      [
+        "Use a representative frame",
+        "16/31",
+        "12/25"
+      ]
+    ],
+    "detail": "The extra hit was C. E and Em each stayed at 1/5. We kept the nine-chord website.",
+    "url": "https://colab.research.google.com/drive/1RYDHolHTlS2XfbImCdxkXR9BRK8qyfnI"
+  },
+  "speakers": [
+    [
+      "0:00–0:25",
+      "Will",
+      "Why we built Fret",
+      "When I learn a song from a video, I keep pausing to see where the player puts each finger. We built Fret to give beginners a chord sheet they can play, check and correct. Let’s try it on a real recording.",
+      "Have Performance open with sound on. The recorded guitarist supplies the live input."
+    ],
+    [
+      "0:25–1:25",
+      "Amiel",
+      "Watch a real prediction",
+      "Watch the player’s fretting hand as the tab builds on the right. The reference sequence starts E, A, D and G. Listen as the player moves to E minor. E and Em differ by one finger on the G string. Was the change in the tab what you expected? When playback ends, open Full Tab Sheet. This lesson also supplied training examples, so we use it to explain the tool. Our test musicians are separate.",
+      "Open Performance and play the 32-second excerpt. Let it finish, then show Full Tab Sheet. The slide captures the live model at 8.3 seconds, when Andy was playing D."
+    ],
+    [
+      "1:25–2:05",
+      "Will",
+      "Make the sheet useful",
+      "If I bring my own video, I mark the hand and the first few frets. We sample five times a second, pad the crop to a square and run MobileNetV2. The chord name maps to one standard fingering. Here the player held D and the model called D minor. I can change that label, replay the segment and export the corrected sheet.",
+      "Open Upload. Use a preloaded team clip to show a correction and the text download. If playback stalls, use the local captioned walkthrough."
+    ],
+    [
+      "2:05–3:10",
+      "Sachith",
+      "Which training changes helped?",
+      "At midterm our nine-chord website got 15 of 27 known-player holds. We kept MobileNetV2. Adding reviewed holds and changing brightness stayed at three of eighteen on development. Training in stages got four of eighteen on both seeds. Adding B minor cost us accuracy on fresh recordings. We then focused on C, D, E, Em and G. On the same 30 new holds, the website got 14, paired training crops got 20, and training with six more guitarists got 22. That was our strongest group. The same weights later got 16 and 11 on two different groups of 30.",
+      "Point across each row. The midterm, ten-chord and five-chord groups have different denominators. Each hold contributes one prediction."
+    ],
+    [
+      "3:10–4:15",
+      "Sachith, then Amiel",
+      "What helped on the last test?",
+      "Sachith: We kept the weights fixed and tried two ways of reading a grip. One averaged the original image with a closer crop. The other picked the frame whose predictions best matched the rest of the hold. We chose the crop on development before we opened the fresh set. Amiel: On ten new guitarists it got 13 of 25, one more than the original. It recovered a C. E and E minor each stayed at one of five. It also called four of five unsupported grips a target. The website did that twice and supports nine chords, so we kept it.",
+      "Point to 12/25 versus 13/25. The representative-frame rule also reduced false calls by one but gained no correct targets. All these scores are on marked holds. Live chord-change timing is a separate question."
+    ],
+    [
+      "4:15–5:00",
+      "Amiel, then Will",
+      "Give the room the last guess",
+      "Amiel: Look at Will’s fretting hand. Is it A major, A minor or E minor? Vote before we reveal it. The clue is the first fret on the B string. It’s A minor. On this take the website model got it right. Will: Now you’ve seen a model miss and a model get it right. You can try the other clips or upload your own.",
+      "Open the A minor round with the answer hidden. Give the room five seconds, reveal the result and leave the sixth minute for questions."
+    ]
+  ]
+}

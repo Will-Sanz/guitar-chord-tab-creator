@@ -1,9 +1,0 @@
-{
-  "median_ms": 44.668916962109506,
-  "p95_ms": 47.68924164236523,
-  "iterations": 100,
-  "warmup": 10,
-  "threads": 4,
-  "includes": "Existing224px hand field, MP-assisted crop,21-joint/contact U-Net, geometric features,RGB reference and C-rescue rule",
-  "excludes": "Capture, initial hand ROI selection, physical board calibration and temporal smoothing; not live capture-to-decision."
-}

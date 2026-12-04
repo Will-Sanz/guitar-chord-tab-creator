@@ -1,9 +1,0 @@
-{
-  "seconds": 1203.4953808784485,
-  "checkpoint_sha256": {
-    "context_finetuned.pt": "b38a4f7387312fb70c3033e660873bbcb7deec68c8d57b9fc194627727766c1e",
-    "context_frozen.pt": "2656318506064c117699bb04405e18dbc0956e112d74a118fba2f8a319f6dcfb",
-    "hand_finetuned.pt": "0f59e08b17187f2fc9d6f7fb161a73b7f59c5f29c23c6709b93f373b3285104d",
-    "hand_frozen.pt": "eb1fee099e27097400ba31764c8d33ba2329780a778ffe55412cc91888be13b0"
-  }
-}

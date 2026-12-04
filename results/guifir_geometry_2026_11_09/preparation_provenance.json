@@ -1,7 +1,0 @@
-{
-  "completed_preparation_execution_commit": "8a693ec",
-  "executed_preparation_module_sha256": "ee820b988999a4f11cdeee439cb59c0862e9eb9a7167c954ee356d532ce478a3",
-  "geometry_module_sha256": "06903dcc5f6e28fc322012b2a1681e4b8bf42d33c25f8d4229ceab23ff1051e1",
-  "file_at_completion_sha256": "7015e4210889db7eafa8bf08736170e300abf64833f7443a35835d152b3e4935",
-  "note": "Geometry math and data extraction stayed fixed throughout the completed run. Training validation and publication/privacy hardening were added to the module file while extraction ran; the completion hash is not the executed-module hash. No feature arrays or targets changed. Earlier failed/interrupted preparations supplied no fitted weights or retained arrays."
-}

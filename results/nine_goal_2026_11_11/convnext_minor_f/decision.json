@@ -1,9 +1,0 @@
-{
-  "promote": false,
-  "development_correct": 15,
-  "development_total": 27,
-  "completed_epochs": 8,
-  "reason": "Corrected licensed minor/F addition does not improve retained17/27 development result or meet >90% target.",
-  "final_test_opened": false,
-  "website_changed": false
-}

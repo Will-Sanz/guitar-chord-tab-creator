@@ -1,4 +1,0 @@
-Caching TRAIN ONLY hand features (102 frames)
-hand: selected frozen=10, finetuned=5; refitting ALL train instructors
-Caching TRAIN ONLY context features (102 frames)
-context: selected frozen=30, finetuned=15; refitting ALL train instructors

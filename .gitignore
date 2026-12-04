@@ -1,35 +1,13 @@
+.DS_Store
 .venv/
+.web-venv/
 __pycache__/
 *.pyc
-.DS_Store
-models/*.task
-scratch/
-data/images/
-data/online_pilot/videos/
-results/online_pilot_v5/crop_audit.jpg
-results/online_pilot_v6/crop_audit.jpg
-results/landmark_context_diagnostic/hand_selection_audit.jpg
-results/online_pilot_v7/crop_audit.jpg
-# Downloaded source metadata and frame audits stay local.
-data/online_pilot/**/*.metadata.json
-data/online_pilot/new_sources/guitar_transcription_dataset_metadata.json
-results/online_pilot_v*/*.jpg
-report/online_pilot_review.pdf
-results/online_transfer_demo/*_annotated.mp4
-
-.web-venv/
-
 node_modules/
 dist/
 .vercel/
-deliverables/Group26_*.zip
-
+scratch/
 tmp/
 output/
-
-# Rejected kernel fits stay local; publish their hashes, predictions and reproduction code.
-results/ta_edges_2026_11_11/eight/*.npz
-results/ta_edges_2026_11_11/nine/rgb.npz
-# Development checkpoints remain local until a model passes independent evaluation.
-results/nine_goal_2026_11_11/**/*.pt
-results/nine_goal_2026_11_11/**/*.npz
+deliverables/Group26_*.zip
+deliverables/*.partial

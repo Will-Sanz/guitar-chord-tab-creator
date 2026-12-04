@@ -85,8 +85,9 @@ route, **not calibrated 100% confidence**.
 
 ## Verification and reproduction
 
+Run these commands from the current checkout after `npm ci`.
+
 ```sh
-.web-venv/bin/python ta_edge_experiment.py selfcheck
 python3 results/ta_edges_2026_11_11/recheck.py
 npm test
 npm run build
@@ -107,27 +108,36 @@ manual correction also pass; see [workflow receipt](browser_workflow.json).
 This successful fixture was selected for workflow verification and adds no
 independent accuracy evidence. Screenshots and test videos remain local.
 
-To repeat fitting, first reconstruct the existing local teaching/Marty/TA input
-caches with their original preparation scripts and audits. Download the pinned
+The original model self-check, training and ONNX export scripts are in the archived revision.
+Create an isolated checkout, then install the dependencies listed in that checkout.
+
+```sh
+git worktree add --detach ../fret-experiment-history 3a5bea50b4ae806ae2409df993981cf4aafadc06
+cd ../fret-experiment-history
+python ta_edge_experiment.py selfcheck
+```
+
+To repeat fitting there, reconstruct the local teaching, Marty and TA input
+caches using the original preparation scripts and audits. Download the pinned
 PiDiNet repository to `scratch/ta_edges_20261111/pidinet-master`, including its
 `models/`, `LICENSE` and `trained_models/table5_pidinet.pth`. Then run, in order:
 
 ```sh
-.web-venv/bin/python ta_edge_experiment.py extract
-.web-venv/bin/python ta_edge_experiment.py eight
-.web-venv/bin/python ta_edge_experiment.py nine
-.web-venv/bin/python ta_edge_softmax.py
-.web-venv/bin/python nine_chord_followup.py train
-.web-venv/bin/python ta_edge_experiment.py gate
-.web-venv/bin/python scripts/export_nine_browser_model.py
+python ta_edge_experiment.py extract
+python ta_edge_experiment.py eight
+python ta_edge_experiment.py nine
+python ta_edge_softmax.py
+python nine_chord_followup.py train
+python ta_edge_experiment.py gate
+python scripts/export_nine_browser_model.py
 ```
 
 Use a new output location or checkout: first-run guards intentionally reject
 overwriting evidence. GPU access accelerates extraction and the fine-tune;
-CPU is supported. Colab was unnecessary; no paid compute or model API was used
-for training. Rejected large kernel weights remain local/ignored; their hashes,
-settings, ledgers and reproduction code are committed. The selected F detector,
-small softmax heads and full-network diagnostic checkpoint are committed.
+CPU is supported. Training ran on local compute. The selected F detector and
+decision ledgers are in the current checkout. The archived revision contains the
+softmax heads, full-network diagnostic checkpoint, training configuration and
+reproduction code. Rejected large kernel weights remain local.
 
 Only one released performer and two reserved F photos test F transfer. Public
 person overlap and provisional teaching labels remain unresolved. The two Marty

@@ -1,9 +1,0 @@
-{
-  "candidate_sha256": "3892373a6ae9f1dbdbe54373b2137dfcfe83ee4ee3997fe866a437099584f8d3",
-  "training_declaration_sha256": "b5197754e66ca4bcac028d4d994fe084fdd15782f37276b78786b129d23a2f6c",
-  "code_sha256": "28b6dafe0c21e0022aba8f5ceedbcc7be6b85ed03b389b7bbf3f4c4af05aa9ef",
-  "protocol_sha256": "904785d4dd5c20c9800fe9a2c185bde8ba583945384e28ed12640c0ca474ebfd",
-  "device": "mps",
-  "seconds": 75.02964674998657,
-  "frozen_before_final_inference": true
-}

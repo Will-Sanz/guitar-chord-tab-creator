@@ -1,9 +1,0 @@
-{
-  "seconds": 135.91111095802626,
-  "completed_epochs_per_arm": 5,
-  "paid_compute": false,
-  "checkpoint_hashes": {
-    "control": "0a9eb71d5bb9a77f2260305e164f07f7849b6d489d4e3bc94e07c81574b0a641",
-    "freihand": "36eef3d250a1c5013c6542311588035c01e07ed89ec80f71666cf11c02b58e0d"
-  }
-}

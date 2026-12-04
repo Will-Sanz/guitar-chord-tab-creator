@@ -1,8 +1,0 @@
-{
-  "status": "Independent read-only assignment guard comparison passed",
-  "files": 25221,
-  "critical_hashes": 6,
-  "baseline_sha256": "47509fc96b341c1f332d373c90a0e61be621856a5c1ead59c8edb246f19551e0",
-  "method": "Independent enumeration of relative paths, byte sizes and nanosecond mtimes; SHA256 of six critical files. No notebook cells or assignment code imported/executed.",
-  "limit": "Metadata inventory does not constitute content hashing of every dataset file."
-}

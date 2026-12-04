@@ -1,7 +1,0 @@
-{
-  "cause": "MPS scatter-backward kernel does not support strict deterministic algorithms",
-  "completed_optimizer_steps": 0,
-  "checkpoint_saved": false,
-  "seconds_before_failure": 22.6,
-  "retry": "Same model/data/seed/selection; deterministic warn-only, remaining cap540seconds. No hyperparameter search."
-}

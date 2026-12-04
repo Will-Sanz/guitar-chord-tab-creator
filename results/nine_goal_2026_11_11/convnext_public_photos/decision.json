@@ -1,9 +1,0 @@
-{
-  "promote": false,
-  "development_correct": 16,
-  "development_total": 27,
-  "completed_epochs": 8,
-  "reason": "New grouped photos do not beat retained17/27 development result or meet >90% target.",
-  "final_test_opened": false,
-  "website_changed": false
-}

@@ -45,7 +45,7 @@ of all 27 final admitted windows were reviewed again. Pixel hashes exclude exact
 overlap with the existing 3,157-field cache and with optimization inputs.
 
 [admitted_sources.json](admitted_sources.json) pins URLs, times and video/metadata
-hashes; crop rules are in `balanced_nine.py`, while private row/input cache hashes
+hashes; crop rules are in the [archived source](https://github.com/Will-Sanz/guitar-chord-tab-creator/blob/3a5bea50b4ae806ae2409df993981cf4aafadc06/balanced_nine.py), while private row/input cache hashes
 are in [input_freeze.json](input_freeze.json). Raw footage, captions and visual
 galleries remain local and ignored. F includes a small F fingering and a barre F;
 both are F chords, while exported reference voicing remains separate from what
@@ -103,17 +103,22 @@ candidate that had already failed the new-source gate.
 
 ## Reproduction and verification
 
+Run the original verification commands from the archived revision. Use a Python
+environment with the dependencies in its `requirements-web.txt` for the model self-check.
+
 ```sh
-.web-venv/bin/python balanced_nine.py selfcheck
+git worktree add --detach ../fret-experiment-history 3a5bea50b4ae806ae2409df993981cf4aafadc06
+cd ../fret-experiment-history
+python balanced_nine.py selfcheck
 python3 results/balanced_nine_2026_11_11/recheck.py
 ```
 
 The first checks balanced denominators, constant-class control and unknown
 rejection. The independent standard-library recount checks every confusion
 matrix, frame/hold probability average, class support, cutoff, model/protocol hash
-and promotion decision. GitHub's `Balanced nine-chord evidence` workflow runs it.
+and promotion decision. The archived GitHub workflow ran the recount.
 
-To repeat from the retained local source caches in a new output location, run
+To repeat in the historical checkout using retained local source caches and a new output location, run
 `balanced_nine.py prepare`, review the exact input gallery, `baseline`, `fit`,
 then `final`. First-run guards prevent overwriting frozen evidence. The original
 protocol hash is preserved in [PROTOCOL_INITIAL.md](PROTOCOL_INITIAL.md); the

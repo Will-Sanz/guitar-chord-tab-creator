@@ -1,8 +1,0 @@
-{
-  "exact_input_gallery_sha256": "2040191571f1815512cd2566fb891e729c5e8536a4dcb64eb8b529f31bfe5881",
-  "frames_reviewed": 32,
-  "before_any_chord_model_inference": true,
-  "model_diagrams_or_text_in_input": false,
-  "review": "All intended crops include the fretting hand in an explicit teaching example; no hand-release frames retained after unscored preflight correction.",
-  "ground_truth_limit": "AI visual/caption review only; no human verification of physical contact, tuning or sounded voicing. Strong within-hold correlation."
-}

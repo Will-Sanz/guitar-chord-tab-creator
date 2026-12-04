@@ -455,7 +455,7 @@ def prepare_photos():
     ]:
         im = Image.open(WORK / f"frame-{name}.jpg").convert("RGB")
         ImageOps.fit(im, size, method=Image.Resampling.LANCZOS, centering=center).save(WORK / f"{target}.jpg", quality=92)
-    for filename, url in (("website-qr.png", SITE), ("challenge-qr.png", SITE + "/?take=take-05#challenge")):
+    for filename, url in (("website-qr.png", SITE), ("challenge-qr.png", SITE + "/challenge.html?take=take-05")):
         qr=QrCodeWidget(url).qr
         qr.make()
         modules=qr.getModuleCount()
@@ -949,7 +949,7 @@ def diversity_pages(r,study,views):
     y=r.para(44,y+12,w,linked("Rerunnable diversity notebook",DIVERSITY_NOTEBOOK)+"   /   "+linked("Executed training",DIVERSITY_EXECUTED)+"   /   "+linked("Joint evaluation",JOINT_EXECUTED),size=9.3)
     assert y<742
 
-    r.start("The final test on three new guitarists")
+    r.start("Three new guitarists, one shared test")
     a=study["test"]["candidate"]; b=views["test"]["candidate"]; web=study["test"]["website"]
     d=study["test"]["decision"]; primary=d["primary"]; controls=d["controls"]
     records=(("Website",web),("Two training crops",b),("Six more guitarists",a))
@@ -1022,6 +1022,52 @@ def focused_followup_test(r,study):
     assert y<742
 
 
+LAB = "https://colab.research.google.com/drive/1RYDHolHTlS2XfbImCdxkXR9BRK8qyfnI"
+FINAL_RESULTS = ROOT / "results/final_two_iterations_2026_12_04/aggregate.json"
+
+
+def final_comparisons(r):
+    data = read(FINAL_RESULTS)
+    refs = [read(ROOT / ("results/five_confirmation_" + group + "_2026_12_04/release-decision.json"))
+            for group in ("next", "backup")]
+    r.start("What happened after 22/30?")
+    y = r.para(44, 116, 524, "Training on six more guitarists produced our strongest single five-chord test. We went back to the exact saved weights to see whether that result carried over. The same model recognized 22/30, 16/30 and 11/30 holds on three different groups. Each group had different players, so the scores describe how much the answer depends on who is playing.")
+    y = r.section(y + 19, "Two attempts to adapt the weights")
+    rows = [["New training", "Starting model", "New fit", "Website"]]
+    for label, rec in zip(("Continue training the classifier head", "Fine-tune later feature layers"), refs):
+        t = rec["primary"]
+        rows.append([label, f"{rec['prior_correct']}/30", f"{t['candidate_correct']}/30", f"{t['website_correct']}/30"])
+    y = r.table(y, rows, [226, 102, 88, 108], [28, 36, 36], right=(1,2,3))
+    y = r.para(44, y+12, 524, "Each row is a separate 30-hold cohort. The first fit balanced the additions by camera and chord. Its development winner got 18/31, then lost three correct calls against its starting model on new guitarists. The later-layer fit tied its starting model on a different fresh group. The website outscored both new fits.")
+    y = r.section(y + 19, "Repeat the crop comparison in Colab")
+    y = r.para(44, y, 524, "Our working notebook then compared wide crops with paired crops over two random seeds, using 2,304 training frames and 171 development frames. The selected fit for each seed recognized 17/31 target holds on development, against 16/31 for the starting weights. The two selected fits called a target on 9/18 and 10/18 unsupported holds, respectively. These runs supplied development evidence only.")
+    y = r.section(y + 19, "What to test next")
+    y = r.para(44, y, 524, "The saved predictions repeatedly confused E with Em. An open E major adds one finger on the first fret of the G string. Lifting that finger makes E minor. We tried giving the existing classifier a closer view of that detail. We also tested whether a frame that agreed with most of its neighbors could reduce calls caused by a brief change in hand position.")
+    y = r.para(44, y+16, 524, linked("Working Colab notebook", LAB)+"   /   "+linked("Continued-head test", REPO+"/tree/main/results/five_confirmation_next_2026_12_04")+"   /   "+linked("Later-layer test",REPO+"/tree/main/results/five_confirmation_backup_2026_12_04"),size=9.4)
+    assert y < 741
+
+    r.start("Two final changes to the same model")
+    y = r.para(44,116,524,"Both trials used the same Colab-trained weights and the original 0.40 cutoff. For the closer view, we averaged predictions from the original 224-pixel crop and its magnified center. For the frame trial, we used the frame whose predicted probabilities were closest to the other frames in that hold. We tested each change separately.")
+    rows = [["How we read a hold","Development","Fresh targets","False calls on 5 controls"]]
+    for key, name in (("website","Nine-chord website"),("original","Five-chord starting model"),("fingers_close_up","Original plus closer crop"),("stable_frame","Most representative frame")):
+        d, t = data["development"][key], data["fresh"][key]
+        rows.append([name, f"{d['correct']}/{d['total']}",f"{t['correct']}/{t['total']} ({100*t['correct']/t['total']:.0f}%)",f"{t['other_false_accepts']}/{t['other_total']}"])
+    y = r.table(y+15, rows, [179,99,106,140], [30]*5,right=(1,2,3))
+    y = r.para(44,y+10,524,"We selected the closer crop on development before opening the test. The held-out group included ten new guitarists and five holds per target chord. Unsupported grips were scored separately. A website prediction outside the five target names counted as a rejection for this comparison.",size=10)
+    y = r.section(y+15, "Which chord improved?")
+    chords=data["chords"]
+    rows=[["Fresh holds", *chords]]
+    for key,name in (("original","Starting model"),("fingers_close_up","Closer crop")):
+        v=data["fresh"][key]["per_chord"]
+        rows.append([name,*[f"{v[c]['correct']}/{v[c]['total']}" for c in chords]])
+    y=r.table(y,rows,[159,73,73,73,73,73],[23]*3,right=(1,2,3,4,5))
+    y=r.para(44,y+9,524,"The closer crop recovered one C. On E, two holds were called Em and two were rejected. The representative frame rejected one additional unsupported grip but recovered no target chords. We scored premarked holds, so this experiment does not establish whether either rule improves live transition timing.",size=10)
+    y=r.section(y+15,"Why we kept the website model")
+    y=r.para(44,y,524,"The closer crop reached 13/25. Our 80% goal required 20/25. It also accepted four of five unsupported grips, versus two for the website, and covered five chords instead of nine. We kept the nine-chord model and the correction step. A future study could record matched E and Em from the same new players, then label when each grip settles to measure false changes and delay separately.")
+    y=r.para(44,y+9,524,"We ran these last two evaluations on a local CPU using the exported weights. The "+linked("working Colab notebook",LAB)+" contains both reproducible comparisons. The reserve set stayed sealed.",size=9.6)
+    assert y<741
+
+
 def build_report(scores, evaluations, training, head=None, five=None, expanded=None, shapes=None, views=None, diversity=None):
     r = Report()
     w=524
@@ -1034,7 +1080,7 @@ def build_report(scores, evaluations, training, head=None, five=None, expanded=N
     r.photo(WORK/"frame-G.jpg",44,183,w,207,"Will holds a G major shape on an acoustic guitar.",(.65,.56))
     r.text(44,398,"Will’s G major recording. The fretting hand provides the visual input.",9,"Body","muted")
     y=r.section(441,"Problem and audience")
-    y=r.para(44,y,w,"We built Fret for guitarists who pause a video to work out which strings a player is pressing. Pick a chord to see its fingering and watch our classifier read a recorded hand. Upload your own clip to replay a passage, correct a label and export a chord sheet. We designed it for standard tuning, no capo and a clear view of the fretting hand.")
+    y=r.para(44,y,w,"We built Fret for guitarists who pause a video to work out which strings a player is pressing. Play a recorded performance and watch a chord sheet appear beside it. Upload your own clip to replay a passage, correct a label and export a chord sheet. We designed it for standard tuning, no capo and a clear view of the fretting hand.")
     y=r.section(y+19,"Summary")
     if head:
         first = evaluations[0]["decision"]
@@ -1074,6 +1120,8 @@ def build_report(scores, evaluations, training, head=None, five=None, expanded=N
         d=diversity["test"]["decision"]; t,o=d["primary"],d["controls"]; paired=views["test"]["decision"]["primary"]
         summary=(f"Our best five-chord candidate recognized {score_text(t['candidate_correct'],t['total'])} held grips from three new guitarists. The website got {t['website_correct']}/{t['total']} on the same grips. The candidate and website each guessed a target on {o['candidate_false_accepts']}/{o['total']} unsupported chords. "
                  f"A second candidate trained on two crop views got {paired['candidate_correct']}/{t['total']}. We needed {t['target']}/{t['total']} to release. "+expanded_action(diversity))
+    if diversity and FINAL_RESULTS.is_file():
+        summary=("At midterm, our nine-chord website recognized 15/27 held chords on known players. Training the five-chord model on six more guitarists produced 22/30 on one new group. In our last test, a closer crop moved that same model from 12/25 to 13/25. E and Em each stayed at 1/5. We kept the nine-chord website because it covers more shapes and made fewer false calls on unsupported grips.")
     y=r.para(44,y,w,summary)
     y+=16
     r.line(44,y,568)
@@ -1083,13 +1131,13 @@ def build_report(scores, evaluations, training, head=None, five=None, expanded=N
     assert y<744
 
     r.start("How a video becomes a chord sheet")
-    y=r.para(44,116,w,"In our live studio, a visitor picks a fingering and plays a recorded example. We mark the part of the image being read and update the model’s call as the video plays. In Transcribe, the visitor marks a region on their own video. The browser samples five RGB frames per second and pads each crop to 224 × 224 pixels. The classifier uses the picture alone.")
+    y=r.para(44,116,w,"On the Performance page, a 32-second Andy Guitar excerpt plays beside the predicted tab. The complete sheet becomes available at the end. This teaching source also supplied training examples. In Upload, a visitor marks the hand and nearby neck in their own video. The browser samples five RGB frames per second and pads each crop to 224 × 224 pixels. The classifier uses the picture alone.")
     r.photo(WORK/"region-D.jpg",44,y+16,335,140,"A box encloses the fretting hand and guitar neck in a D major recording.",(.52,.53))
     r.photo(WORK/"input-D.png",419,y+16,140,140,"The same selected region padded to a square without stretching the guitar neck.")
     r.text(44,y+163,"D major, with the selected hand region outlined",8.8,"Body","muted")
     r.text(419,y+163,"Padded classifier input",8.8,"Body","muted")
     y+=198
-    y=r.para(44,y,w,"The nine-chord website baseline combines an eight-chord MobileNetV2 with an F-specific route. Its maximum output score must reach 0.40 for a known chord. The timeline needs two matching known samples to accept a change and places the boundary at the first sample. An unknown result clears the chord immediately. Each chord links to a standard reference fingering and a playback time.")
+    y=r.para(44,y,w,"The nine-chord website baseline combines an eight-chord MobileNetV2 with an F-specific route. Its maximum output score must reach 0.40 for a known chord. The upload timeline needs two matching known samples to accept a change and places the boundary at the first sample. An unknown result clears the chord immediately. Each chord links to a standard reference fingering and a playback time.")
     y=r.section(y+17,"What the baselines established")
     y=r.table(y,[["Initial approach","Correct","Evaluation unit"],["Hand landmarks","5/63","Supplied images"],
                  ["Intensity features","46/63","Same supplied images"],["Intensity and edge density, 3-NN","48/63","Same supplied images"]],
@@ -1186,6 +1234,9 @@ def build_report(scores, evaluations, training, head=None, five=None, expanded=N
     if views:
         view_pages(r,views,diversity)
 
+    if diversity and FINAL_RESULTS.is_file():
+        final_comparisons(r)
+
     r.start("Team, milestones and reproducibility")
     y=r.section(124,"Project milestones")
     last_run = "Completed six original fits, two 18-epoch runs and the final linear head on Colab. Scored the two separate held-out cohorts." if head else "Completed six nine-chord and two ten-chord fits on Colab. Scored the frozen 60-hold test and recorded the demo."
@@ -1199,14 +1250,14 @@ def build_report(scores, evaluations, training, head=None, five=None, expanded=N
     if views:
         stage="Compared four five-chord studies covering data, supervision, matched cameras and paired crops. Each winner faced a different set of new players."
     if diversity:
-        stage="Ran 15 five-chord fits in five studies. The last two development winners shared one new test cohort."
+        stage="Compared five-chord fits, added players, tested two fixed-weight changes and kept the nine-chord website."
     y=r.table(y,[["When","Milestone"],["Through Nov 9","Built our image and geometry baselines, trained eight-chord classifiers and implemented upload and export."],["Nov 9–20","Added F, established the 27-hold benchmark and submitted our midterm on iterations 1–9."],["Dec 3",last_run],["Dec 4",stage],["Dec 6","In-person Demo Day, noon–5 p.m. All three of us present the working demo and slides."],["Dec 10","Final experiments and report, code, demonstration video and slides due on Gradescope."]],[99,425],[24,34,34,34,32,34,36])
     y=r.section(y+18,"Member duties")
     for name,email,role in TEAM:
         y=r.para(44,y,w,f"<b>{escape(name)}</b>   {escape(role)}.",size=10.3)+4
     y=r.section(y+12,"Supporting materials")
     y=r.para(44,y,w,"Our code and notebooks document the model, hardware, five original team clips and per-hold decisions. "+backup_summary(),size=9.8,leading=13.3)
-    y=r.para(44,y+9,w,"    /    ".join([linked('Project code',REPO),linked('Website',SITE),linked('Nine-chord Colab',TRAIN),linked('Ten-chord Colab',TEN_TRAIN),linked('Recorded-clip notebook',REPLAY)]),size=9.7)
+    y=r.para(44,y+9,w,"    /    ".join([linked('Project code',REPO),linked('Website',SITE),linked('Working Colab',LAB),linked('Recorded-clip notebook',REPLAY)]),size=9.7)
     if head:
         y=r.para(44,y+4,w,linked("Final source-balanced Colab",HEAD_TRAIN),size=9.7)
     y=r.section(y+16,"AI assistance")
@@ -1322,8 +1373,10 @@ def build_notes(evaluations, training, head=None, five=None, expanded=None, shap
         speakers[4]=("3:15–4:20","Sachith, then Amiel","One hold short",
             f"Sachith: We registered our last two models before scoring three new guitarists. Each played all five target chords twice, for {t['total']} holds, plus {o['total']} controls. The website got {t['website_correct']} of {t['total']}. The model trained with two crop views got {v['primary']['candidate_correct']}. The model trained with six more musicians got {t['candidate_correct']}, or {100*t['candidate_correct']/t['total']:.1f} percent. Amiel: That is {t['candidate_correct']-t['website_correct']} more correct holds than the website on the exact same recordings. It also guessed a named chord on {o['candidate_false_accepts']} unsupported holds, the same number as the website. We needed {t['target']} correct to reach 75 percent. We kept the nine-chord website model. You can see why that matters by trying the next clip yourself.",
             "Point to 22/30 and 23 required. If asked about 25/30, it forces one of the five names on every target and removes the model’s ability to abstain. The two candidates used the same new participants. Open Game with its answer hidden.")
+    if FINAL_RESULTS.is_file():
+        speakers=read(OUT/"final_demo_story.json")["speakers"]
     notes=("# Fret demo-day speaking guide\n\nSunday, December 6 is in person from noon to 5 p.m. All three of us attend and speak. We have a five-minute presentation and one minute for questions in the divisional slot. "
-           "Before our turn, open the local slides, [live studio]("+SITE+"/#live-studio), the G upload clip and the backup MP4. Check projector or Zoom audio. Our audience can participate without a guitar.\n")
+           "Before our turn, open the local slides, [Performance]("+SITE+"/), the G upload clip and the backup MP4. Check projector or Zoom audio. Our audience can participate without a guitar.\n")
     for timing,name,title,speech,cue in speakers:
         notes+=f"\n## {timing}  {name} — {title}\n\n{speech}\n\n*Presenter cue.* {cue}\n"
     notes+=("\n## Playback and course submission\n\n"+backup_summary()+" "
@@ -1333,6 +1386,7 @@ def build_notes(evaluations, training, head=None, five=None, expanded=None, shap
             "\n## Peer participation\n\nEach of us evaluates the other teams in the division, asks at least one question at another demo and completes the finalist award ballot. "
             "If a team tests people or scenes it did not train on, ask which predictions changed most. [Demo Day schedule]("+ED+"8536152) · [In-person attendance]("+ED+"8443624) · [How to explain iterations]("+ED+"8530234)\n")
     notes+="\n"+TEAM_QA
+    notes+=f"\n[Working notebook and final two comparisons]({LAB})\n"
     notes+=f"\n[Studio]({SITE}/#live-studio) · [Transcribe]({SITE}/#transcribe) · [Results]({SITE}/#project) · [Game]({SITE}/?take=take-05#challenge) · [Five-chord notebook]({FIVE_TRAIN})\n"
     if expanded:
         notes+=f"\n[Expanded training notebook]({expanded['notebook']})\n"
@@ -1342,7 +1396,9 @@ def build_notes(evaluations, training, head=None, five=None, expanded=None, shap
         notes+=f"\n[Paired-view training notebook]({views['notebook']}) · [Executed paired-view cell]({VIEWS_EXECUTED})\n"
     if diversity:
         notes+=f"\n[Six-guitarist training notebook]({DIVERSITY_NOTEBOOK}) · [Executed training]({DIVERSITY_EXECUTED}) · [Joint model evaluation]({JOINT_EXECUTED})\n"
-    (OUT/"Demo_speaking_guide.md").write_text(notes)
+    # The final studio edition has its own timed guide and embedded video cues.
+    if not FINAL_RESULTS.is_file():
+        (OUT/"Demo_speaking_guide.md").write_text(notes)
     (WORK/"speaking.json").write_text(json.dumps(speakers,ensure_ascii=False,indent=2))
     slide=dict(title="How the models did on new guitarists",subtitle="Each row compares models on the same sustained performances",
                first_candidate=first_score,first_website=first_control,second_candidate=next_score,second_website=next_control,

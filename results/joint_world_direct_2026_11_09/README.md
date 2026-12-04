@@ -1,9 +1,0 @@
-# Direct pretrained landmark-network probe — coverage gate passed
-
-No chord classifier was trained in this component experiment. The identical30 training holds from the failed Task probe produce30/30 finite, presence-qualified3D estimates,10/10 each for C/G/D and all four source groups. Median presence is.9952/.9947/.9916 by class; minimum across all30 is.9712. The declared>=6/10/class,>=3-source gate passes. The separate RTMPose-only finite-feature condition also supplies30/30; it is not substituted for the presence gate.
-
-This is consistent with an upstream Task palm-detection/crop-stage availability problem; it does not isolate every internal Task operation or establish true3D accuracy. Median2D disagreement between the two pretrained joint models is.0944 RTMPose palm lengths (maximum.3005); agreement is not ground truth. The direct network uses a supplied crop and differs from the complete Task preprocessing, so do not claim a controlled ablation of only a single internal calculator.
-
-The1.29-second probe total is not a warmed-up benchmark. Raw joint/source outputs stay under ignored scratch. `coverage.json` pins code, assets, input and ledger hashes. `runtime_assets.json` pins wheels, extracted official network, tensor schema and independently read input normalization. Only ai-edge-litert,ml_dtypes,backports.strenum were installed into a new task-local target; original environments were untouched. Two new normalization/output-schema unit checks pass alongside the three preceding probe checks. No validation,143-frame comparison, reserve, new user recording, camera or app-default change.
-
-Next: separately declared gated3D-only and2D+3D finger-relationship models. The probe does not measure chord recognition, pressure, physical contacts or string/fret assignments. Preserve the failed Task-route result alongside this passing diagnostic. See [pre-inference protocol](PROTOCOL.md) and [complete aggregate outcome](coverage.json).

@@ -1,9 +1,0 @@
-{
-  "models": {
-    "model6_joints": "54b511bc25739753d2247c439ffbfbba41926622614f007ca9b054f7a42ebf5b",
-    "model7_image": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc"
-  },
-  "new_instructor": "Good Guitarist",
-  "both_frozen_before_new_source_chord_inference": true,
-  "data_audit_sha256": "09620f444aa5670836bd042763ab9d302f29f2dc6342fe65c7331f399d3120f5"
-}

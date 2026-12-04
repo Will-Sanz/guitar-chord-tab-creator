@@ -1,6 +1,0 @@
-{
-  "valid_for_comparison": false,
-  "reason": "Second-instructor C interval156\u2013162s failed the independent label audit after this run was launched. It includes a hand-shape transition and A audio estimates. Do not interpret or select any model using this run.",
-  "action": "Retain as invalid data-preparation attempt; replace with explicit on-screen-labeled Tony Valley footage in a new protocol.",
-  "model_scores_not_used_to_select_replacement": true
-}

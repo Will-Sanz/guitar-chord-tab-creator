@@ -1,0 +1,280 @@
+{
+  "development": {
+    "original": {
+      "total": 31,
+      "correct": 16,
+      "other_total": 18,
+      "other_false_accepts": 11,
+      "per_chord": {
+        "C": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "D": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5
+        },
+        "E": {
+          "correct": 5,
+          "total": 8,
+          "recall": 0.625
+        },
+        "Em": {
+          "correct": 4,
+          "total": 7,
+          "recall": 0.5714285714285714
+        },
+        "G": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        }
+      }
+    },
+    "fingers_close_up": {
+      "total": 31,
+      "correct": 17,
+      "other_total": 18,
+      "other_false_accepts": 10,
+      "per_chord": {
+        "C": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "D": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5
+        },
+        "E": {
+          "correct": 5,
+          "total": 8,
+          "recall": 0.625
+        },
+        "Em": {
+          "correct": 4,
+          "total": 7,
+          "recall": 0.5714285714285714
+        },
+        "G": {
+          "correct": 2,
+          "total": 5,
+          "recall": 0.4
+        }
+      }
+    },
+    "stable_frame": {
+      "total": 31,
+      "correct": 16,
+      "other_total": 18,
+      "other_false_accepts": 9,
+      "per_chord": {
+        "C": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "D": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5
+        },
+        "E": {
+          "correct": 5,
+          "total": 8,
+          "recall": 0.625
+        },
+        "Em": {
+          "correct": 4,
+          "total": 7,
+          "recall": 0.5714285714285714
+        },
+        "G": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        }
+      }
+    },
+    "website": {
+      "total": 31,
+      "correct": 15,
+      "other_total": 18,
+      "other_false_accepts": 5,
+      "per_chord": {
+        "C": {
+          "correct": 2,
+          "total": 5,
+          "recall": 0.4
+        },
+        "D": {
+          "correct": 3,
+          "total": 6,
+          "recall": 0.5
+        },
+        "E": {
+          "correct": 4,
+          "total": 8,
+          "recall": 0.5
+        },
+        "Em": {
+          "correct": 4,
+          "total": 7,
+          "recall": 0.5714285714285714
+        },
+        "G": {
+          "correct": 2,
+          "total": 5,
+          "recall": 0.4
+        }
+      }
+    }
+  },
+  "fresh": {
+    "original": {
+      "total": 25,
+      "correct": 12,
+      "other_total": 5,
+      "other_false_accepts": 5,
+      "per_chord": {
+        "C": {
+          "correct": 2,
+          "total": 5,
+          "recall": 0.4
+        },
+        "D": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        },
+        "E": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "Em": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "G": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        }
+      }
+    },
+    "fingers_close_up": {
+      "total": 25,
+      "correct": 13,
+      "other_total": 5,
+      "other_false_accepts": 4,
+      "per_chord": {
+        "C": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "D": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        },
+        "E": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "Em": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "G": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        }
+      }
+    },
+    "stable_frame": {
+      "total": 25,
+      "correct": 12,
+      "other_total": 5,
+      "other_false_accepts": 4,
+      "per_chord": {
+        "C": {
+          "correct": 2,
+          "total": 5,
+          "recall": 0.4
+        },
+        "D": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        },
+        "E": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "Em": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "G": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        }
+      }
+    },
+    "website": {
+      "total": 25,
+      "correct": 11,
+      "other_total": 5,
+      "other_false_accepts": 2,
+      "per_chord": {
+        "C": {
+          "correct": 1,
+          "total": 5,
+          "recall": 0.2
+        },
+        "D": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "E": {
+          "correct": 3,
+          "total": 5,
+          "recall": 0.6
+        },
+        "Em": {
+          "correct": 0,
+          "total": 5,
+          "recall": 0.0
+        },
+        "G": {
+          "correct": 4,
+          "total": 5,
+          "recall": 0.8
+        }
+      }
+    }
+  },
+  "nominated_on_development": "fingers_close_up",
+  "model_sha256": "43dd427117867e207be3fe4c50f8d7e9d510338e839aff1413b8293f90f86a8a",
+  "fresh_guitarists": 10,
+  "chords": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ]
+}

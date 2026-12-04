@@ -1,7 +1,0 @@
-{
-  "unchanged_files": 25221,
-  "critical_hashes_match": true,
-  "no_assignment_execution": true,
-  "original_environments_modified": false,
-  "task_runtime_target_only": "scratch/joint_world_direct_20261109/deps"
-}

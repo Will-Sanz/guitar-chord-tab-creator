@@ -22,7 +22,7 @@ for (const name of ['model.json', 'studio-model.json']) {
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist/runtime', { recursive: true });
 for (const name of staticFiles) await copyFile(`web/${name}`, `dist/${name}`);
-await cp('web/demo-media', 'dist/demo-media', {recursive:true, filter: src => !/performance-grip\.(jpg|mp4)$/.test(src)});
+await cp('web/demo-media', 'dist/demo-media', { recursive: true });
 for (const name of ['ort-wasm-simd-threaded.wasm', 'ort-wasm-simd-threaded.mjs']) await copyFile(`node_modules/onnxruntime-web/dist/${name}`, `dist/runtime/${name}`);
 await copyFile('node_modules/onnxruntime-web/dist/ort.wasm.min.js', 'dist/runtime/ort.wasm.min.js');
 await copyFile('web/ONNXRUNTIME-LICENSE', 'dist/runtime/LICENSE');

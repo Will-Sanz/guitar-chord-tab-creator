@@ -1,7 +1,0 @@
-{
-  "code_commit": "b4968ab616a99f989f4026708f000759ce1347b9",
-  "plan_sha256": "64c1381a81b8110e0b4d0c666f5900d3c30de095361f524e768222628b5532e3",
-  "rgb_backbone_sha256": "b03531047ffacf1e2488318dcd2aba1126cde36e3bfe1aa5cb07700aeeee9889",
-  "pose_checkpoint_sha256": "80b0f924dbc1476685a0614348e4a3e9bfb0dc5687019a67c5d6adb92af03c7a",
-  "external_inputs_encoded_yet": false
-}

@@ -1,5 +1,0 @@
-{
-  "before_any_chord_model_inference": true,
-  "reason": "Exact-input review found finger releases/camera-time boundary changes in one-second C/D/Em/Dm candidates. Narrow every class uniformly to0.2second reviewed moments, retain first receipt and review all final images.",
-  "limitation": "Highly correlated shape-moment check; no claim of independent held performances or transition timing."
-}

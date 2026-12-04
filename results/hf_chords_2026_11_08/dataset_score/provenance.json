@@ -1,8 +1,0 @@
-{
-  "fit": "results/hf_chords_2026_11_08/fit",
-  "split": "test",
-  "external": "None",
-  "manifest_sha256": "417a68e1c6002f2ccb8976ad881e65697b9e1d5688ec6e7f9ccd919d1c057509",
-  "inputs_sha256": "09ccffaa429f42dc15ea2d74df36402e5f01e597a688d83a99f13be6dd1972f4",
-  "note": "Exploratory exposed development; person/source independence of Hugging Face collection is unresolved."
-}

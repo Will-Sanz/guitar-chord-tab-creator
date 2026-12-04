@@ -1,7 +1,0 @@
-{
-  "seconds": 379.502268075943,
-  "checkpoints": {
-    "frozen.pt": "181622289c63c9c413194d9c9537600c63c8ce3b375c34adc1b70c40a144e398",
-    "finetuned.pt": "b898b4c6b4d397209bd6e4926349b2aad1d3b2885a32676bc205ed8401e61c10"
-  }
-}

@@ -1,8 +1,0 @@
-{
-  "old_code_sha256": "9984b1f9b60d9262e18c0b8cae0becdf883f37ab1ad4e6da198c2342b4e1d336",
-  "new_code_sha256": "39d6f5eac37b343c3fa7bffed1e21dd5cbc88ed4fd9ac083438b605bda3ab9d2",
-  "pose_sha256_unchanged": "b2044eb50298dddade68719844bf560fb0fa073937e0edcf34431d213e7d4bd3",
-  "reason": "The initial all-five-wrist/MCP peak>=.15 rule left fewer than three usable training classes. Spatial peak mass is not supervised visibility probability. Availability now requires an actual detected hand field and a nondegenerate estimated pose; uncalibrated peak strengths do not drop it. Downstream confidence and G/D validation preservation still gate every C change. No model weights or training targets changed.",
-  "stage": "After training-only feature coverage check, before fitting any chord head or inspecting new143-frame scores.",
-  "test_scores_used": false
-}
