@@ -3,7 +3,8 @@ import { mkdir, copyFile, cp, readFile, writeFile, rm } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
 const staticFiles = new Set(['index.html', 'research.html', 'research-history.html', 'style.css', 'showcase.js',
-  'challenge.js', 'study.json', 'performance.js', 'performance.css', 'fret-process.js', 'fret-process.css', 'browser-core.mjs']);
+  'challenge.js', 'study.json', 'performance.js', 'performance.css', 'fret-process.js', 'fret-process.css', 'browser-core.mjs',
+  'studio-shell.css', 'studio-activities.css', 'studio-research.css', 'studio-room.webp']);
 for (const name of ['model.json', 'studio-model.json']) {
   let descriptor;
   try { descriptor = await readFile(`web/${name}`, 'utf8'); }
