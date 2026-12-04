@@ -53,6 +53,38 @@ def timestamp(seconds):
     return f"00:{millis // 60000:02d}:{millis // 1000 % 60:02d}.{millis % 1000:03d}"
 
 
+def studio_e_recording():
+    license_record = ROOT / "results/nine_goal_2026_11_11/licensed_expanded_sources.json"
+    record = json.loads(license_record.read_text())["andy7"]
+    if not record["license"].startswith("Creative Commons Attribution") or ["E", 88] not in record["holds"]:
+        raise ValueError("The source receipt must identify both the license and the E-major hold.")
+    source = ROOT / "scratch/nine_goal_20261111/andy7.mp4"
+    movie, poster, captions = (OUT / ("studio-e." + extension) for extension in ("mp4", "jpg", "vtt"))
+    # The shipped excerpt is enough to rebuild the website without the full lesson.
+    if source.is_file():
+        if sha256(source) != record["video_sha256"]:
+            raise ValueError("The lesson differs from the credited source.")
+        ffmpeg(["-ss", 88, "-i", source, "-t", 2, "-map", "0:v:0", "-an", "-map_metadata", -1,
+                "-vf", "crop=752:424:522:35,scale=960:540,setsar=1,format=yuv420p",
+                "-c:v", "libx264", "-crf", 19, "-preset", "medium", "-movflags", "+faststart", movie])
+    if not movie.is_file():
+        raise FileNotFoundError("Restore the shipped studio-e.mp4 or supply the credited lesson.")
+    read_frame(movie, .7).save(poster, quality=91, optimize=True, progressive=True)
+    captions.write_text("WEBVTT\n\n00:00:00.000 --> 00:00:02.000\n[Silent close-up of a guitarist holding E major.]\n")
+    return {
+        "id": "studio-e", "title": "E major · Andy Guitar", "truth": "E", "durationSec": 2.0,
+        "video": "/demo-media/studio-e.mp4", "poster": "/demo-media/studio-e.jpg",
+        "captions": "/demo-media/studio-e.vtt", "fingering": "0 2 2 1 0 0",
+        "roi": [.225, .12, .985, .995], "sourceStartSeconds": 88, "sourceEndSeconds": 90,
+        "description": "Silent close-up of an E-major shape. The dots beside the recording show standard fingering.",
+        "credit": f"Teaching clip from our training footage. {record['title']} by {record['creator']}. Cropped and muted (1:28–1:30). Creative Commons Attribution.",
+        "sources": [{"label": "Original video", "url": record["url"] + "&t=88s"},
+                    {"label": "License information", "url": "https://support.google.com/youtube/answer/2797468?hl=en"}],
+        "purpose": "Teaching example from a training source. Excluded from evaluation.",
+        "sourceSha256": record["video_sha256"], "mediaSha256": sha256(movie)
+    }
+
+
 def main():
     samples = recorded_predictions()
     source_records = {(item["chord"], int(item["strum"])): item
@@ -72,6 +104,7 @@ def main():
             "aggregation": "Time-average the original-frame class probabilities, then apply the 0.40 threshold."
         },
         "clips": [],
+        "studioClips": [studio_e_recording()],
         "hero": "/demo-media/hero.jpg",
         "contactSheet": "/demo-media/contact-sheet.jpg"
     }

@@ -6,7 +6,19 @@
 <main class="research-led wrap">
   <p class="eyebrow accent">The research · Group 26</p><h1>Reading the<br><em>fretting hand.</em></h1>
   <p class="lede">A beginner watching a guitar video can hear the chord change and still miss what the fingers did. Fret turns a marked region of the video into a timed, editable chord sheet.</p>
-  <section id="evidence"><h2>What the model recognized</h2><div id="study-score" class="research-score">Loading the measured result…</div><details id="test-breakdown" hidden><summary>Full-test breakdown by chord</summary></details>
+  <section id="five-chord-study"><h2>Can we do better with five chords?</h2>
+    <p>We tried C, D, E, E minor and G. In Colab, we compared two ways of cropping the frame and two ways of handling brightness, keeping the same MobileNetV2 and training examples. Cropping around the guitar nut and first frets and subtracting each image’s own mean gave us the best development result, 4/10 holds.</p>
+    <table><caption>Correct calls on 30 fresh holds from three guitarists</caption><thead><tr><th scope="col">Played</th><th scope="col">Website</th><th scope="col">Five-chord model</th></tr></thead><tbody>
+      <tr><th scope="row">C</th><td>4 / 6</td><td>4 / 6</td></tr>
+      <tr><th scope="row">D</th><td>1 / 6</td><td>4 / 6</td></tr>
+      <tr><th scope="row">E</th><td>4 / 6</td><td>3 / 6</td></tr>
+      <tr><th scope="row">Em</th><td>2 / 6</td><td>2 / 6</td></tr>
+      <tr><th scope="row">G</th><td>5 / 6</td><td>5 / 6</td></tr>
+      <tr><th scope="row">Total</th><td>16 / 30 (53.3%)</td><td>18 / 30 (60%)</td></tr>
+    </tbody></table>
+    <p>The new model also put five of nine unsupported chords into one of its five classes. The website did that zero times on the same controls. We set a release target of 23/30 and kept the website model. <a href="https://colab.research.google.com/drive/1IkoLDvAqlWVu6gqHzhbcTXyWyu_4mjPS">See the Colab study</a>.</p>
+  </section>
+  <section id="evidence"><h2>What the model recognized in the wider test</h2><div id="study-score" class="research-score">Loading the measured result…</div><details id="test-breakdown" hidden><summary>Full-test breakdown by chord</summary></details>
     <p>We sample multiple frames from the same sustained chord, average their probabilities and score that performance once. An unknown prediction counts as a miss on a labeled hold. The public quiz uses five separately recorded examples from one team member.</p></section>
   <section><h2>Three final training experiments</h2><p>All six runs used a hosted Colab T4 GPU. Both validation guitarists were held out of every fit in this comparison. The original nine chords appeared once per performer.</p>
     <table><caption>Validation on 18 holds from two guitarists</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Correct</th><th scope="col">Macro F1</th></tr></thead><tbody>

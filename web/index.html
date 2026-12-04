@@ -3,51 +3,52 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#171a18">
-  <meta name="description" content="Guess the guitar chord, compare your ear and eye with a vision model, and turn a recording into a playable chord sheet.">
+  <meta name="description" content="Learn a guitar chord, watch a vision model read it live, and turn your own recording into a chord sheet.">
   <title>Fret Lab · Guitar chord recognition</title>
   <link rel="preload" href="/type/BarlowCondensed-Bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script><script src="/challenge.js" defer></script>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script><script src="/showcase.js" defer></script><script src="/challenge.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#challenge">Skip to the chord challenge</a>
+<a class="skip" href="#live-studio">Skip to the live demo</a>
 <header class="mast"><div class="wrap mast-inner">
   <a class="wordmark" href="#top" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
-  <nav aria-label="Main"><a href="#challenge">Play</a><a href="#transcribe">Transcribe</a><a href="#project">The project</a></nav>
+  <nav aria-label="Main"><a href="#live-studio">Demo</a><a href="#transcribe">Transcribe</a><a href="#project">Results</a><a href="#challenge">Game</a></nav>
   <span class="course">Penn · CIS 5810</span>
 </div></header>
 <main id="top">
-  <section class="hero" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-      <div class="hero-copy"><p class="eyebrow"><span class="line"></span> Guitar chord recognition</p>
-        <h1 id="hero-title">Beat the<br><em>model.</em></h1>
-        <p class="lede">A guitarist plays one chord. You get the picture and the sound. Our model gets just the fretting hand.</p>
-        <div class="hero-links"><a class="button primary" href="#challenge"><span class="play-icon" aria-hidden="true"></span>Play the challenge</a><a class="textlink" href="#transcribe">Try your own video</a></div>
+  <section class="hero live-studio" id="live-studio" aria-labelledby="hero-title" tabindex="-1">
+    <div class="wrap live-wrap">
+      <div class="live-intro">
+        <div><p class="eyebrow">Guitar chord recognition</p><h1 id="hero-title">Watch it <em>read a chord.</em></h1></div>
+        <p>Pick a chord to see how to play it. Then roll the clip and watch our model make its own call.</p>
       </div>
-      <figure class="hero-figure"><img src="/demo-media/hero.jpg" alt="A close view of a guitarist pressing the strings near the headstock of an acoustic guitar." width="1200" height="675" fetchpriority="high">
-        <div class="field-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-        <figcaption><span>Camera study</span><span>Fretting hand</span></figcaption>
-      </figure>
-    </div>
-  </section>
-  <section class="challenge band" id="challenge" aria-labelledby="challenge-title">
-    <div class="wrap"><div class="section-heading"><div><p class="eyebrow accent">Audience challenge</p><h2 id="challenge-title">Name that chord.</h2></div>
-      <p class="section-blurb">Play a take, choose a chord, and reveal the model’s call. You can play with sound or use the fingering clue.</p></div>
-      <div class="challenge-grid">
-        <div class="stage"><div class="stage-head"><span id="take-name">Recording</span><button type="button" class="tiny" id="roi-toggle" aria-pressed="false">Show hand crop</button></div>
-          <div class="take-screen"><video id="quiz-video" controls playsinline preload="metadata" poster="/demo-media/take-05.jpg" aria-label="Selected guitarist recording"></video><div class="crop-overlay" hidden id="quiz-crop" aria-hidden="true"><span>Model input</span></div></div>
-          <div class="stage-foot"><strong>Choose a take</strong><div class="take-buttons" id="take-buttons" role="group" aria-label="Choose a recording"></div></div>
+      <div class="studio">
+        <aside class="studio-controls" aria-label="Chord fingering">
+          <p class="eyebrow" id="pick-label">Choose a chord</p>
+          <div id="live-chords" role="group" aria-labelledby="pick-label">
+            <button type="button" data-chord="C" aria-pressed="false" disabled>C</button>
+            <button type="button" data-chord="D" aria-pressed="false" disabled>D</button>
+            <button type="button" data-chord="E" aria-pressed="true" disabled>E</button>
+            <button type="button" data-chord="Em" aria-pressed="false" disabled>Em</button>
+            <button type="button" data-chord="G" aria-pressed="false" disabled>G</button>
+          </div>
+          <div class="studio-shape"><h2 id="live-shape-name">Fretboard</h2><div id="live-shape"></div><p id="live-shape-text"></p></div>
+          <details class="studio-input"><summary>See the crop the model reads</summary><canvas id="live-crop" width="224" height="224" role="img" aria-label="The selected portion of the most recent video frame analyzed by the model"></canvas></details>
+        </aside>
+        <div class="studio-player">
+          <div class="studio-bar"><strong id="live-clip-title">Recorded example</strong><button type="button" class="button primary" id="live-toggle" aria-controls="live-video" disabled>Play clip</button></div>
+          <div class="studio-screen">
+            <video id="live-video" controls playsinline preload="metadata" width="960" height="540" poster="/demo-media/studio-e.jpg" aria-label="Recorded guitarist example"></video>
+            <div id="live-surface" aria-hidden="true"><div id="live-region" hidden><span>Model input</span></div></div>
+            <div class="studio-call" aria-label="Model prediction"><span>Model predicts</span><strong id="live-call">—</strong><span id="live-time"></span></div>
+          </div>
+          <div class="studio-actions">
+            <button class="tiny" type="button" id="live-select-region" disabled>Use suggested region</button>
+            <p id="live-status" role="status">Loading the studio…</p>
+          </div>
+          <p class="studio-credit" id="live-credit" hidden></p>
         </div>
-        <div class="guess-panel"><p class="eyebrow muted">Your turn</p><h3>Which chord?</h3><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
-          <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
-          <button type="button" id="reveal" class="button primary" disabled>Reveal the answer</button>
-          <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Loading five team recordings…</p>
-        </div>
       </div>
-      <div id="quiz-result" hidden><div class="reveal-head"><h3>How did you do?</h3><button type="button" class="button dark" id="next-take">Next take</button></div>
-        <div class="comparison" id="quiz-cards"></div>
-        <details class="frame-details"><summary>Inspect the model’s frame-by-frame calls</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
-      </div>
-      <div class="scorebar"><span id="scoreboard" aria-live="polite">0 of 5 takes revealed</span><button class="tiny" type="button" id="restart" disabled>Restart challenge</button></div>
     </div>
   </section>
   <section class="workbench band" id="transcribe" aria-labelledby="transcribe-title"><div class="wrap">
@@ -69,9 +70,30 @@ E |---------|</pre><p class="fine">High e at the top · x marks a muted string</
   <section class="project band" id="project" aria-labelledby="project-title"><div class="wrap">
     <div class="section-heading"><div><p class="eyebrow accent">Inside the project</p><h2 id="project-title">What the camera learns.</h2></div><p class="section-blurb">A single chord can look different across guitarists, guitars and camera angles. We count each held chord once when we evaluate a model.</p></div>
     <div class="project-grid"><article><h3>From fingers to tabs</h3><ol class="pipeline"><li>Crop the hand and nearby frets.</li><li>Classify RGB frames with MobileNetV2.</li><li>Group consecutive predictions and display a reference fingering.</li></ol><p class="fine">Website chord vocabulary</p><p id="vocabulary">Loading model…</p></article>
-      <article class="study-card"><h3>Measured on real holds</h3><div id="study-score" aria-live="polite">Loading the study results…</div><a class="textlink" href="/research.html">Read the experiments and limitations</a></article>
+      <article class="study-card"><h3>Measured on real holds</h3><div id="study-score" aria-live="polite">Loading the study results…</div><a class="textlink" href="/research.html#five-chord-study">See the five-chord test and earlier experiments</a></article>
     </div>
   </div></section>
+  <section class="challenge band" id="challenge" aria-labelledby="challenge-title">
+    <div class="wrap"><div class="section-heading"><div><p class="eyebrow accent">Audience challenge</p><h2 id="challenge-title">Name that chord.</h2></div>
+      <p class="section-blurb">Play a take, choose a chord, and reveal the model’s call. You can play with sound or use the fingering clue.</p></div>
+      <div class="challenge-grid">
+        <div class="stage"><div class="stage-head"><span id="take-name">Recording</span><button type="button" class="tiny" id="roi-toggle" aria-pressed="false">Show hand crop</button></div>
+          <div class="take-screen"><video id="quiz-video" controls playsinline preload="metadata" poster="/demo-media/take-05.jpg" aria-label="Selected guitarist recording"></video><div class="crop-overlay" hidden id="quiz-crop" aria-hidden="true"><span>Model input</span></div></div>
+          <div class="stage-foot"><strong>Choose a take</strong><div class="take-buttons" id="take-buttons" role="group" aria-label="Choose a recording"></div></div>
+        </div>
+        <div class="guess-panel"><p class="eyebrow muted">Your turn</p><h3>Which chord?</h3><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
+          <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
+          <button type="button" id="reveal" class="button primary" disabled>Reveal the answer</button>
+          <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Loading five team recordings…</p>
+        </div>
+      </div>
+      <div id="quiz-result" hidden><div class="reveal-head"><h3>How did you do?</h3><button type="button" class="button dark" id="next-take">Next take</button></div>
+        <div class="comparison" id="quiz-cards"></div>
+        <details class="frame-details"><summary>Inspect the model’s frame-by-frame calls</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
+      </div>
+      <div class="scorebar"><span id="scoreboard" aria-live="polite">0 of 5 takes revealed</span><button class="tiny" type="button" id="restart" disabled>Restart challenge</button></div>
+    </div>
+  </section>
 </main>
 <footer><div class="wrap"><span class="wordmark">Fret<span class="lab">Lab</span></span><p>Group 26 · Penn Computer Vision</p><a href="https://github.com/Will-Sanz/guitar-chord-tab-creator">Project code</a></div></footer>
 </body></html>

@@ -363,5 +363,40 @@
     }
   ],
   "hero": "/demo-media/hero.jpg",
-  "contactSheet": "/demo-media/contact-sheet.jpg"
+  "contactSheet": "/demo-media/contact-sheet.jpg",
+  "studioClips": [
+    {
+      "id": "studio-e",
+      "title": "E major · Andy Guitar",
+      "truth": "E",
+      "durationSec": 2.0,
+      "video": "/demo-media/studio-e.mp4",
+      "poster": "/demo-media/studio-e.jpg",
+      "captions": "/demo-media/studio-e.vtt",
+      "fingering": "0 2 2 1 0 0",
+      "roi": [
+        0.225,
+        0.12,
+        0.985,
+        0.995
+      ],
+      "sourceStartSeconds": 88,
+      "sourceEndSeconds": 90,
+      "description": "Silent close-up of an E-major shape. The dots beside the recording show standard fingering.",
+      "credit": "Teaching clip from our training footage. First 7 Chords To Learn on Guitar by Andy Guitar. Cropped and muted (1:28–1:30). Creative Commons Attribution.",
+      "sources": [
+        {
+          "label": "Original video",
+          "url": "https://www.youtube.com/watch?v=R_qmvyUDvEc&t=88s"
+        },
+        {
+          "label": "License information",
+          "url": "https://support.google.com/youtube/answer/2797468?hl=en"
+        }
+      ],
+      "purpose": "Teaching example from a training source. Excluded from evaluation.",
+      "sourceSha256": "3449e54dcd8862ef4f481696ea00fda60e8d22f638c77d03a0855baa9958b58c",
+      "mediaSha256": "6769d1965f04dbda28b2c12198563d2524176875e433fbbe77027b59816a3684"
+    }
+  ]
 }
