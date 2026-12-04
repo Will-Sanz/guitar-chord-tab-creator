@@ -8,7 +8,7 @@ Fret turns a marked region of a guitar video into a timed, editable chord sheet.
 
 | File | Use |
 | --- | --- |
-| [Group26_Final_Project_Report.pdf](Group26_Final_Project_Report.pdf) | Project report with the pipeline, baselines, three post-midterm iterations, evaluation, team duties and lessons. |
+| [Group26_Final_Project_Report.pdf](Group26_Final_Project_Report.pdf) | Project report with the pipeline, baselines, three nine-chord iterations, two ten-chord fits, full-test results, team duties and lessons. |
 | [Group26_Demo_Slides.pdf](Group26_Demo_Slides.pdf) | Six offline slides with the audience challenge. The team can edit the [Penn slide deck](https://docs.google.com/presentation/d/1poE-uiTf-Ahvz2PAj8fpUQmRnvq1_5GNuCnnWiKVVOA/edit). |
 | [Fret_Demo_Backup.mp4](Fret_Demo_Backup.mp4) | An 84-second narrated walkthrough with original guitar audio and an embedded caption track. |
 | [Fret_Demo_Captions.vtt](Fret_Demo_Captions.vtt) and [Fret_Demo_Transcript.txt](Fret_Demo_Transcript.txt) | Captions and a plain-text version of the narration. |
@@ -39,6 +39,18 @@ npm run build
 
 Six completed MobileNetV2 fits ran on hosted Colab T4 GPUs. The website reference recognized 5/18 holds on the two-player development set and 15/27 on the older development benchmark. The staged recipe recognized 4/18 under two seeds. The report describes these experiments and their limitations. [Executed training notebook](https://colab.research.google.com/drive/17OUYlINu-ipzFdKPW9vPh4FjIqCKGA5z) · [Recorded-clip notebook](https://colab.research.google.com/drive/1JYsV2WlCwC1_mbaeGSAVNpDY5ZiugMau)
 
-The ten-chord extension adds B minor. It starts from the project's guitar-trained MobileNetV2 and compares two training recipes on 21 development holds. The expanded package includes 1,041 published training images from Anand, Menta and Cortez and training-split B minor photographs from dduka. The new full test contains 60 separate holds, two of each chord from each of three additional guitarists. The benchmark counts one decision per hold. Its 75% threshold is 45 correct. At packaging time the new Colab run awaited authorization and the independent score was pending. [Ten-chord Colab notebook](https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB) · [Published five-chord study](https://hackmd.io/1B1YNwtLSUOeyzHfWY8yQw) · [Fretboard training images](https://www.kaggle.com/datasets/jasraj312/guitar-chords-fretboard-crop-dataset-5-classes) · [B minor source](https://huggingface.co/datasets/dduka/guitar-chords)
+To add B minor, we trained the same MobileNetV2 for two more 18-epoch runs on a hosted Colab T4. Starting from our earlier guitar-trained weights recognized 7/21 development holds. Adding published fretboard photos recognized 6/21. Each fit selected epoch three. The first recipe advanced under the registered selection rule. The expanded training package includes 1,041 images from Anand, Menta and Cortez and 34 B minor photographs from dduka. [Ten-chord Colab notebook](https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB) · [Published study](https://hackmd.io/1B1YNwtLSUOeyzHfWY8yQw) · [Fretboard images](https://www.kaggle.com/datasets/jasraj312/guitar-chords-fretboard-crop-dataset-5-classes) · [B minor source](https://huggingface.co/datasets/dduka/guitar-chords)
+
+The full test used three additional instructors who each formed every chord twice. Each hold counted once, including unknown predictions.
+
+| Frozen test | Ten-chord candidate | Existing website | Correct holds needed for 75% |
+| --- | ---: | ---: | ---: |
+| Original nine chords | 13/54 (24.1%) | 18/54 (33.3%) | 41/54 |
+| B minor | 2/6 | 0/6 | Included in the ten-chord result |
+| All ten chords | **15/60 (25.0%)** | **18/60 (30.0%)** | **45/60** |
+
+The candidate gained two B minor holds and lost five correct calls on the original nine. The website keeps its nine-chord model. These 60 holds have now been scored. A separate confirmation cohort reserves 30 holds from three further instructors, one hold per chord from each. It would take 23/30 to reach 75% there. The current report contains results from the first cohort. [Full-test predictions](https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_test_2026_12_03) · [Separate confirmation protocol](https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_confirmation_2026_12_03)
 
 The code archive contains the training recipes, selection rule, full-test recording IDs, camera regions and checksums in `colab/` and `results/`. The team keeps source lesson footage and evaluation pixels private. The hosted training notebook uses only train and development images. The private project history preserves earlier checkpoints and detailed results. [Project repository](https://github.com/Will-Sanz/guitar-chord-tab-creator) · [Penn training folder](https://drive.google.com/drive/folders/1ydHsjrZUvPa-CQIztyYW2laQOkzUOVWu)
+
+To rebuild the report and presenter notes from the saved score files, run `python3 deliverables/build_report.py` from the repository root with Pillow, ReportLab, pypdf and FFmpeg installed. A scored second cohort can be included with `--confirmation results/award_confirmation_2026_12_03`. Then run `node deliverables/build_slides.mjs` in the Codex document runtime to regenerate the offline slide PDF and editable presentation source.

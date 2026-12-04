@@ -1,5 +1,89 @@
 {
-  "score": "15 / 27",
-  "measure": "correct holds on the midterm development benchmark",
-  "context": "The deployed model also recognized 5 of 18 holds from two validation guitarists. The earlier staged-training model recognized 4 of 18. The five audience takes illustrate decisions and are separate from these scores."
+  "score": "18 / 60",
+  "measure": "correct holds for the live model on the independent ten-chord test",
+  "context": "Three guitarists each played ten chords twice. The ten-chord candidate recognized 15/60, including two B minor holds. The target was 45/60.",
+  "chords": {
+    "G": [
+      4,
+      6
+    ],
+    "C": [
+      3,
+      6
+    ],
+    "D": [
+      2,
+      6
+    ],
+    "A": [
+      2,
+      6
+    ],
+    "E": [
+      2,
+      6
+    ],
+    "Em": [
+      1,
+      6
+    ],
+    "Am": [
+      2,
+      6
+    ],
+    "Dm": [
+      2,
+      6
+    ],
+    "F": [
+      0,
+      6
+    ],
+    "Bm": [
+      0,
+      6
+    ]
+  },
+  "challengerChords": {
+    "G": [
+      1,
+      6
+    ],
+    "C": [
+      3,
+      6
+    ],
+    "D": [
+      0,
+      6
+    ],
+    "A": [
+      1,
+      6
+    ],
+    "E": [
+      1,
+      6
+    ],
+    "Em": [
+      1,
+      6
+    ],
+    "Am": [
+      1,
+      6
+    ],
+    "Dm": [
+      2,
+      6
+    ],
+    "F": [
+      3,
+      6
+    ],
+    "Bm": [
+      2,
+      6
+    ]
+  }
 }

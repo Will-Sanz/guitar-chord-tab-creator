@@ -1,0 +1,360 @@
+{
+  "expanded_package_sha256": "c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+  "test_npy_sha256": "207fe7e5977c54e3009ab6b3791cff5ce66aa719b11891604b9a712b3e85df2f",
+  "training_package_images": 2608,
+  "compared_images": 2928,
+  "first_test_images": 300,
+  "first_fields_sha256": "c1451eaa8e3d6df15ffeb6e191a284acbf41794e350f68279b373c7239074cb8",
+  "package_by_split": {
+    "train": 2281,
+    "validation": 192,
+    "historical": 135,
+    "first_60": 300,
+    "supplemental_development": 20
+  },
+  "test_images": 150,
+  "pair_count": 439200,
+  "same_decoded_rgb": 0,
+  "same_horizontally_flipped_rgb": 0,
+  "declared_source_intersections": [],
+  "declared_player_intersections": [],
+  "screen": "Remove the uniform project padding. Compare 63-bit DCT perceptual hashes and 64-bit gradient hashes on every test/archive pair in both orientations. Screen dct<=8, gradient<=5, or dct<=14 and gradient<=9. For each of 30 center frames and its reflection, also compare ORB local features against retrieved neighbors, with affine RANSAC and a 3-pixel tolerance.",
+  "minimum_phash_hamming": 14,
+  "minimum_gradient_hamming": 11,
+  "global_hash_flag_frame_pairs_including_orientation": 0,
+  "local_geometry_flag_rule": "At least ten inliers, at least 45% of ratio-filtered matches, spanning 6% of each normalized image.",
+  "local_geometry_flags": [],
+  "limitation": "The tests can find identical images and many visually similar crops. Unknown people in the two public image pools may still appear in multiple sources.",
+  "supplemental_development_images": 20,
+  "supplemental_fields_sha256": "8f2bf5301db198cee6e9a844b89918ea11d1af936595dc156a1cdd3367eb79a9",
+  "legacy_package_images_covered_by_expanded": 1381,
+  "checked_at_utc": "2026-12-04T01:48:20.303965+00:00",
+  "comparison_sources": {
+    "expanded_training": "fret-ten-training.zip",
+    "previous_60_holds": "award_test_2026_12_03",
+    "additional_development": "supplemental_development Bm, Jared and YB",
+    "training_archive_source_ids": 1268,
+    "training_archive_declared_player_ids": 22
+  },
+  "new_channel_ids": {
+    "UCg3Z08idemId6vMEODhA8Bg": "Michael Hernandez",
+    "UCeH_D2ygm8b1jm1lLbEbDzg": "Richard Herrejón",
+    "UCZviKjIaKxi-qDfyRpcD_2w": "Piku Attri"
+  },
+  "new_recording_ids": [
+    "zT7Rak_cHgY",
+    "UzvuN6oeY_U",
+    "dJU9Hp-B6aY",
+    "rTMN8rCBWkw",
+    "PsLekyPMBqY"
+  ],
+  "comparison_coverage": "All 1,381 originally prepared Colab input images have byte-identical members in the expanded archive.",
+  "orientation_pairs": 878400,
+  "manual_review": {
+    "global_hash_candidate_pairs": 15,
+    "local_feature_candidate_pairs": 16,
+    "outcome": "All 31 presented pairs show distinct guitars, hands, recording conditions or camera viewpoints. No duplicate capture identified.",
+    "global_neighbors": [
+      {
+        "confirmation_row": 99,
+        "comparison_row": 604,
+        "confirmation_hold": "confirmation_dJU9Hp-B6aY_Bm",
+        "comparison_source": "youtube_oY8i39b14SE",
+        "orientation": "original",
+        "perceptual_hamming": 14,
+        "gradient_hamming": 13
+      },
+      {
+        "confirmation_row": 54,
+        "comparison_row": 1702,
+        "confirmation_hold": "confirmation_UzvuN6oeY_U_C",
+        "comparison_source": "training_data/train/C/C_trainn_501.jpg",
+        "orientation": "original",
+        "perceptual_hamming": 16,
+        "gradient_hamming": 17
+      },
+      {
+        "confirmation_row": 24,
+        "comparison_row": 1368,
+        "confirmation_hold": "confirmation_zT7Rak_cHgY_G",
+        "comparison_source": "nutrition",
+        "orientation": "original",
+        "perceptual_hamming": 16,
+        "gradient_hamming": 18
+      },
+      {
+        "confirmation_row": 32,
+        "comparison_row": 316,
+        "confirmation_hold": "confirmation_zT7Rak_cHgY_Dm",
+        "comparison_source": "9",
+        "orientation": "mirror",
+        "perceptual_hamming": 20,
+        "gradient_hamming": 14
+      },
+      {
+        "confirmation_row": 78,
+        "comparison_row": 2608,
+        "confirmation_hold": "confirmation_UzvuN6oeY_U_A",
+        "comparison_source": "K9W369plz3w",
+        "orientation": "original",
+        "perceptual_hamming": 20,
+        "gradient_hamming": 14
+      },
+      {
+        "confirmation_row": 40,
+        "comparison_row": 1063,
+        "confirmation_hold": "confirmation_zT7Rak_cHgY_Am",
+        "comparison_source": "ECgPAAp3iho",
+        "orientation": "original",
+        "perceptual_hamming": 16,
+        "gradient_hamming": 19
+      },
+      {
+        "confirmation_row": 70,
+        "comparison_row": 1306,
+        "confirmation_hold": "confirmation_UzvuN6oeY_U_G",
+        "comparison_source": "fitchett",
+        "orientation": "original",
+        "perceptual_hamming": 20,
+        "gradient_hamming": 15
+      },
+      {
+        "confirmation_row": 87,
+        "comparison_row": 2864,
+        "confirmation_hold": "confirmation_dJU9Hp-B6aY_Em",
+        "comparison_source": "QL5jLl2XGAQ",
+        "orientation": "original",
+        "perceptual_hamming": 16,
+        "gradient_hamming": 19
+      },
+      {
+        "confirmation_row": 137,
+        "comparison_row": 673,
+        "confirmation_hold": "confirmation_PsLekyPMBqY_Bm",
+        "comparison_source": "rob_swift",
+        "orientation": "original",
+        "perceptual_hamming": 18,
+        "gradient_hamming": 18
+      },
+      {
+        "confirmation_row": 145,
+        "comparison_row": 374,
+        "confirmation_hold": "confirmation_PsLekyPMBqY_G",
+        "comparison_source": "10",
+        "orientation": "original",
+        "perceptual_hamming": 18,
+        "gradient_hamming": 18
+      },
+      {
+        "confirmation_row": 12,
+        "comparison_row": 669,
+        "confirmation_hold": "confirmation_zT7Rak_cHgY_E",
+        "comparison_source": "tom_godfrey",
+        "orientation": "original",
+        "perceptual_hamming": 18,
+        "gradient_hamming": 19
+      },
+      {
+        "confirmation_row": 36,
+        "comparison_row": 770,
+        "confirmation_hold": "confirmation_zT7Rak_cHgY_Em",
+        "comparison_source": "R_qmvyUDvEc",
+        "orientation": "original",
+        "perceptual_hamming": 18,
+        "gradient_hamming": 19
+      },
+      {
+        "confirmation_row": 111,
+        "comparison_row": 1521,
+        "confirmation_hold": "confirmation_rTMN8rCBWkw_C",
+        "comparison_source": "Albert/2/image7.jpg",
+        "orientation": "original",
+        "perceptual_hamming": 20,
+        "gradient_hamming": 17
+      },
+      {
+        "confirmation_row": 118,
+        "comparison_row": 232,
+        "confirmation_hold": "confirmation_rTMN8rCBWkw_Em",
+        "comparison_source": "6",
+        "orientation": "mirror",
+        "perceptual_hamming": 18,
+        "gradient_hamming": 19
+      },
+      {
+        "confirmation_row": 120,
+        "comparison_row": 1651,
+        "confirmation_hold": "confirmation_rTMN8rCBWkw_E",
+        "comparison_source": "training_data/train/C/C_train_513.jpg",
+        "orientation": "mirror",
+        "perceptual_hamming": 22,
+        "gradient_hamming": 15
+      }
+    ],
+    "local_neighbors": [
+      {
+        "test": 132,
+        "archive": 745,
+        "orientation": "original",
+        "p_distance": 30,
+        "d_distance": 33,
+        "inliers": 12,
+        "accepted_matches": 33,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 62,
+        "archive": 676,
+        "orientation": "mirror",
+        "p_distance": 34,
+        "d_distance": 32,
+        "inliers": 11,
+        "accepted_matches": 15,
+        "hull_fraction": 0.006
+      },
+      {
+        "test": 67,
+        "archive": 601,
+        "orientation": "original",
+        "p_distance": 18,
+        "d_distance": 24,
+        "inliers": 11,
+        "accepted_matches": 13,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 72,
+        "archive": 2371,
+        "orientation": "mirror",
+        "p_distance": 24,
+        "d_distance": 18,
+        "inliers": 10,
+        "accepted_matches": 21,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 132,
+        "archive": 678,
+        "orientation": "mirror",
+        "p_distance": 30,
+        "d_distance": 37,
+        "inliers": 10,
+        "accepted_matches": 19,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 117,
+        "archive": 929,
+        "orientation": "original",
+        "p_distance": 32,
+        "d_distance": 25,
+        "inliers": 9,
+        "accepted_matches": 22,
+        "hull_fraction": 0.009
+      },
+      {
+        "test": 57,
+        "archive": 764,
+        "orientation": "original",
+        "p_distance": 32,
+        "d_distance": 42,
+        "inliers": 9,
+        "accepted_matches": 14,
+        "hull_fraction": 0.002
+      },
+      {
+        "test": 107,
+        "archive": 1925,
+        "orientation": "original",
+        "p_distance": 26,
+        "d_distance": 28,
+        "inliers": 9,
+        "accepted_matches": 23,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 107,
+        "archive": 754,
+        "orientation": "original",
+        "p_distance": 32,
+        "d_distance": 31,
+        "inliers": 9,
+        "accepted_matches": 18,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 132,
+        "archive": 2869,
+        "orientation": "mirror",
+        "p_distance": 30,
+        "d_distance": 24,
+        "inliers": 9,
+        "accepted_matches": 29,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 77,
+        "archive": 690,
+        "orientation": "mirror",
+        "p_distance": 32,
+        "d_distance": 33,
+        "inliers": 8,
+        "accepted_matches": 15,
+        "hull_fraction": 0.007
+      },
+      {
+        "test": 42,
+        "archive": 587,
+        "orientation": "mirror",
+        "p_distance": 34,
+        "d_distance": 31,
+        "inliers": 8,
+        "accepted_matches": 14,
+        "hull_fraction": 0.003
+      },
+      {
+        "test": 42,
+        "archive": 562,
+        "orientation": "original",
+        "p_distance": 34,
+        "d_distance": 29,
+        "inliers": 8,
+        "accepted_matches": 15,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 127,
+        "archive": 934,
+        "orientation": "original",
+        "p_distance": 32,
+        "d_distance": 26,
+        "inliers": 8,
+        "accepted_matches": 21,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 127,
+        "archive": 748,
+        "orientation": "mirror",
+        "p_distance": 34,
+        "d_distance": 28,
+        "inliers": 8,
+        "accepted_matches": 25,
+        "hull_fraction": 0.0
+      },
+      {
+        "test": 127,
+        "archive": 1461,
+        "orientation": "mirror",
+        "p_distance": 24,
+        "d_distance": 25,
+        "inliers": 8,
+        "accepted_matches": 17,
+        "hull_fraction": 0.0
+      }
+    ]
+  },
+  "private_confirmation_zip_sha256": "3b2de8ef3b831d7105f0366379e6c7cec20ed124305d8fc63df2f8e0622e93a3",
+  "private_confirmation_zip_bytes": 11881060,
+  "evaluation": "No classifier weights or predictions were consulted during construction or screening."
+}

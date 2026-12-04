@@ -130,35 +130,30 @@ function body(title,subtitle){
   }
   text(s,"Baseline count","5 / 18",896,268,298,116,57,colors.green,true);
   text(s,"Baseline explanation","The deployed baseline on the same two players",900,394,294,146,23,colors.ink);
-  text(s,"Compute","All six fits ran on a Google Colab Tesla T4.",76,591,960,44,18,colors.muted);
-  description(s,3,["Source: results/final_colab_2026_12_03/comparison.json, validation_table. These holds influenced checkpoint selection.",runUrl]);
+  text(s,"Development comparison",final.development,76,591,1133,69,18,colors.muted);
+  description(s,3,["Source: results/final_colab_2026_12_03/comparison.json, validation_table. These holds influenced checkpoint selection.",runUrl,
+    "Ten-chord development: https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB"]);
 }
 {
   const s=body("Correct a chord before export","Will’s G major recording shows why the chord sheet stays editable");
   await photo(s,"frame-G.jpg","Original team recording showing the guitarist holding G major.",75,237,630,354.375);
   text(s,"Baseline label","Website baseline",763,239,414,40,21,colors.muted);
   text(s,"Baseline output","E minor",759,285,435,88,44,colors.ink,true);
-  text(s,"Candidate label","Staged training",763,408,414,40,21,colors.muted);
+  text(s,"Candidate label","Nine-chord staged model",763,408,440,40,21,colors.muted);
   text(s,"Candidate output","G major",759,454,435,88,44,colors.green,true);
   text(s,"Correction workflow","Replay the segment, choose the played chord and export the sheet.",76,625,1111,48,19,colors.muted);
   description(s,4,["Saved replay for G_strum1.mp4, ten samples from 0.2 to 2.0 seconds. This team example is outside the evaluation counts.",replayUrl,web]);
 }
 {
-  const title=final?"How did Fret score on new performers?":"Can Fret recognize a new guitarist?";
-  const sub=final?`${final.player_count} performers across ${final.labels.length} chord labels`:
-    "Three new instructors each played ten chords twice";
-  const s=body(title,sub);
-  const numerator=final?`${final.correct} / ${final.total}`:"60 holds";
-  const context=final?`${final.model} on the independent hold set`:"54 original chord holds plus 6 B minor holds";
-  text(s,"Measured result",numerator,75,251,641,132,78,colors.green,true);
-  text(s,"Score interpretation",context,80,395,655,122,24,colors.ink);
-  const explain=final?(final.slide_decision??final.decision):"75% requires 41/54 on nine chords and 45/60 on ten. Both scores are pending.";
-  text(s,"Test decision",explain,80,552,675,99,17,colors.muted);
+  const s=body(final.title,final.subtitle);
+  text(s,"Measured result",final.metric,75,251,641,132,78,colors.green,true);
+  text(s,"Score interpretation",final.comparison,80,395,655,122,24,colors.ink);
+  text(s,"Test decision",final.detail,80,552,675,99,17,colors.muted);
   await photo(s,"website-qr.png","QR code to the Fret demo website. The full URL is printed below.",864,218,284,284);
   text(s,"Try the demo","Try Fret",862,518,292,54,25,colors.ink,true,{alignment:"center"});
   const urlText=text(s,"Website address","guitar-chord-tab-creator.vercel.app",751,581,498,42,17,colors.green,false,{alignment:"center"});
   urlText.text.get("guitar-chord-tab-creator.vercel.app").link={uri:web,isExternal:true};
-  description(s,5,[final?.source??"Frozen protocol, instructors and 60-hold manifest: https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_test_2026_12_03",web]);
+  description(s,5,[final.source,web]);
 }
 
 await fs.mkdir(work,{recursive:true});

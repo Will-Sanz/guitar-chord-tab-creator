@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-12-04 01:45:57 UTC",
+  "protocol_sha256": "ddfffeebec1bb0ab1e02b5c249dcb2d63f1f5aa754619ba683e464673822e16f",
+  "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+  "fields_npy_sha256": "207fe7e5977c54e3009ab6b3791cff5ce66aa719b11891604b9a712b3e85df2f",
+  "rows_json_sha256": "fe6d19c35c10d483fb5d1c8cc324c1a0311723d57cd50e61cdf7f8e393cc7b54",
+  "prepared_pixels_sha256": "d6240bd0c2f108cfb90f0aed7a23997833375c1c2c43a43caceab4033bea62f2",
+  "frames": 150,
+  "holds": 30,
+  "players": 3,
+  "core_holds": 27,
+  "source_recordings": 5,
+  "scoring_at_freeze": "unscored",
+  "visual_review": "All 30 source-labelled holds and both ends of all 30 hand-only frame windows were reviewed. Four centers were moved within their source lesson to avoid incomplete fingering or a transition. The fixed Piku camera rectangle excludes labels, a teaching caption and headstock lettering across both lessons."
+}

@@ -1,0 +1,667 @@
+{
+ "ten_chords": {
+  "correct": 18,
+  "total": 60,
+  "accuracy": 0.3,
+  "by_chord": {
+   "Em": [
+    1,
+    6
+   ],
+   "Am": [
+    2,
+    6
+   ],
+   "Dm": [
+    2,
+    6
+   ],
+   "E": [
+    2,
+    6
+   ],
+   "A": [
+    2,
+    6
+   ],
+   "D": [
+    2,
+    6
+   ],
+   "C": [
+    3,
+    6
+   ],
+   "G": [
+    4,
+    6
+   ],
+   "F": [
+    0,
+    6
+   ],
+   "Bm": [
+    0,
+    6
+   ]
+  },
+  "by_player": {
+   "Jim Snedeker": [
+    3,
+    20
+   ],
+   "Paul Burke": [
+    7,
+    20
+   ],
+   "NF studio": [
+    8,
+    20
+   ]
+  }
+ },
+ "original_nine": {
+  "correct": 18,
+  "total": 54,
+  "accuracy": 0.3333333333333333,
+  "by_chord": {
+   "Em": [
+    1,
+    6
+   ],
+   "Am": [
+    2,
+    6
+   ],
+   "Dm": [
+    2,
+    6
+   ],
+   "E": [
+    2,
+    6
+   ],
+   "A": [
+    2,
+    6
+   ],
+   "D": [
+    2,
+    6
+   ],
+   "C": [
+    3,
+    6
+   ],
+   "G": [
+    4,
+    6
+   ],
+   "F": [
+    0,
+    6
+   ]
+  },
+  "by_player": {
+   "Jim Snedeker": [
+    3,
+    18
+   ],
+   "Paul Burke": [
+    7,
+    18
+   ],
+   "NF studio": [
+    8,
+    18
+   ]
+  }
+ },
+ "holds": [
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h019",
+   "truth": "Em",
+   "predicted": "E",
+   "max_probability": 0.8695871233940125,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h020",
+   "truth": "Am",
+   "predicted": "unknown",
+   "max_probability": 0.8508645296096802,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h021",
+   "truth": "Dm",
+   "predicted": "unknown",
+   "max_probability": 0.7971136569976807,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h022",
+   "truth": "E",
+   "predicted": "G",
+   "max_probability": 0.7368639707565308,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h023",
+   "truth": "A",
+   "predicted": "A",
+   "max_probability": 0.5446452498435974,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h024",
+   "truth": "D",
+   "predicted": "unknown",
+   "max_probability": 0.3867794871330261,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h025",
+   "truth": "C",
+   "predicted": "E",
+   "max_probability": 0.5056498646736145,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h026",
+   "truth": "G",
+   "predicted": "G",
+   "max_probability": 0.45578518509864807,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h027",
+   "truth": "F",
+   "predicted": "E",
+   "max_probability": 0.5176052451133728,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h028",
+   "truth": "Em",
+   "predicted": "E",
+   "max_probability": 0.5247700214385986,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h029",
+   "truth": "Am",
+   "predicted": "E",
+   "max_probability": 0.5223876237869263,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h030",
+   "truth": "Dm",
+   "predicted": "unknown",
+   "max_probability": 0.3347814679145813,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h031",
+   "truth": "E",
+   "predicted": "G",
+   "max_probability": 0.9347665905952454,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h032",
+   "truth": "A",
+   "predicted": "unknown",
+   "max_probability": 0.2886575162410736,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h033",
+   "truth": "D",
+   "predicted": "D",
+   "max_probability": 0.580832839012146,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h034",
+   "truth": "C",
+   "predicted": "G",
+   "max_probability": 0.5094016790390015,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h035",
+   "truth": "G",
+   "predicted": "unknown",
+   "max_probability": 0.3205994665622711,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h036",
+   "truth": "F",
+   "predicted": "A",
+   "max_probability": 0.8458120226860046,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h059",
+   "truth": "Bm",
+   "predicted": "E",
+   "max_probability": 0.7288382649421692,
+   "frames": 5
+  },
+  {
+   "performer": "Jim Snedeker",
+   "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+   "hold": "h060",
+   "truth": "Bm",
+   "predicted": "A",
+   "max_probability": 0.4896351397037506,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h001",
+   "truth": "A",
+   "predicted": "A",
+   "max_probability": 0.9999990463256836,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h002",
+   "truth": "Am",
+   "predicted": "Am",
+   "max_probability": 0.9999890327453613,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h003",
+   "truth": "C",
+   "predicted": "C",
+   "max_probability": 0.9998723864555359,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h004",
+   "truth": "D",
+   "predicted": "unknown",
+   "max_probability": 0.31536591053009033,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h005",
+   "truth": "Dm",
+   "predicted": "Am",
+   "max_probability": 0.9193450808525085,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h006",
+   "truth": "E",
+   "predicted": "Am",
+   "max_probability": 0.9999988675117493,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h007",
+   "truth": "Em",
+   "predicted": "Em",
+   "max_probability": 0.42935389280319214,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h008",
+   "truth": "F",
+   "predicted": "C",
+   "max_probability": 0.9999862909317017,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h009",
+   "truth": "G",
+   "predicted": "G",
+   "max_probability": 1.0,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h010",
+   "truth": "A",
+   "predicted": "Em",
+   "max_probability": 0.6451034545898438,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h011",
+   "truth": "Am",
+   "predicted": "Am",
+   "max_probability": 0.5567530393600464,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h012",
+   "truth": "C",
+   "predicted": "E",
+   "max_probability": 0.6464037895202637,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h013",
+   "truth": "D",
+   "predicted": "A",
+   "max_probability": 0.7045494318008423,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h014",
+   "truth": "Dm",
+   "predicted": "A",
+   "max_probability": 0.5642590522766113,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h015",
+   "truth": "E",
+   "predicted": "unknown",
+   "max_probability": 0.3542149066925049,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h016",
+   "truth": "Em",
+   "predicted": "A",
+   "max_probability": 0.5368984937667847,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h017",
+   "truth": "F",
+   "predicted": "Dm",
+   "max_probability": 0.9993367195129395,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h018",
+   "truth": "G",
+   "predicted": "G",
+   "max_probability": 0.9947996139526367,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h057",
+   "truth": "Bm",
+   "predicted": "G",
+   "max_probability": 0.9999987483024597,
+   "frames": 5
+  },
+  {
+   "performer": "Paul Burke",
+   "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+   "hold": "h058",
+   "truth": "Bm",
+   "predicted": "C",
+   "max_probability": 0.5977681875228882,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h037",
+   "truth": "G",
+   "predicted": "G",
+   "max_probability": 0.8742402195930481,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h038",
+   "truth": "C",
+   "predicted": "C",
+   "max_probability": 0.9996724128723145,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h039",
+   "truth": "Em",
+   "predicted": "unknown",
+   "max_probability": 0.5322732329368591,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h040",
+   "truth": "E",
+   "predicted": "E",
+   "max_probability": 0.9671392440795898,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h041",
+   "truth": "Am",
+   "predicted": "E",
+   "max_probability": 0.9516706466674805,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h042",
+   "truth": "A",
+   "predicted": "E",
+   "max_probability": 0.9811657667160034,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h043",
+   "truth": "D",
+   "predicted": "D",
+   "max_probability": 0.7768158912658691,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h044",
+   "truth": "Dm",
+   "predicted": "Dm",
+   "max_probability": 0.7628090977668762,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h045",
+   "truth": "F",
+   "predicted": "E",
+   "max_probability": 0.5199812054634094,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h046",
+   "truth": "Bm",
+   "predicted": "C",
+   "max_probability": 0.9991773366928101,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h047",
+   "truth": "G",
+   "predicted": "E",
+   "max_probability": 0.5665055513381958,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h048",
+   "truth": "Em",
+   "predicted": "E",
+   "max_probability": 0.9006972312927246,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h049",
+   "truth": "Am",
+   "predicted": "E",
+   "max_probability": 0.9994724988937378,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h050",
+   "truth": "A",
+   "predicted": "E",
+   "max_probability": 0.993636429309845,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h051",
+   "truth": "F",
+   "predicted": "Dm",
+   "max_probability": 0.823590099811554,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h052",
+   "truth": "C",
+   "predicted": "C",
+   "max_probability": 1.0,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h053",
+   "truth": "Dm",
+   "predicted": "Dm",
+   "max_probability": 0.9995020627975464,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h054",
+   "truth": "D",
+   "predicted": "Am",
+   "max_probability": 0.973816990852356,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h055",
+   "truth": "E",
+   "predicted": "E",
+   "max_probability": 0.9001840353012085,
+   "frames": 5
+  },
+  {
+   "performer": "NF studio",
+   "player": "UCPaFLuppmN6jPfMVzOn85FA",
+   "hold": "h056",
+   "truth": "Bm",
+   "predicted": "F",
+   "max_probability": 0.800000011920929,
+   "frames": 5
+  }
+ ],
+ "model": "website-baseline",
+ "weights_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+ "cutoff": 0.4,
+ "scoring": "mean probabilities over all five preselected frames per hold"
+}

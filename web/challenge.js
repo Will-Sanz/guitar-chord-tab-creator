@@ -11,10 +11,12 @@
     const breakdown=byId('test-breakdown');
     if (breakdown && data.chords) {
       const table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
-      for (const name of ['Chord','Correct holds','Total holds']) {const th=document.createElement('th');th.scope='col';th.textContent=name;head.append(th);}
+      const caption=table.createCaption();caption.textContent='Correct calls per chord on the same six performances';
+      for (const name of ['Chord','Website','Ten-chord model']) {const th=document.createElement('th');th.scope='col';th.textContent=name;head.append(th);}
       for (const [name,[correct,total]] of Object.entries(data.chords)) {
         const row=body.insertRow(),th=document.createElement('th');th.scope='row';th.textContent=name;row.append(th);
-        row.insertCell().textContent=correct;row.insertCell().textContent=total;
+        row.insertCell().textContent=`${correct} / ${total}`;
+        const other=data.challengerChords[name];row.insertCell().textContent=`${other[0]} / ${other[1]}`;
       }
       breakdown.append(table);breakdown.hidden=false;
     }

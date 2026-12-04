@@ -1,0 +1,67 @@
+{
+ "source": "Penn Colab execution, December 3, 2026. The saved final cell used a downloadable widget; its structured output is in the paired score records.",
+ "cells": {
+  "inputs": {
+   "execution_count": 2,
+   "text": [
+    "Verified fret-score-support.zip 17624889\n",
+    "Verified fret-60-holds-private-evaluation.zip 24833914\n",
+    "Verified fret-ten-training.zip.003 49404427\n",
+    "Verified fret-ten-training.zip.001 67108864\n",
+    "Verified fret-ten-training.zip.002 67108864\n",
+    "Hosted accelerator Tesla T4\n",
+    "Verified dataset c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8\n"
+   ]
+  },
+  "training-source": {
+   "execution_count": 3,
+   "text": [
+    "Writing /content/ten_chord_study.py\n"
+   ]
+  },
+  "fit": {
+   "execution_count": 4,
+   "text": [
+    "guitar-warm-start 1 2 / 21\n",
+    "guitar-warm-start 2 6 / 21\n",
+    "guitar-warm-start 3 7 / 21\n",
+    "guitar-warm-start 4 2 / 21\n",
+    "guitar-warm-start 5 2 / 21\n",
+    "guitar-warm-start 6 2 / 21\n",
+    "guitar-warm-start 7 2 / 21\n",
+    "guitar-warm-start 8 2 / 21\n",
+    "guitar-warm-start 9 2 / 21\n",
+    "guitar-warm-start 10 2 / 21\n",
+    "guitar-warm-start 11 2 / 21\n",
+    "guitar-warm-start 12 3 / 21\n",
+    "guitar-warm-start 13 5 / 21\n",
+    "guitar-warm-start 14 2 / 21\n",
+    "guitar-warm-start 15 4 / 21\n",
+    "guitar-warm-start 16 3 / 21\n",
+    "guitar-warm-start 17 3 / 21\n",
+    "guitar-warm-start 18 3 / 21\n",
+    "published-fretboards 1 4 / 21\n",
+    "published-fretboards 2 5 / 21\n",
+    "published-fretboards 3 6 / 21\n",
+    "published-fretboards 4 3 / 21\n",
+    "published-fretboards 5 2 / 21\n",
+    "published-fretboards 6 3 / 21\n",
+    "published-fretboards 7 1 / 21\n",
+    "published-fretboards 8 3 / 21\n",
+    "published-fretboards 9 2 / 21\n",
+    "published-fretboards 10 1 / 21\n",
+    "published-fretboards 11 3 / 21\n",
+    "published-fretboards 12 2 / 21\n",
+    "published-fretboards 13 3 / 21\n",
+    "published-fretboards 14 3 / 21\n",
+    "published-fretboards 15 2 / 21\n",
+    "published-fretboards 16 1 / 21\n",
+    "published-fretboards 17 2 / 21\n",
+    "published-fretboards 18 2 / 21\n",
+    "guitar-warm-start 7 / 21 holds at epoch 3\n",
+    "published-fretboards 6 / 21 holds at epoch 3\n",
+    "Frozen candidate guitar-warm-start f85c34245bd6a8a12f98618a8e44b3d5c2db8943a10e6b69d88fc42a3306c407\n"
+   ]
+  }
+ }
+}

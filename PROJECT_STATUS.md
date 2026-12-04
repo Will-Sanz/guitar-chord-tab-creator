@@ -1,4 +1,10 @@
-# Uploaded-video project status — November 12, 2026
+# Fret Lab project status
+
+## December 3, 2026
+
+The website serves the guitar-trained MobileNetV2 with nine chord labels, an unknown output and an F detection route. It recognized **18 of 60** independently recorded holds across ten chords, including **18 of 54** in its original vocabulary. The ten-chord candidate added B minor and recognized **15 of 60**, including **13 of 54** on the original nine and **2 of 6** B minor holds. Reaching 75% would require 45 of 60. All 120 decisions reproduced from the trained weights. [Individual predictions](results/award_test_2026_12_03/) · [Colab training and development](results/award_training_2026_12_03/) · [Public demo](https://guitar-chord-tab-creator.vercel.app/)
+
+## November development history
 
 **Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
 

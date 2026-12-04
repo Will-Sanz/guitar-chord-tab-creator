@@ -1,0 +1,325 @@
+{
+ "epoch": 3,
+ "validation": {
+  "correct": 7,
+  "total": 21,
+  "per_chord": {
+   "A": [
+    1,
+    2
+   ],
+   "C": [
+    1,
+    2
+   ],
+   "D": [
+    0,
+    2
+   ],
+   "E": [
+    0,
+    2
+   ],
+   "F": [
+    2,
+    2
+   ],
+   "G": [
+    0,
+    2
+   ],
+   "Am": [
+    1,
+    2
+   ],
+   "Dm": [
+    0,
+    2
+   ],
+   "Em": [
+    0,
+    2
+   ],
+   "Bm": [
+    2,
+    3
+   ]
+  },
+  "balanced_accuracy": 0.31666666666666665,
+  "nll": 3.0635682973139176,
+  "holds": [
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_0",
+    "truth": "A",
+    "predicted": "A"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_1",
+    "truth": "C",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_2",
+    "truth": "D",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_3",
+    "truth": "E",
+    "predicted": "A"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_4",
+    "truth": "F",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_5",
+    "truth": "G",
+    "predicted": "E"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_6",
+    "truth": "Am",
+    "predicted": "E"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_7",
+    "truth": "Dm",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_8",
+    "truth": "Em",
+    "predicted": "unknown"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_G",
+    "truth": "G",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_C",
+    "truth": "C",
+    "predicted": "C"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_D",
+    "truth": "D",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_A",
+    "truth": "A",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_E",
+    "truth": "E",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Em",
+    "truth": "Em",
+    "predicted": "E"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Am",
+    "truth": "Am",
+    "predicted": "Am"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Dm",
+    "truth": "Dm",
+    "predicted": "unknown"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_F",
+    "truth": "F",
+    "predicted": "F"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_0",
+    "truth": "Bm",
+    "predicted": "Bm"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_4",
+    "truth": "Bm",
+    "predicted": "G"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_8",
+    "truth": "Bm",
+    "predicted": "Bm"
+   }
+  ]
+ },
+ "recipe": "guitar-warm-start",
+ "identity": "1ec450c25ab87b5bd02bf9bbbc6f2da9338e1440d0a60f1b21c5b2e686acee6c.c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+ "seed": 581,
+ "hardware": {
+  "provider": "Google Colab",
+  "accelerator": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cuda": "13.0",
+  "started_utc": "2026-12-04T01:33:59.703226+00:00"
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "training_loss": 3.710520322124163,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 3.489496875896797
+  },
+  {
+   "epoch": 2,
+   "training_loss": 2.523804465929667,
+   "validation_correct": 6,
+   "balanced_accuracy": 0.2833333333333333,
+   "nll": 3.2752229454630513
+  },
+  {
+   "epoch": 3,
+   "training_loss": 1.910506684333086,
+   "validation_correct": 7,
+   "balanced_accuracy": 0.31666666666666665,
+   "nll": 3.0635682973139176
+  },
+  {
+   "epoch": 4,
+   "training_loss": 1.1596052298943202,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.647442020477776
+  },
+  {
+   "epoch": 5,
+   "training_loss": 0.8263727761805058,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.4358238469855045
+  },
+  {
+   "epoch": 6,
+   "training_loss": 0.7330580161263546,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.515674940515063
+  },
+  {
+   "epoch": 7,
+   "training_loss": 0.6969099125514427,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.5328443518568187
+  },
+  {
+   "epoch": 8,
+   "training_loss": 0.6047059999157985,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.08333333333333333,
+   "nll": 2.4058841961859856
+  },
+  {
+   "epoch": 9,
+   "training_loss": 0.609658525014917,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.4051520639145982
+  },
+  {
+   "epoch": 10,
+   "training_loss": 0.5993361820777258,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.4091076383690884
+  },
+  {
+   "epoch": 11,
+   "training_loss": 0.558320847650369,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.08333333333333333,
+   "nll": 2.2908081528442894
+  },
+  {
+   "epoch": 12,
+   "training_loss": 0.5846171658486128,
+   "validation_correct": 3,
+   "balanced_accuracy": 0.13333333333333333,
+   "nll": 2.364151455438252
+  },
+  {
+   "epoch": 13,
+   "training_loss": 0.5610912758857012,
+   "validation_correct": 5,
+   "balanced_accuracy": 0.21666666666666665,
+   "nll": 2.383840525892636
+  },
+  {
+   "epoch": 14,
+   "training_loss": 0.5400813178469738,
+   "validation_correct": 2,
+   "balanced_accuracy": 0.1,
+   "nll": 2.3092992595608686
+  },
+  {
+   "epoch": 15,
+   "training_loss": 0.5404560143748919,
+   "validation_correct": 4,
+   "balanced_accuracy": 0.2,
+   "nll": 2.362439202153765
+  },
+  {
+   "epoch": 16,
+   "training_loss": 0.5314580493917068,
+   "validation_correct": 3,
+   "balanced_accuracy": 0.13333333333333333,
+   "nll": 2.32979618182244
+  },
+  {
+   "epoch": 17,
+   "training_loss": 0.5106454653044542,
+   "validation_correct": 3,
+   "balanced_accuracy": 0.13333333333333333,
+   "nll": 2.3601002240618087
+  },
+  {
+   "epoch": 18,
+   "training_loss": 0.5191276067246994,
+   "validation_correct": 3,
+   "balanced_accuracy": 0.13333333333333333,
+   "nll": 2.2833839947294
+  }
+ ],
+ "training_images": 1206,
+ "training_pools": [
+  "annotated",
+  "project"
+ ],
+ "seconds": 93.07757845900005,
+ "weights_sha256": "f85c34245bd6a8a12f98618a8e44b3d5c2db8943a10e6b69d88fc42a3306c407"
+}

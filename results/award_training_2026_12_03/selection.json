@@ -1,0 +1,191 @@
+{
+ "selected": "guitar-warm-start",
+ "weights_sha256": "f85c34245bd6a8a12f98618a8e44b3d5c2db8943a10e6b69d88fc42a3306c407",
+ "identity": "1ec450c25ab87b5bd02bf9bbbc6f2da9338e1440d0a60f1b21c5b2e686acee6c.c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+ "hardware": {
+  "provider": "Google Colab",
+  "accelerator": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cuda": "13.0",
+  "started_utc": "2026-12-04T01:33:59.703226+00:00"
+ },
+ "validation": {
+  "correct": 7,
+  "total": 21,
+  "per_chord": {
+   "A": [
+    1,
+    2
+   ],
+   "C": [
+    1,
+    2
+   ],
+   "D": [
+    0,
+    2
+   ],
+   "E": [
+    0,
+    2
+   ],
+   "F": [
+    2,
+    2
+   ],
+   "G": [
+    0,
+    2
+   ],
+   "Am": [
+    1,
+    2
+   ],
+   "Dm": [
+    0,
+    2
+   ],
+   "Em": [
+    0,
+    2
+   ],
+   "Bm": [
+    2,
+    3
+   ]
+  },
+  "balanced_accuracy": 0.31666666666666665,
+  "nll": 3.0635682973139176,
+  "holds": [
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_0",
+    "truth": "A",
+    "predicted": "A"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_1",
+    "truth": "C",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_2",
+    "truth": "D",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_3",
+    "truth": "E",
+    "predicted": "A"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_4",
+    "truth": "F",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_5",
+    "truth": "G",
+    "predicted": "E"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_6",
+    "truth": "Am",
+    "predicted": "E"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_7",
+    "truth": "Dm",
+    "predicted": "F"
+   },
+   {
+    "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "hold": "jared14_8",
+    "truth": "Em",
+    "predicted": "unknown"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_G",
+    "truth": "G",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_C",
+    "truth": "C",
+    "predicted": "C"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_D",
+    "truth": "D",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_A",
+    "truth": "A",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_E",
+    "truth": "E",
+    "predicted": "Em"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Em",
+    "truth": "Em",
+    "predicted": "E"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Am",
+    "truth": "Am",
+    "predicted": "Am"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_Dm",
+    "truth": "Dm",
+    "predicted": "unknown"
+   },
+   {
+    "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+    "hold": "yb_complete_F",
+    "truth": "F",
+    "predicted": "F"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_0",
+    "truth": "Bm",
+    "predicted": "Bm"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_4",
+    "truth": "Bm",
+    "predicted": "G"
+   },
+   {
+    "player": "video_player_3",
+    "hold": "video_19_hold_8",
+    "truth": "Bm",
+    "predicted": "Bm"
+   }
+  ]
+ },
+ "selection": "ten-class validation macro recall, then hold NLL",
+ "independent_test_used_for_selection": false
+}

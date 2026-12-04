@@ -1,0 +1,589 @@
+{
+  "created_utc": "2026-12-04T01:45:22.192410+00:00",
+  "protocol_sha256": "ddfffeebec1bb0ab1e02b5c249dcb2d63f1f5aa754619ba683e464673822e16f",
+  "unit": "one first labelled and visibly formed chord hold per performer and chord",
+  "nine_chords": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F"
+  ],
+  "ten_chords": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "Bm"
+  ],
+  "players": {
+    "UCg3Z08idemId6vMEODhA8Bg": "Michael Hernandez",
+    "UCeH_D2ygm8b1jm1lLbEbDzg": "Richard Herrejón",
+    "UCZviKjIaKxi-qDfyRpcD_2w": "Piku Attri"
+  },
+  "sources": [
+    {
+      "id": "zT7Rak_cHgY",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "channel": "Michael Hernandez",
+      "title": "Como Tocar Todos Los Acordes Mayores y Menores en la Guitarra Acústica | Tutorial Básico",
+      "url": "https://www.youtube.com/watch?v=zT7Rak_cHgY",
+      "filename": "zT7Rak_cHgY.hi.mp4",
+      "video_sha256": "04f4f4ad8efa5d2be6bb553b95433bdd0e49297b13dfb727e3dcfed4f377a66a",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 541,
+      "displayed_license": null,
+      "label_evidence": "The teacher labels one walkthrough using letter names and diagrams in the upper left. Major and minor sections are consecutive."
+    },
+    {
+      "id": "UzvuN6oeY_U",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "channel": "Richard HERREJÓN",
+      "title": "Guitarra Acordes Básicos, Do, Re, Mi, Fa, Sol, LA, Si. Tutorial para principiantes",
+      "url": "https://www.youtube.com/watch?v=UzvuN6oeY_U",
+      "filename": "UzvuN6oeY_U.hi.mp4",
+      "video_sha256": "ae8fd36f57d2b16f936a03acae3d5b2b49da777dfc51c90841063eb5db35a3b3",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0,
+      "duration_seconds": 513,
+      "displayed_license": null,
+      "label_evidence": "One labelled solfège-major walkthrough, with each corresponding chord diagram in the upper left and the teacher playing the indicated shape."
+    },
+    {
+      "id": "dJU9Hp-B6aY",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "channel": "Richard HERREJÓN",
+      "title": "GUITARRA Acordes básicos menores Do, Re, Mi, Fa, Si, La, Si",
+      "url": "https://www.youtube.com/watch?v=dJU9Hp-B6aY",
+      "filename": "dJU9Hp-B6aY.hi.mp4",
+      "video_sha256": "f6d26923afe8e5c7fb995be61ee0f52c4bf5a0f94f7b0e1e85185a995c64306a",
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976023976023978,
+      "duration_seconds": 432,
+      "displayed_license": null,
+      "label_evidence": "One solfège-minor-chord walkthrough with the chord name in Spanish and a diagram at the top of the source frame."
+    },
+    {
+      "id": "rTMN8rCBWkw",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "channel": "Piku Attri",
+      "title": "(Part1) 11 Basic Guitar Chords that every Beginner Guitarist should know ~ Open Major & Minor Chords",
+      "url": "https://www.youtube.com/watch?v=rTMN8rCBWkw",
+      "filename": "rTMN8rCBWkw.hi.mp4",
+      "video_sha256": "a58bbf1a646582687036296b614cef00bf97ee16593e5a72835fa5a9d852368c",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 636,
+      "displayed_license": null,
+      "label_evidence": "The teacher labels her close-up with the chord symbol at top right and provides diagrams during the same demonstration."
+    },
+    {
+      "id": "PsLekyPMBqY",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "channel": "Piku Attri",
+      "title": "(Part2) 11 Basic Guitar Chords that every Beginner Guitarist should know ~ Open Major & Minor Chords",
+      "url": "https://www.youtube.com/watch?v=PsLekyPMBqY",
+      "filename": "PsLekyPMBqY.hi.mp4",
+      "video_sha256": "fe4fb949ca3953765d6c6313ab3a4a1fcddd479b8990c6e79df8f4442a38f4c3",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 629,
+      "displayed_license": null,
+      "label_evidence": "The teacher provides a diagram while establishing each new chord. D is xx0232; Dm is xx0231; Bm is the upper-string Bm/F# voicing xx4432; F is xx3211; G is 320033. The diagram and subsequent played shapes refer to the same main teaching segment."
+    }
+  ],
+  "cameras": {
+    "hernandez": [
+      0.625,
+      0.34,
+      0.995,
+      1
+    ],
+    "herrejon_majors": [
+      0.46,
+      0.285,
+      1,
+      1
+    ],
+    "herrejon_minors": [
+      0.54,
+      0.425,
+      1,
+      0.995
+    ],
+    "attri": [
+      0.36,
+      0.235,
+      0.887,
+      0.997
+    ]
+  },
+  "crop_format": "Normalized (left, top, right, bottom) as accepted by predict.crop_roi. Camera names are fixed across each recording and both Piku lessons.",
+  "holds": [
+    {
+      "id": "confirmation_zT7Rak_cHgY_C",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "C",
+      "center_seconds": 72,
+      "frame_times": [
+        71.76,
+        71.88,
+        72,
+        72.12,
+        72.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_D",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "D",
+      "center_seconds": 110,
+      "frame_times": [
+        109.76,
+        109.88,
+        110,
+        110.12,
+        110.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_E",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "E",
+      "center_seconds": 130,
+      "frame_times": [
+        129.76,
+        129.88,
+        130,
+        130.12,
+        130.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_F",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "F",
+      "center_seconds": 145,
+      "frame_times": [
+        144.76,
+        144.88,
+        145,
+        145.12,
+        145.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_G",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "G",
+      "center_seconds": 194,
+      "frame_times": [
+        193.76,
+        193.88,
+        194,
+        194.12,
+        194.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_A",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "A",
+      "center_seconds": 233,
+      "frame_times": [
+        232.76,
+        232.88,
+        233,
+        233.12,
+        233.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_Dm",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "Dm",
+      "center_seconds": 354,
+      "frame_times": [
+        353.76,
+        353.88,
+        354,
+        354.12,
+        354.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_Em",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "Em",
+      "center_seconds": 378,
+      "frame_times": [
+        377.76,
+        377.88,
+        378,
+        378.12,
+        378.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_Am",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "Am",
+      "center_seconds": 442,
+      "frame_times": [
+        441.76,
+        441.88,
+        442,
+        442.12,
+        442.24
+      ]
+    },
+    {
+      "id": "confirmation_zT7Rak_cHgY_Bm",
+      "player": "UCg3Z08idemId6vMEODhA8Bg",
+      "video": "zT7Rak_cHgY",
+      "camera": "hernandez",
+      "chord": "Bm",
+      "center_seconds": 465,
+      "frame_times": [
+        464.76,
+        464.88,
+        465,
+        465.12,
+        465.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_C",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "C",
+      "center_seconds": 10,
+      "frame_times": [
+        9.76,
+        9.88,
+        10,
+        10.12,
+        10.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_D",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "D",
+      "center_seconds": 82,
+      "frame_times": [
+        81.76,
+        81.88,
+        82,
+        82.12,
+        82.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_E",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "E",
+      "center_seconds": 114,
+      "frame_times": [
+        113.76,
+        113.88,
+        114,
+        114.12,
+        114.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_F",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "F",
+      "center_seconds": 186,
+      "frame_times": [
+        185.76,
+        185.88,
+        186,
+        186.12,
+        186.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_G",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "G",
+      "center_seconds": 266,
+      "frame_times": [
+        265.76,
+        265.88,
+        266,
+        266.12,
+        266.24
+      ]
+    },
+    {
+      "id": "confirmation_UzvuN6oeY_U_A",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "UzvuN6oeY_U",
+      "camera": "herrejon_majors",
+      "chord": "A",
+      "center_seconds": 314,
+      "frame_times": [
+        313.76,
+        313.88,
+        314,
+        314.12,
+        314.24
+      ]
+    },
+    {
+      "id": "confirmation_dJU9Hp-B6aY_Dm",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "dJU9Hp-B6aY",
+      "camera": "herrejon_minors",
+      "chord": "Dm",
+      "center_seconds": 82,
+      "frame_times": [
+        81.76,
+        81.88,
+        82,
+        82.12,
+        82.24
+      ]
+    },
+    {
+      "id": "confirmation_dJU9Hp-B6aY_Em",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "dJU9Hp-B6aY",
+      "camera": "herrejon_minors",
+      "chord": "Em",
+      "center_seconds": 130,
+      "frame_times": [
+        129.76,
+        129.88,
+        130,
+        130.12,
+        130.24
+      ]
+    },
+    {
+      "id": "confirmation_dJU9Hp-B6aY_Am",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "dJU9Hp-B6aY",
+      "camera": "herrejon_minors",
+      "chord": "Am",
+      "center_seconds": 234,
+      "frame_times": [
+        233.76,
+        233.88,
+        234,
+        234.12,
+        234.24
+      ]
+    },
+    {
+      "id": "confirmation_dJU9Hp-B6aY_Bm",
+      "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+      "video": "dJU9Hp-B6aY",
+      "camera": "herrejon_minors",
+      "chord": "Bm",
+      "center_seconds": 274,
+      "frame_times": [
+        273.76,
+        273.88,
+        274,
+        274.12,
+        274.24
+      ]
+    },
+    {
+      "id": "confirmation_rTMN8rCBWkw_Am",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "rTMN8rCBWkw",
+      "camera": "attri",
+      "chord": "Am",
+      "center_seconds": 194,
+      "frame_times": [
+        193.76,
+        193.88,
+        194,
+        194.12,
+        194.24
+      ]
+    },
+    {
+      "id": "confirmation_rTMN8rCBWkw_A",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "rTMN8rCBWkw",
+      "camera": "attri",
+      "chord": "A",
+      "center_seconds": 290,
+      "frame_times": [
+        289.76,
+        289.88,
+        290,
+        290.12,
+        290.24
+      ]
+    },
+    {
+      "id": "confirmation_rTMN8rCBWkw_C",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "rTMN8rCBWkw",
+      "camera": "attri",
+      "chord": "C",
+      "center_seconds": 362,
+      "frame_times": [
+        361.76,
+        361.88,
+        362,
+        362.12,
+        362.24
+      ]
+    },
+    {
+      "id": "confirmation_rTMN8rCBWkw_Em",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "rTMN8rCBWkw",
+      "camera": "attri",
+      "chord": "Em",
+      "center_seconds": 393,
+      "frame_times": [
+        392.76,
+        392.88,
+        393,
+        393.12,
+        393.24
+      ]
+    },
+    {
+      "id": "confirmation_rTMN8rCBWkw_E",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "rTMN8rCBWkw",
+      "camera": "attri",
+      "chord": "E",
+      "center_seconds": 446,
+      "frame_times": [
+        445.76,
+        445.88,
+        446,
+        446.12,
+        446.24
+      ]
+    },
+    {
+      "id": "confirmation_PsLekyPMBqY_D",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "PsLekyPMBqY",
+      "camera": "attri",
+      "chord": "D",
+      "center_seconds": 56,
+      "frame_times": [
+        55.76,
+        55.88,
+        56,
+        56.12,
+        56.24
+      ]
+    },
+    {
+      "id": "confirmation_PsLekyPMBqY_Dm",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "PsLekyPMBqY",
+      "camera": "attri",
+      "chord": "Dm",
+      "center_seconds": 120,
+      "frame_times": [
+        119.76,
+        119.88,
+        120,
+        120.12,
+        120.24
+      ]
+    },
+    {
+      "id": "confirmation_PsLekyPMBqY_Bm",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "PsLekyPMBqY",
+      "camera": "attri",
+      "chord": "Bm",
+      "center_seconds": 197,
+      "frame_times": [
+        196.76,
+        196.88,
+        197,
+        197.12,
+        197.24
+      ]
+    },
+    {
+      "id": "confirmation_PsLekyPMBqY_F",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "PsLekyPMBqY",
+      "camera": "attri",
+      "chord": "F",
+      "center_seconds": 323,
+      "frame_times": [
+        322.76,
+        322.88,
+        323,
+        323.12,
+        323.24
+      ]
+    },
+    {
+      "id": "confirmation_PsLekyPMBqY_G",
+      "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+      "video": "PsLekyPMBqY",
+      "camera": "attri",
+      "chord": "G",
+      "center_seconds": 465,
+      "frame_times": [
+        464.76,
+        464.88,
+        465,
+        465.12,
+        465.24
+      ]
+    }
+  ]
+}

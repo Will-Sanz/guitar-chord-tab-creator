@@ -144,6 +144,30 @@ add("markdown","sources","""## Sources and interpretation
 The training expansion includes the training partition of the published five-chord study, the project’s original annotated Nikon and video examples, and published B minor photographs. The anonymous photographs have no complete performer ledger. Their file counts describe training images, not independent people. Fresh test clips and published validation/test directories were excluded from fitting.
 
 [Anand, Menta and Cortez training dataset](https://www.kaggle.com/datasets/jasraj312/guitar-chords-fretboard-crop-dataset-5-classes) · [dduka guitar-chords](https://huggingface.co/datasets/dduka/guitar-chords) · [Albert annotation source](https://github.com/LincLabUCCS/Albert) · [Earlier six Colab runs](https://colab.research.google.com/drive/17OUYlINu-ipzFdKPW9vPh4FjIqCKGA5z)""")
+study_dir = base / 'results/award_training_2026_12_03'
+result_path = base / 'results/award_test_2026_12_03/release-decision.json'
+if result_path.is_file():
+    result = json.loads(result_path.read_text())
+    fits = [json.loads((study_dir/(name+'.json')).read_text())
+            for name in ('guitar-warm-start','published-fretboards')]
+    selected = json.loads((study_dir/'selection.json').read_text())
+    lines = ['## Measured results', '', f"Both 18-epoch runs finished on a Google Colab {selected['hardware']['accelerator']}.", '',
+             '| Training recipe | Development holds | Selected epoch |', '| --- | --- | --- |']
+    for fit in fits:
+        lines.append(f"| {fit['recipe']} | {fit['validation']['correct']} / {fit['validation']['total']} | {fit['epoch']} |")
+    lines.extend(['',f"The selected recipe recognized **{result['full_correct']}/{result['full_total']}** holds; the website recognized **{result['control_full_correct']}/{result['full_total']}**. "+
+                  f"Across the original nine chords the counts were {result['core_correct']}/{result['core_total']} and {result['control_core_correct']}/{result['core_total']}. The target was 45/60.", '',
+                  'The recorded scores come from the archived per-hold predictions. The cells below can reproduce the experiment.'])
+    add('markdown','measured','\n'.join(lines))
+    cells.insert(1, cells.pop())
+    archived = study_dir/'colab-execution.json'
+    if archived.is_file():
+        logs = json.loads(archived.read_text())['cells']
+        for cell in cells:
+            if cell['id'] in logs:
+                log = logs[cell['id']]
+                cell['execution_count'] = log['execution_count']
+                cell['outputs'] = [{'output_type':'stream','name':'stdout','text':log['text']}]
 notebook=dict(nbformat=4,nbformat_minor=5,metadata=dict(accelerator="GPU",
               colab=dict(name="Fret_Ten_Chord_Training.ipynb",gpuType="T4"),
               kernelspec=dict(name="python3",display_name="Python 3"),

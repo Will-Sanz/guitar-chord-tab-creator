@@ -1,0 +1,12 @@
+{
+ "candidate": "guitar-warm-start",
+ "checkpoint_sha256": "f85c34245bd6a8a12f98618a8e44b3d5c2db8943a10e6b69d88fc42a3306c407",
+ "full_correct": 15,
+ "full_total": 60,
+ "core_correct": 13,
+ "core_total": 54,
+ "control_full_correct": 18,
+ "control_core_correct": 18,
+ "eligible_for_browser_release": false,
+ "manifest_sha256": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5"
+}
