@@ -3,6 +3,7 @@
 import argparse
 from collections import Counter
 from contextlib import contextmanager
+import hashlib
 from html import unescape
 import io
 import json
@@ -34,6 +35,7 @@ SITE = "https://guitar-chord-tab-creator.vercel.app"
 REPO = "https://github.com/Will-Sanz/guitar-chord-tab-creator"
 TRAIN = "https://colab.research.google.com/drive/17OUYlINu-ipzFdKPW9vPh4FjIqCKGA5z"
 TEN_TRAIN = "https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB"
+HEAD_TRAIN = "https://colab.research.google.com/drive/134KP090bgo3cD4gVhF9btAXZoNKoP5lk"
 REPLAY = "https://colab.research.google.com/drive/1JYsV2WlCwC1_mbaeGSAVNpDY5ZiugMau"
 PAPER = "https://hackmd.io/1B1YNwtLSUOeyzHfWY8yQw"
 ECTI = "https://doi.org/10.37936/ecti-cit.2024182.254624"
@@ -48,6 +50,8 @@ PALETTE = {"ink": "#202623", "muted": "#49564f", "green": "#1a5c47", "paper": "#
 PAGE_W, PAGE_H = letter
 TEST_DIR = ROOT / "results/award_test_2026_12_03"
 TEN_TRAIN_DIR = ROOT / "results/award_training_2026_12_03"
+CONFIRM_DIR = ROOT / "results/award_confirmation_2026_12_03"
+HEAD_DIR = ROOT / "results/award_followup_2026_12_03"
 LABELS = ("G", "C", "D", "A", "E", "Em", "Am", "Dm", "F", "Bm")
 
 
@@ -71,17 +75,32 @@ def check_scores():
 
 
 def read_evaluation(folder):
-    decision = read(folder / "release-decision.json")
+    confirmation = (folder / "decision.json").is_file()
+    if confirmation:
+        receipt = read(folder / "decision.json")
+        decision = dict(candidate="source-balanced-head", checkpoint_sha256=receipt["head_sha256"],
+                        manifest_sha256=receipt["manifest_sha256"], full_correct=receipt["candidate"],
+                        full_total=receipt["total"], core_correct=receipt["candidate_core"], core_total=receipt["core_total"],
+                        control_full_correct=receipt["control"], control_core_correct=receipt["control_core"],
+                        eligible_for_browser_release=receipt["passes_confirmation"], confirmation_only=True)
+        if receipt["target"] != required(receipt["total"]):
+            raise ValueError("Unexpected confirmation target.")
+    else:
+        decision = read(folder / "release-decision.json")
     candidate = read(folder / (decision["candidate"] + "-score.json"))
     website = read(folder / "website-baseline-score.json")
     evidence_url = REPO + "/tree/main/" + folder.relative_to(ROOT).as_posix()
     freeze = read(folder / "freeze.json")
+    manifest = read(folder / "manifest.json")
+    if hashlib.sha256((folder / "manifest.json").read_bytes()).hexdigest() != freeze["manifest_sha256"]:
+        raise ValueError("The source manifest changed after the study was frozen.")
     if not (candidate["manifest_sha256"] == website["manifest_sha256"] == decision["manifest_sha256"]
             == freeze["manifest_sha256"] and candidate["weights_sha256"] == decision["checkpoint_sha256"]):
         raise ValueError("The score receipts do not match the frozen test or selected checkpoint.")
     def example_keys(record):
         return {(v["player"], v["hold"], v["truth"]) for v in record["holds"]}
-    if example_keys(candidate) != example_keys(website) or len(example_keys(candidate)) != freeze["holds"]:
+    expected = {(v["player"], v["id"], v["chord"]) for v in manifest["holds"]}
+    if example_keys(candidate) != expected or example_keys(website) != expected or len(expected) != freeze["holds"]:
         raise ValueError("The candidate and website must cover every one of the same frozen holds.")
     for record, prefix in ((candidate, ""), (website, "control_")):
         for section, key in (("ten_chords", "full"), ("original_nine", "core")):
@@ -89,7 +108,7 @@ def read_evaluation(folder):
             correct = sum(r["truth"] == r["predicted"] for r in rows)
             if correct != decision[prefix + key + "_correct"] or correct != record[section]["correct"] or len(rows) != record[section]["total"]:
                 raise ValueError("A reported aggregate differs from its per-hold decisions.")
-            for field, dimension in (("truth", "by_chord"), ("performer", "by_player")):
+            for field, dimension in (("truth", "by_chord"), ("player" if confirmation else "performer", "by_player")):
                 totals = Counter(r[field] for r in rows)
                 hits = Counter(r[field] for r in rows if r["truth"] == r["predicted"])
                 verified = {name:[hits[name], n] for name, n in totals.items()}
@@ -98,7 +117,14 @@ def read_evaluation(folder):
     for name in ("by_chord", "by_player"):
         if {k:n for k,(_,n) in candidate["ten_chords"][name].items()} != {k:n for k,(_,n) in website["ten_chords"][name].items()}:
             raise ValueError("The model breakdowns use different denominators.")
-    return dict(decision=decision, candidate=candidate, website=website, freeze=freeze, source=evidence_url,
+    replay = None
+    if confirmation and (folder / "reproduction.json").exists():
+        replay = read(folder / "reproduction.json")
+        if replay["remote_decision"] != receipt or any(
+                replay["models"][which]["identical_decisions"] != freeze["holds"]
+                for which in ("source-balanced-head", "website-baseline")):
+            raise ValueError("The local replay differs from the hosted confirmation decisions.")
+    return dict(decision=decision, candidate=candidate, website=website, freeze=freeze, source=evidence_url, people=manifest["players"], replay=replay,
                 labels=[c for c in LABELS if c in candidate["ten_chords"]["by_chord"]],
                 player_ids=sorted({r["player"] for r in candidate["holds"]}))
 
@@ -116,6 +142,23 @@ def read_training(folder):
     return records
 
 
+def read_head_training(evaluation):
+    fit = read(HEAD_DIR/"training.json")
+    protocol = read(HEAD_DIR/"preregistration.json")
+    photos = read(HEAD_DIR/"source_photos.json")
+    if (fit["head_sha256"] != evaluation["decision"]["checkpoint_sha256"]
+            or fit["code_sha256"] != protocol["training_code_sha256"]
+            or fit["supplement_sha256"] != photos["archive_sha256"]
+            or fit["confirmation_used_for_selection"] or fit["provider"] != "Google Colab"
+            or fit["additional_fields"] != photos["images"]):
+        raise ValueError("The head or its training receipt differs from the registered confirmation.")
+    if fit["train_fields"] != read(TEN_TRAIN_DIR/"inputs.json")["counts"]["train"]["fields"] + fit["additional_fields"]:
+        raise ValueError("The final training image count does not match the two input packages.")
+    if fit["label_order"] != list(LABELS) + ["unknown"] or fit["development_holds"] != protocol["development_holds"]:
+        raise ValueError("The fit uses an unexpected vocabulary or development cohort.")
+    return fit
+
+
 def score_text(count, total):
     return f"{count}/{total} ({100*count/total:.1f}%)"
 
@@ -126,15 +169,22 @@ def required(total):
 
 def release_line(decision):
     if decision["eligible_for_browser_release"]:
+        if decision.get("confirmation_only"):
+            return "The new head passed the confirmation gate. The original 60-hold and browser checks still govern release."
         return "The selected model met the registered release criteria."
     return "The website keeps its nine-chord model."
 
 
 def prepare_photos():
     WORK.mkdir(parents=True, exist_ok=True)
-    for name in ("G", "Am", "D"):
+    for name, take_id in (("G", "take-01"), ("Am", "take-05"), ("D", "take-03")):
         target = WORK / f"frame-{name}.jpg"
         source = ROOT / "data/recorded_strums/clips" / f"{name}_strum1.mp4"
+        if not source.is_file():
+            web = ROOT / "web"
+            clip = next(c for c in read(web / "demo-media/manifest.json")["clips"]
+                        if c["id"] == take_id and c["truth"] == name)
+            source = web / clip["video"].lstrip("/")
         subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-y", "-ss", "0.80", "-i", str(source),
                         "-frames:v", "1", "-vf", "scale=1280:-2", str(target)], check=True)
     image = Image.open(WORK / "frame-D.jpg").convert("RGB")
@@ -381,19 +431,42 @@ def linked(label, url):
     return f'<a href="{escape(url)}" color="#195d47"><u>{escape(label)}</u></a>'
 
 
+def head_training_page(r, fit):
+    photos = read(HEAD_DIR/"source_photos.json")
+    roles = photos["counts_by_role"]
+    r.start("Fitting a classifier to fixed guitar features")
+    w = 524
+    y = r.para(44,116,w,"The first ten-chord candidate labeled 29 of 60 holds F. Both of its comparison recipes had selected epoch three, before any convolutional block was unfrozen. We therefore kept the existing guitar-trained MobileNetV2 feature extractor fixed and trained a new linear classifier for ten chords plus unknown.")
+    y = r.section(y+17,"Which examples trained the final head?")
+    y = r.para(44,y,w,f"The Colab {escape(fit['accelerator'])} encoded {fit['train_fields']:,} training images. The previous package supplied {fit['train_fields']-fit['additional_fields']:,}. Of the {fit['additional_fields']} additional fields, {roles['new']} came from new source photos and {roles['replay']} revisited examples from the backbone’s earlier training sources. Anonymous collections received one source vote.")
+    y = r.para(44,y+8,w,f"We weighted chords equally, then contributors or source collections, then individual holds. Each crop supplied {fit['training_views']} views. We used the original, its mirror and two variations that changed framing and lighting. The feature extractor converted each view to 1,280 values.",size=10.1)
+    y = r.section(y+17,"What selected the classifier?")
+    y = r.para(44,y,w,f"The selection set contained {fit['development_holds']} previously exposed development holds, combining 21 recent and 27 historical examples. Within each ridge strength, the probability scale minimized hold-level log loss. Across strengths, mean recall over the ten chords and then log loss selected the classifier.",size=10.1)
+    rows=[["Ridge strength","Probability scale","Correct development holds","Mean recall"]]
+    for trial in fit["trials"]:
+        d=trial["development"]
+        rows.append([f"{trial['ridge']:g}",f"{trial['scale']:g}",score_text(d["correct"],d["total"]),f"{100*d['balanced_accuracy']:.1f}%"])
+    y=r.table(y+12,rows,[110,112,177,125],[26]+[26]*(len(rows)-1),right=(1,2,3))
+    best=fit["selected"]
+    y=r.para(44,y+12,w,f"Ridge strength {best['ridge']:g} and probability scale {best['scale']:g} advanced. Reloading the stored coefficients reproduced all {fit['development_holds']} development decisions. The new three-instructor confirmation stayed separate from selection.")
+    y=r.para(44,y+10,w,linked("Final Colab training notebook",HEAD_TRAIN)+"    /    "+linked("Registered recipe, source photos and training evidence",REPO+"/tree/main/results/award_followup_2026_12_03"),size=9.4)
+    assert y<742
+
+
 def evaluation_page(r, evaluation, number):
     candidate, website = evaluation["candidate"], evaluation["website"]
     decision, freeze = evaluation["decision"], evaluation["freeze"]
     full, core = decision["full_total"], decision["core_total"]
     labels = evaluation["labels"]
-    r.start("Results on three new guitarists" if number == 1 else "Confirmation on separate guitarists")
+    r.start("The first 60 chord holds" if number == 1 else "Confirmation on 30 fresh chord holds")
     w = 524
-    sample = (f"Paul Burke, Jim Snedeker Music and NF studio formed {freeze['holds']} chord holds in {freeze['source_recordings']} recordings."
-              if number == 1 else f"The confirmation set contains {freeze['holds']} chord holds from {freeze['players']} new teaching channels and {freeze['source_recordings']} recordings.")
+    sample = (f"Paul Burke, Jim Snedeker Music and NF studio formed {freeze['holds']} chord holds in {freeze['source_recordings']} recordings. We evaluated the guitar warm start."
+              if number == 1 else "Michael Hernandez, Piku Attri and Richard Herrejón each formed all ten chords once. Five separate lesson recordings supplied the 30 holds for the source-balanced head.")
     y = r.para(44,116,w,sample+" Before inference, a reviewer fixed a diagram-free hand region for each shot. Five frames from each hold contribute one decision. A top probability below 0.40 gives an unknown, which counts as an error.")
     y = r.section(y+13,"Accuracy on the complete test")
     c, b = candidate["ten_chords"]["by_chord"]["Bm"], website["ten_chords"]["by_chord"]["Bm"]
-    y = r.table(y,[["Chord set","Ten-chord candidate","Website baseline","75% threshold"],
+    model_label = "Guitar warm start" if number == 1 else "Source-balanced head"
+    y = r.table(y,[["Chord set",model_label,"Website baseline","75% threshold"],
                    ["Original nine",score_text(decision["core_correct"],core),score_text(decision["control_core_correct"],core),f"{required(core)}/{core}"],
                    ["B minor",score_text(*c),score_text(*b),"Included below"],
                    ["All ten",score_text(decision["full_correct"],full),score_text(decision["control_full_correct"],full),f"{required(full)}/{full}"]],
@@ -410,9 +483,9 @@ def evaluation_page(r, evaluation, number):
         y = r.table(y,table,[109]+[415/len(labels)]*len(labels),[25,25,25],right=tuple(range(1,len(labels)+1)))
         y = r.section(y+12,"Correct holds by instructor")
         players = sorted(candidate["ten_chords"]["by_player"])
-        table = [["Instructor","Ten-chord candidate","Website baseline"]]
+        table = [["Instructor",model_label,"Website baseline"]]
         for player in players:
-            table.append([player, score_text(*candidate["ten_chords"]["by_player"][player]),
+            table.append([evaluation["people"].get(player,player), score_text(*candidate["ten_chords"]["by_player"][player]),
                            score_text(*website["ten_chords"]["by_player"][player])])
         y = r.table(y,table,[177,173,174],[25]+[23]*len(players),right=(1,2))
         mistakes = []
@@ -428,13 +501,22 @@ def evaluation_page(r, evaluation, number):
             y = r.para(44,y+8,w," ".join(mistakes),size=9.7,leading=13)
     if number == 1:
         y = r.para(44,y+10,w,"All 300 test frames were compared with 2,608 development images. No duplicates were found. Anonymous historical photographs limit certainty about performer identity. These three instructors and camera angles define the scope of this result. Further model selection needs fresh performers for confirmation.",size=9.7,leading=13)
+    else:
+        lo, hi = candidate["ten_chords"]["wilson95"]
+        if candidate["ten_chords"]["wilson95"] == website["ten_chords"]["wilson95"]:
+            interval_text = f"Both models have the same descriptive 95% Wilson interval, {100*lo:.1f}% to {100*hi:.1f}%."
+        else:
+            wl, wh = website["ten_chords"]["wilson95"]
+            interval_text = f"Descriptive 95% Wilson intervals run from {100*lo:.1f}% to {100*hi:.1f}% for the head and {100*wl:.1f}% to {100*wh:.1f}% for the website."
+        replay_text = f" The local CPU reproduced all {2*full} Colab decisions." if evaluation["replay"] else ""
+        y = r.para(44,y+9,w,interval_text+" Repeated holds from three instructors limit inference about other players."+replay_text,size=9.7,leading=13)
     y = r.para(44,y+7,w,linked("Per-hold predictions, recording sources and release decision",evaluation["source"])+
                "    /    "+linked("Fixed sampling protocol",evaluation["source"].replace("/tree/","/blob/")+"/protocol.md"),size=9.1)
-    y = r.para(44,y+4,w,"Candidate checkpoint SHA-256  "+escape(decision["checkpoint_sha256"]),size=8.3,leading=11,fill="muted")
+    y = r.para(44,y+4,w,("Candidate checkpoint SHA-256  " if number == 1 else "Linear head SHA-256  ")+escape(decision["checkpoint_sha256"]),size=8.3,leading=11,fill="muted")
     assert y < 742
 
 
-def build_report(scores, evaluations, training):
+def build_report(scores, evaluations, training, head=None):
     r = Report()
     w=524
     latest = evaluations[-1]
@@ -448,10 +530,14 @@ def build_report(scores, evaluations, training):
     y=r.section(441,"Problem and audience")
     y=r.para(44,y,w,"Beginning and intermediate guitarists often pause a lesson to work out what the fretting hand is doing. Fret turns a clear recording into a timed, editable chord sheet. A learner can replay a section, correct its chord and export reference fingerings for practice. The supported setup uses standard tuning, no capo and a roughly stationary view of the fretting hand.")
     y=r.section(y+19,"Summary")
-    summary=(f"Staged fine-tuning gained one correct validation hold on each of two seeds. Two later Colab fits added B minor to the same MobileNetV2. "
-             f"On recordings from {latest['freeze']['players']} new guitar instructors, the ten-chord candidate recognized {last['full_correct']} of {last['full_total']} holds ({100*last['full_correct']/last['full_total']:.1f}%). "
-             f"The website model recognized {last['control_full_correct']} ({100*last['control_full_correct']/last['full_total']:.1f}%). "
-             f"{action}")
+    if head:
+        first = evaluations[0]["decision"]
+        summary=(f"On 60 held-out holds, our ten-chord guitar warm start recognized {first['full_correct']} and the website recognized {first['control_full_correct']}. "
+                 f"We then fitted a new linear classifier on the same MobileNetV2 features. On 30 fresh holds it recognized {score_text(last['full_correct'],last['full_total'])} and the website recognized {score_text(last['control_full_correct'],last['full_total'])}. {action}")
+    else:
+        summary=(f"Staged fine-tuning gained one correct validation hold on each of two seeds. Two later Colab fits added B minor to the same MobileNetV2. "
+                 f"On recordings from {latest['freeze']['players']} new guitar instructors, the ten-chord candidate recognized {last['full_correct']} of {last['full_total']} holds ({100*last['full_correct']/last['full_total']:.1f}%). "
+                 f"The website model recognized {last['control_full_correct']} ({100*last['control_full_correct']/last['full_total']:.1f}%). {action}")
     y=r.para(44,y,w,summary)
     y+=16
     r.line(44,y,568)
@@ -508,6 +594,13 @@ def build_report(scores, evaluations, training):
     y=r.para(44,y,w,"<b>Balance the physical examples.</b> In the original training set, G had 60 holds and E had five. Drawing classes equally cannot create new fingerings, camera angles or people. Adding identifiable performers for the weak chords is a better test of data coverage than extracting more frames from an existing hold.")
     y=r.para(44,y+9,w,"<b>Compare like with like.</b> Anand, Menta and Cortez reported 88.07% on 218 five-chord fretboard photos. Given the same images and five choices, the website scored 105/218 (48.2%). Adding the authors’ photos to our training improved 81/218 to 83/218. Some instructors overlap with our training footage. Their brightness experiment motivated iteration 11. Kristian et al. reported 83% on 115 examples across 14 classes.")
     y=r.para(44,y+10,w,f"{linked('Anand et al., Can a Camera Read Your Chord?',PAPER)}     {linked('Kristian et al., ECTI-CIT (2024)',ECTI)}",size=9.3)
+    tested_photos = read(TEN_TRAIN_DIR/"published_photo_comparison.json")
+    m = tested_photos["models"]
+    y=r.section(y+15,"How the models did on the authors’ photographs")
+    def photo_score(model, mode):
+        result = m[model][mode]
+        return score_text(result["correct"],result["total"])
+    y=r.para(44,y,w,"On the authors’ 218 labeled photographs, with scores restricted to C, D, Em, F and G, the website recognized "+photo_score("website","five_class_forced_choice")+", our guitar warm start "+photo_score("guitar-warm-start","five_class_forced_choice")+", and the model trained with published photos "+photo_score("published-fretboards","five_class_forced_choice")+". With its native vocabulary and unknown threshold the website scored "+photo_score("website","native_vocabulary")+". Some instructors also appeared in project training footage. Each photo counted once. "+linked("External photo comparison",REPO+"/blob/main/results/award_training_2026_12_03/published_photo_comparison.json"),size=9.9,leading=13.4)
     next_dir = ROOT / "results/award_confirmation_2026_12_03"
     if len(evaluations) == 1 and (next_dir / "freeze.json").is_file():
         next_freeze = read(next_dir / "freeze.json")
@@ -543,24 +636,29 @@ def build_report(scores, evaluations, training):
         assert y<742
 
     for round_number, evaluation in enumerate(evaluations, 1):
+        if round_number == 2 and head:
+            head_training_page(r,head)
         evaluation_page(r, evaluation, round_number)
 
     r.start("Team, milestones and reproducibility")
     y=r.section(124,"Project milestones")
-    y=r.table(y,[["When","Milestone"],["Through Nov 9","Built image and geometry baselines, trained eight-chord classifiers and implemented upload and export."],["Nov 9–20","Added F, established the 27-hold benchmark and submitted the midterm describing iterations 1–9."],["Dec 3","Completed six nine-chord and two ten-chord fits on Colab. Scored the frozen 60-hold test and recorded the demo."],["Dec 6","Demo day. Five-minute presentation with all three teammates and time for questions."],["Dec 10","Final report, code, demonstration video and slides due on Gradescope."]],[115,409],[26,39,39,39,36,36])
+    last_run = "Completed six original fits, two 18-epoch runs and the final linear head on Colab. Scored the two separate held-out cohorts." if head else "Completed six nine-chord and two ten-chord fits on Colab. Scored the frozen 60-hold test and recorded the demo."
+    y=r.table(y,[["When","Milestone"],["Through Nov 9","Built image and geometry baselines, trained eight-chord classifiers and implemented upload and export."],["Nov 9–20","Added F, established the 27-hold benchmark and submitted the midterm describing iterations 1–9."],["Dec 3",last_run],["Dec 6","Demo day. Five-minute presentation with all three teammates and time for questions."],["Dec 10","Final report, code, demonstration video and slides due on Gradescope."]],[115,409],[26,39,39,39,36,36])
     y=r.section(y+18,"Member duties")
     for name,email,role in TEAM:
         y=r.para(44,y,w,f"<b>{escape(name)}</b>   {escape(role)}.",size=10.3)+4
     y=r.section(y+12,"Supporting materials")
-    y=r.para(44,y,w,"The code includes the browser workflow, training recipes and machine-readable run results. The training notebook records the accelerator and checkpoint decisions. The recorded-clip notebook includes five playable team recordings and their saved predictions. The demo video provides a playback fallback.")
+    y=r.para(44,y,w,"The code contains the browser workflow, training recipes and results. The Colab notebooks document the hardware, checkpoints and five playable team clips. The 102-second demo shows the A minor reveal at 0:16, G at 0:35, training at 0:55 and upload at 1:09. The 60-hold and 30-hold results start at 1:18 and 1:28.")
     y=r.para(44,y+9,w,"    /    ".join([linked('Project code',REPO),linked('Website',SITE),linked('Nine-chord Colab',TRAIN),linked('Ten-chord Colab',TEN_TRAIN),linked('Recorded-clip notebook',REPLAY)]),size=9.7)
+    if head:
+        y=r.para(44,y+4,w,linked("Final source-balanced Colab",HEAD_TRAIN),size=9.7)
     y=r.section(y+16,"AI assistance")
     y=r.para(44,y,w,"The team used OpenAI Codex to help research related work, implement training and evaluation code, run comparisons, create website and notebook components, and draft the report and slides. The project includes AI-generated code and prose directly. Reported counts come from saved predictions, experiment receipts and the submitted midterm. The five illustrative performances come from Will’s recordings.")
     assert y<741
     r.save()
 
 
-def build_notes(evaluations, training):
+def build_notes(evaluations, training, head=None):
     latest = evaluations[-1]
     d = latest["decision"]
     n, core_n = d["full_total"], d["core_total"]
@@ -572,6 +670,12 @@ def build_notes(evaluations, training):
                f"The website recognized {d['control_full_correct']}. The candidate got {candidate_bm[0]} of {candidate_bm[1]} B minor holds. "
                f"On the original nine chords it scored {d['core_correct']} of {core_n} versus the website’s {d['control_core_correct']}. "
                f"The ten-chord target was {required(n)} correct. {release_line(d)}")
+    first = evaluations[0]["decision"]
+    if head:
+        verdict=(f"In the first study the ten-chord warm start recognized {first['full_correct']} of {first['full_total']} holds and the website {first['control_full_correct']}. "
+                 f"Three different instructors played the confirmation. The final classifier recognized {d['full_correct']} of {n}, or {pct:g} percent. The website recognized {d['control_full_correct']}. "
+                 f"On the original nine chords the counts were {d['core_correct']} and {d['control_core_correct']} of {core_n}. We needed {required(n)} correct on all ten. {release_line(d)}")
+    final_fit = (f" Then we held the guitar features fixed and fitted a new classifier on {head['train_fields']:,} training images. We chose it on {head['development_holds']} development holds." if head else "")
     script = [
         ("0:00–0:25", "Will", "Fret",
          "Imagine learning a song from a guitar video. You hear the change, rewind, pause, and still cannot quite see which strings the player is pressing. We built Fret to follow the fretting hand and turn that recording into a chord sheet you can replay and edit. First, we want your guess.",
@@ -583,15 +687,15 @@ def build_notes(evaluations, training):
          "Here is how one picture becomes a prediction. The player selects a region containing the fretting hand and the nearby guitar neck. Five times a second, the browser crops that area, fits it inside a square and runs MobileNetV2. Look at this example. Will played D major, but the baseline chose D minor. The last finger changes the chord. We preserve uncertainty with an unknown output. Two matching known samples establish a change in the timeline. The displayed diagram is a common fingering a learner can try.",
          "Point to the hand box, the square input and the predicted label in that order."),
         ("2:05–3:10", "Sachith", "Explain the three iterations",
-         f"Two validation guitarists played nine chords once each. In the table, adding thirty training holds and adjusting brightness both left the total at three. Training the classifier head first and gradually unfreezing the network reached four of eighteen on two seeds. The website got five. Then we kept MobileNetV2 and added B minor. We ran two more eighteen-epoch fits in Colab. Starting with our earlier guitar weights recognized {warm['validation']['correct']} of twenty-one development holds. Adding published fretboard photos recognized {published['validation']['correct']}. Both fits selected epoch three. We took the first checkpoint to the new test.",
+         f"Two validation guitarists played nine chords. Adding thirty training holds and adjusting brightness both left the total at three. Gradually unfreezing the network reached four of eighteen on two seeds. The website got five. We kept MobileNetV2 and added B minor. Two more eighteen-epoch Colab fits compared our guitar weights with and without published fretboard photos. The warm start recognized {warm['validation']['correct']} of twenty-one development holds and the extra photos gave {published['validation']['correct']}. Both selected epoch three."+final_fit,
          "Trace the earlier training rows, then introduce the ten-chord study. Hand off to Will."),
         ("3:10–4:20", "Will", "Show the correction",
          "Let’s try the G recording. Listen once and watch the hand near the nut. This time the website baseline called it E minor. Every sampled frame agreed with that wrong answer. The earlier nine-chord staged model did recognize G. I can seek straight to the segment, set the chord to G, replay it and export the sheet. The quiz replays saved decisions. The upload workspace runs inference in the browser on the video you choose.",
          "Play the G example, take one guess, reveal, then correct a segment in the workspace and open the export. If the site stalls, play the local MP4 from 0:27, or show its export sequence from 1:09."),
         ("4:20–5:00", "Amiel, then Will", "Close and take questions",
-         "Amiel: Each new guitarist played each chord twice. "
+         "Amiel: "
          + verdict +
-         " Will: Scan to try a recorded example or upload your own guitar video. You can replay and edit the chord sheet. What would you like us to show again?",
+         " Will: Scan to try a clip or upload your own recording. Which result would you like us to show again?",
          "Amiel states the evaluation, then Will closes. Reserve the remaining divisional minute for questions."),
     ]
     notes="# Fret demo-day speaking guide\n\nThe divisional slot allows six minutes including questions. The six cues below use five minutes, with one minute left for questions. Open the website, editable deck, slide PDF and backup video before screen sharing.\n"
@@ -600,13 +704,15 @@ def build_notes(evaluations, training):
     notes += (
         "\n## Playback backup\n\nPlay the [local MP4](Fret_Demo_Backup.mp4) with computer sound shared. The A minor reveal is at 0:16, "
         "the G major reveal at 0:35, the training comparison at 0:55 and the upload workflow at 1:09. "
-        "The full 60-performance result starts at 1:18. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. "
+        "The 60-hold result starts at 1:18 and the separate 30-hold confirmation at 1:28 in the 102-second video. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. "
         "The [slide PDF](Group26_Demo_Slides.pdf) opens offline.\n"
         "\n## Participation\n\nAll three members speak. Each presenter should evaluate the other teams in the division "
         "and complete the award ballot after the final round. Ask a question at another demo, such as how results changed "
         "when the team tested a new person or scene.\n"
     )
     notes += f"\n[First audience recording]({SITE}/?take=take-05#challenge) · [G recording]({SITE}/?take=take-01#challenge) · [Recorded Colab examples]({REPLAY}) · [Ten-chord Colab]({TEN_TRAIN}) · [Full-test evidence]({latest['source']})\n"
+    if head:
+        notes += f"\n[Original 60-hold study]({evaluations[0]['source']}) · [Final source-balanced Colab]({HEAD_TRAIN})\n"
     (OUT/"Demo_speaking_guide.md").write_text(notes)
     (WORK/"speaking.json").write_text(json.dumps(script,ensure_ascii=False,indent=2))
     slide = dict(title="The nine-chord model stays on the website" if not d["eligible_for_browser_release"] else "The ten-chord model met the release criteria",
@@ -615,7 +721,20 @@ def build_notes(evaluations, training):
                  development=f"With B minor, guitar warm start scored {warm['validation']['correct']}/{warm['validation']['total']}. Adding published photos scored {published['validation']['correct']}/{published['validation']['total']}.",
                  comparison=f"The ten-chord candidate recognized {d['full_correct']}/{n}. The website recognized {d['control_full_correct']}/{n} ({control_pct:g}%).",
                  detail=f"On nine chords the candidate scored {d['core_correct']}/{core_n} and the website {d['control_core_correct']}/{core_n}. Reaching 75% on all ten required {required(n)}/{n}.",
-                 source=latest["source"])
+                 sources=[latest["source"]])
+    if head:
+        if d["full_correct"] == d["control_full_correct"]:
+            pair_text = f"On the fresh test the head and website each recognized {d['full_correct']}/{n} ({pct:g}%)."
+        else:
+            pair_text = f"The head recognized {d['full_correct']}/{n} ({pct:g}%) and the website {d['control_full_correct']}/{n} ({control_pct:g}%)."
+        if d["core_correct"] == d["control_core_correct"]:
+            pair_text += f" Both scored {d['core_correct']}/{core_n} on nine chords."
+        slide.update(subtitle="Two held-out studies with three different guitar instructors in each",
+                     metric=f"{d['full_correct']} / {n}",
+                     development=f"Warm start scored {warm['validation']['correct']}/21, added photos {published['validation']['correct']}/21, and the final head {head['selected']['development']['correct']}/{head['development_holds']} on a larger development set.",
+                     comparison=pair_text,
+                     detail=f"On the first 60 holds the warm start scored {first['full_correct']}/60 and the website {first['control_full_correct']}/60. The 75% targets were 45/60 and {required(n)}/{n}.",
+                     sources=[evaluations[0]["source"],latest["source"],HEAD_TRAIN])
     (WORK/"release-for-slides.json").write_text(json.dumps(slide,ensure_ascii=False,indent=2))
 
 
@@ -623,16 +742,18 @@ if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument("--evaluation", type=Path, default=TEST_DIR, help="Directory of the original frozen score receipts")
     cli.add_argument("--training", type=Path, default=TEN_TRAIN_DIR, help="Directory containing the two ten-chord Colab run receipts")
-    cli.add_argument("--confirmation", type=Path, help="Additional receipt directory for a separately frozen set of guitarists")
+    cli.add_argument("--confirmation", type=Path, default=CONFIRM_DIR if (CONFIRM_DIR/"decision.json").is_file() else None, help="Additional receipt directory for a separately frozen set of guitarists")
     args=cli.parse_args()
     scores=check_scores()
     evaluations = [read_evaluation(args.evaluation.resolve())]
+    head = None
     if args.confirmation:
         confirmation = read_evaluation(args.confirmation.resolve())
         if (confirmation["freeze"]["manifest_sha256"] == evaluations[0]["freeze"]["manifest_sha256"]
                 or set(confirmation["player_ids"]) & set(evaluations[0]["player_ids"])):
             raise ValueError("A separate confirmation needs a different frozen manifest and different performers.")
         evaluations.append(confirmation)
+        head = read_head_training(confirmation)
     training = read_training(args.training.resolve())
     selected = max(training, key=lambda run: (run["validation"]["balanced_accuracy"], -run["validation"]["nll"]))
     first = evaluations[0]["decision"]
@@ -640,6 +761,6 @@ if __name__ == "__main__":
         raise ValueError("The first test checkpoint differs from the registered validation winner.")
     font_setup()
     prepare_photos()
-    build_report(scores,evaluations,training)
-    build_notes(evaluations,training)
+    build_report(scores,evaluations,training,head)
+    build_notes(evaluations,training,head)
     print(OUT/"Group26_Final_Project_Report.pdf")

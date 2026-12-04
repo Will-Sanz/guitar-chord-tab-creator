@@ -4,7 +4,7 @@
 
 Play a recorded chord, make a guess and inspect each frame the model saw. The upload workspace runs the model in the browser and exports an editable six-string chord sheet. [Play the demo](https://guitar-chord-tab-creator.vercel.app/) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge) · [Read the study](https://guitar-chord-tab-creator.vercel.app/research.html)
 
-The final study keeps MobileNetV2. Six completed hosted Colab fits compare reviewed examples, brightness correction and staged fine-tuning. A separate ten-chord experiment adds B minor. Its independent evaluation has 60 preselected holds from three guitarists, with 45 correct required for 75%. [Colab results](results/final_colab_2026_12_03/README.md) · [Ten-chord experiment](colab/Fret_Ten_Chord_Training.ipynb) · [Full-test protocol](results/award_test_2026_12_03/README.md) · [Final report, slides, video and runnable code](deliverables/README.md)
+All nine final-stage fits kept MobileNetV2 and used hosted Google Colab T4 GPUs. On 60 performances from three new guitarists, the first ten-chord candidate recognized **15/60**, and the website recognized **18/60**. A final classifier trained on 2,582 images matched the website at **12/30 (40%)** on three further guitarists. The 75% targets were 45/60 and 23/30. The demo serves the nine-chord website model. [Executed final Colab notebook](https://colab.research.google.com/drive/134KP090bgo3cD4gVhF9btAXZoNKoP5lk) · [60-hold test](results/award_test_2026_12_03/) · [30-hold confirmation](results/award_confirmation_2026_12_03/) · [Report, slides, video and runnable code](deliverables/README.md)
 
 ### Midterm and earlier development
 

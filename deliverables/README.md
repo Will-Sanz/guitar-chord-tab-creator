@@ -8,8 +8,8 @@ Fret turns a marked region of a guitar video into a timed, editable chord sheet.
 
 | File | Use |
 | --- | --- |
-| [Group26_Final_Project_Report.pdf](Group26_Final_Project_Report.pdf) | Project report with the pipeline, baselines, three nine-chord iterations, two ten-chord fits, full-test results, team duties and lessons. |
-| [Group26_Demo_Slides.pdf](Group26_Demo_Slides.pdf) | Six offline slides with the audience challenge. The team can edit the [Penn slide deck](https://docs.google.com/presentation/d/1poE-uiTf-Ahvz2PAj8fpUQmRnvq1_5GNuCnnWiKVVOA/edit). |
+| [Group26_Final_Project_Report.pdf](Group26_Final_Project_Report.pdf) | Nine-page report with the pipeline, baselines, training iterations, results from both independent studies, team duties and lessons. |
+| [Slide PDF](Group26_Demo_Slides.pdf) and [editable PowerPoint](Group26_Demo_Slides.pptx) | Six offline slides and speaker notes for the audience challenge. The team can also edit the [Penn slide deck](https://docs.google.com/presentation/d/1poE-uiTf-Ahvz2PAj8fpUQmRnvq1_5GNuCnnWiKVVOA/edit). |
 | [Fret_Demo_Backup.mp4](Fret_Demo_Backup.mp4) | A 102-second narrated walkthrough with original guitar audio, results from both test sets and an embedded caption track. |
 | [Fret_Demo_Captions.vtt](Fret_Demo_Captions.vtt) and [Fret_Demo_Transcript.txt](Fret_Demo_Transcript.txt) | Captions and a plain-text version of the narration. |
 | [Demo_speaking_guide.md](Demo_speaking_guide.md) | Five-minute presentation, three speaking parts and timestamps for the video fallback. |

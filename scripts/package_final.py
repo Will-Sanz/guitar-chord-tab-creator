@@ -7,7 +7,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "deliverables"
 CODE = OUT / "Group26_Project_Code.zip"
 COURSE = OUT / "Group26_Final_Submission.zip"
-MATERIALS = ("README.md", "Group26_Final_Project_Report.pdf", "Group26_Demo_Slides.pdf",
+MATERIALS = ("README.md", "Group26_Final_Project_Report.pdf", "Group26_Demo_Slides.pdf", "Group26_Demo_Slides.pptx",
              "Demo_speaking_guide.md", "Fret_Demo_Backup.mp4", "Fret_Demo_Captions.vtt",
              "Fret_Demo_Transcript.txt", CODE.name)
 

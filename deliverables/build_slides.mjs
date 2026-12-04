@@ -132,7 +132,8 @@ function body(title,subtitle){
   text(s,"Baseline explanation","The deployed baseline on the same two players",900,394,294,146,23,colors.ink);
   text(s,"Development comparison",final.development,76,591,1133,69,18,colors.muted);
   description(s,3,["Source: results/final_colab_2026_12_03/comparison.json, validation_table. These holds influenced checkpoint selection.",runUrl,
-    "Ten-chord development: https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB"]);
+    "Ten-chord development  https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB",
+    ...final.sources.filter(source => source.startsWith("https://colab.research.google.com/"))]);
 }
 {
   const s=body("Correct a chord before export","Will’s G major recording shows why the chord sheet stays editable");
@@ -153,7 +154,7 @@ function body(title,subtitle){
   text(s,"Try the demo","Try Fret",862,518,292,54,25,colors.ink,true,{alignment:"center"});
   const urlText=text(s,"Website address","guitar-chord-tab-creator.vercel.app",751,581,498,42,17,colors.green,false,{alignment:"center"});
   urlText.text.get("guitar-chord-tab-creator.vercel.app").link={uri:web,isExternal:true};
-  description(s,5,[final.source,web]);
+  description(s,5,[...final.sources,web]);
 }
 
 await fs.mkdir(work,{recursive:true});
@@ -199,6 +200,7 @@ await finalizePresentation({
 });
 const target=path.join(work,"Fret_Group26_Demo_Day.pptx");
 await fs.copyFile(checked,target);
+await fs.copyFile(checked,path.join(here,"Group26_Demo_Slides.pptx"));
 const pdfFilter='pdf:impress_pdf_Export:{"UseTaggedPDF":{"type":"boolean","value":"true"},"PDFUACompliance":{"type":"boolean","value":"true"}}';
 execFileSync(path.join(runtime,"bin/override/soffice"),["--headless","--convert-to",pdfFilter,"--outdir",work,target]);
 await fs.copyFile(path.join(work,"Fret_Group26_Demo_Day.pdf"),path.join(here,"Group26_Demo_Slides.pdf"));
