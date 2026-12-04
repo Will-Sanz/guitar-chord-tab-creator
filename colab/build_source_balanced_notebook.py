@@ -9,6 +9,7 @@ FOLDER = ROOT/'results/award_followup_2026_12_03'
 def build():
     primary = json.loads((ROOT/'results/award_training_2026_12_03/inputs.json').read_text())
     prereg = json.loads((FOLDER/'preregistration.json').read_text())
+    confirmation_pack = json.loads((FOLDER/'confirmation_inputs.json').read_text())
     cells = []
     def add(id_, kind, source):
         cell={'id':id_,'cell_type':kind,'metadata':{},'source':source.splitlines(keepends=True)}
@@ -76,7 +77,29 @@ print('Selected development result',winner['development']['correct'],'/',winner[
 print('Selected head SHA-256',record['head_sha256'])''')
     add('evaluation','markdown','''## Independent confirmation
 
-The scorer joins the selected head to the original guitar-trained MobileNetV2, verifies every held-out image, and compares the candidate and website on exactly the same 30 performances. Five images of each performance produce one vote. At least 23 correct reaches the 75% target on this cohort. The score receipts and per-performer results are in the project repository.''')
+The next cell opens the private confirmation package after the selected head has been saved. It scores the candidate and website on the same 30 performances. Five frames of a sustained chord count once. At least 23 correct reaches 75% on this cohort. The notebook saves both sets of individual predictions in the Penn folder.''')
+    add('confirm-run','code', '''import importlib.util, subprocess
+confirmation = '''+repr(confirmation_pack)+'''
+confirmation_archive = course / confirmation['name']
+if sha(confirmation_archive) != confirmation['sha256']:
+    raise ValueError('The frozen confirmation archive changed')
+root = Path('/content/fret-confirmation')
+unpack(confirmation_archive, root)
+fit_folder = root / 'results/award_followup_2026_12_03'
+for name in ('head.npz', 'training.json'):
+    shutil.copyfile(output / name, fit_folder / name)
+anchor = root / 'results/eight_chord_teachers_2026_11_09/finetuned.pt'
+anchor.parent.mkdir(parents=True, exist_ok=True)
+shutil.copyfile(base_dir / 'website-backbone.pt', anchor)
+if importlib.util.find_spec('onnxruntime') is None:
+    subprocess.run([sys.executable, '-m', 'pip', 'install', '--quiet', 'onnxruntime==1.23.2'], check=True)
+subprocess.run([sys.executable, str(root / 'colab/score_confirmation.py'), str(root / 'frozen')], check=True)
+scored = root / 'results/award_confirmation_2026_12_03'
+saved = output / 'confirmation'
+saved.mkdir(exist_ok=True)
+for name in ('decision.json', 'source-balanced-head-score.json', 'website-baseline-score.json'):
+    shutil.copyfile(scored / name, saved / name)
+print('Scores and individual predictions saved in', saved)''')
     receipt=FOLDER/'training.json'; decision_path=ROOT/'results/award_confirmation_2026_12_03/decision.json'
     if receipt.is_file() and decision_path.is_file():
         fit=json.loads(receipt.read_text()); decision=json.loads(decision_path.read_text())
