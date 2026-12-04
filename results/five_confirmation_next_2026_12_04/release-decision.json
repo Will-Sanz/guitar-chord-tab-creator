@@ -1,0 +1,35 @@
+{
+ "primary": {
+  "candidate_correct": 13,
+  "website_correct": 16,
+  "total": 30,
+  "target": 23
+ },
+ "replication": {
+  "candidate_correct": 0,
+  "website_correct": 0,
+  "total": 0
+ },
+ "controls": {
+  "candidate_false_accepts": 7,
+  "website_false_accepts": 6,
+  "total": 9
+ },
+ "requirements": {
+  "reaches_75_percent": false,
+  "beats_website": false,
+  "no_increase_in_unsupported_false_accepts": false
+ },
+ "passes_release_gate": false,
+ "candidate_onnx_sha256": "91d707618f001e9bdf3c6ede1141ba99102a269094c110a67d9cc98637ad6692",
+ "website_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "984f5c12a69b1eb8145707f6f1b816e49812f4de1bfa22a3629d2ec29b5e7942",
+ "scorer_sha256": "2d4762260bd389a57e360f5728e86be931de2b713c8bd22dea35f313b9f80649",
+ "prior_correct": 16,
+ "prior_false_accepts": 8,
+ "release_at_user_target": false,
+ "selected_recipe": "new-camera-continued-head",
+ "graph_sha256": "91d707618f001e9bdf3c6ede1141ba99102a269094c110a67d9cc98637ad6692",
+ "training_inputs_sha256": "478faa90f5afa1e9ba145ac7951fb4fc75822c3f378f2cbb903726aa714291ae",
+ "freeze_sha256": "7eb1367903a1bc2204dcb685a260c6785274b8a23bf2a3377d39dbcb99f607dd"
+}

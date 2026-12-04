@@ -1,0 +1,75 @@
+{
+  "identity": {
+    "data_sha256": "4fd74a7eadd0824cf4a3da17ae161ad3b825d5ed31d6e7374af3916823a45478",
+    "previous_onnx_sha256": "43dd427117867e207be3fe4c50f8d7e9d510338e839aff1413b8293f90f86a8a",
+    "code_sha256": "d6b142687e35c65cbbe41a6272bdc5519b5e81dfc257f5c89716e4d5c4769baa",
+    "parent_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+    "cutoff": 0.4,
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "epochs": 10,
+    "steps": 64,
+    "seed": 447
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cpu",
+    "accelerator": "x86_64",
+    "onnxruntime": "1.23.2",
+    "torch": "2.14.1+cpu"
+  },
+  "fitting_rows": 2109,
+  "dev_rows": 171,
+  "counts": {
+    "all_rows": 2280,
+    "paired_training_rows": 2109,
+    "unmatched_training_rows": 0,
+    "validation_rows": 171,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 31,
+      "validation": 5
+    },
+    "paired_training_per_chord": {
+      "C": 380,
+      "D": 336,
+      "G": 376,
+      "Em": 248,
+      "E": 189,
+      "unknown": 580
+    },
+    "validation_players": [
+      "Elenaf Commons",
+      "UC9cvVvlvr-qBssphm1EdYGQ",
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "UCnUY8fpcfUduR-x34hQf8Hw"
+    ]
+  },
+  "arms": {
+    "balanced-continued-head": [
+      0.35,
+      0.00018,
+      1.0
+    ],
+    "new-camera-continued-head": [
+      0.55,
+      0.00024,
+      0.7
+    ],
+    "recent-camera-continued-head": [
+      0.7,
+      0.00032,
+      0.6
+    ]
+  },
+  "heldout_test_loaded": false,
+  "selection": "Development macro recall - .30 unsupported false acceptance."
+}

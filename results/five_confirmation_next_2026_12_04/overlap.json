@@ -1,0 +1,274 @@
+{
+  "archive_sha256": "54b511db8c89fc278c12e2de7b255f29057e28a6ad47060b842e246f2a3c7cae",
+  "distinct_reference_images": 10555,
+  "references_by_pool": {
+    "first_five_confirmation": 390,
+    "five_train_dev": 1098,
+    "ten_legacy_train_dev_and_history": 2608,
+    "photo_supplement": 301,
+    "new_expanded_training_and_development": 2297,
+    "old_60": 300,
+    "old_30": 150,
+    "bm_development": 20,
+    "older_ta": 3157,
+    "older_smallcalder": 1475,
+    "second_five_confirmation": 390,
+    "third_five_confirmation": 360,
+    "fourth_five_confirmation": 390,
+    "ku-handbook-training": 60,
+    "five-chord-matched-inputs": 2357,
+    "five-chord-diversity-inputs": 3137,
+    "fitting": 3887
+  },
+  "statistics": {
+    "view_frames_with_orientations": 780,
+    "global_candidate_pairs": 0
+  },
+  "strong_affine_matches": [],
+  "reference_named_player_intersection": [],
+  "reference_source_video_intersection": [],
+  "method": "Decoded and horizontally reflected exact RGB, padding-stripped 63-bit DCT and 64-bit gradient Hamming against every distinct reference field. Candidate cut-offs are p<=8 or d<=5 or both p<=14,d<=9. ORB plus affine RANSAC tests every threshold hit and top ten combined-hash neighbors for the center frame of each hold/view and each reflected center. Strong match requires >=10 inliers, >=45% of ratio-filtered matches and >=6% spanning both images.",
+  "visual_review_candidates": [
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Am-1",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/Em/Em_train_523.jpg",
+        "Em_train_523",
+        "images/02103.png"
+      ],
+      "phash": 20,
+      "dhash": 21,
+      "inliers": 18,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-G-2",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/G/G102_jpg.rf.8d578e60a7ee9f9904fafa2dce79434a.jpg",
+        "G102_jpg",
+        "images/02362.png"
+      ],
+      "phash": 20,
+      "dhash": 14,
+      "inliers": 6,
+      "area": 0.0
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-D-1",
+      "view": "file",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "UCwrXscqilnNYGsFdtIP6bIw",
+        "SKAzRsx7v34",
+        "tamil_Dm_1",
+        "images/01167.png"
+      ],
+      "phash": 16,
+      "dhash": 16,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Dm-1",
+      "view": "file",
+      "orientation": "normal",
+      "reference": [
+        "fourth_five_confirmation",
+        "UClASL9T1ic4d6LGhOzZDmDA",
+        "Rdq_RDsU4FA",
+        "UClASL9T1ic4d6LGhOzZDmDA-A-1",
+        "photos/0028-hand.png"
+      ],
+      "phash": 18,
+      "dhash": 15,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Em-2",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "1251",
+        "1251"
+      ],
+      "phash": 16,
+      "dhash": 13,
+      "inliers": 0,
+      "area": 0.0
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Am-1",
+      "view": "file",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "hf_C41_jpg",
+        "hf_6_v0"
+      ],
+      "phash": 20,
+      "dhash": 20,
+      "inliers": 10,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-D-1",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "photo_supplement",
+        "Nathan Smallcalder collection",
+        "data/f_chord/a51c98b0f26454d4.jpg",
+        "smallcalder/f_chord/a51c98b0f26454d4",
+        "images/00193.png"
+      ],
+      "phash": 18,
+      "dhash": 16,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Em-1",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "1150",
+        "1150"
+      ],
+      "phash": 16,
+      "dhash": 20,
+      "inliers": 5,
+      "area": 0.005
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-C-2",
+      "view": "file",
+      "orientation": "normal",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "968",
+        "968"
+      ],
+      "phash": 16,
+      "dhash": 19,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-A-1",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/F/F_train_123.jpg",
+        "F_train_123",
+        "images/02236.png"
+      ],
+      "phash": 16,
+      "dhash": 15,
+      "inliers": 0,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-D-2",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "nutrition",
+        "nutrition",
+        "nutrition_Em",
+        "images/01365.png"
+      ],
+      "phash": 18,
+      "dhash": 19,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Dm-1",
+      "view": "fretboard_file",
+      "orientation": "reflected",
+      "reference": [
+        "five_train_dev",
+        "Anand training collection",
+        "training_data/train/D/D_train_503.jpg",
+        "D_train_503",
+        "photos/00495-hand.png"
+      ],
+      "phash": 22,
+      "dhash": 14,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-E-2",
+      "view": "file",
+      "orientation": "reflected",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "742",
+        "742"
+      ],
+      "phash": 22,
+      "dhash": 16,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-E-2",
+      "view": "fretboard_file",
+      "orientation": "normal",
+      "reference": [
+        "five_train_dev",
+        "UCwrXscqilnNYGsFdtIP6bIw",
+        "SCgeaPlWUcw",
+        "tamil_G_0",
+        "photos/00292-hand.png"
+      ],
+      "phash": 20,
+      "dhash": 17,
+      "inliers": 4,
+      "area": 0.0
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Em-1",
+      "view": "fretboard_file",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/G/G102_jpg.rf.8d578e60a7ee9f9904fafa2dce79434a.jpg",
+        "G102_jpg",
+        "images/02362.png"
+      ],
+      "phash": 18,
+      "dhash": 15,
+      "inliers": 0,
+      "area": 0.0
+    }
+  ],
+  "limitations": "Anonymous legacy-photo identities are unavailable. The image screen detects many common duplicate types but cannot establish independence at the person level for anonymous data."
+}

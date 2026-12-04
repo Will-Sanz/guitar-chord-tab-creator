@@ -2,7 +2,7 @@
 
 ## December demo and final project
 
-Choose a chord, watch its fingering animate and inspect the input to the timestamped prediction. The upload workspace runs the model in the browser and exports an editable six-string chord sheet. The audience challenge comes last. [Open the live studio](https://guitar-chord-tab-creator.vercel.app/) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge)
+Play a 32-second guitar performance and watch its estimated six-string chord tab appear beside the video. The demo produces the full timed sheet at the end. The walkthrough shows the input crop, annotated finger positions and predicted reference shapes. The upload workspace runs in the browser, and the audience challenge comes last. [Open the performance](https://guitar-chord-tab-creator.vercel.app/#performance) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge)
 
 Fifteen five-chord MobileNetV2 fits ran on hosted Google Colab T4 GPUs. On the final common 30-hold test from three new guitarists, the model trained with six additional guitarists recognized **22/30 (73.3%)**. The paired-crop candidate got **20/30**, and the website got **14/30**. The strongest candidate and website each put **4/9** unsupported holds into one of the five chords. The 75% target required 23 correct, so the demo serves its nine-chord model. [Executed Colab comparison](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=JeuoRQ1GooKD) · [Frozen score files](results/five_confirmation_views_2026_12_04/) · [Report, slides, video and runnable code](deliverables/README.md)
 

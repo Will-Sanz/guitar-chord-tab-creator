@@ -1,0 +1,911 @@
+{
+  "created_utc": "2026-12-04T15:31:19.320135+00:00",
+  "design_sha256": "a9f3707ccca3cb84873290a609c3c1cd140f99de64bed9eafe4507a526a0494a",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UCp522LHpHcHVtQ-9VHrA5kg": "Joe Rowley",
+    "UCQ2fPdQ3yiz4r-ANmYnroqQ": "David Stefanus",
+    "UCOQoresA7gorMrFlA57EJAA": "Taylor Flandro"
+  },
+  "sources": [
+    {
+      "id": "-nkaml42uqE",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "channel_id": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "performer": "Joe Rowley",
+      "title": "All 33 Open Chord Changes on Guitar (and the Pattern Behind Every One)",
+      "url": "https://www.youtube.com/watch?v=-nkaml42uqE",
+      "archive_license_declared": null,
+      "sha256": "5d4ecc1741482efc4e965c262a12dec2dd10de71f637ffbac7351029075fb73b",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    },
+    {
+      "id": "p9INf73jqZs",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "channel_id": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "performer": "David Stefanus",
+      "title": "Tutorial Main Gitar Kunci A B C D E F G Mayor untuk Pemula || Sangat Mudah [10 Menit bisa]",
+      "url": "https://www.youtube.com/watch?v=p9INf73jqZs",
+      "archive_license_declared": null,
+      "sha256": "0ae311ca09baadfeabaae96bf52fc145ef5bc294a2dbc38b6b3cd13bc8457aa7",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    {
+      "id": "g042HRASLHI",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "channel_id": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "performer": "David Stefanus",
+      "title": "Tutorial Main Gitar Kunci A B C D E F G Minor untuk Pemula | Sangat Mudah [10 Menit bisa]",
+      "url": "https://www.youtube.com/watch?v=g042HRASLHI",
+      "archive_license_declared": null,
+      "sha256": "fbdecd0548fb01908c1b302f0a9d17c87e16bda7b6bc84b2b2e7c01f19a24f42",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    {
+      "id": "d1Vtdtx_Xwo",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "channel_id": "UCOQoresA7gorMrFlA57EJAA",
+      "performer": "Taylor Flandro",
+      "title": "[Level 1] Beginner Guitar Practice Session #6 | Riffs, Chord Changes, Spider Crawls, and MORE!",
+      "url": "https://www.youtube.com/watch?v=d1Vtdtx_Xwo",
+      "archive_license_declared": null,
+      "sha256": "01e8e4a44afa07c49220749a28bd79f52c8af29a1a106468eac239ddf742419e",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "QWSfpBlzj20",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "channel_id": "UCOQoresA7gorMrFlA57EJAA",
+      "performer": "Taylor Flandro",
+      "title": "[Level 1] Beginner Guitar Practice Session #2 | Speeding Up and Changing Chords! (Guitar Play Along)",
+      "url": "https://www.youtube.com/watch?v=QWSfpBlzj20",
+      "archive_license_declared": null,
+      "sha256": "fb27332cbb566b5e09f8bdaeea912629ba3926079599119c4cd66c9a7e2d75f4",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    }
+  ],
+  "cameras": {
+    "rowley-close": {
+      "hand": [
+        0.425,
+        0.285,
+        0.59,
+        0.602
+      ],
+      "fretboard": [
+        0.405,
+        0.245,
+        0.646,
+        0.666
+      ]
+    },
+    "stefanus-major": {
+      "hand": [
+        0.705,
+        0.223,
+        0.998,
+        0.789
+      ],
+      "fretboard": [
+        0.654,
+        0.135,
+        1,
+        0.875
+      ]
+    },
+    "stefanus-minor": {
+      "hand": [
+        0.698,
+        0.208,
+        0.998,
+        0.824
+      ],
+      "fretboard": [
+        0.645,
+        0.12,
+        1,
+        0.898
+      ]
+    },
+    "flandro-session6": {
+      "hand": [
+        0.655,
+        0.452,
+        0.833,
+        0.8
+      ],
+      "fretboard": [
+        0.545,
+        0.403,
+        0.935,
+        0.822
+      ]
+    },
+    "flandro-session2": {
+      "hand": [
+        0.766,
+        0.437,
+        0.967,
+        0.824
+      ],
+      "fretboard": [
+        0.704,
+        0.385,
+        0.998,
+        0.835
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-A-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 334,
+      "frame_times": [
+        333.8,
+        333.9,
+        334,
+        334.1,
+        334.2
+      ],
+      "evidence": "A named and highlighted as the starting grip of A to D."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-D-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 340,
+      "frame_times": [
+        339.8,
+        339.9,
+        340,
+        340.1,
+        340.2
+      ],
+      "evidence": "D named and physically formed after the A at 334."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-E-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 361,
+      "frame_times": [
+        360.8,
+        360.9,
+        361,
+        361.1,
+        361.2
+      ],
+      "evidence": "E highlighted and held after A in the A-to-E chapter."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-E-2",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 376,
+      "frame_times": [
+        375.8,
+        375.9,
+        376,
+        376.1,
+        376.2
+      ],
+      "evidence": "The hand returns to A by 373; the instructor forms open E again and its chart is highlighted."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-G-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 417,
+      "frame_times": [
+        416.8,
+        416.9,
+        417,
+        417.1,
+        417.2
+      ],
+      "evidence": "Open G in the A-to-G exercise; the pointing finger of the other hand has withdrawn."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-G-2",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 433,
+      "frame_times": [
+        432.8,
+        432.9,
+        433,
+        433.1,
+        433.2
+      ],
+      "evidence": "Returned to A circa 427; an alternative standard open G is reformed with the high E string on fret three."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-Am-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 519,
+      "frame_times": [
+        518.8,
+        518.9,
+        519,
+        519.1,
+        519.2
+      ],
+      "evidence": "A minor is highlighted in the Am-to-C change before the third finger moves."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-C-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 522,
+      "frame_times": [
+        521.8,
+        521.9,
+        522,
+        522.1,
+        522.2
+      ],
+      "evidence": "C highlighted and visibly settled after the Am formation at 519."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-Dm-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 585.4,
+      "frame_times": [
+        585.2,
+        585.3,
+        585.4,
+        585.5,
+        585.6
+      ],
+      "evidence": "D minor is highlighted and formed immediately after the Am at 582."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-C-2",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 970,
+      "frame_times": [
+        969.8,
+        969.9,
+        970,
+        970.1,
+        970.2
+      ],
+      "evidence": "A new C formation after the intervening B-minor/G lesson and the new C-to-D chapter."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-Em-1",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 1030,
+      "frame_times": [
+        1029.8,
+        1029.9,
+        1030,
+        1030.1,
+        1030.2
+      ],
+      "evidence": "Open E minor highlighted and held after open C at 1027."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-Em-2",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1042,
+      "frame_times": [
+        1041.8,
+        1041.9,
+        1042,
+        1042.1,
+        1042.2
+      ],
+      "evidence": "Open C reappears on the hand and diagram at 1039, followed by the alternative two-finger E minor."
+    },
+    {
+      "hold": "UCp522LHpHcHVtQ-9VHrA5kg-D-2",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "source": "-nkaml42uqE",
+      "camera": "rowley-close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1149,
+      "frame_times": [
+        1148.8,
+        1148.9,
+        1149,
+        1149.1,
+        1149.2
+      ],
+      "evidence": "D highlighted as the start of the later D-to-G exercise, after several different chord changes."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-A-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 130,
+      "frame_times": [
+        129.8,
+        129.9,
+        130,
+        130.1,
+        130.2
+      ],
+      "evidence": "A major in the first chapter of the alphabetical major-chord lesson; original diagram and hand agree."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-C-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 315,
+      "frame_times": [
+        314.8,
+        314.9,
+        315,
+        315.1,
+        315.2
+      ],
+      "evidence": "Open C in the C-major lesson, with the named diagram and a three-fret ascending diagonal."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-D-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 344,
+      "frame_times": [
+        343.8,
+        343.9,
+        344,
+        344.1,
+        344.2
+      ],
+      "evidence": "Open D triangle in the D-major lesson and its chart."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-E-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 395,
+      "frame_times": [
+        394.8,
+        394.9,
+        395,
+        395.1,
+        395.2
+      ],
+      "evidence": "Open E grip in the labeled E-major chapter."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-G-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 516,
+      "frame_times": [
+        515.8,
+        515.9,
+        516,
+        516.1,
+        516.2
+      ],
+      "evidence": "Open G in the G-major lesson, after placing its fretting fingers."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-C-2",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 573,
+      "frame_times": [
+        572.8,
+        572.9,
+        573,
+        573.1,
+        573.2
+      ],
+      "evidence": "Final A-through-G recap; the open C is reformed after A and barred B."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-D-2",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 585,
+      "frame_times": [
+        584.8,
+        584.9,
+        585,
+        585.1,
+        585.2
+      ],
+      "evidence": "Recap changes from C to the D triangle circa 580; first D demonstration ended more than three minutes earlier."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-E-2",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 598,
+      "frame_times": [
+        597.8,
+        597.9,
+        598,
+        598.1,
+        598.2
+      ],
+      "evidence": "After D in the final recap, E is reformed before the F barre."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-G-2",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "p9INf73jqZs",
+      "camera": "stefanus-major",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 619,
+      "frame_times": [
+        618.8,
+        618.9,
+        619,
+        619.1,
+        619.2
+      ],
+      "evidence": "After open E and barred F, G is reformed in the final recap."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Am-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "g042HRASLHI",
+      "camera": "stefanus-minor",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 63,
+      "frame_times": [
+        62.8,
+        62.9,
+        63,
+        63.1,
+        63.2
+      ],
+      "evidence": "First A-minor chapter, matching labeled diagram; frets one and two are visible."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Dm-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "g042HRASLHI",
+      "camera": "stefanus-minor",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 243,
+      "frame_times": [
+        242.8,
+        242.9,
+        243,
+        243.1,
+        243.2
+      ],
+      "evidence": "Open D minor held in its alphabetic chapter with matching diagram and high-string first fret."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Em-1",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "g042HRASLHI",
+      "camera": "stefanus-minor",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 283,
+      "frame_times": [
+        282.8,
+        282.9,
+        283,
+        283.1,
+        283.2
+      ],
+      "evidence": "Two-finger open E minor shown with the E-minor chart, following D minor."
+    },
+    {
+      "hold": "UCQ2fPdQ3yiz4r-ANmYnroqQ-Em-2",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "source": "g042HRASLHI",
+      "camera": "stefanus-minor",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 598,
+      "frame_times": [
+        597.8,
+        597.9,
+        598,
+        598.1,
+        598.2
+      ],
+      "evidence": "Separate final recap: hand changes from open D minor around 589 to the open E minor, before the F-minor barre."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Dm-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 8,
+      "frame_times": [
+        7.8,
+        7.9,
+        8,
+        8.1,
+        8.2
+      ],
+      "evidence": "His D-minor chord-kick exercise shows the ordinary three-finger shape on the fretted treble strings."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-G-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 141.5,
+      "frame_times": [
+        141.3,
+        141.4,
+        141.5,
+        141.6,
+        141.7
+      ],
+      "evidence": "Starting open G in the published G-to-Em drill, before separate E minor."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Em-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 149.4,
+      "frame_times": [
+        149.2,
+        149.3,
+        149.4,
+        149.5,
+        149.6
+      ],
+      "evidence": "Second grip of G-to-Em after G at 141.5; simultaneous moving bar and hand movement."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Am-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 263,
+      "frame_times": [
+        262.8,
+        262.9,
+        263,
+        263.1,
+        263.2
+      ],
+      "evidence": "Starting open A minor in the Am-to-Dm drill."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-C-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 332,
+      "frame_times": [
+        331.8,
+        331.9,
+        332,
+        332.1,
+        332.2
+      ],
+      "evidence": "Starting open C in the C-to-Em drill."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-Em-2",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 336.5,
+      "frame_times": [
+        336.3,
+        336.4,
+        336.5,
+        336.6,
+        336.7
+      ],
+      "evidence": "After C in the independently recorded C-to-Em drill, not the earlier G-to-Em exercise."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-C-2",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 441,
+      "frame_times": [
+        440.8,
+        440.9,
+        441,
+        441.1,
+        441.2
+      ],
+      "evidence": "Open C is independently formed at the start of the C-to-D exercise."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-D-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 444,
+      "frame_times": [
+        443.8,
+        443.9,
+        444,
+        444.1,
+        444.2
+      ],
+      "evidence": "Open D triangle formed after the recent C in the C-to-D drill."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-G-2",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 492,
+      "frame_times": [
+        491.8,
+        491.9,
+        492,
+        492.1,
+        492.2
+      ],
+      "evidence": "Open G formed after C in the independently recorded C-to-G drill."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-D-2",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 597,
+      "frame_times": [
+        596.8,
+        596.9,
+        597,
+        597.1,
+        597.2
+      ],
+      "evidence": "Open D is reformed in the D-to-E drill, well after the C-to-D example."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-E-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 606,
+      "frame_times": [
+        605.8,
+        605.9,
+        606,
+        606.1,
+        606.2
+      ],
+      "evidence": "Open E major after D in the D-to-E drill; high G-string finger is present."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-A-1",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "d1Vtdtx_Xwo",
+      "camera": "flandro-session6",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 757,
+      "frame_times": [
+        756.8,
+        756.9,
+        757,
+        757.1,
+        757.2
+      ],
+      "evidence": "Starting A major in the final A-to-D drill."
+    },
+    {
+      "hold": "UCOQoresA7gorMrFlA57EJAA-E-2",
+      "player": "UCOQoresA7gorMrFlA57EJAA",
+      "source": "QWSfpBlzj20",
+      "camera": "flandro-session2",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 325.25,
+      "frame_times": [
+        325.05,
+        325.15,
+        325.25,
+        325.35,
+        325.45
+      ],
+      "evidence": "Separate E-major chord-kick exercise in the official earlier session. The E major is set for the strum, visibly released at 326.5. Different framing and arm movement from the D-to-E drill."
+    }
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "positive_cutoff": 23,
+  "scope": "Three newly registered instructors performing uncapoed standard first-position chord shapes; 30 genuine target holds plus nine separately labeled unsupported controls.",
+  "label_adjudication": "Used each instructor’s original diagrams, spoken or chaptered chord changes, the fretting shapes, and documented reformation or a separate take. Taylor’s chapter and tempo labels, David’s diagrams, and Joe’s changing diagrams all stay outside both inference views.",
+  "incomplete_secondaries": [],
+  "original_identifiability": "All three new instructors have source-controlled channel IDs and credited names. The people in some historical photo collections have not been named and cannot be identity-certified.",
+  "distribution": "Source recordings and extracted test pixels are private research material. Only source attribution, registered crops/timestamps, hashes and outcomes are public."
+}

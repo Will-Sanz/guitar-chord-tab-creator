@@ -1,0 +1,23 @@
+{
+  "file": "five-chords-91d707618f.onnx",
+  "onnx_sha256": "91d707618f001e9bdf3c6ede1141ba99102a269094c110a67d9cc98637ad6692",
+  "labels": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G",
+    "unknown"
+  ],
+  "cutoff": 0.4,
+  "crop": "fretboard",
+  "normalization": "center",
+  "profile": "five_chords",
+  "name": "Fret Lab \u00b7 continued MobileNetV2",
+  "input": "input",
+  "outputs": [
+    "logits",
+    "probabilities"
+  ],
+  "validation_hold_decisions_matched": 49
+}

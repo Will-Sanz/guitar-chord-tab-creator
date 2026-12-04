@@ -1,0 +1,116 @@
+{
+  "id": "seven-open-chords",
+  "title": "Seven open chords",
+  "video": "/demo-media/performance.mp4",
+  "poster": "/demo-media/performance.jpg",
+  "captions": "/demo-media/performance.vtt",
+  "durationSec": 31.8,
+  "width": 1280,
+  "height": 720,
+  "fps": 25,
+  "continuous": true,
+  "hasAudio": true,
+  "description": "Andy plays seven open chords. The inset shows his fretting hand while the main shot shows each strum.",
+  "progression": [
+    "E",
+    "A",
+    "D",
+    "G",
+    "Em",
+    "Am",
+    "C"
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 1.88,
+      "chord": "E"
+    },
+    {
+      "start": 1.88,
+      "end": 3.56,
+      "chord": null
+    },
+    {
+      "start": 3.56,
+      "end": 6.08,
+      "chord": "A"
+    },
+    {
+      "start": 6.08,
+      "end": 7.44,
+      "chord": null
+    },
+    {
+      "start": 7.44,
+      "end": 12.88,
+      "chord": "D"
+    },
+    {
+      "start": 12.88,
+      "end": 13.68,
+      "chord": null
+    },
+    {
+      "start": 13.68,
+      "end": 17.28,
+      "chord": "G"
+    },
+    {
+      "start": 17.28,
+      "end": 18.88,
+      "chord": null
+    },
+    {
+      "start": 18.88,
+      "end": 22.4,
+      "chord": "Em"
+    },
+    {
+      "start": 22.4,
+      "end": 23.68,
+      "chord": null
+    },
+    {
+      "start": 23.68,
+      "end": 28.68,
+      "chord": "Am"
+    },
+    {
+      "start": 28.68,
+      "end": 29.28,
+      "chord": null
+    },
+    {
+      "start": 29.28,
+      "end": 31.8,
+      "chord": "C"
+    }
+  ],
+  "roi": [
+    0.595,
+    0.065,
+    0.94,
+    0.475
+  ],
+  "handRoi": [
+    0.695,
+    0.065,
+    0.934,
+    0.47
+  ],
+  "roiDescription": "Normalized left, top, right and bottom coordinates in the full 1280 × 720 video. The suggested box follows the wider fretboard in the original upper-right inset.",
+  "timelineNote": "The reference follows the visible fretting hand. Blank intervals mark the fingers changing shape. Andy can finish placing his fingers slightly before he says the chord name.",
+  "sourceStartSeconds": 703.16,
+  "sourceEndSeconds": 734.96,
+  "credit": {
+    "name": "Andy Guitar",
+    "title": "First 7 Chords To Learn on Guitar",
+    "url": "https://www.youtube.com/watch?v=R_qmvyUDvEc&t=703s",
+    "license": "Creative Commons Attribution (CC BY)",
+    "licenseUrl": "https://support.google.com/youtube/answer/2797468?hl=en",
+    "changes": "Excerpt from 11:43.16 to 12:14.96. Original picture, pacing and sound. Added captions."
+  },
+  "purpose": "This lesson was a project training/development source. This teaching excerpt is excluded from test scores.",
+  "mediaSha256": "55226b0166e01c9638b3ba36665b7e041fae99cf57cc32aa29a6f0e6047a4551"
+}

@@ -1,0 +1,56 @@
+{
+  "registered_utc": "2026-12-04T15:25:02.663823+00:00",
+  "selection_stage": "Registered from public instructor identities, source titles, descriptions and chapters before viewing or selecting frames from these recordings. No model predictions consulted.",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "performers": [
+    {
+      "name": "Joe Rowley",
+      "player": "UCp522LHpHcHVtQ-9VHrA5kg",
+      "channel": "Joe Rowley Guitar Mentorship",
+      "primary_sources": [
+        "-nkaml42uqE"
+      ],
+      "credit": "https://www.joerowleymusic.co.uk/blog/open-chord-changes-every-change"
+    },
+    {
+      "name": "David Stefanus",
+      "player": "UCQ2fPdQ3yiz4r-ANmYnroqQ",
+      "channel": "David Stefanus",
+      "primary_sources": [
+        "p9INf73jqZs",
+        "g042HRASLHI"
+      ],
+      "credit": "https://www.youtube.com/watch?v=p9INf73jqZs"
+    },
+    {
+      "name": "Michael Rice",
+      "player": "UC5Zk2-VCuMc46UIFvgYK9Hw",
+      "channel": "No Theory Club",
+      "primary_sources": [
+        "yA565HKEuL4"
+      ],
+      "credit": "https://notheoryclub.com/"
+    }
+  ],
+  "reserve_in_priority_order": [
+    "Joe Rowley",
+    "David Stefanus",
+    "Michael Rice"
+  ],
+  "conditions": "Three registered performers, two distinct genuinely formed first-position uncapoed grips per target per instructor and one per named control. Exactly 30 primary holds and 9 controls; never count still frames, a cut to another camera or additional strums of an unchanged hand as independent. Report any unfilled cells before scoring.",
+  "sampling": "For each registered chord use an early settled, visible hold after the instructor forms the ordinary shape. For the second use the next clear forming/reforming or an independent source take by the same credited instructor. A corroborating separate published lesson on the same channel may supply a missing chord, with source revision or visible release documented. Five frames from center +/- 0.2 seconds, 0.1 s apart. Lock camera-specific hand and fretboard rectangles and exclude all textual/diagram answers. Balance all six target observations per chord.",
+  "identity_exclusions": "All previous named warm start, training, pilot and development sources, all seven previous scored/frozen cohorts including the retired first two five-chord cohorts and the third/fourth five-chord cohorts, and all identified source subjects/aliases. Private field reviews compare new encoded and raw pixels and image near-duplicates including reflections against retained prior data; historical anonymous photo subjects cannot be identity-certified.",
+  "scoring": "After freeze, development-selected checkpoints only. Fixed 0.40 cutoff and one averaged decision per physical hold. Require 23/30, stronger than matched website on the same targets, and no increase in nine unsupported calls. No test tuning.",
+  "publication": "Only source names, public URLs, crop geometry, timings, hashes, audit, code and outcomes may be circulated. Store third-party footage and extracted fields in private ignored scratch only."
+}
