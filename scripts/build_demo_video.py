@@ -53,6 +53,9 @@ SCENES = [
     ("upload", [
         ("voice", "Upload a clip, select the hand, and create the tabs."),
         ("voice", "Review the chord changes as you play, then export a timed chord sheet.")]),
+    ("full_test", [
+        ("voice", "Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen."),
+        ("voice", "Learning B minor helped on two examples, but cost five correct calls on the original chords.")]),
     ("visit", [
         ("voice", "Scan to try five team recordings. We measured accuracy on separate guitar footage.")]),
 ]
@@ -312,6 +315,18 @@ def stage_plate(key, clips, captures):
             d.line((842,yy+3,842,yy+63),fill=CORAL if i==1 else GREEN,width=4)
             txt(d,(863,yy),heading,33,PAPER,"head")
             txt(d,(863,yy+53),caption,19,MUTED)
+    elif key == "full_test":
+        decision = json.loads((ROOT / "results/award_test_2026_12_03/release-decision.json").read_text())
+        subtitle(d, "FULL TEST  /  THREE NEW GUITARISTS")
+        txt(d,(52,150),"How well did it travel?",75,PAPER,"head")
+        txt(d,(55,253),"10 chords × 2 performances × 3 guitarists",25,MUTED)
+        for x, label, count, color in ((55,"WEBSITE",decision['control_full_correct'],GREEN),
+                                      (660,"WITH B MINOR",decision['full_correct'],CORAL)):
+            txt(d,(x,352),label,22,MUTED,"mono")
+            txt(d,(x,401),f"{count} / {decision['full_total']}",94,color,"head")
+        d.line((55,555,1225,555),fill=LINE,width=2)
+        txt(d,(55,593),"The ten-chord candidate recognized 2 of 6 B minor holds.",26,PAPER)
+        txt(d,(55,641),"On the original nine chords, it recognized 13 of 54. The website recognized 18 of 54.",21,MUTED)
     elif key=="visit":
         subtitle(d,"PLAY THE AUDIENCE CHALLENGE")
         txt(d,(50,166),"Your turn.",101,PAPER,"head")

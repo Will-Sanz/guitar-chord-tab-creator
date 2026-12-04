@@ -10,7 +10,7 @@ Fret turns a marked region of a guitar video into a timed, editable chord sheet.
 | --- | --- |
 | [Group26_Final_Project_Report.pdf](Group26_Final_Project_Report.pdf) | Project report with the pipeline, baselines, three nine-chord iterations, two ten-chord fits, full-test results, team duties and lessons. |
 | [Group26_Demo_Slides.pdf](Group26_Demo_Slides.pdf) | Six offline slides with the audience challenge. The team can edit the [Penn slide deck](https://docs.google.com/presentation/d/1poE-uiTf-Ahvz2PAj8fpUQmRnvq1_5GNuCnnWiKVVOA/edit). |
-| [Fret_Demo_Backup.mp4](Fret_Demo_Backup.mp4) | An 84-second narrated walkthrough with original guitar audio and an embedded caption track. |
+| [Fret_Demo_Backup.mp4](Fret_Demo_Backup.mp4) | A 100-second narrated walkthrough with original guitar audio, full-test results and an embedded caption track. |
 | [Fret_Demo_Captions.vtt](Fret_Demo_Captions.vtt) and [Fret_Demo_Transcript.txt](Fret_Demo_Transcript.txt) | Captions and a plain-text version of the narration. |
 | [Demo_speaking_guide.md](Demo_speaking_guide.md) | Five-minute presentation, three speaking parts and timestamps for the video fallback. |
 | Group26_Project_Code.zip | Source, trained browser model, runnable offline site, notebooks, experiment receipts and reproducible test protocol. |

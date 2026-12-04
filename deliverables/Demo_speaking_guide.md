@@ -40,7 +40,7 @@ Amiel: Each new guitarist played each chord twice. On 60 holds, the ten-chord mo
 
 ## Playback backup
 
-Play the [local MP4](Fret_Demo_Backup.mp4) with computer sound shared. The A minor reveal is at 0:16, the G major reveal at 0:35, the training comparison at 0:55 and the upload workflow at 1:09. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. The [slide PDF](Group26_Demo_Slides.pdf) opens offline.
+Play the [local MP4](Fret_Demo_Backup.mp4) with computer sound shared. The A minor reveal is at 0:16, the G major reveal at 0:35, the training comparison at 0:55 and the upload workflow at 1:09. The full 60-performance result starts at 1:18. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. The [slide PDF](Group26_Demo_Slides.pdf) opens offline.
 
 ## Participation
 

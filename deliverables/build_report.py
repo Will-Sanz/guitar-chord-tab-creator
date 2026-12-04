@@ -506,7 +506,7 @@ def build_report(scores, evaluations, training):
     y=max(y+128,yy)
     y=r.section(y+12,"Lessons and future work")
     y=r.para(44,y,w,"<b>Balance the physical examples.</b> In the original training set, G had 60 holds and E had five. Drawing classes equally cannot create new fingerings, camera angles or people. Adding identifiable performers for the weak chords is a better test of data coverage than extracting more frames from an existing hold.")
-    y=r.para(44,y+9,w,"<b>Test framing separately.</b> Anand, Menta and Cortez used a learned fretboard detector and reported 88.07% on 218 five-chord test images. Their experiment adjusting each image’s brightness motivated iteration 11. A paired comparison of hand-only and fretboard-aware crops on the same players would isolate framing. Kristian et al. reported 83% on 115 examples across 14 classes. Both studies used different recordings and evaluation units.")
+    y=r.para(44,y+9,w,"<b>Compare like with like.</b> Anand, Menta and Cortez reported 88.07% on 218 five-chord fretboard photos. Given the same images and five choices, the website scored 105/218 (48.2%). Adding the authors’ photos to our training improved 81/218 to 83/218. Some instructors overlap with our training footage. Their brightness experiment motivated iteration 11. Kristian et al. reported 83% on 115 examples across 14 classes.")
     y=r.para(44,y+10,w,f"{linked('Anand et al., Can a Camera Read Your Chord?',PAPER)}     {linked('Kristian et al., ECTI-CIT (2024)',ECTI)}",size=9.3)
     next_dir = ROOT / "results/award_confirmation_2026_12_03"
     if len(evaluations) == 1 and (next_dir / "freeze.json").is_file():
@@ -600,7 +600,7 @@ def build_notes(evaluations, training):
     notes += (
         "\n## Playback backup\n\nPlay the [local MP4](Fret_Demo_Backup.mp4) with computer sound shared. The A minor reveal is at 0:16, "
         "the G major reveal at 0:35, the training comparison at 0:55 and the upload workflow at 1:09. "
-        "The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. "
+        "The full 60-performance result starts at 1:18. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. "
         "The [slide PDF](Group26_Demo_Slides.pdf) opens offline.\n"
         "\n## Participation\n\nAll three members speak. Each presenter should evaluate the other teams in the division "
         "and complete the award ballot after the final round. Ask a question at another demo, such as how results changed "

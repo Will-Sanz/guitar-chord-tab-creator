@@ -17,4 +17,6 @@ Original guitar recordings by CIS 5810 Group 26. Narration uses the installed Sa
 00:01:01  The reference training recognized three of eighteen holds. Staged training reached four on both seeds. The website model recognized five.
 00:01:09  Upload a clip, select the hand, and create the tabs.
 00:01:13  Review the chord changes as you play, then export a timed chord sheet.
-00:01:18  Scan to try five team recordings. We measured accuracy on separate guitar footage.
+00:01:18  Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen.
+00:01:28  Learning B minor helped on two examples, but cost five correct calls on the original chords.
+00:01:34  Scan to try five team recordings. We measured accuracy on separate guitar footage.
