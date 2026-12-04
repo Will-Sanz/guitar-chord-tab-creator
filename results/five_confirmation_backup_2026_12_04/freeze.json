@@ -1,0 +1,95 @@
+{
+  "archive": "scratch/five_confirmation_backup/five-chord-confirmation.zip",
+  "archive_sha256": "629b5bf8f02165908d037c1608cfa943cfe587de3e07ada71e7c33d08f92158e",
+  "bytes": 20884002,
+  "design_sha256": "69d339794af76c301a4ec6295d97d126d689bbd31aa6bb1472b6478ca22ef654",
+  "original_design_sha256": "1975ce3b70ddaa7b0848b6e25e8d9d3640809967ee56c1388adee2c8582e4cd8",
+  "manifest_sha256": "6da72faaf2bcacef5ee75ac70f17c67d1c48397d057a72d2ccfd93fe58dc4294",
+  "rows_sha256": "973c35e475f2d856f1a1282d9334e5013d35e31e56455d9d80e9dfdec4089c28",
+  "target_classes": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "control_classes": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "primary_target_holds": 30,
+  "replication_target_holds": 0,
+  "control_holds": 9,
+  "holds": 39,
+  "frames": 195,
+  "matched_crops": 390,
+  "source_recordings": 4,
+  "players": 3,
+  "primary_by_chord": {
+    "C": 6,
+    "D": 6,
+    "E": 6,
+    "Em": 6,
+    "G": 6
+  },
+  "replication_by_chord": {},
+  "controls_by_chord": {
+    "A": 3,
+    "Am": 3,
+    "Dm": 3
+  },
+  "holds_by_performer": {
+    "Alexandre": {
+      "primary": 10,
+      "replication": 0,
+      "control": 3
+    },
+    "Yuka": {
+      "primary": 10,
+      "replication": 0,
+      "control": 3
+    },
+    "Paul Andrews": {
+      "primary": 10,
+      "replication": 0,
+      "control": 3
+    }
+  },
+  "frozen_utc": "2026-12-04T15:45:57.762437+00:00",
+  "overlap_sha256": "5785d317c8096550a36d7badc15fb17b525f7d4501f8fc0e1b804b9f3e86c35f",
+  "overlap_reference_distinct_images": 10945,
+  "prior_test_manifest_sha256": {
+    "award_test_2026_12_03": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+    "award_confirmation_2026_12_03": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+    "five_confirmation_2026_12_04": "c513502a415dde1bac69e25d02c784b85ee831740b7f7b38bb03ea6d16b2e46b",
+    "five_confirmation_more_2026_12_04": "9b41f83e8891520289855561b5b26624d9fdd5bf23a830287408066ba9992116",
+    "five_confirmation_shapes_2026_12_04": "190b21febb426304dfea022c5f0c80baab5843746b536aaeadbc35cd0d1c8971",
+    "five_confirmation_views_2026_12_04": "ed257c8fa5527b1dd6f762354505220c99d893163f3f4beffb2ce987cf29209a",
+    "five_confirmation_next_2026_12_04": "984f5c12a69b1eb8145707f6f1b816e49812f4de1bfa22a3629d2ec29b5e7942"
+  },
+  "expanded_training_archive_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+  "expanded_training_inputs_receipt_sha256": "80149d9f267afc6b9fa981f758a93b4b5a36ba8748dc00f5dd36b0a719000960",
+  "supplement_training_archive_sha256": "da4c8101f2d694dc034370d7322782807e9c8db6e4224f36a251f57d4cb31ccc",
+  "supplement_training_inputs_receipt_sha256": "769a4b188a8de4ad58715ae6056e82f74728be18a304cb0dbece222b971979da",
+  "matched_training_archive_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+  "matched_training_inputs_receipt_sha256": "b8680b5623040fa0131a60525820437f4289af93cabfa37ce4204ebee4f10f5f",
+  "diversity_training_archive_sha256": "03b5e0983022daae4469d49d3ce65b4d62cc091e4f435c914474d2d83e0d7cc2",
+  "diversity_training_inputs_receipt_sha256": "9432a3a498dbbd4066a43b2dbc7176c0ff6ac8268000538b25b0964990095ed7",
+  "more_training_archive_sha256": "4fd74a7eadd0824cf4a3da17ae161ad3b825d5ed31d6e7374af3916823a45478",
+  "more_training_inputs_receipt_sha256": "478faa90f5afa1e9ba145ac7951fb4fc75822c3f378f2cbb903726aa714291ae",
+  "exact_matches": 0,
+  "global_hash_candidate_pairs": 0,
+  "strong_affine_matches": 0,
+  "within_cohort_exact_between_holds": 0,
+  "protocol_amendment": "The preregistered German instructor Sven teaches the eight chord fingerings using a black capo across the neck throughout those demonstrations. His linked follow-up teaches a finger-spacing drill. The registered media-availability reserve Paul Andrews names all eight chords in his public lesson and plays an uncapoed electric guitar. He replaces Sven under the registered rule, prior to timestamp selection for him, and before any predictions from this or the primary cohort were viewed.",
+  "visual_review": "Reviewed all 39 holds in the original recording and the start, middle and end of both extracted views. The displayed chord diagrams, printed names, inset and instruction captions remain outside the crops. Compared the closest historical visual neighbors manually.",
+  "technical_review": "Verified every physical hold, five ordered timestamps per hold, source IDs, both 224-square RGB crop hashes, each PNG digest, ZIP CRCs, and original source video hashes. Matched artist IDs, names, aliases and recording IDs against the cumulative rosters. Private images remain outside Git.",
+  "prior_material_scope": "Seven prior full test manifests are listed explicitly, together with broader prior training, development, pilot and anonymous-photo references in the image audit.",
+  "release_scoring": "At least 23 of 30 complete target holds, strictly more than the original website, and no more target-name calls on the nine registered unsupported controls. One decision per five-frame hold. Primary results contain all 15 second formations.",
+  "limitations": "Three teachers each contribute repeated performances, and anonymous historical photo subjects cannot be verified by name. Distinct crops and near-duplicate checks do not resolve those unknown identities.",
+  "reproduction": {
+    "prepare": "python colab/prepare_five_confirmation.py results/five_confirmation_backup_2026_12_04 scratch/five_confirmation_backup scratch/five_confirmation_backup/five-chord-confirmation.zip",
+    "overlap": "python results/five_confirmation_backup_2026_12_04/overlap_audit.py --expanded-training scratch/five_expanded/five-chord-expanded.zip --additional-training scratch/shape_pairs/ku-handbook-training.zip --additional-training scratch/shape_pairs/five-chord-matched-inputs.zip --additional-training scratch/five_diversity/five-chord-diversity-inputs.zip --additional-training scratch/five_more/fitting.zip"
+  }
+}

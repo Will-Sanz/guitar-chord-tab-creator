@@ -1,0 +1,898 @@
+{
+  "created_utc": "2026-12-04T15:44:49.138996+00:00",
+  "design_sha256": "69d339794af76c301a4ec6295d97d126d689bbd31aa6bb1472b6478ca22ef654",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UCEZCuyJnvmBON6Xdu8mfWdg": "Alexandre",
+    "UC0lxqpc2hANi2hjtUXiW8Qw": "Yuka",
+    "UCsUxIs7ivKbN6LWvOro_6Gw": "Paul Andrews"
+  },
+  "sources": [
+    {
+      "id": "0RuvXPjY5uo",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "channel_id": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "performer": "Alexandre",
+      "title": "DEBUTANT : 8 accords de guitare à APPRENDRE - TUTO GUITARE débutant",
+      "url": "https://www.youtube.com/watch?v=0RuvXPjY5uo",
+      "archive_license_declared": null,
+      "sha256": "5adb316928669f90d5a8bfbe2da4f5ac8e731d4d164b2aa88bba9f9966789b50",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    },
+    {
+      "id": "kS1HSczSGC8",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "channel_id": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "performer": "Yuka",
+      "title": "【ギターレッスン】簡単なコード８つの押さえ方 〜三和音 トライアドコード編〜 初心者向け",
+      "url": "https://www.youtube.com/watch?v=kS1HSczSGC8",
+      "archive_license_declared": null,
+      "sha256": "43fe0154c548e4fc83aaa00cd089302aab80cb0af325f377b9190b632e76c586",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "fR5GRM0XUcQ",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "channel_id": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "performer": "Yuka",
+      "title": "【ギターレッスン】コードを綺麗に鳴らす６つのコツ",
+      "url": "https://www.youtube.com/watch?v=fR5GRM0XUcQ",
+      "archive_license_declared": null,
+      "sha256": "ec9e762f3e2b14d2fbcee1ac66e2e41744d3caaa230e48604a709a869194f2f7",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "ysoEEha_jPM",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "channel_id": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "performer": "Paul Andrews",
+      "title": "The Basic 8 Guitar Chords Every Beginner Should Know | Beginner Guitar Academy Podcast",
+      "url": "https://www.youtube.com/watch?v=ysoEEha_jPM",
+      "archive_license_declared": null,
+      "sha256": "1b792a79a9c3ade7e32300ff3c80a501d274b656bd560148887540143295cb48",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    }
+  ],
+  "cameras": {
+    "alexandre-close": {
+      "hand": [
+        0.035,
+        0.17,
+        0.79,
+        0.987
+      ],
+      "fretboard": [
+        0.003,
+        0.022,
+        0.807,
+        0.996
+      ]
+    },
+    "alexandre-lesson": {
+      "hand": [
+        0.65,
+        0.622,
+        0.808,
+        0.992
+      ],
+      "fretboard": [
+        0.48,
+        0.54,
+        0.808,
+        0.998
+      ]
+    },
+    "yuka-diagram-lesson": {
+      "hand": [
+        0.402,
+        0.667,
+        0.56,
+        0.978
+      ],
+      "fretboard": [
+        0.305,
+        0.6,
+        0.566,
+        0.995
+      ]
+    },
+    "yuka-second-lesson": {
+      "hand": [
+        0.294,
+        0.209,
+        0.65,
+        0.634
+      ],
+      "fretboard": [
+        0.1,
+        0.145,
+        0.784,
+        0.71
+      ]
+    },
+    "andrews-podcast": {
+      "hand": [
+        0.714,
+        0.657,
+        0.901,
+        0.974
+      ],
+      "fretboard": [
+        0.555,
+        0.599,
+        0.96,
+        0.993
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-Em-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 33,
+      "frame_times": [
+        32.8,
+        32.9,
+        33,
+        33.1,
+        33.2
+      ],
+      "evidence": "The Mi mineur teaching chapter shows the two bass-side fingers on the second fret and names the chord."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-E-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 70,
+      "frame_times": [
+        69.8,
+        69.9,
+        70,
+        70.1,
+        70.2
+      ],
+      "evidence": "In the Mi majeur chapter the first finger is added on the first fret of the G string."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-D-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 278,
+      "frame_times": [
+        277.8,
+        277.9,
+        278,
+        278.1,
+        278.2
+      ],
+      "evidence": "Three settled treble-side fingertips in the open Ré majeur triangle after the apparent one-finger and two-finger building stages."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-Dm-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 335,
+      "frame_times": [
+        334.8,
+        334.9,
+        335,
+        335.1,
+        335.2
+      ],
+      "evidence": "The Ré mineur chapter shows the settled first-fret and second-/third-fret placements in the treble strings."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-C-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 414,
+      "frame_times": [
+        413.8,
+        413.9,
+        414,
+        414.1,
+        414.2
+      ],
+      "evidence": "All three fingers settled in the open Do majeur chapter after the presenter adds the third one."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-G-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 550,
+      "frame_times": [
+        549.8,
+        549.9,
+        550,
+        550.1,
+        550.2
+      ],
+      "evidence": "Sol majeur chapter; the three fingers are spread across the open-position fingerboard."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-A-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 594,
+      "frame_times": [
+        593.8,
+        593.9,
+        594,
+        594.1,
+        594.2
+      ],
+      "evidence": "Open La majeur in the A recap, following E; three fingers are aligned on fret 2."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-Am-1",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-close",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 605.2,
+      "frame_times": [
+        605.0,
+        605.1,
+        605.2,
+        605.3,
+        605.4
+      ],
+      "evidence": "Open La mineur in the next recap step, with treble-side index at fret 1."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-Em-2",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-lesson",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 579.85,
+      "frame_times": [
+        579.65,
+        579.75,
+        579.85,
+        579.95,
+        580.05
+      ],
+      "evidence": "In the recapitulation he lowers his hands after raising both at 578 and plays open Em again. Selected the live front shot to avoid reuse of close-up cutaways."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-E-2",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-lesson",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 584.65,
+      "frame_times": [
+        584.45,
+        584.55,
+        584.65,
+        584.75,
+        584.85
+      ],
+      "evidence": "The live presenter reforms E major after the recap Em, long after the first E in its dedicated chapter."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-D-2",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-lesson",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 610.3,
+      "frame_times": [
+        610.1,
+        610.2,
+        610.3,
+        610.4,
+        610.5
+      ],
+      "evidence": "He switches from the preceding A minor to the open D in the live recap and strums it."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-C-2",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-lesson",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 644.1,
+      "frame_times": [
+        643.9,
+        644.0,
+        644.1,
+        644.2,
+        644.3
+      ],
+      "evidence": "He forms C on the front camera after D and D minor in his full recap."
+    },
+    {
+      "hold": "UCEZCuyJnvmBON6Xdu8mfWdg-G-2",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "source": "0RuvXPjY5uo",
+      "camera": "alexandre-lesson",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 654.5,
+      "frame_times": [
+        654.3,
+        654.4,
+        654.5,
+        654.6,
+        654.7
+      ],
+      "evidence": "He forms open G after open C in the final exercise, independently of the G chapter."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-C-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 87,
+      "frame_times": [
+        86.8,
+        86.9,
+        87,
+        87.1,
+        87.2
+      ],
+      "evidence": "Performer shows the ordinary open C while its diagram is shown beside her."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-D-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 172,
+      "frame_times": [
+        171.8,
+        171.9,
+        172,
+        172.1,
+        172.2
+      ],
+      "evidence": "The named D illustration is paired with the performer’s triangular open D."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-D-2",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 248,
+      "frame_times": [
+        247.8,
+        247.9,
+        248,
+        248.1,
+        248.2
+      ],
+      "evidence": "After the fingers release the correct shape for a different-position demonstration at 220, she reforms the standard D; her pointing hand has withdrawn."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-Dm-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 284,
+      "frame_times": [
+        283.8,
+        283.9,
+        284,
+        284.1,
+        284.2
+      ],
+      "evidence": "Open D minor with matching labeled Dm drawing and treble-side grip."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-E-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 379,
+      "frame_times": [
+        378.8,
+        378.9,
+        379,
+        379.1,
+        379.2
+      ],
+      "evidence": "Open E major with the matching E chart and first-fret G-string finger."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-E-2",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 421,
+      "frame_times": [
+        420.8,
+        420.9,
+        421,
+        421.1,
+        421.2
+      ],
+      "evidence": "Following the visibly different hand/finger position at 405–415, she reforms open E at 417 and holds it before changing to Em at 426."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-Em-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 451,
+      "frame_times": [
+        450.8,
+        450.9,
+        451,
+        451.1,
+        451.2
+      ],
+      "evidence": "Initial open E minor after the chart changes from E major to Em."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-Em-2",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 486,
+      "frame_times": [
+        485.8,
+        485.9,
+        486,
+        486.1,
+        486.2
+      ],
+      "evidence": "The left hand fully leaves the fretboard at 459–471 and she reforms E minor before the G chapter."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-G-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 515,
+      "frame_times": [
+        514.8,
+        514.9,
+        515,
+        515.1,
+        515.2
+      ],
+      "evidence": "Open G grip with the first explicit G-major illustration."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-G-2",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 581,
+      "frame_times": [
+        580.8,
+        580.9,
+        581,
+        581.1,
+        581.2
+      ],
+      "evidence": "Her left hand leaves the fingerboard altogether at 552–568 before she reforms the open G while the source diagram still reads G."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-A-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 648,
+      "frame_times": [
+        647.8,
+        647.9,
+        648,
+        648.1,
+        648.2
+      ],
+      "evidence": "Open A major in the named A section, strumming hand remains clear of the other grip."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-Am-1",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "kS1HSczSGC8",
+      "camera": "yuka-diagram-lesson",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 730,
+      "frame_times": [
+        729.8,
+        729.9,
+        730,
+        730.1,
+        730.2
+      ],
+      "evidence": "A minor is labeled with the distinct first-fret placement visible on the front camera."
+    },
+    {
+      "hold": "UC0lxqpc2hANi2hjtUXiW8Qw-C-2",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "source": "fR5GRM0XUcQ",
+      "camera": "yuka-second-lesson",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 82,
+      "frame_times": [
+        81.8,
+        81.9,
+        82,
+        82.1,
+        82.2
+      ],
+      "evidence": "A separate lesson in different wardrobe/camera shows the same standard open C: ring finger on A3, middle on D2 and index on B1. She now shows her preferred close-to-the-fret placement, following the contrasting demonstration at 58."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-A-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 186,
+      "frame_times": [
+        185.8,
+        185.9,
+        186,
+        186.1,
+        186.2
+      ],
+      "evidence": "The presenter names A major, places its three fingers on fret two, and strums the five-string chord."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-C-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 258,
+      "frame_times": [
+        257.8,
+        257.9,
+        258,
+        258.1,
+        258.2
+      ],
+      "evidence": "He names and completes open C, describing B1-D2-A3, then strums it."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-D-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 304,
+      "frame_times": [
+        303.8,
+        303.9,
+        304,
+        304.1,
+        304.2
+      ],
+      "evidence": "He identifies D and places G2, high E2 and B3, then strums the four-string chord."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-E-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 335,
+      "frame_times": [
+        334.8,
+        334.9,
+        335,
+        335.1,
+        335.2
+      ],
+      "evidence": "He identifies E major and puts the first finger on G1 with the other two on A2/D2."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-G-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 405,
+      "frame_times": [
+        404.8,
+        404.9,
+        405,
+        405.1,
+        405.2
+      ],
+      "evidence": "The final major shape is named G and he completes the spread bass-to-treble open G, then strums."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-C-2",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 883.35,
+      "frame_times": [
+        883.15,
+        883.25,
+        883.35,
+        883.45,
+        883.55
+      ],
+      "evidence": "He independently reforms and plays C to start the spoken C–G–D–A–E song sequence after taking the entire hand off at 882."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-G-2",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 885.48,
+      "frame_times": [
+        885.28,
+        885.38,
+        885.48,
+        885.58,
+        885.68
+      ],
+      "evidence": "He moves from C in the named song sequence to a new G formation, before changing to D."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-Am-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 471,
+      "frame_times": [
+        470.8,
+        470.9,
+        471,
+        471.1,
+        471.2
+      ],
+      "evidence": "After the majors he names and forms A minor, describing B1, D2 and G2."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-Dm-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 540,
+      "frame_times": [
+        539.8,
+        539.9,
+        540,
+        540.1,
+        540.2
+      ],
+      "evidence": "He places E1, G2, and B3, identifies D minor, then plays it from the open D string."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-Em-1",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 579.6,
+      "frame_times": [
+        579.4,
+        579.5,
+        579.6,
+        579.7,
+        579.8
+      ],
+      "evidence": "He names E minor and forms the two-string second-fret grip."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-Em-2",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 591,
+      "frame_times": [
+        590.8,
+        590.9,
+        591,
+        591.1,
+        591.2
+      ],
+      "evidence": "After fully taking his hand off the neck at 587 he reforms open E minor to demonstrate the Em-to-C pivot; the hand then changes to C at about 600."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-D-2",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 771.3,
+      "frame_times": [
+        771.1,
+        771.2,
+        771.3,
+        771.4,
+        771.5
+      ],
+      "evidence": "He plays D in a later timed A-to-D switching drill after A at 770, away from the original D demonstration."
+    },
+    {
+      "hold": "UCsUxIs7ivKbN6LWvOro_6Gw-E-2",
+      "player": "UCsUxIs7ivKbN6LWvOro_6Gw",
+      "source": "ysoEEha_jPM",
+      "camera": "andrews-podcast",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 890.18,
+      "frame_times": [
+        889.98,
+        890.08,
+        890.18,
+        890.28,
+        890.38
+      ],
+      "evidence": "He plays the repeated major-chord song sequence C, G, D, A, E; the new open E immediately follows A at 889 and comes before the decorative bass riff."
+    }
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "positive_cutoff": 23,
+  "scope": "Three newly registered instructors performing uncapoed standard first-position chord shapes; 30 genuine target holds plus nine separately labeled unsupported controls.",
+  "label_adjudication": "Used each instructor’s original diagrams, spoken or chaptered chord changes, the fretting shapes, and documented reformation or a separate take. The French and Japanese labels/diagrams stay outside both inference views, and Paul’s audio establishes his chord names.",
+  "incomplete_secondaries": [],
+  "original_identifiability": "All three new instructors have source-controlled channel IDs and credited names. The people in some historical photo collections have not been named and cannot be identity-certified.",
+  "distribution": "Source recordings and extracted test pixels are private research material. Only source attribution, registered crops/timestamps, hashes and outcomes are public."
+}

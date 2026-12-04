@@ -6,6 +6,8 @@ Play a 32-second guitar performance and watch its estimated six-string chord tab
 
 Fifteen five-chord MobileNetV2 fits ran on hosted Google Colab T4 GPUs. On the final common 30-hold test from three new guitarists, the model trained with six additional guitarists recognized **22/30 (73.3%)**. The paired-crop candidate got **20/30**, and the website got **14/30**. The strongest candidate and website each put **4/9** unsupported holds into one of the five chords. The 75% target required 23 correct, so the demo serves its nine-chord model. [Executed Colab comparison](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=JeuoRQ1GooKD) · [Frozen score files](results/five_confirmation_views_2026_12_04/) · [Report, slides, video and runnable code](deliverables/README.md)
 
+We continued from that checkpoint on hosted Colab with more guitarists. Updating its classifier scored **13/30** on the next independent set while the website scored **16/30**. Fine-tuning its later MobileNetV2 layers scored **11/30** on another fresh set while the website scored **13/30**. The earlier 73.3% result describes its own test cohort. [New Colab tests](https://colab.research.google.com/drive/1f9HCFnihgx-yMFtK1ckGoBY4MFzJhSrM#scrollTo=Sh3rhMT9vgeC) · [Classifier test](results/five_confirmation_next_2026_12_04/) · [Later-layer test](results/five_confirmation_backup_2026_12_04/)
+
 In the earlier ten-chord study, the first candidate recognized **15/60** while the website recognized **18/60**. A later classifier and the website each recognized **12/30** on a different group of guitarists. [60-hold test](results/award_test_2026_12_03/) · [30-hold confirmation](results/award_confirmation_2026_12_03/)
 
 ### Midterm and earlier development

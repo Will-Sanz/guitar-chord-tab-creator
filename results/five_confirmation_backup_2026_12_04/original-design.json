@@ -1,0 +1,64 @@
+{
+  "selection_stage": "Registered from public instructor identities, source titles, descriptions and chapters before viewing or selecting frames from these recordings. No model predictions consulted.",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "conditions": "Three registered performers, two distinct genuinely formed first-position uncapoed grips per target per instructor and one per named control. Exactly 30 primary holds and 9 controls; never count still frames, a cut to another camera or additional strums of an unchanged hand as independent. Report any unfilled cells before scoring.",
+  "sampling": "For each registered chord use an early settled, visible hold after the instructor forms the ordinary shape. For the second use the next clear forming/reforming or an independent source take by the same credited instructor. A corroborating separate published lesson on the same channel may supply a missing chord, with source revision or visible release documented. Five frames from center +/- 0.2 seconds, 0.1 s apart. Lock camera-specific hand and fretboard rectangles and exclude all textual/diagram answers. Balance all six target observations per chord.",
+  "scoring": "After freeze, development-selected checkpoints only. Fixed 0.40 cutoff and one averaged decision per physical hold. Require 23/30, stronger than matched website on the same targets, and no increase in nine unsupported calls. No test tuning.",
+  "publication": "Only source names, public URLs, crop geometry, timings, hashes, audit, code and outcomes may be circulated. Store third-party footage and extracted fields in private ignored scratch only.",
+  "registered_utc": "2026-12-04T15:38:27.423898+00:00",
+  "performers": [
+    {
+      "name": "Alexandre",
+      "player": "UCEZCuyJnvmBON6Xdu8mfWdg",
+      "channel": "La Guitare avec Alexandre",
+      "primary_sources": [
+        "0RuvXPjY5uo",
+        "N9vXDu_Qbhg"
+      ],
+      "credit": "https://www.laguitareavecalexandre.com/"
+    },
+    {
+      "name": "Yuka",
+      "player": "UC0lxqpc2hANi2hjtUXiW8Qw",
+      "channel": "Yuka Guitar Channel",
+      "primary_sources": [
+        "kS1HSczSGC8"
+      ],
+      "credit": "https://www.youtube.com/channel/UC0lxqpc2hANi2hjtUXiW8Qw"
+    },
+    {
+      "name": "Sven",
+      "player": "UCXqp35QRcWn47sIyGxrAYiw",
+      "channel": "Fingerstyle Gitarre Lernen",
+      "primary_sources": [
+        "7KnG9HUGd6w"
+      ],
+      "credit": "https://www.youtube.com/channel/UCXqp35QRcWn47sIyGxrAYiw"
+    }
+  ],
+  "reserve_in_priority_order": [
+    "Alexandre",
+    "Yuka",
+    "Sven"
+  ],
+  "first_reserve": {
+    "name": "Paul Andrews",
+    "channel_id": "UCsUxIs7ivKbN6LWvOro_6Gw",
+    "source": "ysoEEha_jPM",
+    "credit": "https://www.bgapodcast.com/"
+  },
+  "eligibility": "If the primary recording omits a label, puts an unavoidable label on the hand, shows open-shaped chords transposed using a capo, or lacks genuine reformation, first seek other public lessons by the same instructor. Without sufficient authentic coverage after a catalog search, record that media reason and register the next credible reserve before extracting any of their frames. Freeze one complete group before inference.",
+  "identity_exclusions": "All previous named training, warm start, research pilot and development sources and all seven previous frozen cohorts including Joe Rowley, David Stefanus and Taylor Flandro. Michael Rice, previously screened and dropped, is excluded. Exclude near-duplicate imagery with retained train/development and earlier tests.",
+  "design_purpose": "Separate backup for a further independently trained, development-selected decision. Freeze without consulting any prediction on the primary or backup test."
+}

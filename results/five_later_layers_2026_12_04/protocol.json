@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "data_sha256": "8ab6c90aa18bf45326b8d2a7920589bd8c8ac5b4aaed6066aafaf0e75f1fe44c",
+    "initial_onnx_sha256": "43dd427117867e207be3fe4c50f8d7e9d510338e839aff1413b8293f90f86a8a",
+    "code_sha256": "bd7344848b5d2c7e2426b4be40409f192e1cfdd5300393550fdf4f1ec5622eb9",
+    "sample_schedule_sha256": "111bdd1a0a5ed58b696b63c6fc51b0c697b543b671eb013b5e59f96e51f13f04",
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "cutoff": 0.4,
+    "epochs": 6,
+    "steps": 44,
+    "batch": 32,
+    "seed": 1236
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cpu",
+    "accelerator": "x86_64",
+    "onnxruntime": "1.23.2",
+    "torch": "2.14.1+cpu"
+  },
+  "arms": [
+    "wide-finetune",
+    "paired-finetune"
+  ],
+  "fitting_rows": 2304,
+  "development_rows": 171,
+  "counts": {
+    "all_rows": 2475,
+    "paired_training_rows": 2304,
+    "unmatched_training_rows": 0,
+    "validation_rows": 171,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 34,
+      "validation": 5
+    },
+    "paired_training_per_chord": {
+      "C": 410,
+      "D": 366,
+      "G": 406,
+      "Em": 278,
+      "E": 219,
+      "unknown": 625
+    },
+    "validation_players": [
+      "Elenaf Commons",
+      "UC9cvVvlvr-qBssphm1EdYGQ",
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "UCnUY8fpcfUduR-x34hQf8Hw"
+    ]
+  },
+  "heldout_test_loaded": false
+}

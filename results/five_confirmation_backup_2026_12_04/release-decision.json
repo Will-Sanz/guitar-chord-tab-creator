@@ -1,0 +1,35 @@
+{
+ "primary": {
+  "candidate_correct": 11,
+  "website_correct": 13,
+  "total": 30,
+  "target": 23
+ },
+ "replication": {
+  "candidate_correct": 0,
+  "website_correct": 0,
+  "total": 0
+ },
+ "controls": {
+  "candidate_false_accepts": 5,
+  "website_false_accepts": 1,
+  "total": 9
+ },
+ "requirements": {
+  "reaches_75_percent": false,
+  "beats_website": false,
+  "no_increase_in_unsupported_false_accepts": false
+ },
+ "passes_release_gate": false,
+ "candidate_onnx_sha256": "fd47212af589bb02cc6fb69d455b8b495ea51cae0e4ac18d9df5d6faaea35f11",
+ "website_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "6da72faaf2bcacef5ee75ac70f17c67d1c48397d057a72d2ccfd93fe58dc4294",
+ "scorer_sha256": "bac79c3eae1dc9cf0cfc7a60e0c492726d3b1d99cf094becf0753518a1a9932c",
+ "prior_correct": 11,
+ "prior_false_accepts": 4,
+ "release_at_user_target": false,
+ "selected_recipe": "wide-finetune",
+ "training_input_sha256": "3c05305364d5c31e400c2ff0950e3d3dadb97ed61e6690da3ddfbd8937af7555",
+ "freeze_sha256": "827d50c0cc2e543a7ae449ffed31b70ae841cbd7146cc97acab08e49c9f52fbb",
+ "selection_sha256": "af86a26ce12486f5650616591d36b24172c8461c288de3078eaa6e83c1eddce4"
+}
