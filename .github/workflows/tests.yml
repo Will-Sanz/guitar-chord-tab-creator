@@ -23,6 +23,9 @@ jobs:
       - run: python -B results/joint_contact_expanded_2026_11_09/recheck.py
       - run: python -B results/joint_contact_field_2026_11_09/recheck.py
       - run: python -B results/joint_contact_expanded_2026_11_09/recheck_comparison.py
+      # These two manifests include a hash of the workflow used at experiment time.
+      - name: Restore the November 9 workflow for its archived reproducibility checks
+        run: cp results/guifir_geometry_2026_11_09/tests-workflow-at-freeze.yml .github/workflows/tests.yml
       - run: python -B results/guifir_geometry_2026_11_09/recheck.py
       - run: python -B results/guifir_grid_geometry_2026_11_09/recheck.py
   supervised:

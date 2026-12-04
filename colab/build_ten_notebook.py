@@ -19,7 +19,7 @@ add("markdown","outline","""# Can Fret learn a tenth chord?
 
 **Penn CIS 5810 · Group 26.** We add B minor and start MobileNetV2 from the guitar weights that power our website. Two recipes compare project training data with the same recipe plus published, fretboard-focused photographs.
 
-Choose **Runtime → Run all** using a hosted T4 GPU. The first cell connects your private course folder. Both runs save their checkpoints, epoch histories and per-hold validation calls in the same folder under **fret-ten-runs**. A completed matching run can be restored after a disconnect.
+Choose **Runtime → Run all** using a hosted T4 GPU. The first cell uses the project files in your Penn Drive. You can also upload the team’s single **fret-ten-colab-inputs.zip** directly into the runtime using its Files pane before starting. This mode needs no Drive mount and offers a ZIP download at the end. Both fits save their checkpoints, epoch histories and per-hold validation calls under **fret-ten-runs**.
 
 The development set has 21 chord holds. After selection is saved, the last cell opens a separate, checksummed 60-hold evaluation archive. It scores the frozen candidate and website control together and saves their complete predictions. The training package contains no test examples.""")
 add("code","inputs",'''from pathlib import Path
@@ -29,10 +29,21 @@ import torch
 
 if not torch.cuda.is_available():
     raise RuntimeError("Choose Runtime → Change runtime type → T4 GPU, then Run all.")
-mount = Path("/content/drive")
-if not (mount / "MyDrive").is_dir():
-    drive.mount(str(mount))
-course = mount / "MyDrive" / "CIS 581 Fret – Colab training"
+bundle = Path("/content/fret-ten-colab-inputs.zip")
+if bundle.is_file():
+    course = Path("/content/fret-course-files")
+    course.mkdir(exist_ok=True)
+    allowed = {""" + ", ".join(repr(x) for x in [p["name"] for p in manifest["parts"]] +
+                              [data["name"] for data in evaluation.values()]) + """}
+    with zipfile.ZipFile(bundle) as group:
+        if set(group.namelist()) != allowed:
+            raise ValueError("Unexpected files in the team's upload")
+        group.extractall(course)
+else:
+    mount = Path("/content/drive")
+    if not (mount / "MyDrive").is_dir():
+        drive.mount(str(mount))
+    course = mount / "MyDrive" / "CIS 581 Fret – Colab training"
 if not course.is_dir():
     raise FileNotFoundError("Open this notebook with the Penn account that owns the course folder.")
 work = Path("/content/fret-ten-inputs")
@@ -123,6 +134,10 @@ print("Candidate:",decision["full_correct"],"/ 60 on all ten chords")
 print("Website control:",decision["control_full_correct"],"/ 60 on the same holds")
 print("Original nine:",decision["core_correct"],"/ 54 candidate and",decision["control_core_correct"],"/ 54 control")
 print("Qualifies for website:",decision["eligible_for_browser_release"])
+if bundle.is_file():
+    from google.colab import files
+    archive_path = shutil.make_archive("/content/fret-ten-colab-results","zip",root_dir=results)
+    files.download(archive_path)
 """)
 add("markdown","sources","""## Sources and interpretation
 

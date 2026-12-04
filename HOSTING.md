@@ -60,4 +60,4 @@ The hosted export writes each estimated section as a six-string reference shape 
 
 No maximum-duration stress test, mobile-device test or multi-browser accuracy study is claimed.
 
-The public `/research.html` page is a curated research summary and complete evidence index; linked GitHub evidence requires repository access. Raw research media and private reports are not copied into the public build. Regenerate this page and `report/RESEARCH_LOG.md` together with `python3 scripts/build_research.py` before `npm run build`. Recognition model files are unchanged by this documentation update.
+The public `/research.html` page presents the demo-day experiments. Edit `web/research.html` and `web/study.json` to update it. The dated archive at `/research-history.html` and `report/RESEARCH_LOG.md` are generated together by `python3 scripts/build_research.py`. Run `npm run build` to rebuild the site. The linked GitHub evidence requires repository access.
