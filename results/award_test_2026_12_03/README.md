@@ -1,5 +1,7 @@
 # Independent nine- and ten-chord evaluation set
 
+The website recognized **18/60 (30%)** on this set. Its result on the original nine chords was **18/54**. The selected ten-chord MobileNetV2 recognized **15/60 (25%)**, including **13/54** on the original nine and **2/6** on B minor. It needed 45/60 to qualify. All 60 decisions for each model reproduced on a second machine from the original weights. [Website predictions](website-baseline-score.json) · [Candidate predictions](guitar-warm-start-score.json) · [Release decision](release-decision.json) · [Reproduction](reproduction.json)
+
 Each of three new guitar instructors performs every target chord twice. The core benchmark covers 54 separately formed holds across G, C, D, A, E, Em, Am, Dm and F. Adding six B minor performances gives 60 holds across ten chords. Every chord has six examples. The 75% target requires 41/54 on the core benchmark and 45/60 on the expanded benchmark.
 
 The nine recordings include a wide view, a close-up, annotated lessons and played progressions. We used the teachers' spoken chord names, the original diagrams or in-video labels, and the changing fingering to identify each hold. The five frames per hold span 0.48 seconds. We cropped the fretting hand with fixed camera-specific coordinates and removed the instructional graphics before resizing. The ground-truth labels and camera crops were fixed independently of model predictions. This evaluates recognition after a user or reviewer selects the hand region.

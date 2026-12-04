@@ -21,7 +21,8 @@ def add(archive, name, data):
 def code_files():
     files = set(ROOT.glob("*.py"))
     for name in ["web", "colab", "tests", "scripts", "dist", "results/award_training_2026_12_03",
-                 "results/award_test_2026_12_03", "results/final_colab_2026_12_03"]:
+                 "results/award_test_2026_12_03", "results/final_colab_2026_12_03",
+                 "results/award_confirmation_2026_12_03", "results/award_followup_2026_12_03"]:
         files.update(f for f in (ROOT/name).rglob("*") if f.is_file() and "__pycache__" not in f.parts
                      and f.name != ".DS_Store" and f.suffix != ".pyc")
     for f in ["package.json", "package-lock.json", "vercel.json", "requirements.txt", "requirements-web.txt",

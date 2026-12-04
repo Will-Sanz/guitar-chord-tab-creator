@@ -1,0 +1,11 @@
+# Preserve MobileNetV2’s guitar features
+
+Both previous recipes selected their third epoch, before any convolutional block was unfrozen. This experiment keeps those guitar-trained weights fixed and fits only the final linear classifier. The vocabulary consists of ten chords and an unknown output. It uses the same manually marked hand crops and confidence cutoff as the website.
+
+**Training.** Use the original training split and the screened supplemental source photographs. Give equal weight to each chord, then each contributor or source collection within a chord, then each hold within a source. An unidentified photo collection receives a single source vote. Reused backbone-training photos are identified as rehearsal examples. Encode four fixed views of each crop with a hosted Google Colab GPU.
+
+**Model selection.** Fit three ridge strengths (0.01, 0.2 and 2.0) on the standardized 1,280-dimensional features, then fold standardization and the fitted coefficients back into the original linear layer. Pick a single probability scale for each strength by minimum hold-level log loss on the development set, then select by macro recall and log loss. All 21 recent and 27 historical development holds participate. The selected head, exact original backbone hash, code and individual development calls are saved before evaluating the new cohort.
+
+**Confirmation.** Use the separately registered 30 holds, one per chord from each of three additional instructors. Average five frame-probability vectors and count the hold once. Report all 30, each player, each chord and the 27 original-vocabulary holds. Unknown counts as an error on a labeled hold. Compute a descriptive hold-level Wilson interval and disclose that three performers limit any population inference. The additional training photos are checked for overlap before they enter fitting.
+
+**Website release.** A candidate must recognize at least 23/30 and match the website on the original nine chords. A candidate that clears this independent check must also meet the original 45/60 goal on the earlier, now-exposed study before being presented as a 75% website model. A qualifying browser export must reproduce the PyTorch hold decisions. The earlier and later cohorts retain their separate denominators.

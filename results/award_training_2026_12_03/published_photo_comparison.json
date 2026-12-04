@@ -1,0 +1,46 @@
+{
+  "source": "https://www.kaggle.com/datasets/jasraj312/guitar-chords-fretboard-crop-dataset-5-classes",
+  "study": "https://hackmd.io/1B1YNwtLSUOeyzHfWY8yQw",
+  "archive_sha256": "1a6e8afe45165b66316c8e8c23802025f6b775f2ea2eb4269182f7da455f0414",
+  "image_counts": {
+    "C": 42,
+    "D": 44,
+    "Em": 44,
+    "F": 42,
+    "G": 46
+  },
+  "models": {
+    "website": {
+      "native_vocabulary": {
+        "correct": 71,
+        "total": 218
+      },
+      "five_class_forced_choice": {
+        "correct": 105,
+        "total": 218
+      }
+    },
+    "guitar-warm-start": {
+      "native_vocabulary": {
+        "correct": 68,
+        "total": 218
+      },
+      "five_class_forced_choice": {
+        "correct": 81,
+        "total": 218
+      }
+    },
+    "published-fretboards": {
+      "native_vocabulary": {
+        "correct": 71,
+        "total": 218
+      },
+      "five_class_forced_choice": {
+        "correct": 83,
+        "total": 218
+      }
+    }
+  },
+  "used_for_selection": false,
+  "scope": "Each labeled photograph has one vote. The five-class calculation restricts outputs to the same five options. Project training includes some of these teachers in other recordings; this is an external collection comparison, not a new-player test."
+}
