@@ -37,7 +37,7 @@
   border: 1px solid var(--fp-line);
   border-radius: .6rem;
   background: #201914;
-  box-shadow: 0 0 0 3px #100d0b, 0 14px 36px #08050379;
+  box-shadow: 0 0 0 3px #100d0b, var(--studio-panel-shadow);
 }
 
 .fp-toolbar,

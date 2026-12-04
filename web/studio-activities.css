@@ -40,7 +40,7 @@
     border: 1px solid var(--equipment-edge);
     border-radius: .6rem;
     background: var(--equipment-face);
-    box-shadow: 0 0 0 3px var(--equipment-bezel), 0 14px 32px #08050474;
+    box-shadow: 0 0 0 3px var(--equipment-bezel), var(--studio-panel-shadow);
   }
 
   :is(.live-studio, .workbench, .challenge) :is(.button, .tiny) {

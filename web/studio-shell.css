@@ -7,6 +7,8 @@
     --studio-amber: #f7b969;
     --studio-line: #4b382d;
     --studio-heading: var(--display);
+    --studio-panel-shadow: inset 0 1px 0 #ffd2a117, 0 3px 6px #0c08069c, 0 20px 45px #07040371;
+    --studio-console-shadow: inset 0 1px 0 #ffd2a124, 0 5px 8px #090605ce, 0 26px 62px #060302c2;
     --ink: var(--studio-bg);
     --dark: #191513;
     --panel: var(--studio-panel);
@@ -26,6 +28,7 @@
     z-index: 1;
     border-color: #ffffff21;
     background: #171311;
+    box-shadow: 0 7px 24px #0705037a;
   }
 
   .mast-inner {
@@ -60,11 +63,7 @@
   }
 
   .mast nav a:hover,
-  .mast nav a[aria-current="page"],
-  body:not(:has(main :target)) .mast nav a[href="#performance"],
-  body:has(#performance:target) .mast nav a[href="#performance"],
-  body:has(#how-it-works:target) .mast nav a[href="#how-it-works"],
-  body:has(#live-studio:target) .mast nav a[href="#live-studio"] {
+  .mast nav a[aria-current="page"] {
     color: var(--studio-amber);
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -95,13 +94,20 @@
 
   .guess-panel h2 { font-size: clamp(1.4rem, 2.4vw, 1.95rem); }
 
+  .demo-guide {
+    max-width: 48ch;
+    color: var(--studio-muted);
+    font-size: clamp(.98rem, 1.35vw, 1.1rem);
+    line-height: 1.55;
+  }
+
   .skip {
     background: var(--studio-text);
     color: var(--studio-bg);
   }
 }
 
-@media screen and (max-width: 760px) {
+@media screen and (max-width: 580px) {
   .mast-inner {
     flex-wrap: wrap;
     gap: .15rem 1rem;
@@ -111,16 +117,40 @@
   .mast nav {
     display: flex;
     flex-wrap: wrap;
-    justify-content: flex-start;
+    justify-content: space-between;
     width: 100%;
     margin: 0;
-    gap: 0 clamp(.85rem, 4vw, 1.8rem);
+    gap: 0 .6rem;
   }
 }
 
-@media screen and (max-width: 490px) {
-  .mast nav {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+@keyframes studio-appear {
+  from { opacity: .68; translate: 0 .55rem; }
+  to { opacity: 1; translate: 0 0; }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  :is(.performance-intro, .section-heading, .research-page h1) {
+    animation: studio-appear 420ms ease-out both;
+  }
+
+  :is(.performance-console, .workspace, .challenge-grid) {
+    animation: studio-appear 520ms 60ms ease-out both;
+  }
+
+  .performance-transcript [role="tabpanel"]:not([hidden]) {
+    animation: studio-appear 260ms ease-out both;
+  }
+
+  :is(.mast nav a, button, .file-label) {
+    transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+  }
+
+  @supports (animation-timeline: view()) {
+    :is(.fp-stage, .studio) {
+      animation: studio-appear linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
   }
 }

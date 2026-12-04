@@ -55,7 +55,7 @@
   border: 1px solid var(--perf-edge);
   border-radius: 10px;
   background: #120e0c;
-  box-shadow: 0 18px 48px #080503b8, 0 2px 3px #050403ce;
+  box-shadow: var(--studio-console-shadow);
 }
 
 .performance-recording, .performance-transcript {
@@ -164,7 +164,10 @@
   clip-path: inset(50%);
   white-space: nowrap;
 }
-.performance-foot { display: flex; justify-content: flex-end; margin-top: .85rem; }
+.performance-foot {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between;
+  gap: .55rem 1.4rem; margin-top: clamp(1rem, 2vw, 1.65rem);
+}
 .performance-foot a { color: var(--perf-muted); font-size: .9rem; text-underline-offset: .18em; }
 .performance-noscript { margin-top: .75rem; color: var(--perf-text); font-size: .9rem; }
 .performance-sheet { padding: clamp(.85rem, 1.6vw, 1.45rem); }
