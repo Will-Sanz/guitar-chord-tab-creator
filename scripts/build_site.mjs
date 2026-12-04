@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto';
 
 const staticFiles = new Set(['index.html', 'upload.html', 'about.html', 'challenge.html', 'research.html', 'research-history.html', 'style.css', 'showcase.js',
   'challenge.js', 'study.json', 'performance.js', 'performance.css', 'fret-process.js', 'fret-process.css', 'browser-core.mjs',
-  'studio-shell.css', 'studio-activities.css', 'studio-research.css', 'studio-room.webp']);
+  'studio-shell.css', 'studio-activities.css', 'studio-research.css', 'studio-room.webp', 'favicon.png']);
 for (const name of ['model.json', 'studio-model.json']) {
   let descriptor;
   try { descriptor = await readFile(`web/${name}`, 'utf8'); }
