@@ -1,0 +1,932 @@
+[
+  {
+    "series": "Elenaf",
+    "chord": "C",
+    "title": "Do maggiore accordo chitarra.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Do_maggiore_accordo_chitarra.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Do_maggiore_accordo_chitarra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Do_maggiore_accordo_chitarra.JPG/500px-Do_maggiore_accordo_chitarra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "cd40beb26989781c62df467c35fb83b7067eea3a",
+    "creator": "Elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "C major guitar chord",
+    "downloaded_representation": "source original",
+    "sha256": "1f6c5c56f0653fa70c789432f2402d35946996a7afc1fa52279628b021402bb5",
+    "file": "Elenaf-C.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "D",
+    "title": "RE maggiore accordo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:RE_maggiore_accordo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/RE_maggiore_accordo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/RE_maggiore_accordo.jpg/500px-RE_maggiore_accordo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "b7b54204a0769a7ab59350c7a869bf26a1151ee4",
+    "creator": "Elenaf",
+    "license": "Public domain",
+    "license_url": "",
+    "description": "D major chord guitar",
+    "downloaded_representation": "source original",
+    "sha256": "5f3503d30419d872f6d22a87dc967995c87509b01b5b917c80d9eafb5f133b9b",
+    "file": "Elenaf-D.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "Em",
+    "title": "Mi minore accordo chitarra E minor chord guitar.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Mi_minore_accordo_chitarra_E_minor_chord_guitar.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mi_minore_accordo_chitarra_E_minor_chord_guitar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mi_minore_accordo_chitarra_E_minor_chord_guitar.JPG/500px-Mi_minore_accordo_chitarra_E_minor_chord_guitar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "a3d6601642424e7f166e0d575c4d318ff4a8ec60",
+    "creator": "Elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "E minor chord guitar fingering",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "53986c2811e419a2787f4339ebb81d066b1cb97144268c523c5c8574fd9348dd",
+    "file": "Elenaf-Em.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "E",
+    "title": "Mi maggiore accordo chitarra.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Mi_maggiore_accordo_chitarra.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Mi_maggiore_accordo_chitarra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Mi_maggiore_accordo_chitarra.JPG/500px-Mi_maggiore_accordo_chitarra.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "71fa09f2c4fb43223518d88a2ac99166455f1158",
+    "creator": "Elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "E major guitar chord",
+    "downloaded_representation": "source original",
+    "sha256": "69632b9fe47ec42d77e2ff89b701444b4d5e076d8270a029ef5ffa176b21bdff",
+    "file": "Elenaf-E.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "Am",
+    "title": "La minore accordo A minor chord.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:La_minore_accordo_A_minor_chord.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/6/69/La_minore_accordo_A_minor_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/La_minore_accordo_A_minor_chord.jpg/500px-La_minore_accordo_A_minor_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "5fc82c46f2e9dbc01fe7be242f3224c805aa7bd6",
+    "creator": "Elenaf",
+    "license": "Public domain",
+    "license_url": "",
+    "description": "A minor chord fingering guitar",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "5b6000ebe38203e1df7bd0ee59418550c0bde22a4a164d5df8d5fe1ec5b7fdee",
+    "file": "Elenaf-Am.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "A",
+    "title": "La maggiore accordo chitarra A major chord guitar.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:La_maggiore_accordo_chitarra_A_major_chord_guitar.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/La_maggiore_accordo_chitarra_A_major_chord_guitar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/La_maggiore_accordo_chitarra_A_major_chord_guitar.JPG/500px-La_maggiore_accordo_chitarra_A_major_chord_guitar.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "eea79295ed18a456eec2530b9ac3b1e133ad483b",
+    "creator": "Elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "A major chord guitar fingering",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "3d05eb8237ba504b9ca312feaca206939b337c99c7f30bc81fba9a7148a3c4a1",
+    "file": "Elenaf-A.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "Dm",
+    "title": "Re minore accordo D minor chord.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Re_minore_accordo_D_minor_chord.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Re_minore_accordo_D_minor_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Re_minore_accordo_D_minor_chord.jpg/500px-Re_minore_accordo_D_minor_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "23026d282921b3f4ab58025a43bbf5ca9f3efd81",
+    "creator": "Elenaf",
+    "license": "Public domain",
+    "license_url": "",
+    "description": "D minor chord fingering",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "d9a4eca99fa4e5d69aab2d86a551f874ed41bd6b220610395ae7747c2823da07",
+    "file": "Elenaf-Dm.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "F",
+    "title": "Fa accordo aperto chitarra posizione dita.jpeg",
+    "url": "https://commons.wikimedia.org/wiki/File:Fa_accordo_aperto_chitarra_posizione_dita.jpeg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Fa_accordo_aperto_chitarra_posizione_dita.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Fa_accordo_aperto_chitarra_posizione_dita.jpeg/500px-Fa_accordo_aperto_chitarra_posizione_dita.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "a4d0f84d263fabf45623dded9bd5127771635400",
+    "creator": "User:elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "fa accordo aperto chitarra posizione dita - F open chord finger position guitar",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "4f768940aed2807dee17e4851a8ff2261b0b0b70639afbbdf0c145065d20619a",
+    "file": "Elenaf-F.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Elenaf",
+    "chord": "G",
+    "title": "Sol maggiore accordo chitarra con mignolo.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:Sol_maggiore_accordo_chitarra_con_mignolo.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Sol_maggiore_accordo_chitarra_con_mignolo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Sol_maggiore_accordo_chitarra_con_mignolo.JPG/500px-Sol_maggiore_accordo_chitarra_con_mignolo.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "54557baeb215de1b15eb53dc57770c890bcbba83",
+    "creator": "Elenaf",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "G major guitar chord with pinky",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "c47f823b38be91248a7b193a96d7f954fef2e70d36211dec17869aafb07d3d68",
+    "file": "Elenaf-G.jpg",
+    "hand_roi": [
+      0.18,
+      0.13,
+      0.99,
+      0.993
+    ],
+    "fretboard_roi": [
+      0.004,
+      0.045,
+      0.997,
+      0.997
+    ],
+    "split": "validation",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "A",
+    "title": "Accord A photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_A_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Accord_A_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Accord_A_photo.jpg/500px-Accord_A_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "559cff9d875874c01c5edb5aeb689be84e4d76dd",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "A — мажорное трезвучие от ноты ля",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "98f256b7d1ea4d45c3656fdbf02da50c78014051eade98f5fa46043f3eab0ef8",
+    "file": "Mikhalenko-A.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "Am",
+    "title": "Accord Am photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_Am_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Accord_Am_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Accord_Am_photo.jpg/500px-Accord_Am_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "d567dbd9f279aa5f059509797f1b743bb28c1e72",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Am — минорное трезвучие от ноты ля",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "e3d84dc8ce8016c5367e583f9e491e01d87842dc5a8beda8ebf7a805f3babe08",
+    "file": "Mikhalenko-Am.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "C",
+    "title": "Accord C photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_C_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Accord_C_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Accord_C_photo.jpg/500px-Accord_C_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "9e1099f1ffc7af2744dc3f697b4799579c612fed",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "C — мажорное трезвучие от ноты до",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "9ada9c0543c11fa4bec29de7fad3983526b9c229399917c4ca244653e19140fb",
+    "file": "Mikhalenko-C.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "D",
+    "title": "Accord D photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_D_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Accord_D_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Accord_D_photo.jpg/500px-Accord_D_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "7a5348b56c43a516a99279c428e28430da825d81",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "D — мажорное трезвучие от ноты ре",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "9851dd295d6292337e4d7988b5369abc84937f1f0d2c5c760cbf249030d471b6",
+    "file": "Mikhalenko-D.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "Dm",
+    "title": "Accord Dm photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_Dm_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/8/89/Accord_Dm_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Accord_Dm_photo.jpg/500px-Accord_Dm_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "042b666f4c8f0651ad561f4ab49816a267d03454",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dm — минорное трезвучие от ноты ре",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "9c92be10c656657eddbfedc65e33f722b8df8481c8c1e7a658bd800de0899ea9",
+    "file": "Mikhalenko-Dm.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "E",
+    "title": "Accord E photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_E_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Accord_E_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Accord_E_photo.jpg/500px-Accord_E_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "30f967ba699e2a05ca8081aba8ce977222f9885e",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "E — мажорное трезвучие от ноты ми",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "d148a6e148738dd75e55f5558d5303a7dcdee23ae7cb919e07ab2106458d985b",
+    "file": "Mikhalenko-E.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "Em",
+    "title": "Accord Em photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_Em_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Accord_Em_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Accord_Em_photo.jpg/500px-Accord_Em_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "54fe4d075b21afb0f0ef83b797141da980479093",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Em — минорное трезвучие от ноты ми",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "0b8ed6f92a47c27ca149a140a18d8291350cf48cb37a1f4f11e2b5e52c0efac2",
+    "file": "Mikhalenko-Em.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "F",
+    "title": "Accord F photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_F_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Accord_F_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Accord_F_photo.jpg/500px-Accord_F_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "37bfacdb6e167aca733afccbe52fe4c0fa92ad10",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "F — мажорное трезвучие от ноты фа",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "d22003a7612650fd3f725f54142a6c9b429dbd97784fbfea4599dbb581e843d8",
+    "file": "Mikhalenko-F.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Alexander Mikhalenko",
+    "chord": "G",
+    "title": "Accord G photo.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Accord_G_photo.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Accord_G_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Accord_G_photo.jpg/500px-Accord_G_photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "162eb4a597e830036fe3d1821119d8e519861143",
+    "creator": "Alexander Mikhalenko",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "G — мажорное трезвучие от ноты соль",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "e9fc8269b8afa1b1be2429c18f40cd6042600be948c7eb389cad857017687d57",
+    "file": "Mikhalenko-G.jpg",
+    "hand_roi": [
+      0.23,
+      0.2,
+      0.99,
+      0.998
+    ],
+    "fretboard_roi": [
+      0.005,
+      0.1,
+      0.999,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "A",
+    "title": "DracoRoboter - A (La) chord.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_A_(La)_chord.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/DracoRoboter_-_A_%28La%29_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/DracoRoboter_-_A_%28La%29_chord.jpg/500px-DracoRoboter_-_A_%28La%29_chord.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "c275cd1fd2a8642086d5870e3587f82f62d3dcf7",
+    "creator": "DracoRoboter at it.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di La su chitarra self made",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "2da9e680fabb793e7966bc4010c46812804b955dbe7a83a43eb9893eb70f5f3b",
+    "file": "DracoRoboter-A.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "C",
+    "title": "DracoRoboter - C (Do) chord.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_C_(Do)_chord.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/DracoRoboter_-_C_%28Do%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/DracoRoboter_-_C_%28Do%29_chord.JPG/500px-DracoRoboter_-_C_%28Do%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "c5914aa555dd9315e3af6eddc9f13ffee4ebd34f",
+    "creator": "DracoRoboter at Italian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di Do su chitarra self made",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "539c1f4341bc56a07cb22c78865f13d18f6b950b3d20dc0d1cea2dddab5cfde8",
+    "file": "DracoRoboter-C.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "D",
+    "title": "DracoRoboter - D (Re) chord.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_D_(Re)_chord.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/0/09/DracoRoboter_-_D_%28Re%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/DracoRoboter_-_D_%28Re%29_chord.JPG/500px-DracoRoboter_-_D_%28Re%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "40e85edc8cbdef9e0154786d0ac7e0a773234832",
+    "creator": "DracoRoboter at Italian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di Re su chitarra self made",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "2623a0ee7c41c2041494ec7b59ba8802a7b50534d717bfc9c33847a3133f8b31",
+    "file": "DracoRoboter-D.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "E",
+    "title": "DracoRoboter - E (Mi) chord.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_E_(Mi)_chord.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/DracoRoboter_-_E_%28Mi%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/DracoRoboter_-_E_%28Mi%29_chord.JPG/500px-DracoRoboter_-_E_%28Mi%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "3946a266166474800ae63ce57fcbcaaa84c25982",
+    "creator": "DracoRoboter at Italian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di Mi su chitarra",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "cb3046c9d587fe41f0634cb6882146796f21236e52b18a03dcd95b982629170d",
+    "file": "DracoRoboter-E.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "F",
+    "title": "DracoRoboter - F (Fa) chord.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_F_(Fa)_chord.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/DracoRoboter_-_F_%28Fa%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/DracoRoboter_-_F_%28Fa%29_chord.JPG/500px-DracoRoboter_-_F_%28Fa%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "baf6cd0aca1c2f1c92398169d2379c5044dce18b",
+    "creator": "DracoRoboter at Italian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di Fa su chitarra self made",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "ce1e298c3d656f2733fc28f06b74039423019244d43d31080f2a2d918af94f60",
+    "file": "DracoRoboter-F.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "DracoRoboter",
+    "chord": "G",
+    "title": "DracoRoboter - G (Sol) chord.JPG",
+    "url": "https://commons.wikimedia.org/wiki/File:DracoRoboter_-_G_(Sol)_chord.JPG",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/1/12/DracoRoboter_-_G_%28Sol%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DracoRoboter_-_G_%28Sol%29_chord.JPG/500px-DracoRoboter_-_G_%28Sol%29_chord.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "dc830777867527f6eee21c7a5571fc5725d3cb47",
+    "creator": "DracoRoboter at Italian Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "autore utente:DracoRoboter accordo di Sol su chitarra self made",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "de48a60e019966731d2ee23a342f69df7181dc78021a2f86fcbe6bc14289cc65",
+    "file": "DracoRoboter-G.jpg",
+    "hand_roi": [
+      0.35,
+      0.29,
+      0.89,
+      0.966
+    ],
+    "fretboard_roi": [
+      0.025,
+      0.23,
+      0.984,
+      0.99
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "A",
+    "title": "Chord A.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_A.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Chord_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Chord_A.jpg/500px-Chord_A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "0b02337430808718baf3968104342d2887fa980c",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "A Major Guitar Chord",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "68fa2e55623d7c58e106f49c32bc6323d445530b55cdc103cb32ac9f5fe272b3",
+    "file": "Chord series-A.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "Am",
+    "title": "Chord Am.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_Am.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Chord_Am.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Chord_Am.jpg/500px-Chord_Am.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "2e5a95ec448a8eb5890baad3f36da023a9cb1fc7",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "778a333daa493d643a01d4d852daac60e381f98e43e4c34780b3ac224fad3165",
+    "file": "Chord series-Am.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "C",
+    "title": "Chord C.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_C.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Chord_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Chord_C.jpg/500px-Chord_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "e3c887f0c769ae9590a5a2e98501298d97895192",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "0779b6831f549c1d33a8d1151c3283789ca56a0424aa7e71e489f1595be6da42",
+    "file": "Chord series-C.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "D",
+    "title": "Chord D.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_D.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Chord_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Chord_D.jpg/500px-Chord_D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "b80ec2c62d74fd89197afdba30395e9c5457fdbe",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "bb8f6a64743a158383e8ab09751fe878a0d0ffa17d057fad01e470dbddc7d838",
+    "file": "Chord series-D.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "Em",
+    "title": "Chord Em.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_Em.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Chord_Em.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Chord_Em.jpg/500px-Chord_Em.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "9418428555250bf742fdb1f18698607b5e122efc",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "4853c5c4e7882331c246dfde04569212a3f5b30af94ff74f7c73ee3eff732434",
+    "file": "Chord series-Em.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "F",
+    "title": "Chord F.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_F.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Chord_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Chord_F.jpg/500px-Chord_F.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "d9b807a2631b2a79f68e131506022b623bf3620a",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "9a4fdca9e810ea9bde0edb2ec534da3e2f65f1962f7f21412c21471a27b08724",
+    "file": "Chord series-F.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  },
+  {
+    "series": "Mjchael",
+    "chord": "G",
+    "title": "Chord G.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Chord_G.jpg",
+    "raw_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chord_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "thumbnail_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chord_G.jpg/500px-Chord_G.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "commons_sha1": "1bf9daee1f44e9a5d0697d659611cae8f6ad042f",
+    "creator": "Mjchael",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "For guitar lessons",
+    "downloaded_representation": "Commons standard 500-pixel thumbnail",
+    "sha256": "0e754f969aa913ae3c97d288c53921c17ee4d0e5bdced2978815d0a262c401ae",
+    "file": "Chord series-G.jpg",
+    "hand_roi": [
+      0.215,
+      0.025,
+      0.75,
+      0.995
+    ],
+    "fretboard_roi": [
+      0.017,
+      0.015,
+      0.996,
+      0.999
+    ],
+    "split": "train",
+    "modifications": "Registered hand and fretboard crops; 224px aspect-preserving letterbox, JPEG encoding, educational classifier training/development only."
+  }
+]

@@ -1,0 +1,538 @@
+{
+  "archive_sha256": "da4c8101f2d694dc034370d7322782807e9c8db6e4224f36a251f57d4cb31ccc",
+  "closest_pairs": [
+    {
+      "area": 0.0,
+      "dhash": 25,
+      "inliers": 20,
+      "label": "E",
+      "orientation": "reflected",
+      "phash": 20,
+      "photo": "9-Im2",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "frame_2024-07-17 03:18:26.164222_2605.jpg",
+        "broad_hf_52"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 11,
+      "label": "Am",
+      "orientation": "normal",
+      "phash": 18,
+      "photo": "18-Im5",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "357",
+        "357"
+      ],
+      "view": "original"
+    },
+    {
+      "area": 0.0,
+      "dhash": 23,
+      "inliers": 10,
+      "label": "C",
+      "orientation": "normal",
+      "phash": 14,
+      "photo": "13-Im2",
+      "reference": [
+        "new_expanded_training_and_development",
+        "UCwrXscqilnNYGsFdtIP6bIw",
+        "VBZp98ndjrQ",
+        "tamil_Am_1",
+        "expansion/0265-h.jpg"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 7,
+      "label": "Dm",
+      "orientation": "normal",
+      "phash": 18,
+      "photo": "19-Im2",
+      "reference": [
+        "new_expanded_training_and_development",
+        "video_player_2",
+        "10",
+        "video_10_hold_2",
+        "expansion/0038-b.jpg"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 19,
+      "inliers": 6,
+      "label": "Am",
+      "orientation": "reflected",
+      "phash": 14,
+      "photo": "18-Im2",
+      "reference": [
+        "new_expanded_training_and_development",
+        "Nathan Smallcalder collection",
+        "data/g_chord/g_1789418593740.jpg",
+        "smallcalder/g_chord/g_1789418593740",
+        "expansion/0891-h.jpg"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 11,
+      "label": "Bm",
+      "orientation": "normal",
+      "phash": 22,
+      "photo": "20-Im2",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/C/C_trainn_505.jpg",
+        "C_trainn_505",
+        "images/01704.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 7,
+      "label": "A",
+      "orientation": "reflected",
+      "phash": 20,
+      "photo": "10-Im2",
+      "reference": [
+        "new_expanded_training_and_development",
+        "UCwrXscqilnNYGsFdtIP6bIw",
+        "SKAzRsx7v34",
+        "tamil_Dm_1",
+        "expansion/0267-h.jpg"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 14,
+      "inliers": 7,
+      "label": "C",
+      "orientation": "reflected",
+      "phash": 22,
+      "photo": "13-Im3",
+      "reference": [
+        "old_30",
+        "UCg3Z08idemId6vMEODhA8Bg",
+        "zT7Rak_cHgY",
+        "confirmation_zT7Rak_cHgY_D",
+        "ffe2f3624f12746ade3e8f9c740ddec5e05ba64d4cef76977eb3eec77e56b547"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 13,
+      "inliers": 0,
+      "label": "E",
+      "orientation": "normal",
+      "phash": 16,
+      "photo": "9-Im3",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Albert Nikon",
+        "Albert/1/image24.jpg",
+        "nikon-1-24",
+        "images/01425.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 24,
+      "inliers": 14,
+      "label": "D",
+      "orientation": "reflected",
+      "phash": 20,
+      "photo": "12-Im2",
+      "reference": [
+        "five_train_dev",
+        "justin_sandercoe",
+        "https://www.youtube.com/watch?v=Hfm4-yOI6oA",
+        "justin_sandercoe_Em_13",
+        "photos/00039-fretboard.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 17,
+      "inliers": 9,
+      "label": "Em",
+      "orientation": "reflected",
+      "phash": 22,
+      "photo": "17-Im5",
+      "reference": [
+        "five_train_dev",
+        "justin_sandercoe",
+        "https://www.youtube.com/watch?v=Hfm4-yOI6oA",
+        "justin_sandercoe_Em_13",
+        "photos/00039-fretboard.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 8,
+      "label": "G",
+      "orientation": "normal",
+      "phash": 22,
+      "photo": "11-Im5",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Albert Nikon",
+        "Albert/2/image6.jpg",
+        "nikon-2-6",
+        "images/01518.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 22,
+      "inliers": 8,
+      "label": "E",
+      "orientation": "normal",
+      "phash": 18,
+      "photo": "9-Im6",
+      "reference": [
+        "new_expanded_training_and_development",
+        "Albert Nikon",
+        "Albert/2/image53.jpg",
+        "nikon-2-53",
+        "expansion/0349-b.jpg"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 8,
+      "label": "Em",
+      "orientation": "normal",
+      "phash": 24,
+      "photo": "17-Im2",
+      "reference": [
+        "new_expanded_training_and_development",
+        "Albert Nikon",
+        "Albert/1/image3.jpg",
+        "nikon-1-3",
+        "expansion/0300-b.jpg"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 20,
+      "inliers": 6,
+      "label": "A",
+      "orientation": "reflected",
+      "phash": 18,
+      "photo": "10-Im3",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "UCXXQ3tERFmoYgybIvI-cU_g",
+        "dvtVS7J9QOM",
+        "yb_complete_F",
+        "images/01102.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 4,
+      "label": "Em",
+      "orientation": "normal",
+      "phash": 18,
+      "photo": "17-Im3",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Albert Nikon",
+        "Albert/2/image21.jpg",
+        "nikon-2-21",
+        "images/01499.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 20,
+      "inliers": 4,
+      "label": "Am",
+      "orientation": "normal",
+      "phash": 16,
+      "photo": "18-Im6",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "couch",
+        "couch",
+        "couch_C",
+        "images/01253.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 0,
+      "label": "E",
+      "orientation": "reflected",
+      "phash": 16,
+      "photo": "9-Im5",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "159",
+        "159"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 25,
+      "inliers": 10,
+      "label": "Em",
+      "orientation": "normal",
+      "phash": 18,
+      "photo": "17-Im6",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Albert Nikon",
+        "Albert/2/image57.jpg",
+        "nikon-2-57",
+        "images/01517.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 20,
+      "inliers": 9,
+      "label": "G",
+      "orientation": "reflected",
+      "phash": 22,
+      "photo": "11-Im2",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "couch",
+        "couch",
+        "couch_A",
+        "images/01261.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 7,
+      "label": "D",
+      "orientation": "reflected",
+      "phash": 22,
+      "photo": "12-Im3",
+      "reference": [
+        "new_expanded_training_and_development",
+        "Anand training collection",
+        "training_data/train/Em/Em_train_536.jpg",
+        "Em_train_536",
+        "expansion/0547-h.jpg"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.004,
+      "dhash": 15,
+      "inliers": 6,
+      "label": "Am",
+      "orientation": "reflected",
+      "phash": 24,
+      "photo": "18-Im3",
+      "reference": [
+        "five_train_dev",
+        "Nathan Smallcalder collection",
+        "data/d_chord/D (489).jpeg",
+        "smallcalder/d_chord/D 489",
+        "photos/00637-hand.png"
+      ],
+      "view": "original"
+    },
+    {
+      "area": 0.0,
+      "dhash": 25,
+      "inliers": 7,
+      "label": "F",
+      "orientation": "reflected",
+      "phash": 16,
+      "photo": "14-Im2",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "33",
+        "33"
+      ],
+      "view": "original"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 6,
+      "label": "F",
+      "orientation": "reflected",
+      "phash": 22,
+      "photo": "14-Im3",
+      "reference": [
+        "second_five_chord_confirmation",
+        "UCWAuPC_qQWYFvCoM5kkL7Jg",
+        "TbJIEg8d4Sk",
+        "UCWAuPC_qQWYFvCoM5kkL7Jg-D-2",
+        "photos/0110-hand.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 22,
+      "inliers": 4,
+      "label": "G",
+      "orientation": "normal",
+      "phash": 16,
+      "photo": "11-Im3",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "video_player_1",
+        "2",
+        "video_2_hold_0",
+        "images/00044.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 16,
+      "inliers": 0,
+      "label": "A",
+      "orientation": "reflected",
+      "phash": 18,
+      "photo": "10-Im5",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "876",
+        "876"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 23,
+      "inliers": 4,
+      "label": "A",
+      "orientation": "reflected",
+      "phash": 16,
+      "photo": "10-Im6",
+      "reference": [
+        "old_60",
+        "UCLvXPtVg7oX9MgqtS8OQkTw",
+        "K9W369plz3w",
+        "h001",
+        "63973d12dc0976135bb08fa5a6f271874a15624b50fd6c793b3725a2080b9319"
+      ],
+      "view": "original"
+    },
+    {
+      "area": 0.0,
+      "dhash": 19,
+      "inliers": 0,
+      "label": "Bm",
+      "orientation": "normal",
+      "phash": 16,
+      "photo": "20-Im3",
+      "reference": [
+        "five_train_dev",
+        "UC9cvVvlvr-qBssphm1EdYGQ",
+        "R_qmvyUDvEc",
+        "andy7_2",
+        "photos/00187-hand.png"
+      ],
+      "view": "fretboard_file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 24,
+      "inliers": 6,
+      "label": "G",
+      "orientation": "reflected",
+      "phash": 18,
+      "photo": "11-Im6",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "couch",
+        "couch",
+        "couch_C",
+        "images/01252.png"
+      ],
+      "view": "file"
+    },
+    {
+      "area": 0.0,
+      "dhash": 18,
+      "inliers": 4,
+      "label": "Dm",
+      "orientation": "normal",
+      "phash": 22,
+      "photo": "19-Im3",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "video_player_1",
+        "3",
+        "video_3_hold_12",
+        "images/00139.png"
+      ],
+      "view": "original"
+    }
+  ],
+  "comparisons": {
+    "evaluated_fields": 180,
+    "strict_global_pairs": 0
+  },
+  "distinct_prior_images": 9745,
+  "exact_matches": [],
+  "limitation": "The KU publication and other anonymous photo archives do not identify the photographed individuals. Pixel similarity screening cannot establish anonymous-player independence.",
+  "method": "Each source photograph and its encoded hand and fretboard crops, normal and reflected. Test exact RGB and DCT/gradient Hamming against each distinct historical image. ORB plus affine RANSAC checks all threshold hits and top 30 neighbors per field. Strong matches require 10 inliers, at least 45% consensus and at least 6% area in each image.",
+  "reference_input_counts": {
+    "bm_development": 20,
+    "first_five_confirmation": 390,
+    "five_train_dev": 1098,
+    "new_expanded_training_and_development": 2297,
+    "old_30": 150,
+    "old_60": 300,
+    "older_smallcalder": 1475,
+    "older_ta": 3157,
+    "photo_supplement": 301,
+    "second_five_chord_confirmation": 390,
+    "ten_legacy_train_dev_and_history": 2608
+  },
+  "source_photo_count": 30,
+  "strong_affine_matches": []
+}

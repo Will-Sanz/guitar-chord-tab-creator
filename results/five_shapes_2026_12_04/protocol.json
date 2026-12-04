@@ -1,0 +1,116 @@
+{
+  "identity": {
+    "data_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+    "code_sha256": "d64269fff543a3937b61e9f6c77d2afbb9862ba9e01b4b9510ddf72494243cd4",
+    "parent_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+    "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "cutoff": 0.4,
+    "epochs": 8,
+    "steps": 44,
+    "batch": 32,
+    "seed": 781
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "started_utc": "2026-12-04T05:22:43.550314+00:00"
+  },
+  "input_counts": {
+    "all_rows": 1515,
+    "paired_training_rows": 1401,
+    "unmatched_training_rows": 0,
+    "validation_rows": 114,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 21,
+      "validation": 3
+    },
+    "paired_training_per_chord": {
+      "C": 266,
+      "D": 222,
+      "G": 267,
+      "Em": 147,
+      "E": 81,
+      "unknown": 418
+    },
+    "validation_players": [
+      "Elenaf Commons",
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+    ]
+  },
+  "arms": {
+    "named-negative-control": [
+      "center",
+      1.5,
+      1.1,
+      true,
+      false
+    ],
+    "matched-camera-shapes": [
+      "center",
+      1.5,
+      1.1,
+      true,
+      false
+    ]
+  },
+  "matched_groups": [
+    {
+      "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+      "source": "R_qmvyUDvEc",
+      "camera": "andy7",
+      "holds": {
+        "E": 1,
+        "Em": 1,
+        "Am": 1
+      }
+    },
+    {
+      "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+      "source": "iHEVEaVobXg",
+      "camera": "jacob",
+      "holds": {
+        "E": 2,
+        "Em": 2,
+        "Am": 1
+      }
+    },
+    {
+      "player": "owen_gmm",
+      "source": "https://www.youtube.com/watch?v=7qqA1eGAJok",
+      "camera": "owen_gmm",
+      "holds": {
+        "E": 1,
+        "Em": 1,
+        "Am": 1
+      }
+    },
+    {
+      "player": "rob_swift",
+      "source": "rob_swift",
+      "camera": "rob_swift",
+      "holds": {
+        "E": 2,
+        "Em": 2,
+        "Am": 2
+      }
+    }
+  ],
+  "heldout_test_loaded": false,
+  "contrast": "Both arms draw 20 balanced examples and four E/Em/Am triplets per batch, with shared jitter per triplet and the same pair ranking loss. Only the matched arm ties each triplet to the same camera.",
+  "selection": "Maximize macro recall minus 0.30 times the unsupported false accept rate, then recall, then rejection, then lowest NLL."
+}

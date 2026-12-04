@@ -1,0 +1,52 @@
+{
+  "selection_stage": "Public publisher identities, lesson titles and chapter names were assessed first. Source and selection rules are frozen before downloading or viewing these performers’ new source footage, determining camera rectangles or inspecting candidate or website predictions.",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "reserve_in_priority_order": [
+    "Klaus Crow (GuitarHabits)",
+    "Andre Tonelli",
+    "David Carelse (Chitarra Facile)"
+  ],
+  "conditions": "Exactly the three identified players, one A/Am/Dm control each. Use two target formations per player and chord only if all fifteen second holds can be verified as visibly released/reformed or separate takes. Otherwise test the first balanced fifteen and report verified seconds separately, outside the primary score. Repeated strums, new camera angles or additional frames of one held chord are not independent performances. Do not substitute a player after opening pixels. A missing first target or control is reported before scoring.",
+  "sampling": "For each ordinary uncapoed chord choose an early stable, fully formed example visible after the instructor identifies or teaches it. Use fixed tight hand and wider fretboard rectangles for each camera setup, chosen without predictions. Five frames spaced 0.1 s inside each hold. Keep printed notes, diagrams, captions, and text outside both crops.",
+  "scoring": "Score one previously selected paired-view candidate against the existing nine-chord website exactly once after test freeze, without selecting calibration on these data. Require at least 23/30 or 12/15 primary target decisions, more correct primary holds than the incumbent, and no additional supported guesses on the matched nine unsupported controls. Account for every secondary and abstention.",
+  "publication": "Keep all third-party video, extracted stills, and combined private evaluation archives out of the public repository and demo. Publish only credits, times, crop geometry, hashes, code and outcomes.",
+  "identity_exclusions": "Exclude the five completed previous evaluation cohorts, all named training/development/older pilot teachers and public training supplements (including Matney/Niemuth). These three identities and primary recordings appeared in no prior documented project artifact or cohort. All were declared to the training team before retrieving pixels.",
+  "performers": [
+    {
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "name": "Klaus Crow",
+      "channel": "GUITARHABITS",
+      "primary": "Rdq_RDsU4FA",
+      "credit": "https://www.guitarhabits.com/the-8-most-important-open-guitar-chords-for-beginners/"
+    },
+    {
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "name": "Andre Tonelli",
+      "channel": "Andre Tonelli",
+      "primary": "FU_vDZkfst4",
+      "credit": "https://www.andretonelli.com/about"
+    },
+    {
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "name": "David Carelse",
+      "channel": "Chitarra Facile",
+      "primary": "el_X3xS-AKw",
+      "credit": "https://suonarechitarra.com/2018/09/19/9accordichitarrafacili-suonare-canzoni/"
+    }
+  ],
+  "backup_recording_rule": "A different official tutorial or song lesson by the same registered instructor may supply a missing ordinary chord or independent reformation. Record the reason in the final nonpixel manifest. Require source identity, labels and fingers to agree. Third-party tutorial reposts and other people on the same channel are ineligible.",
+  "registered_utc": "2026-12-04T05:39:33.618600+00:00",
+  "overlap": "Compare both held-out crop views and their reflections against all three prior five-chord confirmation archives, the earlier 60- and 30-hold tests, original and expanded fitting/development, KU training supplement, private historical fields, and any new paired-view training inputs. Document exact, near-duplicate, named-person and source checks and the anonymous-photo limitation.",
+  "copied_protocol_design_sha256": "539ad84c37fc8a3cd8d51f2b7a4af443e509ef5e7f8899ce56e5f057a184ccac"
+}

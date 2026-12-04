@@ -1,0 +1,39 @@
+{
+ "primary": {
+  "candidate_correct": 9,
+  "website_correct": 10,
+  "total": 15,
+  "target": 12
+ },
+ "replication": {
+  "candidate_correct": 5,
+  "website_correct": 6,
+  "total": 12
+ },
+ "controls": {
+  "candidate_false_accepts": 4,
+  "website_false_accepts": 1,
+  "total": 9
+ },
+ "requirements": {
+  "reaches_75_percent": false,
+  "beats_website": false,
+  "no_increase_in_unsupported_false_accepts": false
+ },
+ "passes_release_gate": false,
+ "candidate_onnx_sha256": "20a257d31fefe664cc08cb736c0b117e68fc3ff813e009573a3729869bde7fbd",
+ "website_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "190b21febb426304dfea022c5f0c80baab5843746b536aaeadbc35cd0d1c8971",
+ "scorer_sha256": "cf044b023cf513ccc0c1e4a8b60862f0ddc488c731819ae58d7da9428021acca",
+ "scoring_engine_sha256": "9c7a31a18b334565c2e8fb35df154dfeec5127031630ae9c8106c61bf4647629",
+ "training_inputs_receipt_sha256": "b8680b5623040fa0131a60525820437f4289af93cabfa37ce4204ebee4f10f5f",
+ "training_archive_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+ "training_code_sha256": "d64269fff543a3937b61e9f6c77d2afbb9862ba9e01b4b9510ddf72494243cd4",
+ "parent_training_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+ "selection_receipt_sha256": "a58a2722738741d24a49693e1648297d9a9b45e3782aa424a4b02ddcfa2f516b",
+ "test_freeze_sha256": "18274dcbd39443fa2b12c097db6a10ea778c417064bef001993230aa3818c857",
+ "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+ "previous_confirmation_manifest_sha256": "9b41f83e8891520289855561b5b26624d9fdd5bf23a830287408066ba9992116",
+ "selected_recipe": "matched-camera-shapes",
+ "checkpoint_sha256": "0eda15b02bde073a524f2ea0eebe7d41684ca6221daba77287e461279cc864ea"
+}

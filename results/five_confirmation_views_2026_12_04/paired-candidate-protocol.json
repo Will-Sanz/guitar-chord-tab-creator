@@ -1,0 +1,20 @@
+{
+  "registered_utc": "2026-12-04T05:52:38.452582+00:00",
+  "design_sha256": "4ed5ec777032c465e29551da3377df7b758c2e6f0eecc39199eee5d2a6f0d223",
+  "confirmation": "Run both predeclared deployment candidates on the same unopened guitarist cohort after the diversity checkpoint has been selected using development only.",
+  "training_archive_sha256": {
+    "paired_crops": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+    "broader_guitarist_fit": "03b5e0983022daae4469d49d3ce65b4d62cc091e4f435c914474d2d83e0d7cc2"
+  },
+  "paired_crops_selection_sha256": "8837693d700bbffd8aee3f11a0e1b4e716672fac9c153e9149418507b8141e10",
+  "paired_crops_onnx_sha256": "f3bb98160b15cbfe62825a46e327ea56e1169510d44955423a56f5634b54a7c3",
+  "diversity_fitting_inputs_sha256": "9432a3a498dbbd4066a43b2dbc7176c0ff6ac8268000538b25b0964990095ed7",
+  "retired_as_independent_tests_for_diversity": [
+    "five_confirmation_2026_12_04",
+    "five_confirmation_more_2026_12_04"
+  ],
+  "control_model": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+  "decision_rule": "Use the original frozen primary holds, same 0.40 cutoff, 75 percent primary threshold, beat the registered website and avoid increased unsupported-chord calls. Repeat hold results are reported separately when they do not make up a complete additional balanced block.",
+  "unit": "One held chord, averaged over its annotated frames.",
+  "multiplicity": "This joint comparison is one cohort. Agreement on this cohort is not independent replication, and no test scoring is allowed before both candidates have been selected."
+}

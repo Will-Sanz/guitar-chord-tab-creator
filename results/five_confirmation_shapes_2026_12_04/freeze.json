@@ -1,0 +1,88 @@
+{
+  "archive": "scratch/five_confirmation_shapes/five-chord-confirmation.zip",
+  "archive_sha256": "dc96ad75c932f76c125ed399c0ccf04fc5c96c7e8863fb4541ffb72a7516b501",
+  "bytes": 15826177,
+  "design_sha256": "539ad84c37fc8a3cd8d51f2b7a4af443e509ef5e7f8899ce56e5f057a184ccac",
+  "manifest_sha256": "190b21febb426304dfea022c5f0c80baab5843746b536aaeadbc35cd0d1c8971",
+  "rows_sha256": "734bb64d383e18573c191bde2a5e09e91cfc2cd1469dcd8aa8813e78d1e49be1",
+  "target_classes": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "control_classes": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "primary_target_holds": 15,
+  "replication_target_holds": 12,
+  "control_holds": 9,
+  "holds": 36,
+  "frames": 180,
+  "matched_crops": 360,
+  "source_recordings": 15,
+  "players": 3,
+  "primary_by_chord": {
+    "C": 3,
+    "D": 3,
+    "E": 3,
+    "Em": 3,
+    "G": 3
+  },
+  "replication_by_chord": {
+    "C": 3,
+    "D": 3,
+    "E": 3,
+    "G": 2,
+    "Em": 1
+  },
+  "controls_by_chord": {
+    "A": 3,
+    "Am": 3,
+    "Dm": 3
+  },
+  "holds_by_performer": {
+    "Neil Allison": {
+      "primary": 5,
+      "control": 3,
+      "replication": 3
+    },
+    "Carl Brown": {
+      "primary": 5,
+      "control": 3,
+      "replication": 4
+    },
+    "Pascal": {
+      "primary": 5,
+      "control": 3,
+      "replication": 5
+    }
+  },
+  "frozen_utc": "2026-12-04T05:24:07.602506+00:00",
+  "overlap_sha256": "b7248df4c61e6307c8bc9d3b886ebc58f12c9f65db9d64292ece130aa9f5587a",
+  "overlap_reference_distinct_images": 9805,
+  "expanded_training_archive_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+  "expanded_training_inputs_receipt_sha256": "80149d9f267afc6b9fa981f758a93b4b5a36ba8748dc00f5dd36b0a719000960",
+  "supplement_training_archive_sha256": "da4c8101f2d694dc034370d7322782807e9c8db6e4224f36a251f57d4cb31ccc",
+  "supplement_training_inputs_receipt_sha256": "769a4b188a8de4ad58715ae6056e82f74728be18a304cb0dbece222b971979da",
+  "prior_test_manifest_sha256": {
+    "award_test_2026_12_03": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+    "award_confirmation_2026_12_03": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+    "five_confirmation_2026_12_04": "c513502a415dde1bac69e25d02c784b85ee831740b7f7b38bb03ea6d16b2e46b",
+    "five_confirmation_more_2026_12_04": "9b41f83e8891520289855561b5b26624d9fdd5bf23a830287408066ba9992116"
+  },
+  "exact_matches": 0,
+  "global_hash_candidate_pairs": 0,
+  "strong_affine_matches": 0,
+  "visual_review": "Compared each full-frame lesson against the corresponding spoken or diagram label, verified ordinary uncapoed first-position grips, then inspected both saved rectangles at the start, center and end of every hold. The 0.4-second second C sequence from Neil was moved 0.13 s later during the unscored visual audit to leave out the tail of his hand movement. Seven distinct original close/wide camera setups plus one technique shot use fixed crop rectangles. The test contains no printed chord labels, diagrams or instructor captions.",
+  "technical_review": "Matched all 180 row identities/labels/timestamps to the manifest. Re-decoded every 224 × 224 RGB image and verified all 360 encoded and decoded fingerprints, every archive CRC, and unique archive paths. The private ZIP contains crops and manifests only.",
+  "release_scoring": "Neither model was run on this footage during preparation. Require at least 12/15 on the five balanced primary targets, more accurate holds than the nine-chord website on those same targets, and no extra supported-class false accepts on the nine controls. Twelve verified second formations are secondary. Report every uncertainty, miss, and control.",
+  "limitations": "Each test player is a guitar teacher in edited lessons with deliberate first-position chords. The first 15 contain three people and produce score increments of 6.67 percentage points. The held-out second E minor and G from Neil and second E minor from Carl lack evidence of a distinct formation. Anonymous historical photographs and some published photo models lack complete identities; the image overlap checks cannot prove identity separation for those subjects.",
+  "reproduction": {
+    "prepare": "python colab/prepare_five_confirmation.py results/five_confirmation_shapes_2026_12_04 scratch/five_confirmation_shapes scratch/five_confirmation_shapes/five-chord-confirmation.zip",
+    "overlap": "python results/five_confirmation_shapes_2026_12_04/overlap_audit.py --expanded-training scratch/five_expanded/five-chord-expanded.zip --additional-training scratch/shape_pairs/ku-handbook-training.zip"
+  }
+}

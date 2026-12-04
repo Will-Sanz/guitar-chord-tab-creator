@@ -1,0 +1,50 @@
+{
+ "primary": {
+  "candidate_correct": 22,
+  "website_correct": 14,
+  "total": 30,
+  "target": 23
+ },
+ "replication": {
+  "candidate_correct": 0,
+  "website_correct": 0,
+  "total": 0
+ },
+ "controls": {
+  "candidate_false_accepts": 4,
+  "website_false_accepts": 4,
+  "total": 9
+ },
+ "requirements": {
+  "reaches_75_percent": false,
+  "beats_website": true,
+  "no_increase_in_unsupported_false_accepts": true
+ },
+ "passes_release_gate": false,
+ "candidate_onnx_sha256": "43dd427117867e207be3fe4c50f8d7e9d510338e839aff1413b8293f90f86a8a",
+ "website_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "ed257c8fa5527b1dd6f762354505220c99d893163f3f4beffb2ce987cf29209a",
+ "scorer_sha256": "4fa2dbca451a9d1995bb7ac69d44200f84678b294aa778c3424f376cc67f4c79",
+ "scoring_engine_sha256": "9c7a31a18b334565c2e8fb35df154dfeec5127031630ae9c8106c61bf4647629",
+ "previous_scorer_sha256": "cf044b023cf513ccc0c1e4a8b60862f0ddc488c731819ae58d7da9428021acca",
+ "paired_view_scorer_sha256": "083daaf8d4ce36717c0a4631eb55e236707995d03bc130a295eb0584ca42b233",
+ "paired_registration_sha256": "b35f0bff191eb4b9ee30c3c0472c33c8d33d6dc850dfd6ddc801cc3cccc48ea7",
+ "test_freeze_sha256": "d52568f884e87465185aa4ec51530e1bae316012be6d09eeeec6a6cd0b378192",
+ "overlap_audit_sha256": "11e7f1a8a1aeb8ed21b5e076099535cecd43465a106bb54da5f970e36e9c016b",
+ "selection_receipt_sha256": "b5f837f91a0866578921eb00ad58848ff06d1ffa246b1ab254f039c7824f6311",
+ "training_archive_sha256": "03b5e0983022daae4469d49d3ce65b4d62cc091e4f435c914474d2d83e0d7cc2",
+ "training_inputs_receipt_sha256": "9432a3a498dbbd4066a43b2dbc7176c0ff6ac8268000538b25b0964990095ed7",
+ "training_code_sha256": "35b7972a98cbb76119decdfbfc33edbaea89be2dbc33f73338994fb7ec89004f",
+ "parent_training_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+ "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+ "views_code_sha256": "6d1cac1f958bda18b09d54cb2656d1abf1151e2cc9b0294ff78f0912f385d79f",
+ "fitting_packer_sha256": "e40b1877aed990049900adbfb9fe77828a82d8ad9a54b1b0b58521125de8c46f",
+ "development_membership_sha256": "ddd61a4260b3d6c400873e4be40c41520438d564ef4d766828b016ca297ca6f4",
+ "sample_schedule_sha256_by_arm": {
+  "resampled-legacy-control": "a75ecfbda3bf8fa08154ce95a233afec3a27b679a5e016fb5f27cc656eb1b631",
+  "six-guitarist-diversity": "46d29f8dde14f87fec44d2508cb1abab6144c2801e1005a33d76b451ae144304"
+ },
+ "shared_website_score_sha256": "404f5dc2f748a4bfa34ee7d459b6a4bf9ae6da5f52a02fc0f0ff2cc3483639b5",
+ "selected_recipe": "six-guitarist-diversity",
+ "checkpoint_sha256": "ff3da1c735f1f86423fd89330899fd6f493416a44adc53e5fd3b1c3608b89b73"
+}

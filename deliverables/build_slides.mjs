@@ -82,39 +82,49 @@ function body(title,subtitle){
   description(s,0,["Group 26 submitted midterm, November 20, 2026. Cover still from Will’s recording, G_strum1.mp4."]);
 }
 {
-  const s=body("Which chord is Will playing?","Pick a chord, then compare your guess with the model");
-  await photo(s,"challenge.jpg","Will plays a chord with his index finger on the first fret of the B string.",76,215,665,410);
-  const x=794;
-  text(s,"Response choices","A major\nA minor\nE minor",x,226,236,224,34,colors.ink,true);
-  await photo(s,"challenge-qr.png","QR code to open this recording directly in the audience challenge.",1048,222,156,156);
-  const play=text(s,"Open challenge","Play this take",1026,396,200,39,16,colors.green,true,{alignment:"center"});
-  play.text.get("Play this take").link={uri:web+"/?take=take-05#challenge",isExternal:true};
-  text(s,"Clue heading","Fingering clue",x,480,378,38,19,colors.green,true);
-  text(s,"Clue description","Low to high strings\nMuted, open, 2, 2, 1, open",x,526,401,116,19,colors.muted);
-  description(s,1,["Source: Will’s Am_strum1.mp4, recorded October 11, 2026.",replayUrl]);
+  const s=body("Can the camera read Will’s G chord?","The diagram shows the chord we chose. The label over the video comes from the model");
+  await fs.copyFile(path.join(here,"assets","live-studio.png"),path.join(work,"latest-studio.png"));
+  await photo(s,"latest-studio.png","Live browser inference at 0.70 seconds. Will is playing G. The nine-chord model reports Em inside the video, and the reference diagram on the right shows G major.",155,192,964,458);
+  const action=text(s,"Live studio link","Open the live studio",73,665,420,42,17,colors.green,true);
+  action.text.get("Open the live studio").link={uri:web+"/#live-studio",isExternal:true};
+  description(s,1,[web+"/#live-studio","Will’s G recording, shown with our nine-chord website baseline at 0.70 seconds."]);
 }
 {
-  const s=body("How Fret reads the fretting hand","The browser samples five frames each second and uses the guitar image for recognition");
+  const s=body("Turn a clip into an editable chord sheet","Mark the hand, inspect a prediction, then correct the timeline before exporting");
   await photo(s,"region-D.jpg","A box around the fretting hand and nearby neck in Will’s D major recording.",76,238,548,308.25);
   await photo(s,"input-D.png","A padded square crop preserving the finger positions and neck.",672,255,262,262);
   text(s,"First step","Select the hand and neck",76,566,548,58,20,colors.green,true);
   text(s,"Second step","Pad to 224 × 224",669,566,282,52,20,colors.green,true);
   text(s,"Third step","Dm",957,286,254,110,66,colors.ink,true);
-  text(s,"Output explanation","Baseline prediction\nGuitarist played D",961,423,237,106,17,colors.muted);
+  text(s,"Output explanation","Nine-chord baseline\nGuitarist played D",961,423,237,106,17,colors.muted);
+  const go=text(s,"Transcribe link","Open Transcribe",76,632,480,44,18,colors.green,true);
+  go.text.get("Open Transcribe").link={uri:web+"/#transcribe",isExternal:true};
   description(s,2,["Group 26 midterm and browser preprocessing implementation. Will’s D_strum1.mp4.",
     "The D recording has 11 Dm baseline predictions in the saved five-Hz samples.",replayUrl]);
 }
 {
-  const s=body("What changed during training?","Nine chords, two validation guitarists and one decision per sustained hold");
+  const expanded=Boolean(final.expanded_fits);
+  const paired=Boolean(final.view_fits);
+  const diverse=Boolean(final.diversity_fits);
+  const s=diverse
+    ? body("Would six more guitarists help?","The two training runs shared their starting weights, chord mix and number of updates")
+    : paired
+    ? body("Does seeing both crops help?","We kept the images, random changes and training steps the same")
+    : expanded
+    ? body("Which training recipe held up?","Five MobileNetV2 fits, one development split and the same five target chords")
+    : body("What changed during training?","Nine chords, two validation guitarists and one decision per sustained hold");
   const rows=study.validation_table;
   const score=(key,seed)=>rows.find(v=>v.Training===key && v.Seed===seed)?.Correct??"";
-  const tableData=[["Training condition","Seed 581","Seed 582"],
+  const tableData=diverse ? [["Training performers","Correct holds","False accepts"],...final.diversity_fits]
+    : paired ? [["Training view","Correct holds","False accepts"],...final.view_fits]
+    : expanded ? [["Training recipe","Correct holds","False accepts"],...final.expanded_fits]
+    : [["Training condition","Seed 581","Seed 582"],
     ["Reference",score("reference",581),score("reference",582)],
     ["Add 30 reviewed holds",score("10-data",581),"Single run"],
     ["Center crop brightness",score("11-lighting",581),"Single run"],
     ["Stage fine-tuning",score("12-schedule",581),score("12-schedule",582)]];
-  const widths=[400,191,190];const y=235,rowH=63;
-  const table=s.tables.add({rows:tableData.length,columns:3,left:75,top:y,width:781,height:315,
+  const widths=expanded?[408,198,195]:[400,191,190];const y=paired?252:expanded?218:235,rowH=paired?77:expanded?54:63;
+  const table=s.tables.add({rows:tableData.length,columns:3,left:75,top:y,width:widths.reduce((a,b)=>a+b,0),height:rowH*tableData.length,
     columnWidths:widths,values:tableData});
   table.styleOptions={headerRow:false,bandedRows:false,bandedColumns:false};
   table.borders.assign({style:"solid",fill:colors.paper,width:1});
@@ -128,33 +138,65 @@ function body(title,subtitle){
       table.cells.block({row:r,column:c,rowCount:1,columnCount:1}).assign({margins:{left:16,right:16,top:8,bottom:8},anchor:"center"});
     }
   }
-  text(s,"Baseline count","5 / 18",896,268,298,116,57,colors.green,true);
-  text(s,"Baseline explanation","The deployed baseline on the same two players",900,394,294,146,23,colors.ink);
-  text(s,"Development comparison",final.development,76,591,1133,69,18,colors.muted);
+  if(expanded){
+    text(s,"Training image count",(diverse?final.diversity_rows:paired?final.view_rows:final.expanded_training_images).toLocaleString("en-US"),913,257,300,98,45,colors.green,true);
+    text(s,"Training examples label","labeled training images",917,367,285,108,22,colors.ink);
+    const explanation=diverse ? "Both fits recognized 16 target grips on development. The broader training set made one fewer false accept and won our selection rule."
+      : paired ? ("Our validation winner was “"+final.view_selected+"”. Both models used only the wide crop for prediction.")
+      : final.shape_training ?? ("Our validation winner was “"+final.selected_arm+"”");
+    text(s,"Development results",explanation,76,582,1126,93,20,colors.muted);
+  }else{
+    text(s,"Baseline count","5 / 18",896,268,298,116,57,colors.green,true);
+    text(s,"Baseline explanation","The deployed baseline on the same two players",900,394,294,146,23,colors.ink);
+    text(s,"Development comparison",final.development,76,591,1133,69,18,colors.muted);
+  }
   description(s,3,["Source: results/final_colab_2026_12_03/comparison.json, validation_table. These holds influenced checkpoint selection.",runUrl,
     "Ten-chord development  https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB",
     ...final.sources.filter(source => source.startsWith("https://colab.research.google.com/"))]);
 }
 {
-  const s=body("Correct a chord before export","Will’s G major recording shows why the chord sheet stays editable");
-  await photo(s,"frame-G.jpg","Original team recording showing the guitarist holding G major.",75,237,630,354.375);
-  text(s,"Baseline label","Website baseline",763,239,414,40,21,colors.muted);
-  text(s,"Baseline output","E minor",759,285,435,88,44,colors.ink,true);
-  text(s,"Candidate label","Nine-chord staged model",763,408,440,40,21,colors.muted);
-  text(s,"Candidate output","G major",759,454,435,88,44,colors.green,true);
-  text(s,"Correction workflow","Replay the segment, choose the played chord and export the sheet.",76,625,1111,48,19,colors.muted);
-  description(s,4,["Saved replay for G_strum1.mp4, ten samples from 0.2 to 2.0 seconds. This team example is outside the evaluation counts.",replayUrl,web]);
+  const s=body(final.title,final.subtitle);
+  const rows=final.joint_rows?[["Classifier","Correct targets","False accepts"],...final.joint_rows]:[["Held-out study","Candidate","Website"]];
+  if(!final.joint_rows){
+  if(!final.view_test) rows.push(["First ten-chord model",final.first_candidate,final.first_website],
+                                ["Refitted ten-chord model",final.second_candidate,final.second_website]);
+  if (final.five_test) rows.push(["Focused five-chord model",final.five_test.candidate,final.five_test.website]);
+  if (final.expanded_test) rows.push(["Expanded five-chord model",final.expanded_test.candidate,final.expanded_test.website]);
+  if (final.shape_test) rows.push(["Same-camera study winner",final.shape_test.candidate,final.shape_test.website]);
+  if (final.view_test) rows.push(["Paired-view study winner",final.view_test.candidate,final.view_test.website]);
+  }
+  const rowHeight=rows.length>=6?47:rows.length===5?54:rows.length===4?66:84;
+  const top=rows.length>=6?202:217;
+  const table=s.tables.add({rows:rows.length,columns:3,left:76,top,width:1130,height:rowHeight*rows.length,
+    columnWidths:[550,270,310],values:rows});
+  table.styleOptions={headerRow:false,bandedRows:false,bandedColumns:false};
+  table.borders.assign({style:"solid",fill:colors.paper,width:2});
+  for(let row=0;row<rows.length;row++){
+    table.rows[row].height=rowHeight;
+    for(let col=0;col<3;col++){
+      const cell=table.getCell(row,col);
+      cell.fill=row===0?colors.ink:row%2?colors.pale:colors.paper;
+      const pointSize=row===0?21:col===0?24:rows.length>=6?27:34;
+      cell.text.style={...style(pointSize,row===0?colors.white:col===1?colors.green:colors.ink,true),
+        alignment:col===0?"left":"center",verticalAlignment:"middle"};
+      table.cells.block({row,column:col,rowCount:1,columnCount:1}).assign({margins:{left:15,right:15,top:5,bottom:5},anchor:"center"});
+    }
+  }
+  text(s,"Five chord study",final.five_status,76,rows.length>=6?542:rows.length===5?527:510,1134,75,23,colors.ink);
+  const go=text(s,"Study link","Open the results",76,628,456,42,18,colors.green,true);
+  go.text.get("Open the results").link={uri:web+"/#project",isExternal:true};
+  description(s,4,final.sources);
 }
 {
-  const s=body(final.title,final.subtitle);
-  text(s,"Measured result",final.metric,75,251,641,132,78,colors.green,true);
-  text(s,"Score interpretation",final.comparison,80,395,655,122,24,colors.ink);
-  text(s,"Test decision",final.detail,80,552,675,99,17,colors.muted);
-  await photo(s,"website-qr.png","QR code to the Fret demo website. The full URL is printed below.",864,218,284,284);
-  text(s,"Try the demo","Try Fret",862,518,292,54,25,colors.ink,true,{alignment:"center"});
-  const urlText=text(s,"Website address","guitar-chord-tab-creator.vercel.app",751,581,498,42,17,colors.green,false,{alignment:"center"});
-  urlText.text.get("guitar-chord-tab-creator.vercel.app").link={uri:web,isExternal:true};
-  description(s,5,[...final.sources,web]);
+  const s=body(final.title_game,"Watch the recording or use the fingering clue, then choose before the reveal");
+  await photo(s,"challenge.jpg","Will forms A minor on the guitar. His index finger presses the B string at the first fret.",76,213,628,387);
+  text(s,"Audience options","A major\nA minor\nE minor",739,222,270,230,33,colors.ink,true);
+  await photo(s,"challenge-qr.png","QR code opening the A minor round in the audience game.",1035,221,160,160);
+  const go=text(s,"Game link","Play this take",1007,394,214,51,17,colors.green,true,{alignment:"center"});
+  go.text.get("Play this take").link={uri:web+"/?take=take-05#challenge",isExternal:true};
+  text(s,"Clue title","Fingering clue",741,494,413,47,20,colors.green,true);
+  text(s,"Clue","Low to high strings\nMuted, open, 2, 2, 1, open",741,550,464,90,20,colors.muted);
+  description(s,5,["Will’s original Am_strum1.mp4 and recorded game decisions.",replayUrl,web+"/?take=take-05#challenge"]);
 }
 
 await fs.mkdir(work,{recursive:true});
@@ -194,8 +236,8 @@ await finalizePresentation({
   workspaceDir:work,candidatePath:candidate,finalPath:checked,pythonExecutable:python,
   integrityValidatorPath:path.join(skill,"container_tools/inspect_presentation_package_integrity.py"),
   layoutValidatorPath:path.join(skill,"container_tools/inspect_presentation_layout_geometry.py"),
-  layoutArgs:["--expected-slide-size-emu","12192000,6858000","--validate-bullet-geometry","--require-native-table-slide","4"],
-  requiredNativeTableOwnerSlides:[4],fontPolicy:{basis:"design",families:[font]},
+  layoutArgs:["--expected-slide-size-emu","12192000,6858000","--validate-bullet-geometry","--require-native-table-slide","4","--require-native-table-slide","5"],
+  requiredNativeTableOwnerSlides:[4,5],fontPolicy:{basis:"design",families:[font]},
   verifyArtifactToolImport:true,receiptPath:path.join(stage,"check.json")
 });
 const target=path.join(work,"Fret_Group26_Demo_Day.pptx");

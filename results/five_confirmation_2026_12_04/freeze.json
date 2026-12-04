@@ -1,0 +1,63 @@
+{
+  "archive": "scratch/five_confirmation/five-chord-confirmation.zip",
+  "archive_sha256": "2cef00c0fa48b2e5d9353707459319dd075de356efbf991dc8e725f40c5fcb23",
+  "bytes": 21058344,
+  "design_sha256": "0afd495370a1c775e0b21d42b2159842a9ed7029f817d6d300170b4cc16f7b2d",
+  "manifest_sha256": "c513502a415dde1bac69e25d02c784b85ee831740b7f7b38bb03ea6d16b2e46b",
+  "rows_sha256": "39eb3bc63575e1c83a0a7b16b773ca5525a738f554ba7996d8b7455818586ff1",
+  "target_classes": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "control_classes": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "holds": 39,
+  "frames": 195,
+  "matched_crops": 390,
+  "source_recordings": 8,
+  "players": 3,
+  "primary_by_chord": {
+    "Em": 6,
+    "G": 6,
+    "C": 6,
+    "D": 6,
+    "E": 6
+  },
+  "controls_by_chord": {
+    "Dm": 3,
+    "Am": 3,
+    "A": 3
+  },
+  "holds_by_performer": {
+    "Lauren Bateman": {
+      "primary": 10,
+      "control": 3
+    },
+    "Mario Freiria": {
+      "primary": 10,
+      "control": 3
+    },
+    "David Calabrés": {
+      "primary": 10,
+      "control": 3
+    }
+  },
+  "technical_review": "Every encoded and decoded RGB hash was verified. All 195 chronological frames match the source, player, chord, membership and five registered timestamps of the 39 annotated holds. Both paired views are 224×224 RGB.",
+  "frozen_utc": "2026-12-04T04:34:34.903676+00:00",
+  "overlap_sha256": "2f757cf79100c724aa25028092c2ceac3cc0a9853c3401d436dddeb8cb015d1d",
+  "overlap_reference_distinct_images": 7750,
+  "exact_matches": 0,
+  "strong_affine_matches": 0,
+  "global_hash_candidate_pairs": 0,
+  "visual_review": "The registered first, center and last frames of every hold were reviewed in both paired views. Instructor paperwork, chord-name graphics and diagram regions stay outside the selected rectangles. The closest prior-input pairs in the overlap audit did not show a shared source image.",
+  "release_scoring": "No model predictions were accessed in preparing or freezing this data. Primary score uses 30 complete target holds. At least 23 correct crosses 75%. Compare against the website on the same holds, with no increase in unsupported controls accepted as one of the five supported chords.",
+  "limitations": "Three identified guitar teachers and eight recordings, first-position open grips, manually reviewed fixed cameras. Identities in anonymous historic photo archives are unresolved. Only nonpixel evidence may be published."
+}

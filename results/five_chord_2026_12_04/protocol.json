@@ -1,0 +1,63 @@
+{
+  "identity": {
+    "data_sha256": "e739cac8a5f7b56517202922d5f25f6e52cda93d3da08e455f26d9e5026e5c1f",
+    "code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+    "seed": 581,
+    "epochs": 12,
+    "steps": 32,
+    "batch": 32,
+    "cutoff": 0.4,
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ]
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "started_utc": "2026-12-04T04:23:42.696520+00:00"
+  },
+  "input_counts": {
+    "all_rows": 685,
+    "paired_training_rows": 595,
+    "unmatched_training_rows": 0,
+    "validation_rows": 90,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 14,
+      "validation": 2
+    },
+    "paired_training_per_chord": {
+      "C": 136,
+      "D": 133,
+      "G": 132,
+      "Em": 70,
+      "E": 49,
+      "unknown": 75
+    },
+    "validation_players": [
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+    ]
+  },
+  "arms": [
+    "hand-standard",
+    "hand-center",
+    "fretboard-standard",
+    "fretboard-center"
+  ],
+  "explicit_other_supervision": true,
+  "augmentation": "All fits: uniform \u00b115\u00b0 rotation, \u00b15% x/y translation, brightness/contrast/saturation 0.2.",
+  "selection": "Highest five-chord macro recall, then lowest hold-level five-chord NLL. Exact ties prefer earlier listed arm and epoch.",
+  "missing_pairs": "Same training rows in every arm. Any missing validation frame yields one unknown decision for that entire hold.",
+  "heldout_test_loaded": false
+}

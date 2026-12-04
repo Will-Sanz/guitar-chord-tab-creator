@@ -17,6 +17,19 @@
       <tr><th scope="row">Total</th><td>16 / 30 (53.3%)</td><td>18 / 30 (60%)</td></tr>
     </tbody></table>
     <p>The new model also put five of nine unsupported chords into one of its five classes. The website did that zero times on the same controls. We set a release target of 23/30 and kept the website model. <a href="https://colab.research.google.com/drive/1IkoLDvAqlWVu6gqHzhbcTXyWyu_4mjPS">See the Colab study</a>.</p>
+    <h3>More training examples and common lookalikes</h3>
+    <p>We expanded the fitting set from 595 to 1,371 examples and taught the same network to recognize A, Am, Dm and F as separate training labels. At prediction time those four scores count toward Unknown. A development set picked this recipe from five Colab runs.</p>
+    <p>On 30 holds from three more guitarists, the expanded model recognized <strong>13/30 (43.3%)</strong>. The website recognized <strong>12/30 (40%)</strong> on the same holds. Each model put four of nine unsupported chords into the five target classes. The expanded model missed all six E minor holds. <a href="https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH">See the expanded Colab run</a>.</p>
+    <h3>Same-camera E, Em and Am</h3>
+    <p>We matched examples of the three similar shapes from the same camera so the network could focus on what changed in the fingering. This recognized 8/18 development holds, compared with 6/18 when the examples came from different cameras. On a fresh group of three guitarists it recognized <strong>9/15</strong>. The website recognized <strong>10/15</strong> and put one of nine unsupported holds into the five classes, compared with four for the new model. On 12 repeat holds the scores were 5/12 for the new model and 6/12 for the website. <a href="https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=jRourRXbkPFO">See the matched-camera evaluation</a>.</p>
+    <h3>The final test on three new guitarists</h3>
+    <p>One candidate learned from both a tight crop of the fingers and a wide crop of the fretboard. Another added six guitarists, with common target and unsupported chords from each camera. We chose both models on development footage before scoring either on these new guitarists.</p>
+    <table><caption>30 target holds and nine unsupported holds on the same guitarists</caption><thead><tr><th scope="col">Model</th><th scope="col">Target holds right</th><th scope="col">Unsupported holds named as a target</th></tr></thead><tbody>
+      <tr><th scope="row">Website</th><td>14 / 30 (46.7%)</td><td>4 / 9</td></tr>
+      <tr><th scope="row">Tight and wide crops</th><td>20 / 30 (66.7%)</td><td>3 / 9</td></tr>
+      <tr><th scope="row">Six more training guitarists</th><td><strong>22 / 30 (73.3%)</strong></td><td>4 / 9</td></tr>
+    </tbody></table>
+    <p>The strongest candidate got four of six E minor holds right. The website missed all six. Our 75% target on this test required 23 correct, so the live studio still uses the nine-chord model. <a href="https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=JeuoRQ1GooKD">See the frozen comparison in Colab</a>.</p>
   </section>
   <section id="evidence"><h2>What the model recognized in the wider test</h2><div id="study-score" class="research-score">Loading the measured result…</div><details id="test-breakdown" hidden><summary>Full-test breakdown by chord</summary></details>
     <p>We sample multiple frames from the same sustained chord, average their probabilities and score that performance once. An unknown prediction counts as a miss on a labeled hold. The public quiz uses five separately recorded examples from one team member.</p></section>

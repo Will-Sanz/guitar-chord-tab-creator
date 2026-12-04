@@ -1,0 +1,1064 @@
+{
+  "epoch": 8,
+  "validation": {
+    "correct": 15,
+    "total": 31,
+    "accuracy": 0.4838709677419355,
+    "macro_recall": 0.47428571428571437,
+    "nll": 3.47780240711974,
+    "forced_five_correct": 17,
+    "per_chord": {
+      "C": [
+        3,
+        5
+      ],
+      "D": [
+        3,
+        6
+      ],
+      "E": [
+        4,
+        8
+      ],
+      "Em": [
+        4,
+        7
+      ],
+      "G": [
+        1,
+        5
+      ]
+    },
+    "per_player": {
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw": [
+        1,
+        5
+      ],
+      "UCXXQ3tERFmoYgybIvI-cU_g": [
+        3,
+        8
+      ],
+      "Elenaf Commons": [
+        3,
+        5
+      ],
+      "UC9cvVvlvr-qBssphm1EdYGQ": [
+        3,
+        6
+      ],
+      "UCnUY8fpcfUduR-x34hQf8Hw": [
+        5,
+        7
+      ]
+    },
+    "confusion": [
+      [
+        3,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        1,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        4,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        1,
+        4,
+        0,
+        1
+      ],
+      [
+        0,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        3,
+        3,
+        3,
+        1,
+        7
+      ]
+    ],
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "other_false_accepts": 11,
+    "other_total": 18,
+    "incomplete_holds": 0,
+    "holds": [
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_0",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.5699320435523987,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.00035423607914708555,
+          0.04035908728837967,
+          0.38928326964378357,
+          6.223801028681919e-05,
+          9.093034350371454e-06,
+          0.5699320435523987
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_1",
+        "truth": "C",
+        "predicted": "E",
+        "confidence": 0.9770649671554565,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.00035614133230410516,
+          0.0005154215614311397,
+          0.9770649671554565,
+          0.00015818890824448317,
+          3.379352347110398e-05,
+          0.02187143824994564
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_2",
+        "truth": "D",
+        "predicted": "unknown",
+        "confidence": 0.5287440419197083,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          2.589294672361575e-05,
+          0.35084354877471924,
+          0.12033462524414062,
+          6.050747742847307e-06,
+          4.587891817209311e-05,
+          0.5287440419197083
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_3",
+        "truth": "E",
+        "predicted": "E",
+        "confidence": 0.7192527055740356,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.00017484174168203026,
+          0.010339280590415001,
+          0.7192527055740356,
+          0.005707670468837023,
+          0.000106358143966645,
+          0.2644191384315491
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_4",
+        "truth": "unknown",
+        "predicted": "E",
+        "confidence": 0.6582860946655273,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          8.66626578499563e-05,
+          0.0822736844420433,
+          0.6582860946655273,
+          0.01751709170639515,
+          0.003711910918354988,
+          0.23812457919120789
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_5",
+        "truth": "G",
+        "predicted": "E",
+        "confidence": 0.6214396357536316,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          1.2295457054278813e-05,
+          0.0014747933018952608,
+          0.6214396357536316,
+          0.0009597772732377052,
+          0.36602526903152466,
+          0.010088247247040272
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_6",
+        "truth": "unknown",
+        "predicted": "E",
+        "confidence": 0.619613528251648,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          2.103381120832637e-05,
+          0.02892756462097168,
+          0.619613528251648,
+          0.0001840595796238631,
+          7.531318146902777e-07,
+          0.35125303268432617
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_7",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.9413753747940063,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.0001768588845152408,
+          0.008751420304179192,
+          0.04910767823457718,
+          3.3889486076077446e-05,
+          0.0005548199987970293,
+          0.9413753747940063
+        ]
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_8",
+        "truth": "Em",
+        "predicted": "E",
+        "confidence": 0.8478015661239624,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          5.575689283432439e-05,
+          0.01440740842372179,
+          0.8478015661239624,
+          0.006676876451820135,
+          0.000838070351164788,
+          0.13022029399871826
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_F",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.36233413219451904,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.3369920253753662,
+          0.018201705068349838,
+          0.24450087547302246,
+          0.36233413219451904,
+          0.020137786865234375,
+          0.017833542078733444
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_A",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.441018670797348,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.0018843526486307383,
+          0.00030293563031591475,
+          0.015991494059562683,
+          0.4381038546562195,
+          0.10269872099161148,
+          0.441018670797348
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Am",
+        "truth": "unknown",
+        "predicted": "Em",
+        "confidence": 0.9522259831428528,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.00012375270307529718,
+          0.00016352876264136285,
+          0.003237978322431445,
+          0.9522259831428528,
+          5.346710622688988e-06,
+          0.04424339905381203
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_C",
+        "truth": "C",
+        "predicted": "Em",
+        "confidence": 0.9953598976135254,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.00015598154277540743,
+          4.5717655439148075e-08,
+          0.004343787673860788,
+          0.9953598976135254,
+          7.069545972626656e-05,
+          6.952331023057923e-05
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_D",
+        "truth": "D",
+        "predicted": "Em",
+        "confidence": 0.6727168560028076,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          2.1812178729874176e-08,
+          2.7872385288674195e-08,
+          0.3271532654762268,
+          0.6727168560028076,
+          6.585289469285271e-08,
+          0.00012972779222764075
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Dm",
+        "truth": "unknown",
+        "predicted": "Em",
+        "confidence": 0.532267689704895,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.002545618452131748,
+          0.0012533159460872412,
+          0.06812137365341187,
+          0.532267689704895,
+          0.0003855752293020487,
+          0.3954264223575592
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_E",
+        "truth": "E",
+        "predicted": "Em",
+        "confidence": 0.936819851398468,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          2.610757405818731e-07,
+          3.2978647368508973e-07,
+          0.06306061148643494,
+          0.936819851398468,
+          2.0184695870284486e-07,
+          0.00011874595656991005
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Em",
+        "truth": "Em",
+        "predicted": "Em",
+        "confidence": 0.9960272908210754,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          0.001989110140129924,
+          5.536161916097626e-05,
+          0.0006099381716921926,
+          0.9960272908210754,
+          0.00024133213446475565,
+          0.0010769928339868784
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_G",
+        "truth": "G",
+        "predicted": "Em",
+        "confidence": 0.9651035070419312,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          1.602313386683818e-05,
+          5.0423118125308974e-08,
+          0.03476825729012489,
+          0.9651035070419312,
+          3.0017743029020494e-06,
+          0.00010904304508585483
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "reformed-7Wvg6OOkng0-D-96",
+        "truth": "D",
+        "predicted": "E",
+        "confidence": 0.546410858631134,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          1.7686267028693692e-07,
+          1.7954056374946958e-06,
+          0.546410858631134,
+          0.45325344800949097,
+          9.506157994110254e-07,
+          0.00033278283081017435
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "reformed-ECgPAAp3iho-E-177",
+        "truth": "E",
+        "predicted": "E",
+        "confidence": 0.5253462791442871,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          5.731397436647967e-07,
+          4.0975527326736483e-07,
+          0.5253462791442871,
+          0.47183138132095337,
+          4.55346658156941e-08,
+          0.0028213290497660637
+        ]
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "reformed-HY2SFb8cNIA-Em-119",
+        "truth": "Em",
+        "predicted": "Em",
+        "confidence": 0.7953562140464783,
+        "frames": 5,
+        "usable_frames": 5,
+        "probabilities": [
+          7.005121005931869e-06,
+          0.003811346832662821,
+          0.1330810934305191,
+          0.7953562140464783,
+          0.00041761150350794196,
+          0.06732673943042755
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-C.jpg",
+        "truth": "C",
+        "predicted": "C",
+        "confidence": 0.899416446685791,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.899416446685791,
+          1.1343975074851187e-06,
+          0.0002715691225603223,
+          1.012834945868235e-05,
+          0.020031265914440155,
+          0.08026944845914841
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-D.jpg",
+        "truth": "D",
+        "predicted": "D",
+        "confidence": 0.9418709874153137,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.010264137759804726,
+          0.9418709874153137,
+          0.0001659616973483935,
+          9.895849507302046e-05,
+          0.03243657201528549,
+          0.015163473784923553
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-Em.jpg",
+        "truth": "Em",
+        "predicted": "D",
+        "confidence": 0.9308900833129883,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.02349548600614071,
+          0.9308900833129883,
+          2.7797377697424963e-05,
+          0.01579938270151615,
+          0.010925395414233208,
+          0.018861887976527214
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-E.jpg",
+        "truth": "E",
+        "predicted": "E",
+        "confidence": 0.7424716353416443,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          5.202829242989537e-07,
+          1.4105974514677655e-05,
+          0.7424716353416443,
+          0.012319679372012615,
+          0.013642012141644955,
+          0.23155207931995392
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-Am.jpg",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.8894978761672974,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          1.9583139874157496e-05,
+          2.844456503225956e-05,
+          0.09135451167821884,
+          0.018503187224268913,
+          0.0005965089076198637,
+          0.8894978761672974
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-A.jpg",
+        "truth": "unknown",
+        "predicted": "C",
+        "confidence": 0.9968429803848267,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.9968429803848267,
+          0.0006736796349287033,
+          2.1514069885597564e-06,
+          5.912604592595017e-06,
+          0.00028294872026890516,
+          0.002192393410950899
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-Dm.jpg",
+        "truth": "unknown",
+        "predicted": "D",
+        "confidence": 0.7581137418746948,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.007867813110351562,
+          0.7581137418746948,
+          0.0008257629815489054,
+          0.004206832963973284,
+          0.008519471623003483,
+          0.22046643495559692
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-F.jpg",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.9347765445709229,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.001902997144497931,
+          0.03933493420481682,
+          0.006151279900223017,
+          0.007029404863715172,
+          0.010804979130625725,
+          0.9347765445709229
+        ]
+      },
+      {
+        "player": "Elenaf Commons",
+        "hold": "commons-Elenaf-G.jpg",
+        "truth": "G",
+        "predicted": "D",
+        "confidence": 0.7549754977226257,
+        "frames": 1,
+        "usable_frames": 1,
+        "probabilities": [
+          0.016843333840370178,
+          0.7549754977226257,
+          0.003723066532984376,
+          0.010010330937802792,
+          0.006038420833647251,
+          0.20840933918952942
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_0",
+        "truth": "E",
+        "predicted": "E",
+        "confidence": 0.9918925762176514,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          6.64844992570579e-05,
+          6.022885745693429e-09,
+          0.9918925762176514,
+          0.0009595390874892473,
+          3.967828376971738e-08,
+          0.007081422954797745
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_1",
+        "truth": "unknown",
+        "predicted": "E",
+        "confidence": 0.8621223568916321,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          1.0158970326301642e-05,
+          0.0009573769639246166,
+          0.8621223568916321,
+          1.9914485164918005e-05,
+          0.0006963764317333698,
+          0.13619376718997955
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_2",
+        "truth": "D",
+        "predicted": "D",
+        "confidence": 0.9895324110984802,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          3.0107512429822236e-06,
+          0.9895324110984802,
+          4.438777523319004e-06,
+          1.5384013352104375e-07,
+          0.0018781643593683839,
+          0.008581805042922497
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_3",
+        "truth": "G",
+        "predicted": "D",
+        "confidence": 0.9633116722106934,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.0004217179666738957,
+          0.9633116722106934,
+          2.8911279059684603e-06,
+          1.6750098438933492e-05,
+          0.03509921208024025,
+          0.0011476721847429872
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_4",
+        "truth": "Em",
+        "predicted": "unknown",
+        "confidence": 0.9986956119537354,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          9.076890705728147e-08,
+          0.00018901551084127277,
+          0.0010725451866164804,
+          3.719875530805439e-05,
+          5.54045755052357e-06,
+          0.9986956119537354
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_5",
+        "truth": "unknown",
+        "predicted": "unknown",
+        "confidence": 0.5227718949317932,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          5.4519256082130596e-05,
+          0.14776165783405304,
+          0.3286578357219696,
+          0.0007505514658987522,
+          3.4816293918993324e-06,
+          0.5227718949317932
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy7_6",
+        "truth": "C",
+        "predicted": "C",
+        "confidence": 0.7624959945678711,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.7624959945678711,
+          4.831337605537556e-07,
+          0.21970756351947784,
+          0.0012814948568120599,
+          3.2037118216976523e-05,
+          0.01648242585361004
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_0",
+        "truth": "Em",
+        "predicted": "Em",
+        "confidence": 0.6730151176452637,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.007579225581139326,
+          0.00652387784793973,
+          0.0003844187594950199,
+          0.6730151176452637,
+          0.03231092914938927,
+          0.2801864445209503
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_1",
+        "truth": "E",
+        "predicted": "Em",
+        "confidence": 0.8555047512054443,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.01859031245112419,
+          0.002024218672886491,
+          0.0039431811310350895,
+          0.8555047512054443,
+          0.013874617405235767,
+          0.1060628592967987
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_2",
+        "truth": "unknown",
+        "predicted": "D",
+        "confidence": 0.9456447958946228,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          7.319196271282635e-08,
+          0.9456447958946228,
+          1.131778390117688e-06,
+          0.046757135540246964,
+          0.00018985681526828557,
+          0.007407026831060648
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_3",
+        "truth": "unknown",
+        "predicted": "Em",
+        "confidence": 0.9182316660881042,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          1.6941092326305807e-05,
+          0.0002578861312940717,
+          6.960936360655978e-08,
+          0.9182316660881042,
+          0.08110509067773819,
+          0.00038836034946143627
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_4",
+        "truth": "D",
+        "predicted": "D",
+        "confidence": 0.9999892115592957,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          2.0749624241034326e-08,
+          0.9999892115592957,
+          6.887185960424702e-11,
+          3.096320142503828e-06,
+          1.3459608680932433e-06,
+          6.324605692498153e-06
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_5",
+        "truth": "unknown",
+        "predicted": "D",
+        "confidence": 0.8075430989265442,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          4.041341890115291e-05,
+          0.8075430989265442,
+          3.6197354802425252e-06,
+          0.16380801796913147,
+          0.009939336217939854,
+          0.01866546832025051
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_6",
+        "truth": "C",
+        "predicted": "C",
+        "confidence": 0.6640162467956543,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.6640162467956543,
+          0.32306143641471863,
+          1.0014061757601667e-07,
+          0.00042632175609469414,
+          0.010772917419672012,
+          0.0017230077646672726
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "jacob_7",
+        "truth": "G",
+        "predicted": "G",
+        "confidence": 0.9999995231628418,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          1.3583643010406377e-07,
+          6.08742889429692e-10,
+          8.400428269661475e-11,
+          3.698103228089167e-07,
+          0.9999995231628418,
+          2.9549049873622835e-09
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "reformed-R_qmvyUDvEc-E-35",
+        "truth": "E",
+        "predicted": "unknown",
+        "confidence": 0.5899394154548645,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.0002040979452431202,
+          7.802825166436378e-06,
+          0.21143944561481476,
+          0.19803385436534882,
+          0.0003753710479941219,
+          0.5899394154548645
+        ]
+      },
+      {
+        "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+        "hold": "andy_added_F",
+        "truth": "unknown",
+        "predicted": "G",
+        "confidence": 0.97431880235672,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.02198687754571438,
+          0.0011454703053459525,
+          1.457229518564418e-05,
+          0.0017944170394912362,
+          0.97431880235672,
+          0.000739836657885462
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "reformed-iHEVEaVobXg-Em-159",
+        "truth": "Em",
+        "predicted": "Em",
+        "confidence": 0.6553006172180176,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.01172933354973793,
+          0.00012471976515371352,
+          0.0002472013875376433,
+          0.6553006172180176,
+          0.009215847589075565,
+          0.32338228821754456
+        ]
+      },
+      {
+        "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+        "hold": "reformed-iHEVEaVobXg-E-163",
+        "truth": "E",
+        "predicted": "unknown",
+        "confidence": 0.8026939034461975,
+        "frames": 3,
+        "usable_frames": 3,
+        "probabilities": [
+          0.021349817514419556,
+          0.004465954378247261,
+          0.007790147792547941,
+          0.15504731237888336,
+          0.008652878925204277,
+          0.8026939034461975
+        ]
+      }
+    ]
+  },
+  "name": "wide-only-control",
+  "identity": {
+    "data_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+    "code_sha256": "6d1cac1f958bda18b09d54cb2656d1abf1151e2cc9b0294ff78f0912f385d79f",
+    "parent_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+    "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+    "effective_split_sha256": "9c7c56721e1fa8b88dfdf7716be56f4a2fc830a22c9661b975fb84118b0ae151",
+    "sample_schedule_sha256": "b61be8c174a0d8dc0bcc066806fa26295fb4e77dddf16d3319d7bba2412e73a9",
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "cutoff": 0.4,
+    "epochs": 8,
+    "steps": 42,
+    "batch": 32,
+    "seed": 781
+  },
+  "normalization": "center",
+  "crop": "fretboard",
+  "auxiliary": true,
+  "mirrored": false,
+  "paired_view_training": false,
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 2.707404042993273,
+      "validation_correct": 14,
+      "validation_total": 31,
+      "macro_recall": 0.4342857142857143,
+      "nll": 4.929635874659024,
+      "other_false_accepts": 13,
+      "other_total": 18
+    },
+    {
+      "epoch": 2,
+      "training_loss": 1.892878824756259,
+      "validation_correct": 14,
+      "validation_total": 31,
+      "macro_recall": 0.4342857142857143,
+      "nll": 4.611279641101833,
+      "other_false_accepts": 13,
+      "other_total": 18
+    },
+    {
+      "epoch": 3,
+      "training_loss": 2.4682619756176356,
+      "validation_correct": 12,
+      "validation_total": 31,
+      "macro_recall": 0.39095238095238094,
+      "nll": 4.855762360168198,
+      "other_false_accepts": 12,
+      "other_total": 18
+    },
+    {
+      "epoch": 4,
+      "training_loss": 1.0746785764183318,
+      "validation_correct": 14,
+      "validation_total": 31,
+      "macro_recall": 0.4576190476190476,
+      "nll": 4.175643074485552,
+      "other_false_accepts": 11,
+      "other_total": 18
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.7461680507376081,
+      "validation_correct": 14,
+      "validation_total": 31,
+      "macro_recall": 0.4492857142857144,
+      "nll": 3.7953913150179344,
+      "other_false_accepts": 10,
+      "other_total": 18
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.7384671895276933,
+      "validation_correct": 16,
+      "validation_total": 31,
+      "macro_recall": 0.4992857142857144,
+      "nll": 3.512800582679021,
+      "other_false_accepts": 13,
+      "other_total": 18
+    },
+    {
+      "epoch": 7,
+      "training_loss": 0.6855146686236063,
+      "validation_correct": 14,
+      "validation_total": 31,
+      "macro_recall": 0.4492857142857144,
+      "nll": 3.6879500376334033,
+      "other_false_accepts": 10,
+      "other_total": 18
+    },
+    {
+      "epoch": 8,
+      "training_loss": 0.5837774262541816,
+      "validation_correct": 15,
+      "validation_total": 31,
+      "macro_recall": 0.47428571428571437,
+      "nll": 3.47780240711974,
+      "other_false_accepts": 11,
+      "other_total": 18
+    }
+  ],
+  "sample_schedule_sha256": "b61be8c174a0d8dc0bcc066806fa26295fb4e77dddf16d3319d7bba2412e73a9",
+  "checkpoint_sha256": "98d0f3ad673834a8f6336f2dc0f8bfc3ebab96da4cb2d37b5eaa3fb8dd4f44de",
+  "seconds_this_session": 71.45
+}

@@ -1,0 +1,975 @@
+{
+  "created_utc": "2026-12-04T05:56:16.407464+00:00",
+  "design_sha256": "4ed5ec777032c465e29551da3377df7b758c2e6f0eecc39199eee5d2a6f0d223",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UClASL9T1ic4d6LGhOzZDmDA": "Klaus Crow",
+    "UCfek7NpODd0S9lJPRoNksVA": "Andre Tonelli",
+    "UCBLqD1AejMXEEaew2-vltRw": "David Carelse"
+  },
+  "sources": [
+    {
+      "id": "Rdq_RDsU4FA",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "channel_id": "UClASL9T1ic4d6LGhOzZDmDA",
+      "performer": "Klaus Crow",
+      "title": "8 Most Important Open Guitar Chords For Beginners",
+      "url": "https://www.youtube.com/watch?v=Rdq_RDsU4FA",
+      "archive_license_declared": null,
+      "sha256": "96ffb2b26afd01a5bbf5ea47a7843f32b914af55918bdb4504f11400a20dd0c3",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    },
+    {
+      "id": "FU_vDZkfst4",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "channel_id": "UCfek7NpODd0S9lJPRoNksVA",
+      "performer": "Andre Tonelli",
+      "title": "8 Essential Guitar Chords for Beginners",
+      "url": "https://www.youtube.com/watch?v=FU_vDZkfst4",
+      "archive_license_declared": null,
+      "sha256": "8bd3894ed4152431d7afbc53f47fdbe4e28f231cabe9b82d963384e3ec7a42d2",
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976023976023978
+    },
+    {
+      "id": "zsxWhfJejJQ",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "channel_id": "UCfek7NpODd0S9lJPRoNksVA",
+      "performer": "Andre Tonelli",
+      "title": "The Secret to Faster and Smoother Chord Changes",
+      "url": "https://www.youtube.com/watch?v=zsxWhfJejJQ",
+      "archive_license_declared": null,
+      "sha256": "ea65f39cd3e0ea19fdfa3bffcf6218eeb3352dc0a4d59eb3b1b4943cd8172115",
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976023976023978
+    },
+    {
+      "id": "el_X3xS-AKw",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "channel_id": "UCBLqD1AejMXEEaew2-vltRw",
+      "performer": "David Carelse",
+      "title": "Primi Accordi: 9 ACCORDI di Chitarra FACILI per suonare il 90% delle CANZONI",
+      "url": "https://www.youtube.com/watch?v=el_X3xS-AKw",
+      "archive_license_declared": null,
+      "sha256": "e7e1749d0aeac3e8be3339ad2a120a4ca320a0e22ac1ebaa9fc2528f0d7078d8",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    },
+    {
+      "id": "vcrr42Gtkdc",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "channel_id": "UCBLqD1AejMXEEaew2-vltRw",
+      "performer": "David Carelse",
+      "title": "Accordi Chitarra: gli accordi di MI",
+      "url": "https://www.youtube.com/watch?v=vcrr42Gtkdc",
+      "archive_license_declared": null,
+      "sha256": "b54a227a690a2470c82b109e21aff148b940ffb5f2a023da21d2e535a8bef072",
+      "width": 854,
+      "height": 480,
+      "fps": 29.97002997002997
+    }
+  ],
+  "cameras": {
+    "klaus_acoustic_left": {
+      "hand": [
+        0.545,
+        0.126,
+        0.821,
+        0.738
+      ],
+      "fretboard": [
+        0.305,
+        0.112,
+        0.834,
+        0.769
+      ]
+    },
+    "klaus_acoustic_right": {
+      "hand": [
+        0.633,
+        0.126,
+        0.912,
+        0.775
+      ],
+      "fretboard": [
+        0.365,
+        0.112,
+        0.912,
+        0.79
+      ]
+    },
+    "andre_electric": {
+      "hand": [
+        0.586,
+        0.515,
+        0.783,
+        0.912
+      ],
+      "fretboard": [
+        0.507,
+        0.53,
+        0.783,
+        0.936
+      ]
+    },
+    "andre_electric_center": {
+      "hand": [
+        0.572,
+        0.501,
+        0.755,
+        0.93
+      ],
+      "fretboard": [
+        0.508,
+        0.51,
+        0.755,
+        0.936
+      ]
+    },
+    "andre_electric_left": {
+      "hand": [
+        0.575,
+        0.532,
+        0.732,
+        0.902
+      ],
+      "fretboard": [
+        0.507,
+        0.537,
+        0.732,
+        0.934
+      ]
+    },
+    "andre_separate_closeup": {
+      "hand": [
+        0.631,
+        0.34,
+        0.975,
+        0.952
+      ],
+      "fretboard": [
+        0.431,
+        0.327,
+        0.978,
+        0.95
+      ]
+    },
+    "andre_changing": {
+      "hand": [
+        0.675,
+        0.582,
+        0.792,
+        0.911
+      ],
+      "fretboard": [
+        0.654,
+        0.57,
+        0.797,
+        0.934
+      ]
+    },
+    "david_acoustic": {
+      "hand": [
+        0.471,
+        0.268,
+        0.837,
+        0.914
+      ],
+      "fretboard": [
+        0.334,
+        0.227,
+        0.858,
+        0.944
+      ]
+    },
+    "david_e_series": {
+      "hand": [
+        0.622,
+        0.429,
+        0.855,
+        0.877
+      ],
+      "fretboard": [
+        0.385,
+        0.429,
+        0.858,
+        0.878
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-C-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_left",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 198,
+      "frame_times": [
+        197.8,
+        197.9,
+        198,
+        198.1,
+        198.2
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-D-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_left",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 704,
+      "frame_times": [
+        703.8,
+        703.9,
+        704,
+        704.1,
+        704.2
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-E-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_left",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 802,
+      "frame_times": [
+        801.8,
+        801.9,
+        802,
+        802.1,
+        802.2
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-Em-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 1055,
+      "frame_times": [
+        1054.8,
+        1054.9,
+        1055,
+        1055.1,
+        1055.2
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-G-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_left",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 910,
+      "frame_times": [
+        909.8,
+        909.9,
+        910,
+        910.1,
+        910.2
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-A-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 476.2,
+      "frame_times": [
+        476.0,
+        476.1,
+        476.2,
+        476.3,
+        476.4
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-Am-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 1104.3,
+      "frame_times": [
+        1104.1,
+        1104.2,
+        1104.3,
+        1104.4,
+        1104.5
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-Dm-1",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 1187.8,
+      "frame_times": [
+        1187.6,
+        1187.7,
+        1187.8,
+        1187.9,
+        1188.0
+      ],
+      "evidence": "Klaus’s published eight-chord lesson has artist-written chapters naming each open chord. The sample shows the completed fretting shape during its corresponding lesson, before the final switching exercise."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-C-2",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1257.5,
+      "frame_times": [
+        1257.3,
+        1257.4,
+        1257.5,
+        1257.6,
+        1257.7
+      ],
+      "evidence": "The fretting hand moves through other complete shapes after the individual lesson. The closing exercise explicitly calls C, A, E while strumming; later he says A, E, D, G, E minor, A minor and D minor as he switches. The selected chord is visibly in place before the next change. C comes from the first exercise and the remaining four from the second."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-D-2",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1352.0,
+      "frame_times": [
+        1351.8,
+        1351.9,
+        1352.0,
+        1352.1,
+        1352.2
+      ],
+      "evidence": "The fretting hand moves through other complete shapes after the individual lesson. The closing exercise explicitly calls C, A, E while strumming; later he says A, E, D, G, E minor, A minor and D minor as he switches. The selected chord is visibly in place before the next change. C comes from the first exercise and the remaining four from the second."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-E-2",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1349.65,
+      "frame_times": [
+        1349.45,
+        1349.55,
+        1349.65,
+        1349.75,
+        1349.85
+      ],
+      "evidence": "The fretting hand moves through other complete shapes after the individual lesson. The closing exercise explicitly calls C, A, E while strumming; later he says A, E, D, G, E minor, A minor and D minor as he switches. The selected chord is visibly in place before the next change. C comes from the first exercise and the remaining four from the second."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-Em-2",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1356.05,
+      "frame_times": [
+        1355.85,
+        1355.95,
+        1356.05,
+        1356.15,
+        1356.25
+      ],
+      "evidence": "The fretting hand moves through other complete shapes after the individual lesson. The closing exercise explicitly calls C, A, E while strumming; later he says A, E, D, G, E minor, A minor and D minor as he switches. The selected chord is visibly in place before the next change. C comes from the first exercise and the remaining four from the second."
+    },
+    {
+      "hold": "UClASL9T1ic4d6LGhOzZDmDA-G-2",
+      "player": "UClASL9T1ic4d6LGhOzZDmDA",
+      "source": "Rdq_RDsU4FA",
+      "camera": "klaus_acoustic_right",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 1353.95,
+      "frame_times": [
+        1353.75,
+        1353.85,
+        1353.95,
+        1354.05,
+        1354.15
+      ],
+      "evidence": "The fretting hand moves through other complete shapes after the individual lesson. The closing exercise explicitly calls C, A, E while strumming; later he says A, E, D, G, E minor, A minor and D minor as he switches. The selected chord is visibly in place before the next change. C comes from the first exercise and the remaining four from the second."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-C-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric_center",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 258.0,
+      "frame_times": [
+        257.8,
+        257.9,
+        258.0,
+        258.1,
+        258.2
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-D-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric_left",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 178.0,
+      "frame_times": [
+        177.8,
+        177.9,
+        178.0,
+        178.1,
+        178.2
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-E-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 78.0,
+      "frame_times": [
+        77.8,
+        77.9,
+        78.0,
+        78.1,
+        78.2
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-Em-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 59.0,
+      "frame_times": [
+        58.8,
+        58.9,
+        59.0,
+        59.1,
+        59.2
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-G-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric_left",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 298.75,
+      "frame_times": [
+        298.55,
+        298.65,
+        298.75,
+        298.85,
+        298.95
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-A-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric_center",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 139.1,
+      "frame_times": [
+        138.9,
+        139.0,
+        139.1,
+        139.2,
+        139.3
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-Am-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 117.5,
+      "frame_times": [
+        117.3,
+        117.4,
+        117.5,
+        117.6,
+        117.7
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-Dm-1",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_electric",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 209.6,
+      "frame_times": [
+        209.4,
+        209.5,
+        209.6,
+        209.7,
+        209.8
+      ],
+      "evidence": "In the corresponding artist-titled chord chapter, Andre builds the open shape on a yellow electric guitar. The full-color shot shows his completed fretting hand after individual fingers are placed. The instructor names the chord and the lesson also displays its diagram in a separate recap."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-C-2",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "zsxWhfJejJQ",
+      "camera": "andre_changing",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 89.3,
+      "frame_times": [
+        89.1,
+        89.2,
+        89.3,
+        89.4,
+        89.5
+      ],
+      "evidence": "A different recording, with a different shirt and framing, is devoted to changing from C to G. Andre strums C at a moderate tempo from 88 seconds, says “and then in G” at 91–92 seconds and strums G. The first-fret C finger and low-string G contacts visibly change."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-G-2",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "zsxWhfJejJQ",
+      "camera": "andre_changing",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 93.1,
+      "frame_times": [
+        92.9,
+        93.0,
+        93.1,
+        93.2,
+        93.3
+      ],
+      "evidence": "A different recording, with a different shirt and framing, is devoted to changing from C to G. Andre strums C at a moderate tempo from 88 seconds, says “and then in G” at 91–92 seconds and strums G. The first-fret C finger and low-string G contacts visibly change."
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-Em-2",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_separate_closeup",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 86.5,
+      "frame_times": [
+        86.3,
+        86.4,
+        86.5,
+        86.6,
+        86.7
+      ],
+      "evidence": "After the full-color primary E minor and E major demonstrations, the fretting hand fully leaves the neck at 84 seconds. A black-and-white performance explicitly shows Em, then the index comes down to form E major at 88 seconds. The physically visible transition in this new close-up takes only a moment; the earlier primary teaching sequence separates both chords by about 19 seconds.",
+      "release_evidence_seconds": 84.0
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-E-2",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_separate_closeup",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 90.15,
+      "frame_times": [
+        89.95,
+        90.05,
+        90.15,
+        90.25,
+        90.35
+      ],
+      "evidence": "After the full-color primary E minor and E major demonstrations, the fretting hand fully leaves the neck at 84 seconds. A black-and-white performance explicitly shows Em, then the index comes down to form E major at 88 seconds. The physically visible transition in this new close-up takes only a moment; the earlier primary teaching sequence separates both chords by about 19 seconds.",
+      "release_evidence_seconds": 84.0
+    },
+    {
+      "hold": "UCfek7NpODd0S9lJPRoNksVA-D-2",
+      "player": "UCfek7NpODd0S9lJPRoNksVA",
+      "source": "FU_vDZkfst4",
+      "camera": "andre_separate_closeup",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 215.6,
+      "frame_times": [
+        215.4,
+        215.5,
+        215.6,
+        215.7,
+        215.8
+      ],
+      "evidence": "Andre plays full-color D, physically changes to D minor, and plays the D minor chord through 212 seconds. The close-up sequence starts back on the major triangle, prints D, then shows him physically replacing fingers to form Dm as its diagram changes around 217.6 seconds. The close-up is a new quick D-to-Dm performance; the narrated first sequence separated those chords by more than 25 seconds.",
+      "release_evidence_seconds": 209.6
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-C-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 104.1,
+      "frame_times": [
+        103.9,
+        104.0,
+        104.1,
+        104.2,
+        104.3
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-D-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 174.5,
+      "frame_times": [
+        174.3,
+        174.4,
+        174.5,
+        174.6,
+        174.7
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-E-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 302.0,
+      "frame_times": [
+        301.8,
+        301.9,
+        302.0,
+        302.1,
+        302.2
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-Em-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 360.0,
+      "frame_times": [
+        359.8,
+        359.9,
+        360.0,
+        360.1,
+        360.2
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-G-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 514.3,
+      "frame_times": [
+        514.1,
+        514.2,
+        514.3,
+        514.4,
+        514.5
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-A-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 615.4,
+      "frame_times": [
+        615.2,
+        615.3,
+        615.4,
+        615.5,
+        615.6
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-Am-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 668.0,
+      "frame_times": [
+        667.8,
+        667.9,
+        668.0,
+        668.1,
+        668.2
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-Dm-1",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 271.1,
+      "frame_times": [
+        270.9,
+        271.0,
+        271.1,
+        271.2,
+        271.3
+      ],
+      "evidence": "The author publishes an Italian list with start times and major/minor marks. His simultaneous diagram spells out the international chord name and the camera shows his left hand in first position; the diagram is outside both extracted rectangles."
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-C-2",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 158.0,
+      "frame_times": [
+        157.8,
+        157.9,
+        158.0,
+        158.1,
+        158.2
+      ],
+      "evidence": "The whole hand leaves the strings at 143 seconds and comes back, placing the individual C fingers again. The international chord diagram remains visible to the reviewer in the original recording.",
+      "release_evidence_seconds": 143.0
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-D-2",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 222.2,
+      "frame_times": [
+        222.0,
+        222.1,
+        222.2,
+        222.3,
+        222.4
+      ],
+      "evidence": "After the first D he flattens his fingers and mutes the strings around 183–186 seconds. He then reconstructs and holds the D triangle. The international chord diagram remains visible to the reviewer in the original recording.",
+      "release_evidence_seconds": 185.0
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-E-2",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 340.0,
+      "frame_times": [
+        339.8,
+        339.9,
+        340.0,
+        340.1,
+        340.2
+      ],
+      "evidence": "The whole fretting hand leaves the frame at 316 seconds, then returns and rebuilds E major. The international chord diagram remains visible to the reviewer in the original recording.",
+      "release_evidence_seconds": 316.0
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-G-2",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "el_X3xS-AKw",
+      "camera": "david_acoustic",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 544.5,
+      "frame_times": [
+        544.3,
+        544.4,
+        544.5,
+        544.6,
+        544.7
+      ],
+      "evidence": "After the first open G he releases the high-string G contact, places his fingers flat across the strings at 535–536 seconds, and visibly puts the separate open-G contacts back down. The international chord diagram remains visible to the reviewer in the original recording.",
+      "release_evidence_seconds": 535.9
+    },
+    {
+      "hold": "UCBLqD1AejMXEEaew2-vltRw-Em-2",
+      "player": "UCBLqD1AejMXEEaew2-vltRw",
+      "source": "vcrr42Gtkdc",
+      "camera": "david_e_series",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 69.3,
+      "frame_times": [
+        69.1,
+        69.2,
+        69.3,
+        69.4,
+        69.5
+      ],
+      "evidence": "Independently recorded on a black-and-white electric guitar against a yellow wall. David’s published description lists MI followed by MI- before the seventh chords. Comparing the established major chord at 60 seconds with the next example around 67–72 seconds shows the same two second-fret contacts while the index is lifted clearly off the first fret and extended beyond the nut. The second-fret A and D fingers stay down. This is the ordinary Em shape 022000. No spoken Italian transcript was used for this label."
+    }
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "positive_cutoff": 23,
+  "scope": "Three previously unseen teachers playing held, uncapoed first-position chords. Five sampled instants yield one decision per physical hold. Both tight and broader views share the same instants.",
+  "label_adjudication": "A reviewer used the instructor’s written chapter, spoken chord name, published fingering sequence or simultaneous diagram, together with visible finger placement. Both saved views exclude lesson titles and chord charts. Distinct source takes, intervening chord changes and visible releases are documented per hold.",
+  "incomplete_secondaries": [],
+  "primary_rule": "All fifteen guitarist/chord cells have two verified physical performances. Therefore both performances enter the balanced thirty. Supporting per-person and per-chord breakdowns include both.",
+  "original_identifiability": "Named rosters, channels and source IDs can be compared directly. Some historical anonymous photo subjects have only image-overlap checks.",
+  "distribution": "Public files contain timestamps, source credits, crop geometry, and digests. Keep original videos and combined pixel crops private."
+}

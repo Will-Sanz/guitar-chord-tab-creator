@@ -1,0 +1,245 @@
+{
+  "diversity_study": "six-additional-guitarists-v1",
+  "identity": {
+    "data_sha256": "03b5e0983022daae4469d49d3ce65b4d62cc091e4f435c914474d2d83e0d7cc2",
+    "code_sha256": "35b7972a98cbb76119decdfbfc33edbaea89be2dbc33f73338994fb7ec89004f",
+    "parent_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+    "views_code_sha256": "6d1cac1f958bda18b09d54cb2656d1abf1151e2cc9b0294ff78f0912f385d79f",
+    "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+    "development_membership_sha256": "ddd61a4260b3d6c400873e4be40c41520438d564ef4d766828b016ca297ca6f4",
+    "sample_schedule_sha256_by_arm": {
+      "resampled-legacy-control": "a75ecfbda3bf8fa08154ce95a233afec3a27b679a5e016fb5f27cc656eb1b631",
+      "six-guitarist-diversity": "46d29f8dde14f87fec44d2508cb1abab6144c2801e1005a33d76b451ae144304"
+    },
+    "seed": 781,
+    "epochs": 8,
+    "steps": 42,
+    "batch": 32,
+    "cutoff": 0.4,
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ]
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "started_utc": "2026-12-04T05:57:02.826146+00:00"
+  },
+  "arms": [
+    "resampled-legacy-control",
+    "six-guitarist-diversity"
+  ],
+  "archive_counts": {
+    "all_rows": 1905,
+    "paired_training_rows": 1734,
+    "unmatched_training_rows": 0,
+    "validation_rows": 171,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 25,
+      "validation": 5
+    },
+    "paired_training_per_chord": {
+      "C": 320,
+      "D": 276,
+      "G": 321,
+      "Em": 198,
+      "E": 129,
+      "unknown": 490
+    },
+    "validation_players": [
+      "Elenaf Commons",
+      "UC9cvVvlvr-qBssphm1EdYGQ",
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "UCnUY8fpcfUduR-x34hQf8Hw"
+    ]
+  },
+  "heldout_test_loaded": false,
+  "retired_cohorts_in_treatment": [
+    "five_confirmation",
+    "five_confirmation_more"
+  ],
+  "development_target_holds": 31,
+  "development_control_holds": 18,
+  "development_players": [
+    "Elenaf Commons",
+    "UC9cvVvlvr-qBssphm1EdYGQ",
+    "UCXXQ3tERFmoYgybIvI-cU_g",
+    "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+    "UCnUY8fpcfUduR-x34hQf8Hw"
+  ],
+  "development_sources": [
+    "4gCp4DOTRjk",
+    "7Wvg6OOkng0",
+    "ECgPAAp3iho",
+    "HY2SFb8cNIA",
+    "NWDxKtmkNhg",
+    "R_qmvyUDvEc",
+    "T3U71ds0Qp4",
+    "VWt9_S8aQtA",
+    "WUVjzldGbL0",
+    "dvtVS7J9QOM",
+    "https://commons.wikimedia.org/wiki/File:Do_maggiore_accordo_chitarra.JPG",
+    "https://commons.wikimedia.org/wiki/File:Fa_accordo_aperto_chitarra_posizione_dita.jpeg",
+    "https://commons.wikimedia.org/wiki/File:La_maggiore_accordo_chitarra_A_major_chord_guitar.JPG",
+    "https://commons.wikimedia.org/wiki/File:La_minore_accordo_A_minor_chord.jpg",
+    "https://commons.wikimedia.org/wiki/File:Mi_maggiore_accordo_chitarra.JPG",
+    "https://commons.wikimedia.org/wiki/File:Mi_minore_accordo_chitarra_E_minor_chord_guitar.JPG",
+    "https://commons.wikimedia.org/wiki/File:RE_maggiore_accordo.jpg",
+    "https://commons.wikimedia.org/wiki/File:Re_minore_accordo_D_minor_chord.jpg",
+    "https://commons.wikimedia.org/wiki/File:Sol_maggiore_accordo_chitarra_con_mignolo.JPG",
+    "iHEVEaVobXg",
+    "idBDln3Tmeo",
+    "qX1V3PEEwzs"
+  ],
+  "focused_pool_holds_by_player": {
+    "resampled-legacy-control": {
+      "C": {
+        "justin_sandercoe": 1,
+        "owen_gmm": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 2,
+        "tom_godfrey": 5,
+        "dave_ruchpaul": 3,
+        "hal_stead": 5
+      },
+      "D": {
+        "justin_sandercoe": 1,
+        "owen_gmm": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 1,
+        "tom_godfrey": 5,
+        "dave_ruchpaul": 3,
+        "hal_stead": 5
+      },
+      "E": {
+        "owen_gmm": 1,
+        "justin_sandercoe": 1,
+        "rob_swift": 2
+      },
+      "Em": {
+        "owen_gmm": 1,
+        "justin_sandercoe": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 2,
+        "tom_godfrey": 2
+      },
+      "G": {
+        "justin_sandercoe": 1,
+        "owen_gmm": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 2,
+        "tom_godfrey": 5,
+        "dave_ruchpaul": 3,
+        "hal_stead": 5
+      },
+      "A": {
+        "owen_gmm": 1,
+        "justin_sandercoe": 1,
+        "rob_swift": 2
+      },
+      "Am": {
+        "owen_gmm": 1,
+        "justin_sandercoe": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 2
+      },
+      "Dm": {
+        "justin_sandercoe": 1,
+        "rob_swift": 2,
+        "UCwrXscqilnNYGsFdtIP6bIw": 2
+      }
+    },
+    "six-guitarist-diversity": {
+      "C": {
+        "UCypK49m1uPqClYnWkF0UQFw": 2,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 2,
+        "UCASTF4etltuBwPDPHC7wcIw": 2,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 2,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 2,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 2
+      },
+      "D": {
+        "UCypK49m1uPqClYnWkF0UQFw": 2,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 2,
+        "UCASTF4etltuBwPDPHC7wcIw": 2,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 2,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 2,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 2
+      },
+      "E": {
+        "UCypK49m1uPqClYnWkF0UQFw": 2,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 2,
+        "UCASTF4etltuBwPDPHC7wcIw": 2,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 2,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 2,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 2
+      },
+      "Em": {
+        "UCypK49m1uPqClYnWkF0UQFw": 2,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 2,
+        "UCASTF4etltuBwPDPHC7wcIw": 2,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 2,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 2,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 2
+      },
+      "G": {
+        "UCypK49m1uPqClYnWkF0UQFw": 2,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 2,
+        "UCASTF4etltuBwPDPHC7wcIw": 2,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 2,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 2,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 2
+      },
+      "A": {
+        "UCypK49m1uPqClYnWkF0UQFw": 1,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 1,
+        "UCASTF4etltuBwPDPHC7wcIw": 1,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 1,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 1,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 1
+      },
+      "Am": {
+        "UCypK49m1uPqClYnWkF0UQFw": 1,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 1,
+        "UCASTF4etltuBwPDPHC7wcIw": 1,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 1,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 1,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 1
+      },
+      "Dm": {
+        "UCypK49m1uPqClYnWkF0UQFw": 1,
+        "UC3k4Tn0XRZ2urVwBLY5s9Zw": 1,
+        "UCASTF4etltuBwPDPHC7wcIw": 1,
+        "UCP1ZfPYU0cjhXXnuxlLVhqQ": 1,
+        "UCWAuPC_qQWYFvCoM5kkL7Jg": 1,
+        "UCFVUAlYf_jVTSPkd-bpu0CA": 1
+      }
+    }
+  },
+  "focused_slot_chords": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G",
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "shared_slots": 24,
+  "encoder_batch": 64,
+  "contrast": "Both arms reuse the centered, wide-only MobileNetV2 recipe and identical 24 baseline rows, augmentation seeds, eight chord slots and 42 updates per epoch. The eight reserved slots replace old instructors with six additional instructors. Holds and frames are sampled within source-balanced performer cycles.",
+  "selection": "Wide-view, five-source development macro recall minus .30 times the unsupported false acceptance rate, then recall, fewer false accepts and lower NLL. Exact fit ties prefer the control."
+}

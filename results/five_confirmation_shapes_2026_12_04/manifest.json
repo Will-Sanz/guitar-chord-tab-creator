@@ -1,0 +1,1043 @@
+{
+  "created_utc": "2026-12-04T05:22:13.325789+00:00",
+  "design_sha256": "539ad84c37fc8a3cd8d51f2b7a4af443e509ef5e7f8899ce56e5f057a184ccac",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UCcRe9oGSu-Sjbj0lIBgOp8g": "Neil Allison",
+    "UCvnfBBzEizi1T5unOXNCxdQ": "Carl Brown",
+    "UCm7aLHKeFtueIENAI5Mpf7A": "Pascal"
+  },
+  "sources": [
+    {
+      "id": "FuoAcmfRi2E",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "C Major Chord Movie 01",
+      "url": "https://www.youtube.com/watch?v=FuoAcmfRi2E",
+      "archive_license_declared": null,
+      "sha256": "7a98e0571466b322e424c4f9336e4034cd2f18b25973fff4eb0819183586ea02",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "JjtNHrdY3Jw",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "D Major Movie 01",
+      "url": "https://www.youtube.com/watch?v=JjtNHrdY3Jw",
+      "archive_license_declared": null,
+      "sha256": "b8563537d21461db14525b4603e921a5eadaf47dc63b5278367f38fb812a1de3",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "XIG9hGzrcQU",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "E Major Movie 01",
+      "url": "https://www.youtube.com/watch?v=XIG9hGzrcQU",
+      "archive_license_declared": null,
+      "sha256": "3c30e2b43f592e9c620b35bde52dc9067944cf4433196ad8168d9e8d2f8dd69b",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "PyR2zl0wXHs",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "E Minor Chord Movie 02",
+      "url": "https://www.youtube.com/watch?v=PyR2zl0wXHs",
+      "archive_license_declared": null,
+      "sha256": "699c69384758f18cc4dfa599e2ec78579998bce23be6518e30239d88d5134d43",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "LGaU4rVm_FY",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "G Major Chord Movie",
+      "url": "https://www.youtube.com/watch?v=LGaU4rVm_FY",
+      "archive_license_declared": null,
+      "sha256": "f7f9576f1ecccaca555e7653658901c9943978e94e56ef7eec5c18784c62487a",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "6JYOAewEMDo",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "A Major Movie 01",
+      "url": "https://www.youtube.com/watch?v=6JYOAewEMDo",
+      "archive_license_declared": null,
+      "sha256": "ddcf32ed750a30f59dce964b44394d7e0ad962658432b1c3904981c137757b0b",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "v_0_H7mqszE",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "A Minor Chord Movie 01",
+      "url": "https://www.youtube.com/watch?v=v_0_H7mqszE",
+      "archive_license_declared": null,
+      "sha256": "59506f50f6517196fa0295e43d330431b1c33481e662aa89a1fff8dd15a4eab0",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "C82L97DprrU",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "D Minor Chord Movie 01",
+      "url": "https://www.youtube.com/watch?v=C82L97DprrU",
+      "archive_license_declared": null,
+      "sha256": "d63fc24aa6a1860424bfa6c897b87c7d3515d591cd4a0fa3dd38910f2a4ed397",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "r5lXq3EXeyA",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "channel_id": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "performer": "Neil Allison",
+      "title": "Basic Left Hand Tips Movie 01",
+      "url": "https://www.youtube.com/watch?v=r5lXq3EXeyA",
+      "archive_license_declared": null,
+      "sha256": "139037848665a31fb4eb7502d9d6a57564057f7fb3b13c5cf91c7b7cf24e3881",
+      "width": 1280,
+      "height": 720,
+      "fps": 50.0
+    },
+    {
+      "id": "L0h3wh2Yc2k",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "channel_id": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "performer": "Carl Brown",
+      "title": "Basic Open Position Guitar Chords Pt.1 A Major & D Major Beginner Guitar Lesson",
+      "url": "https://www.youtube.com/watch?v=L0h3wh2Yc2k",
+      "archive_license_declared": null,
+      "sha256": "63e81d6470fe8fef05ff479e385507c33e89078ccdbe4b5c43d691ba1293c292",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "KpCI369MJnU",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "channel_id": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "performer": "Carl Brown",
+      "title": "Basic Open Postion Chords Pt.2 A Major, E Major and E Minor Chords - Beginning Guitar Lesson",
+      "url": "https://www.youtube.com/watch?v=KpCI369MJnU",
+      "archive_license_declared": null,
+      "sha256": "d199652c3d8b30a98d9e5311ce2428b77e73b416dac3d5e6d0f2501cc6dc71bd",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "uoS84n-tkS8",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "channel_id": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "performer": "Carl Brown",
+      "title": "Basic Open Position Chords Pt.3 C Major, G Major and D Minor - Beginner Guitar Lesson",
+      "url": "https://www.youtube.com/watch?v=uoS84n-tkS8",
+      "archive_license_declared": null,
+      "sha256": "1bb37bf1c422dfc61d5c43e037db6e75aa92670dc35d619d487568ba13156715",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "JazMW8K9Fqo",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "channel_id": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "performer": "Carl Brown",
+      "title": "Changing Chords - Beginner Guitar Lesson",
+      "url": "https://www.youtube.com/watch?v=JazMW8K9Fqo",
+      "archive_license_declared": null,
+      "sha256": "2a0318e27fbe91b30c35e34c8f303f93cb5ddaebc6886d4016c121444e11159e",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "3XPkaqA34d0",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "channel_id": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "performer": "Pascal",
+      "title": "Les 8 principaux accords à la guitare",
+      "url": "https://www.youtube.com/watch?v=3XPkaqA34d0",
+      "archive_license_declared": null,
+      "sha256": "909605866f451c36f9a07213564605bd40114e49e13c9f7f464b724d8f314d7b",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    },
+    {
+      "id": "B9OXUaYGbio",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "channel_id": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "performer": "Pascal",
+      "title": "5 échauffements essentiels à la guitare - 3/5 : Enchaîner les accords",
+      "url": "https://www.youtube.com/watch?v=B9OXUaYGbio",
+      "archive_license_declared": null,
+      "sha256": "d8ff1f82b14a67b3db73d2ff69542a6d6593dfb755cc3b4ecac1a281e5f9ad1d",
+      "width": 1280,
+      "height": 720,
+      "fps": 25.0
+    }
+  ],
+  "cameras": {
+    "neil_close": {
+      "hand": [
+        0.34,
+        0.21,
+        0.722,
+        0.985
+      ],
+      "fretboard": [
+        0.087,
+        0.184,
+        0.753,
+        0.991
+      ]
+    },
+    "neil_technique": {
+      "hand": [
+        0.62,
+        0.19,
+        0.854,
+        0.944
+      ],
+      "fretboard": [
+        0.235,
+        0.15,
+        0.88,
+        0.968
+      ]
+    },
+    "carl_first": {
+      "hand": [
+        0.386,
+        0.149,
+        0.826,
+        0.995
+      ],
+      "fretboard": [
+        0.085,
+        0.367,
+        0.852,
+        0.995
+      ]
+    },
+    "carl_second": {
+      "hand": [
+        0.369,
+        0.175,
+        0.814,
+        0.997
+      ],
+      "fretboard": [
+        0.071,
+        0.407,
+        0.838,
+        0.998
+      ]
+    },
+    "carl_third": {
+      "hand": [
+        0.35,
+        0.121,
+        0.793,
+        0.988
+      ],
+      "fretboard": [
+        0.07,
+        0.365,
+        0.813,
+        0.995
+      ]
+    },
+    "carl_exercise": {
+      "hand": [
+        0.398,
+        0.415,
+        0.693,
+        0.998
+      ],
+      "fretboard": [
+        0.085,
+        0.457,
+        0.795,
+        0.999
+      ]
+    },
+    "pascal_first": {
+      "hand": [
+        0.17,
+        0.113,
+        0.561,
+        0.849
+      ],
+      "fretboard": [
+        0.043,
+        0.076,
+        0.675,
+        0.873
+      ]
+    },
+    "pascal_exercise": {
+      "hand": [
+        0.648,
+        0.102,
+        0.917,
+        0.444
+      ],
+      "fretboard": [
+        0.43,
+        0.072,
+        0.949,
+        0.444
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-C-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "FuoAcmfRi2E",
+      "camera": "neil_close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 35.1,
+      "frame_times": [
+        34.9,
+        35.0,
+        35.1,
+        35.2,
+        35.3
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-D-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "JjtNHrdY3Jw",
+      "camera": "neil_close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 32.3,
+      "frame_times": [
+        32.1,
+        32.2,
+        32.3,
+        32.4,
+        32.5
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-E-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "XIG9hGzrcQU",
+      "camera": "neil_close",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 34.8,
+      "frame_times": [
+        34.6,
+        34.7,
+        34.8,
+        34.9,
+        35.0
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-Em-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "PyR2zl0wXHs",
+      "camera": "neil_close",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 31.2,
+      "frame_times": [
+        31.0,
+        31.1,
+        31.2,
+        31.3,
+        31.4
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-G-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "LGaU4rVm_FY",
+      "camera": "neil_close",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 38.7,
+      "frame_times": [
+        38.5,
+        38.6,
+        38.7,
+        38.8,
+        38.9
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-A-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "6JYOAewEMDo",
+      "camera": "neil_close",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 43.0,
+      "frame_times": [
+        42.8,
+        42.9,
+        43.0,
+        43.1,
+        43.2
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-Am-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "v_0_H7mqszE",
+      "camera": "neil_close",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 41.0,
+      "frame_times": [
+        40.8,
+        40.9,
+        41.0,
+        41.1,
+        41.2
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-Dm-1",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "C82L97DprrU",
+      "camera": "neil_close",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 36.6,
+      "frame_times": [
+        36.4,
+        36.5,
+        36.6,
+        36.7,
+        36.8
+      ],
+      "evidence": "This recording is dedicated to this named chord. Its introduction prints the fingering diagram; a close-up shows Neil placing his fingers, one at a time, and holding the complete shape. The chosen window follows the final finger placement."
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-C-2",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "FuoAcmfRi2E",
+      "camera": "neil_close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 43.28,
+      "frame_times": [
+        43.08,
+        43.18,
+        43.28,
+        43.38,
+        43.48
+      ],
+      "evidence": "The first close-up C is clear at 35.1 seconds. The fretting hand fully leaves the strings at 41.35 seconds, reaches above the neck at 41.8–42.4 seconds, and visibly reforms C in the same uncut close-up just after 42.7 seconds.",
+      "release_evidence_seconds": 41.35
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-D-2",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "JjtNHrdY3Jw",
+      "camera": "neil_close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 42.52,
+      "frame_times": [
+        42.32,
+        42.42,
+        42.52,
+        42.62,
+        42.72
+      ],
+      "evidence": "Neil releases his first D and points onto the guitar from above at 36.7–38.5 and again at 40.3–41.2 seconds. He then reforms D in the same close-up, visible from 42.1 seconds.",
+      "release_evidence_seconds": 36.7
+    },
+    {
+      "hold": "UCcRe9oGSu-Sjbj0lIBgOp8g-E-2",
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "source": "r5lXq3EXeyA",
+      "camera": "neil_technique",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 104.0,
+      "frame_times": [
+        103.8,
+        103.9,
+        104.0,
+        104.1,
+        104.2
+      ],
+      "evidence": "A separate left-hand lesson on the same channel. He explicitly calls the shape E major at 78.3 seconds and strums it. The later close-up shows the same three notes while he discusses pressing individual strings. The close-up is composed differently from the single-chord recording."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-A-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "L0h3wh2Yc2k",
+      "camera": "carl_first",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 264.0,
+      "frame_times": [
+        263.8,
+        263.9,
+        264.0,
+        264.1,
+        264.2
+      ],
+      "evidence": "Officially titled A major and D major. He builds the A grip, then announces D major at 335 seconds and builds the triangle and plays it. Labels and the final fingers were compared with the spoken sequence."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-D-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "L0h3wh2Yc2k",
+      "camera": "carl_first",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 373.0,
+      "frame_times": [
+        372.8,
+        372.9,
+        373.0,
+        373.1,
+        373.2
+      ],
+      "evidence": "Officially titled A major and D major. He builds the A grip, then announces D major at 335 seconds and builds the triangle and plays it. Labels and the final fingers were compared with the spoken sequence."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-Am-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "KpCI369MJnU",
+      "camera": "carl_second",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 74.0,
+      "frame_times": [
+        73.8,
+        73.9,
+        74.0,
+        74.1,
+        74.2
+      ],
+      "evidence": "Intro card and teacher explicitly say A minor, E major and E minor. The YouTube title incorrectly calls the first chord A major. E is announced near 108 seconds and played in the middle passage. At 181–187 seconds he explains lifting his index from E and visibly lifts it to form Em."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-E-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "KpCI369MJnU",
+      "camera": "carl_second",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 153.0,
+      "frame_times": [
+        152.8,
+        152.9,
+        153.0,
+        153.1,
+        153.2
+      ],
+      "evidence": "Intro card and teacher explicitly say A minor, E major and E minor. The YouTube title incorrectly calls the first chord A major. E is announced near 108 seconds and played in the middle passage. At 181–187 seconds he explains lifting his index from E and visibly lifts it to form Em."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-Em-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "KpCI369MJnU",
+      "camera": "carl_second",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 193.0,
+      "frame_times": [
+        192.8,
+        192.9,
+        193.0,
+        193.1,
+        193.2
+      ],
+      "evidence": "Intro card and teacher explicitly say A minor, E major and E minor. The YouTube title incorrectly calls the first chord A major. E is announced near 108 seconds and played in the middle passage. At 181–187 seconds he explains lifting his index from E and visibly lifts it to form Em."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-E-2",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "KpCI369MJnU",
+      "camera": "carl_second",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 167.65,
+      "frame_times": [
+        167.45,
+        167.55,
+        167.65,
+        167.75,
+        167.85
+      ],
+      "evidence": "After the first E major, Carl explicitly returns to A minor at 161–164 seconds, shifts that fingering up one string group, and says E major again at 167.3 seconds. The fretting hand is visible throughout.",
+      "release_evidence_seconds": 162.5
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-C-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "uoS84n-tkS8",
+      "camera": "carl_third",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 67.0,
+      "frame_times": [
+        66.8,
+        66.9,
+        67.0,
+        67.1,
+        67.2
+      ],
+      "evidence": "Carl teaches C, then G, then D minor. The first complete grips follow the step-by-step note placement. The spoken fourth open D accompanies the fully formed D minor at the final time."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-G-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "uoS84n-tkS8",
+      "camera": "carl_third",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 159.0,
+      "frame_times": [
+        158.8,
+        158.9,
+        159.0,
+        159.1,
+        159.2
+      ],
+      "evidence": "Carl teaches C, then G, then D minor. The first complete grips follow the step-by-step note placement. The spoken fourth open D accompanies the fully formed D minor at the final time."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-Dm-1",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "uoS84n-tkS8",
+      "camera": "carl_third",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 210.0,
+      "frame_times": [
+        209.8,
+        209.9,
+        210.0,
+        210.1,
+        210.2
+      ],
+      "evidence": "Carl teaches C, then G, then D minor. The first complete grips follow the step-by-step note placement. The spoken fourth open D accompanies the fully formed D minor at the final time."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-C-2",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "JazMW8K9Fqo",
+      "camera": "carl_exercise",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 93.0,
+      "frame_times": [
+        92.8,
+        92.9,
+        93.0,
+        93.1,
+        93.2
+      ],
+      "evidence": "His separate changing-chords recording alternates A with each named shape. He says C at 91, D at 123 and G at 196.4 seconds; the selected images show those chord shapes between the returns to A. The tutorial explicitly credits Carl Brown."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-D-2",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "JazMW8K9Fqo",
+      "camera": "carl_exercise",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 124.35,
+      "frame_times": [
+        124.15,
+        124.25,
+        124.35,
+        124.45,
+        124.55
+      ],
+      "evidence": "His separate changing-chords recording alternates A with each named shape. He says C at 91, D at 123 and G at 196.4 seconds; the selected images show those chord shapes between the returns to A. The tutorial explicitly credits Carl Brown."
+    },
+    {
+      "hold": "UCvnfBBzEizi1T5unOXNCxdQ-G-2",
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "source": "JazMW8K9Fqo",
+      "camera": "carl_exercise",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 201.1,
+      "frame_times": [
+        200.9,
+        201.0,
+        201.1,
+        201.2,
+        201.3
+      ],
+      "evidence": "His separate changing-chords recording alternates A with each named shape. He says C at 91, D at 123 and G at 196.4 seconds; the selected images show those chord shapes between the returns to A. The tutorial explicitly credits Carl Brown."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-Em-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 153.0,
+      "frame_times": [
+        152.8,
+        152.9,
+        153.0,
+        153.1,
+        153.2
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-E-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 204.0,
+      "frame_times": [
+        203.8,
+        203.9,
+        204.0,
+        204.1,
+        204.2
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-Am-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 234.0,
+      "frame_times": [
+        233.8,
+        233.9,
+        234.0,
+        234.1,
+        234.2
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-A-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 266.6,
+      "frame_times": [
+        266.4,
+        266.5,
+        266.6,
+        266.7,
+        266.8
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-Dm-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 318.8,
+      "frame_times": [
+        318.6,
+        318.7,
+        318.8,
+        318.9,
+        319.0
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-D-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 342.5,
+      "frame_times": [
+        342.3,
+        342.4,
+        342.5,
+        342.6,
+        342.7
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-C-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 365.4,
+      "frame_times": [
+        365.2,
+        365.3,
+        365.4,
+        365.5,
+        365.6
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-G-1",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "3XPkaqA34d0",
+      "camera": "pascal_first",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 431.0,
+      "frame_times": [
+        430.8,
+        430.9,
+        431.0,
+        431.1,
+        431.2
+      ],
+      "evidence": "The inset diagram and the fretting hand are simultaneously visible in the source. Am / La mineur is printed in full at 222–240 seconds and agrees with the completed three-finger grip at 234 seconds, even though the YouTube chapter list omits Am. Only the text-free hand/neck region was retained."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-C-2",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "B9OXUaYGbio",
+      "camera": "pascal_exercise",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 158.9,
+      "frame_times": [
+        158.7,
+        158.8,
+        158.9,
+        159.0,
+        159.1
+      ],
+      "evidence": "Independent recording with different guitar, camera angle, background and clothing. In the repeated progression the simultaneously displayed diagram and fretting hand identify each selected ordinary chord. The diagram and onscreen title lie outside both saved views."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-Em-2",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "B9OXUaYGbio",
+      "camera": "pascal_exercise",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 165.0,
+      "frame_times": [
+        164.8,
+        164.9,
+        165.0,
+        165.1,
+        165.2
+      ],
+      "evidence": "Independent recording with different guitar, camera angle, background and clothing. In the repeated progression the simultaneously displayed diagram and fretting hand identify each selected ordinary chord. The diagram and onscreen title lie outside both saved views."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-G-2",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "B9OXUaYGbio",
+      "camera": "pascal_exercise",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 170.0,
+      "frame_times": [
+        169.8,
+        169.9,
+        170.0,
+        170.1,
+        170.2
+      ],
+      "evidence": "Independent recording with different guitar, camera angle, background and clothing. In the repeated progression the simultaneously displayed diagram and fretting hand identify each selected ordinary chord. The diagram and onscreen title lie outside both saved views."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-D-2",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "B9OXUaYGbio",
+      "camera": "pascal_exercise",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 174.0,
+      "frame_times": [
+        173.8,
+        173.9,
+        174.0,
+        174.1,
+        174.2
+      ],
+      "evidence": "Independent recording with different guitar, camera angle, background and clothing. In the repeated progression the simultaneously displayed diagram and fretting hand identify each selected ordinary chord. The diagram and onscreen title lie outside both saved views."
+    },
+    {
+      "hold": "UCm7aLHKeFtueIENAI5Mpf7A-E-2",
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "source": "B9OXUaYGbio",
+      "camera": "pascal_exercise",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": false,
+      "center_seconds": 190.0,
+      "frame_times": [
+        189.8,
+        189.9,
+        190.0,
+        190.1,
+        190.2
+      ],
+      "evidence": "Independent recording with different guitar, camera angle, background and clothing. In the repeated progression the simultaneously displayed diagram and fretting hand identify each selected ordinary chord. The diagram and onscreen title lie outside both saved views."
+    }
+  ],
+  "primary_target_holds": 15,
+  "control_holds": 9,
+  "positive_cutoff": 12,
+  "scope": "One decision per independently formed held chord averaged over five images, tested on three previously unseen named instructors. Every ordinary target chord and each of three unsupported controls are present for every teacher.",
+  "label_adjudication": "Verified dedicated chord videos, simultaneous original diagrams, and/or the instructor’s speech together with the visible first-position voicing. The chart and spoken words are used only for human annotation. Both views exclude the label. Additional same-lesson holds count only after a different grip or a visible release; independently recorded examples use the same teacher.",
+  "incomplete_secondaries": [
+    {
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "chord": "Em"
+    },
+    {
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "chord": "G"
+    },
+    {
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "chord": "Em"
+    }
+  ],
+  "primary_rule": "The first balanced fifteen are primary because second independent holds cannot be verified for every person/class cell. The twelve confirmed additional formations are secondary and excluded from the primary release threshold. The three omitted secondaries have an unverified physical re-formation or lack a separate clearly labeled lesson.",
+  "original_identifiability": "The public roster, known identities, and source-video IDs were compared across the initial and expanded training and prior tests, including the historical Good Guitarist pilot. The older anonymous photo collections can only be screened by image similarity.",
+  "distribution": "Third-party recordings, derived images, and combined test archive are private. Public reproducibility evidence contains identifiers, label justifications, crop geometry, and digests."
+}

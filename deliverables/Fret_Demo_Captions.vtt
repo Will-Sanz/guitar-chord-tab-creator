@@ -1,59 +1,90 @@
 WEBVTT
 
-00:00:00.320 --> 00:00:02.351
-Can a camera name the chord you are playing?
+00:00:00.320 --> 00:00:01.453
+This is Fret Lab.
 
-00:00:02.501 --> 00:00:06.927
-We built Fret to turn video of a guitarist's fretting hand into a readable chord chart.
+00:00:01.453 --> 00:00:03.172
+Pick a chord and watch the hand.
 
-00:00:07.778 --> 00:00:12.097
-Try a round. Watch the hand, listen to the strum, and choose a chord.
+00:00:03.172 --> 00:00:05.434
+The dots show where to place your fingers.
 
-00:00:12.247 --> 00:00:14.701
+00:00:05.434 --> 00:00:07.946
+The label on the video is the model’s own
+guess.
+
+00:00:08.778 --> 00:00:10.844
+Here the player is holding G major.
+
+00:00:10.844 --> 00:00:14.128
+At seven tenths of a second, our model
+says E minor.
+
+00:00:14.128 --> 00:00:16.414
+The square shows the exact image it saw.
+
+00:00:17.278 --> 00:00:18.937
+You can try your own video, too.
+
+00:00:18.937 --> 00:00:23.252
+Mark the hand, run the model, then review
+the chord changes.
+
+00:00:23.252 --> 00:00:25.525
+You can edit the chord sheet and export
+it.
+
+00:00:26.362 --> 00:00:29.628
+We kept MobileNet and changed the training
+in Google Colab.
+
+00:00:29.628 --> 00:00:33.849
+Training in stages moved us from three
+correct holds to four out of
+
+00:00:33.849 --> 00:00:34.979
+eighteen, on both seeds.
+
+00:00:35.820 --> 00:00:37.823
+How did it do on new guitarists?
+
+00:00:37.823 --> 00:00:40.284
+Our five-chord model got 18 of 30.
+
+00:00:40.284 --> 00:00:42.330
+The website model got 16.
+
+00:00:42.480 --> 00:00:44.729
+We needed 23 correct for our goal.
+
+00:00:44.729 --> 00:00:49.684
+On 9 other chords, the new model wrongly
+predicted one of our five 5 times.
+
+00:00:49.684 --> 00:00:51.770
+The website did that 0 times.
+
+00:00:52.612 --> 00:00:53.759
+Now it’s your turn.
+
+00:00:53.759 --> 00:00:56.125
+Listen to our guitarist and choose a
+chord.
+
+00:00:56.275 --> 00:00:58.728
 [A guitar strums once and rings out.]
 
-00:00:16.945 --> 00:00:21.473
-The guitarist played A minor. The reference website model also chose A minor.
+00:01:00.945 --> 00:01:01.954
+It’s A minor.
 
-00:00:21.623 --> 00:00:26.591
-This diagram gives one common fingering. X means muted, and zero means open.
+00:01:01.954 --> 00:01:04.060
+Our saved model call was A minor, too.
 
-00:00:27.445 --> 00:00:30.626
-Try another recording. Which chord would you pick this time?
+00:01:04.060 --> 00:01:07.304
+You can open the timeline and inspect each
+frame.
 
-00:00:30.776 --> 00:00:33.144
-[A guitar strums once and rings out.]
-
-00:00:35.153 --> 00:00:38.588
-This chord was G major. The reference model called it E minor.
-
-00:00:38.738 --> 00:00:44.145
-Every sampled frame gave the same answer. Repetition can make a wrong prediction look convincing.
-
-00:00:44.987 --> 00:00:50.664
-The classifier sees five frames a second. Each crop contains the fretting hand and nearby strings.
-
-00:00:50.814 --> 00:00:55.045
-MobileNet reads the pixels. You can still listen to the original recording.
-
-00:00:55.903 --> 00:01:01.061
-We trained the same network in Google Colab. Two held-out guitarists played nine chords each.
-
-00:01:01.211 --> 00:01:09.117
-The reference training recognized three of eighteen holds. Staged training reached four on both seeds. The website model recognized five.
-
-00:01:09.987 --> 00:01:13.441
-Upload a clip, select the hand, and create the tabs.
-
-00:01:13.591 --> 00:01:17.673
-Review the chord changes as you play, then export a timed chord sheet.
-
-00:01:18.528 --> 00:01:28.213
-Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen.
-
-00:01:28.363 --> 00:01:35.718
-On thirty more performances, our final classifier and the website each recognized twelve. Our goal was seventy-five percent.
-
-00:01:36.570 --> 00:01:41.553
-Scan to try five team recordings. We measured accuracy on separate guitar footage.
+00:01:08.153 --> 00:01:11.151
+Scan to try the other takes or bring a
+clip of your own.
 

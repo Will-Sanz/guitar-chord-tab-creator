@@ -1,0 +1,100 @@
+{
+ "paired_registration_sha256": "b35f0bff191eb4b9ee30c3c0472c33c8d33d6dc850dfd6ddc801cc3cccc48ea7",
+ "test_freeze_sha256": "d52568f884e87465185aa4ec51530e1bae316012be6d09eeeec6a6cd0b378192",
+ "archive_sha256": "617ed5f247f43c9968133c2b73c9d8d778cdb224fa1d3e9e8bad371f6584c074",
+ "manifest_sha256": "ed257c8fa5527b1dd6f762354505220c99d893163f3f4beffb2ce987cf29209a",
+ "cohort_count": 1,
+ "models_compared": 2,
+ "distinct_performers": 3,
+ "primary_holds": 30,
+ "secondary_holds": 0,
+ "control_holds": 9,
+ "cutoff": 0.4,
+ "measure": "A success is the correct named chord on a target hold or a rejected named-focus guess on a control.",
+ "by_model": {
+  "paired_crops": {
+   "release_decision": "release-decision.json",
+   "sha256": "bbc4d2756ac266ac18a331c8bb53b5671678f4c737b80987a67f1b7623f22d0d",
+   "decision": {
+    "reaches_75_percent": false,
+    "beats_website": true,
+    "no_increase_in_unsupported_false_accepts": true
+   }
+  },
+  "broader_guitarist_fit": {
+   "release_decision": "diversity/release-decision.json",
+   "sha256": "c26348910e53a306d022bdb5499911a139dbdbc3c76a3a1ee09d360a33d3a5f5",
+   "decision": {
+    "reaches_75_percent": false,
+    "beats_website": true,
+    "no_increase_in_unsupported_false_accepts": true
+   }
+  }
+ },
+ "selection_sha256": {
+  "paired_crops": "8837693d700bbffd8aee3f11a0e1b4e716672fac9c153e9149418507b8141e10",
+  "broader_guitarist_fit": "b5f837f91a0866578921eb00ad58848ff06d1ffa246b1ab254f039c7824f6311"
+ },
+ "paired_crops_vs_broader_fit": {
+  "primary": {
+   "both": 19,
+   "first_only": 1,
+   "second_only": 3,
+   "neither": 7
+  },
+  "replication": {
+   "both": 0,
+   "first_only": 0,
+   "second_only": 0,
+   "neither": 0
+  },
+  "controls": {
+   "both": 4,
+   "first_only": 2,
+   "second_only": 1,
+   "neither": 2
+  }
+ },
+ "paired_crops_vs_website": {
+  "primary": {
+   "both": 11,
+   "first_only": 9,
+   "second_only": 3,
+   "neither": 7
+  },
+  "replication": {
+   "both": 0,
+   "first_only": 0,
+   "second_only": 0,
+   "neither": 0
+  },
+  "controls": {
+   "both": 4,
+   "first_only": 2,
+   "second_only": 1,
+   "neither": 2
+  }
+ },
+ "broader_fit_vs_website": {
+  "primary": {
+   "both": 12,
+   "first_only": 10,
+   "second_only": 2,
+   "neither": 6
+  },
+  "replication": {
+   "both": 0,
+   "first_only": 0,
+   "second_only": 0,
+   "neither": 0
+  },
+  "controls": {
+   "both": 4,
+   "first_only": 1,
+   "second_only": 1,
+   "neither": 3
+  }
+ },
+ "website_score_sha256": "404f5dc2f748a4bfa34ee7d459b6a4bf9ae6da5f52a02fc0f0ff2cc3483639b5",
+ "interpretation": "The models share the same scored participants and holds. Each release decision is a comparison with the original website on this one cohort."
+}

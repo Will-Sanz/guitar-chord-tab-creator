@@ -1,5 +1,5 @@
 /* Capture the real local website for the offline movie without a visible browser. */
-const {mkdir} = require("node:fs/promises");
+const {mkdir,writeFile} = require("node:fs/promises");
 const path = require("node:path");
 const {chromium} = require(process.env.FRET_PLAYWRIGHT || "playwright-core");
 
@@ -31,7 +31,7 @@ async function main() {
       });
     }
     const page = await browser.newPage({viewport: {width: 1360, height: 820}, deviceScaleFactor: 1,
-                                        reducedMotion: "reduce"});
+                                        reducedMotion: "no-preference"});
     await page.route(/^https?:/, route => new URL(route.request().url()).origin === url.origin
       ? route.continue() : route.abort());
     const snap = (name, locator) => locator.screenshot({path: path.join(destination,name+".png"),
@@ -39,15 +39,82 @@ async function main() {
     await page.goto(url.href, {waitUntil: "networkidle"});
     await page.locator("#guesses button").first().waitFor();
     await page.evaluate(() => document.fonts.ready);
-    await snap("studio", page);
+    const live=page.locator("#live-video");
+    async function pausedReading(label,time) {
+      await page.locator('#live-chords [data-chord="'+label+'"]').click();
+      await page.waitForFunction(()=>document.querySelector('#live-video').readyState>=2);
+      await live.evaluate((v,t)=>{v.pause();v.currentTime=t;},time);
+      await page.waitForFunction(t=>Math.abs(parseFloat(document.querySelector('#live-time').textContent)-t)<.035,
+                                 time,{timeout:90000});
+    }
+    await pausedReading("G",.7);
+    await page.locator("#live-shape svg").waitFor();
+    await page.locator(".studio").scrollIntoViewIfNeeded();
+    await snap("studio",page.locator(".studio"));
+    await snap("live-screen",page.locator(".studio-screen"));
+    await snap("live-fingering",page.locator(".studio-shape"));
+    await page.locator(".studio-input summary").click();
+    await snap("model-input",page.locator("#live-crop"));
+    const model=await page.evaluate(async()=>{
+      const area=document.querySelector('#live-studio');
+      const manifestPath=area.dataset.modelManifest || '/model.json';
+      const metadata=await (await fetch(manifestPath)).json();
+      const crop=document.querySelector('#live-crop');
+      const rgb=crop.getContext('2d').getImageData(0,0,224,224).data;
+      if (new Set(rgb).size<40) throw Error('The screenshot needs a real decoded guitar frame.');
+      return {name:metadata.name,sha256:metadata.onnx_sha256,modelFile:metadata.file,
+              manifestPath,selected:'G',predicted:document.querySelector('#live-call').textContent,
+              frameTime:document.querySelector('#live-time').textContent};
+    });
+    await writeFile(path.join(destination,"studio-reading.json"),JSON.stringify(model,null,2)+"\n");
+    await page.locator(".studio-input summary").click();
+    await pausedReading("E",.7);
+    if (!(await page.locator("#live-credit").textContent()).includes("Andy Guitar")) {
+      throw Error("The E-major lesson must include its source credit.");
+    }
+    await snap("studio-e",page.locator(".studio"));
+    console.log("E teaching frame:",await page.locator("#live-call").textContent());
+
+    // Record the application's real frame output and chord transitions at their observed times.
+    const motion=path.join(destination,"live-motion");
+    await mkdir(motion,{recursive:true});
+    await live.evaluate(v=>{v.muted=true;});
+    const frames=[];
+    const choices=["E","G","D"];
+    let choice=-1;
+    const begin=performance.now();
+    do {
+      const t=(performance.now()-begin)/1000;
+      const next=t<2.4?0:t<4.8?1:2;
+      if(next!==choice){
+        await page.locator('#live-chords [data-chord="'+choices[next]+'"]').click();
+        choice=next;
+      }
+      const file="frame-"+String(frames.length).padStart(3,"0")+".jpg";
+      await page.locator(".studio").screenshot({path:path.join(motion,file),type:"jpeg",quality:83});
+      frames.push({file,at:(performance.now()-begin)/1000});
+      await page.waitForTimeout(65);
+    } while(performance.now()-begin<7400);
+    await writeFile(path.join(motion,"frames.json"),JSON.stringify(frames)+"\n");
+    await live.evaluate(v=>v.pause());
+    await page.locator('#challenge').scrollIntoViewIfNeeded();
     await readyFrame(page);
     await snap("challenge", page.locator(".challenge-grid"));
+    const challengeBox=await page.locator(".challenge-grid").boundingBox();
+    const clipBox=await page.locator("#quiz-video").boundingBox();
+    await writeFile(path.join(destination,"game-region.json"),JSON.stringify({
+      left:(clipBox.x-challengeBox.x)/challengeBox.width,top:(clipBox.y-challengeBox.y)/challengeBox.height,
+      right:(clipBox.x+clipBox.width-challengeBox.x)/challengeBox.width,
+      bottom:(clipBox.y+clipBox.height-challengeBox.y)/challengeBox.height
+    },null,2)+"\n");
 
     const guess = page.locator("#guesses button").filter({hasText: /^Am$|A minor/i}).first();
     await guess.click();
     await page.locator("#reveal").click();
     await page.locator("#quiz-result").waitFor();
     await snap("reveal", page.locator("#quiz-result"));
+    await page.locator(".frame-details summary").click();
+    await snap("reveal-frames",page.locator("#quiz-result"));
 
     const input = path.resolve(__dirname, "../web/demo-media/take-05.mp4");
     await page.locator("#file").setInputFiles(input);
@@ -76,6 +143,7 @@ async function main() {
     const firstKnown = results.findIndex(chord => chord !== "unknown");
     if (firstKnown >= 0) await segments.nth(firstKnown).locator("button").click();
     await snap("transcribe", page.locator("#transcribe .workspace"));
+    await snap("upload-results",page.locator("#results"));
     console.log("Upload workbench segments:", results.join(", "));
 
     const mobile = await browser.newPage({viewport:{width:390,height:844},deviceScaleFactor:1,
@@ -88,6 +156,8 @@ async function main() {
     if (await mobile.evaluate(() => document.documentElement.scrollWidth > window.innerWidth)) {
       throw Error("Mobile layout overflows horizontally.");
     }
+    await mobile.waitForFunction(()=>/\d+\.\d+ s/.test(document.querySelector('#live-time').textContent),
+                                 {},{timeout:90000});
     await snap("studio-mobile", mobile);
     await readyFrame(mobile);
     await snap("challenge-mobile", mobile.locator(".challenge-grid"));
@@ -97,9 +167,9 @@ async function main() {
     const answers = await mobile.locator("#quiz-cards .answer-value").allTextContents();
     if (answers.join("|") !== "G major|G major|E minor") throw Error("Mobile reveal did not match saved calls.");
     await mobile.locator(".frame-details summary").click();
-    const frames = mobile.locator("#frame-calls button");
-    if (await frames.count() !== 10) throw Error("Missing sampled frames on mobile.");
-    await frames.nth(3).click();
+    const mobileFrames = mobile.locator("#frame-calls button");
+    if (await mobileFrames.count() !== 10) throw Error("Missing sampled frames on mobile.");
+    await mobileFrames.nth(3).click();
     await mobile.waitForFunction(() => Math.abs(document.querySelector("#quiz-video").currentTime - .8) < .06);
     await snap("reveal-mobile", mobile.locator("#quiz-result"));
     console.log("Captured desktop and mobile. Mobile chord reveal and frame seek passed.");

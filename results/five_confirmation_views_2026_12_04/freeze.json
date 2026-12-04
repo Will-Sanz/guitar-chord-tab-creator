@@ -1,0 +1,87 @@
+{
+  "archive": "scratch/five_confirmation_views/five-chord-confirmation.zip",
+  "archive_sha256": "617ed5f247f43c9968133c2b73c9d8d778cdb224fa1d3e9e8bad371f6584c074",
+  "bytes": 18815091,
+  "design_sha256": "4ed5ec777032c465e29551da3377df7b758c2e6f0eecc39199eee5d2a6f0d223",
+  "manifest_sha256": "ed257c8fa5527b1dd6f762354505220c99d893163f3f4beffb2ce987cf29209a",
+  "rows_sha256": "e4446a220aa959af3e305e517b66882ab5d035a5385264d8c6fef218c83d1e6c",
+  "target_classes": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "control_classes": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "primary_target_holds": 30,
+  "replication_target_holds": 0,
+  "control_holds": 9,
+  "holds": 39,
+  "frames": 195,
+  "matched_crops": 390,
+  "source_recordings": 5,
+  "players": 3,
+  "primary_by_chord": {
+    "C": 6,
+    "D": 6,
+    "E": 6,
+    "Em": 6,
+    "G": 6
+  },
+  "replication_by_chord": {},
+  "controls_by_chord": {
+    "A": 3,
+    "Am": 3,
+    "Dm": 3
+  },
+  "holds_by_performer": {
+    "Klaus Crow": {
+      "primary": 10,
+      "control": 3,
+      "replication": 0
+    },
+    "Andre Tonelli": {
+      "primary": 10,
+      "control": 3,
+      "replication": 0
+    },
+    "David Carelse": {
+      "primary": 10,
+      "control": 3,
+      "replication": 0
+    }
+  },
+  "frozen_utc": "2026-12-04T05:57:11.229837+00:00",
+  "overlap_sha256": "11e7f1a8a1aeb8ed21b5e076099535cecd43465a106bb54da5f970e36e9c016b",
+  "overlap_reference_distinct_images": 10165,
+  "prior_test_manifest_sha256": {
+    "award_test_2026_12_03": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+    "award_confirmation_2026_12_03": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+    "five_confirmation_2026_12_04": "c513502a415dde1bac69e25d02c784b85ee831740b7f7b38bb03ea6d16b2e46b",
+    "five_confirmation_more_2026_12_04": "9b41f83e8891520289855561b5b26624d9fdd5bf23a830287408066ba9992116",
+    "five_confirmation_shapes_2026_12_04": "190b21febb426304dfea022c5f0c80baab5843746b536aaeadbc35cd0d1c8971"
+  },
+  "expanded_training_archive_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+  "expanded_training_inputs_receipt_sha256": "80149d9f267afc6b9fa981f758a93b4b5a36ba8748dc00f5dd36b0a719000960",
+  "supplement_training_archive_sha256": "da4c8101f2d694dc034370d7322782807e9c8db6e4224f36a251f57d4cb31ccc",
+  "supplement_training_inputs_receipt_sha256": "769a4b188a8de4ad58715ae6056e82f74728be18a304cb0dbece222b971979da",
+  "matched_training_archive_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+  "matched_training_inputs_receipt_sha256": "b8680b5623040fa0131a60525820437f4289af93cabfa37ce4204ebee4f10f5f",
+  "diversity_training_archive_sha256": "03b5e0983022daae4469d49d3ce65b4d62cc091e4f435c914474d2d83e0d7cc2",
+  "diversity_training_inputs_receipt_sha256": "9432a3a498dbbd4066a43b2dbc7176c0ff6ac8268000538b25b0964990095ed7",
+  "exact_matches": 0,
+  "global_hash_candidate_pairs": 0,
+  "strong_affine_matches": 0,
+  "visual_review": "Compared ordinary uncapoed first-position shapes against original artist chapters, spoken switches, printed diagrams or named fingering sequence. Reviewed the extracted tight and wider crops at the start, center and end of all 39 holds. The unscored endpoint review moved David’s first G from 515.5 to 514.3 seconds and Am from 669.9 to 668.0 seconds so the five frames stay on the completed grip. The normal color footage of Andre uses fixed horizontal framings to keep the fretting hand visible across his movement. Every sample excludes the lesson diagram and displayed chord name.",
+  "technical_review": "Matched the 195 row identities, labels and times to the manifest. Re-decoded all 390 RGB 224 × 224 fields and verified each encoded/decoded SHA-256 and every ZIP CRC. Inspected closest visually similar test/reference pairs. Original recording bytes are independently hashed per source.",
+  "release_scoring": "Exactly thirty primary targets (six per class and ten per teacher) and nine unsupported controls (three per teacher). All fifteen independently repeated formations enter the primary denominator by the registered design. Require at least 23/30 primary decisions, more correct than the existing website on these holds, and no additional unsupported control false accepts. The same fixed archive may be compared across independently preselected candidates; retain the specificity of this shared cohort.",
+  "limitations": "Five recorded lessons feature three expert teachers intentionally holding first-position chords. Two performances from the same guitarist are correlated. Frames and paired crops within one hold also share the same source. Historical anonymous photo collection subjects lack complete identities; the duplicate screen cannot establish identity separation for them. No deployment, accuracy conclusion or model inference is part of test preparation.",
+  "reproduction": {
+    "prepare": "python colab/prepare_five_confirmation.py results/five_confirmation_views_2026_12_04 scratch/five_confirmation_views scratch/five_confirmation_views/five-chord-confirmation.zip",
+    "overlap": "python results/five_confirmation_views_2026_12_04/overlap_audit.py --expanded-training scratch/five_expanded/five-chord-expanded.zip --additional-training scratch/shape_pairs/ku-handbook-training.zip --additional-training scratch/shape_pairs/five-chord-matched-inputs.zip --additional-training scratch/five_diversity/five-chord-diversity-inputs.zip"
+  }
+}

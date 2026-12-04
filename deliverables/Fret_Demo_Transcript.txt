@@ -1,22 +1,31 @@
 Fret Lab | Offline demo transcript
-Original guitar recordings by CIS 5810 Group 26. Narration uses the installed Samantha system voice.
+The team recorded the audio and footage for the audience takes. Narration uses the Samantha system voice.
+The E-major teaching excerpt comes from First 7 Chords To Learn on Guitar by Andy Guitar, 1:28–1:30, a training source. Cropped and muted under Creative Commons Attribution.
+Watch the original lesson at https://www.youtube.com/watch?v=R_qmvyUDvEc&t=88s
 
-00:00:00  Can a camera name the chord you are playing?
-00:00:02  We built Fret to turn video of a guitarist's fretting hand into a readable chord chart.
-00:00:07  Try a round. Watch the hand, listen to the strum, and choose a chord.
-00:00:12  [A guitar strums once and rings out.]
-00:00:16  The guitarist played A minor. The reference website model also chose A minor.
-00:00:21  This diagram gives one common fingering. X means muted, and zero means open.
-00:00:27  Try another recording. Which chord would you pick this time?
-00:00:30  [A guitar strums once and rings out.]
-00:00:35  This chord was G major. The reference model called it E minor.
-00:00:38  Every sampled frame gave the same answer. Repetition can make a wrong prediction look convincing.
-00:00:44  The classifier sees five frames a second. Each crop contains the fretting hand and nearby strings.
-00:00:50  MobileNet reads the pixels. You can still listen to the original recording.
-00:00:55  We trained the same network in Google Colab. Two held-out guitarists played nine chords each.
-00:01:01  The reference training recognized three of eighteen holds. Staged training reached four on both seeds. The website model recognized five.
-00:01:09  Upload a clip, select the hand, and create the tabs.
-00:01:13  Review the chord changes as you play, then export a timed chord sheet.
-00:01:18  Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen.
-00:01:28  On thirty more performances, our final classifier and the website each recognized twelve. Our goal was seventy-five percent.
-00:01:36  Scan to try five team recordings. We measured accuracy on separate guitar footage.
+00:00:00  This is Fret Lab.
+00:00:01  Pick a chord and watch the hand.
+00:00:03  The dots show where to place your fingers.
+00:00:05  The label on the video is the model’s own guess.
+00:00:08  Here the player is holding G major.
+00:00:10  At seven tenths of a second, our model says E minor.
+00:00:14  The square shows the exact image it saw.
+00:00:17  You can try your own video, too.
+00:00:18  Mark the hand, run the model, then review the chord changes.
+00:00:23  You can edit the chord sheet and export it.
+00:00:26  We kept MobileNet and changed the training in Google Colab.
+00:00:29  Training in stages moved us from three correct holds to four out of
+00:00:33  eighteen, on both seeds.
+00:00:35  How did it do on new guitarists?
+00:00:37  Our five-chord model got 18 of 30.
+00:00:40  The website model got 16.
+00:00:42  We needed 23 correct for our goal.
+00:00:44  On 9 other chords, the new model wrongly predicted one of our five 5 times.
+00:00:49  The website did that 0 times.
+00:00:52  Now it’s your turn.
+00:00:53  Listen to our guitarist and choose a chord.
+00:00:56  [A guitar strums once and rings out.]
+00:01:00  It’s A minor.
+00:01:01  Our saved model call was A minor, too.
+00:01:04  You can open the timeline and inspect each frame.
+00:01:08  Scan to try the other takes or bring a clip of your own.

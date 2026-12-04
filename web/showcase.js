@@ -22,6 +22,8 @@
   let clips = [], shapes = {}, suggested, roi, clip, mediaRequest, mediaURL, classifier, opening;
   let version = 0, selection = 0, busy = false, pendingStill = false, stopped = false;
   let callback = null, lastStart = -Infinity, lastTime = -Infinity, gesture;
+  let studioVisible = !('IntersectionObserver' in window);
+  let studioVisited = studioVisible || !['#challenge','#transcribe','#project'].includes(location.hash);
   const status = message => { get('live-status').textContent = message; };
   function clearCall() {
     get('live-call').textContent = '—';
@@ -165,7 +167,7 @@
     output.putImageData(preview,0,0);
   }
   async function sample(seconds, now, force=false) {
-    if (!clip || !roi || video.readyState<2 || video.seeking || stopped) return;
+    if (!studioVisible || !studioVisited || !clip || !roi || video.readyState<2 || video.seeking || stopped) return;
     if (!classifier) {openClassifier(); return;}
     if (busy) {if (force) pendingStill=true; return;}
     if (!force && (now-lastStart<200 || Math.abs(seconds-lastTime)<.001)) return;
@@ -305,9 +307,21 @@
   });
   new ResizeObserver(()=>paintRegion()).observe(video);
   document.addEventListener('visibilitychange',()=>{if(document.hidden) video.pause();});
-  if ('IntersectionObserver' in window) new IntersectionObserver(entries=>{
-    if (!entries[0].isIntersecting && !video.paused) video.pause();
+  if ('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{
+    studioVisible=entry.isIntersecting;
+    if (!studioVisible) {
+      // A deep link can start at the top of the page while the browser scrolls to the game.
+      studioVisited=true;
+      video.pause();
+    }
+    else if (video.paused) sample(video.currentTime,performance.now(),true);
   }).observe(studio);
+  window.addEventListener('hashchange',()=>{
+    if (location.hash==='#live-studio' || location.hash==='#top') {
+      studioVisited=true;
+      if (video.paused) sample(video.currentTime,performance.now(),true);
+    }
+  });
   window.addEventListener('pagehide',event=>{
     if (event.persisted) return;
     version++;selection++;mediaRequest?.abort();cancelFrame();if(mediaURL) URL.revokeObjectURL(mediaURL);

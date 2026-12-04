@@ -1,0 +1,98 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 2.688631195574999,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 7.645325207406475
+  },
+  {
+    "epoch": 2,
+    "training_loss": 1.851979210972786,
+    "validation_correct": 1,
+    "validation_total": 10,
+    "macro_recall": 0.1,
+    "nll": 8.202322765379437
+  },
+  {
+    "epoch": 3,
+    "training_loss": 1.657001405954361,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 6.639796711175029
+  },
+  {
+    "epoch": 4,
+    "training_loss": 0.6641377154737711,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 5.851764364181479
+  },
+  {
+    "epoch": 5,
+    "training_loss": 0.5100830104202032,
+    "validation_correct": 3,
+    "validation_total": 10,
+    "macro_recall": 0.3,
+    "nll": 5.24740768903319
+  },
+  {
+    "epoch": 6,
+    "training_loss": 0.48563660215586424,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 7.320584443592937
+  },
+  {
+    "epoch": 7,
+    "training_loss": 0.4347465536557138,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 6.260326511971231
+  },
+  {
+    "epoch": 8,
+    "training_loss": 0.3526308941654861,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 5.920355535987257
+  },
+  {
+    "epoch": 9,
+    "training_loss": 0.29609062848612666,
+    "validation_correct": 2,
+    "validation_total": 10,
+    "macro_recall": 0.2,
+    "nll": 5.6222512484488965
+  },
+  {
+    "epoch": 10,
+    "training_loss": 0.26848422223702073,
+    "validation_correct": 3,
+    "validation_total": 10,
+    "macro_recall": 0.3,
+    "nll": 4.966975409537275
+  },
+  {
+    "epoch": 11,
+    "training_loss": 0.2904269774444401,
+    "validation_correct": 3,
+    "validation_total": 10,
+    "macro_recall": 0.3,
+    "nll": 4.505065455292542
+  },
+  {
+    "epoch": 12,
+    "training_loss": 0.2767501878552139,
+    "validation_correct": 3,
+    "validation_total": 10,
+    "macro_recall": 0.3,
+    "nll": 4.511790964472214
+  }
+]

@@ -1,0 +1,1074 @@
+{
+  "created_utc": "2026-12-04T04:54:30.419036+00:00",
+  "design_sha256": "8dcfba42817ca58a1aa79ed15e22e01dc9038c361650282158eafdda870633e4",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UCP1ZfPYU0cjhXXnuxlLVhqQ": "Nate Savage",
+    "UCWAuPC_qQWYFvCoM5kkL7Jg": "Erich Andreas",
+    "UCFVUAlYf_jVTSPkd-bpu0CA": "Tomas Michaud"
+  },
+  "sources": [
+    {
+      "id": "pYXJy5O9j2I",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "channel_id": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "performer": "Nate Savage",
+      "title": "8 Guitar Chords You Must Know - Beginner Guitar Lessons",
+      "url": "https://www.youtube.com/watch?v=pYXJy5O9j2I",
+      "archive_license_declared": null,
+      "sha256": "fc8944b8d33cb8067ff5293473dca0abd2048ac65f0455bd5b438796790fdcab",
+      "width": 1280,
+      "height": 720,
+      "fps": 23.976023976023978
+    },
+    {
+      "id": "LmBG9ba0nNk",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "channel_id": "UCq8PM0zc1kTaius8VzVtxhQ",
+      "performer": "Nate Savage",
+      "title": "8 Essential Open Chords for Beginners",
+      "url": "https://www.youtube.com/watch?v=LmBG9ba0nNk",
+      "archive_license_declared": null,
+      "sha256": "cce5f66487461150883c081c30eb07d1ae30f7ba6b3a6255567559ae43577847",
+      "width": 360,
+      "height": 640,
+      "fps": 23.976023976023978
+    },
+    {
+      "id": "CfHgMoACPpM",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "channel_id": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "performer": "Erich Andreas",
+      "title": "The 9 Essential Chords to Help You Learn Guitar Faster",
+      "url": "https://www.youtube.com/watch?v=CfHgMoACPpM",
+      "archive_license_declared": null,
+      "sha256": "c3cb4d7fcb8537ba1779696d435f78b30dadfd05219ff4ef85e9cf321bc649b2",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "TbJIEg8d4Sk",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "channel_id": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "performer": "Erich Andreas",
+      "title": "How To Play Open Chords - Guitar for Beginners - Easy Lesson",
+      "url": "https://www.youtube.com/watch?v=TbJIEg8d4Sk",
+      "archive_license_declared": null,
+      "sha256": "83b16f7f766c86aa2d70bf9f9cd9b000bf1a7cb25489ffc2bdb1488ed385a97b",
+      "width": 640,
+      "height": 480,
+      "fps": 30.0
+    },
+    {
+      "id": "tBvSehiWo7g",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "Chord Changing Exercises G to C to D",
+      "url": "https://www.youtube.com/watch?v=tBvSehiWo7g",
+      "archive_license_declared": null,
+      "sha256": "6e748ded4a49d49573c18c2f4cab401f5f7c12a4fe9594c17cf0618483f496a6",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "5oj2OKk9zjw",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "Beginning Guitar Chords 101 - Lesson #4 - A and E",
+      "url": "https://www.youtube.com/watch?v=5oj2OKk9zjw",
+      "archive_license_declared": null,
+      "sha256": "86f7518ee0bce3764ff55fa6cd233e0c90bf8dbe0b71631f8d0049b9416f39bc",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "7tcJHBkyUx8",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "Basic Guitar Chords Lesson 2 of 5 | Learn In This Guitar Lesson  C, Am, & Em Chords",
+      "url": "https://www.youtube.com/watch?v=7tcJHBkyUx8",
+      "archive_license_declared": null,
+      "sha256": "04241747aef10f106572aa0c3e95e1435c95333b065b8aea5b2911291a751667",
+      "width": 854,
+      "height": 480,
+      "fps": 30.0
+    },
+    {
+      "id": "_B352jxE-70",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "More Guitar Chords - Lesson #8 Beginner Guitar for Adults",
+      "url": "https://www.youtube.com/watch?v=_B352jxE-70",
+      "archive_license_declared": null,
+      "sha256": "221af2c294a1094a4bb7776bf6a1bda387c562b1f174625ac7db7fbcb0c2168e",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "zEgbd-YoJdo",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "First Guitar Chords - Lesson #7 Beginner Guitar for Adults",
+      "url": "https://www.youtube.com/watch?v=zEgbd-YoJdo",
+      "archive_license_declared": null,
+      "sha256": "7b6bced1b2f1161ec1906f8c6cd5449d481ba1b96d6e42b0f0a4a4716a80d8bb",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "2x06boOaFv0",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "3 Ways To Play Em (E Minor) On Guitar | Basic Chords to Learn",
+      "url": "https://www.youtube.com/watch?v=2x06boOaFv0",
+      "archive_license_declared": null,
+      "sha256": "a6eb0f096e2bb1f7f04e2f734b3386cda2b046085f33edf4cb616a87d1418287",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "69u2kXumBlg",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "channel_id": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "performer": "Tomas Michaud",
+      "title": "Basic Chords to Learn | Dm [d Minor]",
+      "url": "https://www.youtube.com/watch?v=69u2kXumBlg",
+      "archive_license_declared": null,
+      "sha256": "f6c4ef6593270f537b06bfc81496e0cefe9b60335d3a15349f3e55f5faecee6f",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    }
+  ],
+  "cameras": {
+    "nate_lesson": {
+      "hand": [
+        0.49,
+        0.195,
+        0.967,
+        0.948
+      ],
+      "fretboard": [
+        0.424,
+        0.081,
+        0.996,
+        0.969
+      ]
+    },
+    "nate_vertical": {
+      "hand": [
+        0.19,
+        0.093,
+        0.961,
+        0.556
+      ],
+      "fretboard": [
+        0.008,
+        0.068,
+        0.996,
+        0.577
+      ]
+    },
+    "erich_clear_close": {
+      "hand": [
+        0.5,
+        0.06,
+        0.914,
+        0.8
+      ],
+      "fretboard": [
+        0.325,
+        0.053,
+        0.979,
+        0.845
+      ]
+    },
+    "erich_banner_close": {
+      "hand": [
+        0.53,
+        0.254,
+        0.9,
+        0.794
+      ],
+      "fretboard": [
+        0.352,
+        0.25,
+        0.974,
+        0.846
+      ]
+    },
+    "erich_black_acoustic": {
+      "hand": [
+        0.659,
+        0.285,
+        0.941,
+        0.666
+      ],
+      "fretboard": [
+        0.489,
+        0.254,
+        0.994,
+        0.67
+      ]
+    },
+    "tomas_dark_green": {
+      "hand": [
+        0.468,
+        0.041,
+        0.962,
+        0.955
+      ],
+      "fretboard": [
+        0.343,
+        0.023,
+        0.994,
+        0.973
+      ]
+    },
+    "tomas_gray_detail": {
+      "hand": [
+        0.269,
+        0.15,
+        0.861,
+        0.836
+      ],
+      "fretboard": [
+        0.042,
+        0.132,
+        0.988,
+        0.842
+      ]
+    },
+    "tomas_white_classical": {
+      "hand": [
+        0.42,
+        0.125,
+        0.991,
+        0.984
+      ],
+      "fretboard": [
+        0.125,
+        0.091,
+        0.996,
+        0.991
+      ]
+    },
+    "tomas_icon_lesson": {
+      "hand": [
+        0.512,
+        0.217,
+        0.987,
+        0.85
+      ],
+      "fretboard": [
+        0.252,
+        0.186,
+        0.997,
+        0.859
+      ]
+    },
+    "tomas_white_em": {
+      "hand": [
+        0.53,
+        0.118,
+        0.987,
+        0.954
+      ],
+      "fretboard": [
+        0.377,
+        0.08,
+        0.997,
+        0.974
+      ]
+    },
+    "tomas_white_dm": {
+      "hand": [
+        0.518,
+        0.132,
+        0.955,
+        0.959
+      ],
+      "fretboard": [
+        0.378,
+        0.098,
+        0.992,
+        0.969
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-G-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 153.0,
+      "frame_times": [
+        152.8,
+        152.9,
+        153.0,
+        153.1,
+        153.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-C-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 209.0,
+      "frame_times": [
+        208.8,
+        208.9,
+        209.0,
+        209.1,
+        209.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-D-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 296.0,
+      "frame_times": [
+        295.8,
+        295.9,
+        296.0,
+        296.1,
+        296.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-E-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 437.0,
+      "frame_times": [
+        436.8,
+        436.9,
+        437.0,
+        437.1,
+        437.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-Em-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 584.0,
+      "frame_times": [
+        583.8,
+        583.9,
+        584.0,
+        584.1,
+        584.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-A-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 513.0,
+      "frame_times": [
+        512.8,
+        512.9,
+        513.0,
+        513.1,
+        513.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-Am-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "pYXJy5O9j2I",
+      "camera": "nate_lesson",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 608.0,
+      "frame_times": [
+        607.8,
+        607.9,
+        608.0,
+        608.1,
+        608.2
+      ],
+      "evidence": "Held open grip with simultaneous chord diagram and named lesson chapter. The Em chapter first shows E major, then explicitly shows E minor at 581 s."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-C-2",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 11.85,
+      "frame_times": [
+        11.65,
+        11.75,
+        11.85,
+        11.95,
+        12.05
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-G-2",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 14.6,
+      "frame_times": [
+        14.4,
+        14.5,
+        14.6,
+        14.7,
+        14.8
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-E-2",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 16.03,
+      "frame_times": [
+        15.83,
+        15.93,
+        16.03,
+        16.13,
+        16.23
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-D-2",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 17.33,
+      "frame_times": [
+        17.13,
+        17.23,
+        17.33,
+        17.43,
+        17.53
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-Em-2",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 22.02,
+      "frame_times": [
+        21.82,
+        21.92,
+        22.02,
+        22.12,
+        22.22
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCP1ZfPYU0cjhXXnuxlLVhqQ-Dm-1",
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "source": "LmBG9ba0nNk",
+      "camera": "nate_vertical",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 20.47,
+      "frame_times": [
+        20.27,
+        20.37,
+        20.47,
+        20.57,
+        20.67
+      ],
+      "evidence": "Independently recorded vertical lesson on a different guitar by the same identifiable instructor. The displayed chord diagram and formed hand agree. The diagram lies below both crops."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-C-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 75.0,
+      "frame_times": [
+        74.8,
+        74.9,
+        75.0,
+        75.1,
+        75.2
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-D-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 90.75,
+      "frame_times": [
+        90.55,
+        90.65,
+        90.75,
+        90.85,
+        90.95
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-E-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 105.5,
+      "frame_times": [
+        105.3,
+        105.4,
+        105.5,
+        105.6,
+        105.7
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-Am-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 114.75,
+      "frame_times": [
+        114.55,
+        114.65,
+        114.75,
+        114.85,
+        114.95
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-A-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 118.0,
+      "frame_times": [
+        117.8,
+        117.9,
+        118.0,
+        118.1,
+        118.2
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-G-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 121.6,
+      "frame_times": [
+        121.4,
+        121.5,
+        121.6,
+        121.7,
+        121.8
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-Em-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_clear_close",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 101.77,
+      "frame_times": [
+        101.57,
+        101.67,
+        101.77,
+        101.87,
+        101.97
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-Dm-1",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "CfHgMoACPpM",
+      "camera": "erich_banner_close",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 95.48,
+      "frame_times": [
+        95.28,
+        95.38,
+        95.48,
+        95.58,
+        95.68
+      ],
+      "evidence": "Teacher introduces himself by name and says each chord during a continuous demonstration. Spoken order C, D, Dm, Em, E, Am, A, G. Hand and fretboard stay below the banner wherever it appears."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-Em-2",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "TbJIEg8d4Sk",
+      "camera": "erich_black_acoustic",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 105.0,
+      "frame_times": [
+        104.8,
+        104.9,
+        105.0,
+        105.1,
+        105.2
+      ],
+      "evidence": "Same instructor in a separately produced lesson with a black guitar and different room. He demonstrates open Em at 102–115 s and names the D, C, G, Am and E changes at 122–129 s. The website watermark stays below both rectangles."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-D-2",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "TbJIEg8d4Sk",
+      "camera": "erich_black_acoustic",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 122.47,
+      "frame_times": [
+        122.27,
+        122.37,
+        122.47,
+        122.57,
+        122.67
+      ],
+      "evidence": "Same instructor in a separately produced lesson with a black guitar and different room. He demonstrates open Em at 102–115 s and names the D, C, G, Am and E changes at 122–129 s. The website watermark stays below both rectangles."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-C-2",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "TbJIEg8d4Sk",
+      "camera": "erich_black_acoustic",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 124.18,
+      "frame_times": [
+        123.98,
+        124.08,
+        124.18,
+        124.28,
+        124.38
+      ],
+      "evidence": "Same instructor in a separately produced lesson with a black guitar and different room. He demonstrates open Em at 102–115 s and names the D, C, G, Am and E changes at 122–129 s. The website watermark stays below both rectangles."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-G-2",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "TbJIEg8d4Sk",
+      "camera": "erich_black_acoustic",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 125.42,
+      "frame_times": [
+        125.22,
+        125.32,
+        125.42,
+        125.52,
+        125.62
+      ],
+      "evidence": "Same instructor in a separately produced lesson with a black guitar and different room. He demonstrates open Em at 102–115 s and names the D, C, G, Am and E changes at 122–129 s. The website watermark stays below both rectangles."
+    },
+    {
+      "hold": "UCWAuPC_qQWYFvCoM5kkL7Jg-E-2",
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "source": "TbJIEg8d4Sk",
+      "camera": "erich_black_acoustic",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 128.55,
+      "frame_times": [
+        128.35,
+        128.45,
+        128.55,
+        128.65,
+        128.75
+      ],
+      "evidence": "Same instructor in a separately produced lesson with a black guitar and different room. He demonstrates open Em at 102–115 s and names the D, C, G, Am and E changes at 122–129 s. The website watermark stays below both rectangles."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-G-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "tBvSehiWo7g",
+      "camera": "tomas_dark_green",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 43.0,
+      "frame_times": [
+        42.8,
+        42.9,
+        43.0,
+        43.1,
+        43.2
+      ],
+      "evidence": "Named lesson chapter, on-screen reference diagram and close camera on the fretting hand. The C transition uses an optional alternate voicing and supplies no C example."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-D-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "tBvSehiWo7g",
+      "camera": "tomas_dark_green",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 147.0,
+      "frame_times": [
+        146.8,
+        146.9,
+        147.0,
+        147.1,
+        147.2
+      ],
+      "evidence": "Named lesson chapter, on-screen reference diagram and close camera on the fretting hand. The C transition uses an optional alternate voicing and supplies no C example."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-Em-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "tBvSehiWo7g",
+      "camera": "tomas_dark_green",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 478.0,
+      "frame_times": [
+        477.8,
+        477.9,
+        478.0,
+        478.1,
+        478.2
+      ],
+      "evidence": "Named lesson chapter, on-screen reference diagram and close camera on the fretting hand. The C transition uses an optional alternate voicing and supplies no C example."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-E-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "5oj2OKk9zjw",
+      "camera": "tomas_white_classical",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 40.5,
+      "frame_times": [
+        40.3,
+        40.4,
+        40.5,
+        40.6,
+        40.7
+      ],
+      "evidence": "E and A lesson. The hand completely leaves the neck at 47 seconds, between the first E and its second formation. The teacher explicitly finishes replacing his three fingers and checks all strings before the second window. The A demonstration occurs in the subsequent named A chapter.",
+      "release_evidence_seconds": 47.0
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-E-2",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "5oj2OKk9zjw",
+      "camera": "tomas_white_classical",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 57.35,
+      "frame_times": [
+        57.15,
+        57.25,
+        57.35,
+        57.45,
+        57.55
+      ],
+      "evidence": "E and A lesson. The hand completely leaves the neck at 47 seconds, between the first E and its second formation. The teacher explicitly finishes replacing his three fingers and checks all strings before the second window. The A demonstration occurs in the subsequent named A chapter.",
+      "release_evidence_seconds": 47.0
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-A-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "5oj2OKk9zjw",
+      "camera": "tomas_white_classical",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 127.0,
+      "frame_times": [
+        126.8,
+        126.9,
+        127.0,
+        127.1,
+        127.2
+      ],
+      "evidence": "E and A lesson. The hand completely leaves the neck at 47 seconds, between the first E and its second formation. The teacher explicitly finishes replacing his three fingers and checks all strings before the second window. The A demonstration occurs in the subsequent named A chapter."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-Am-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "7tcJHBkyUx8",
+      "camera": "tomas_icon_lesson",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 45.8,
+      "frame_times": [
+        45.6,
+        45.7,
+        45.8,
+        45.9,
+        46.0
+      ],
+      "evidence": "Instructor’s own lesson notes give Am at 0:36, Em at 1:09, C at 1:55. His onscreen diagram and visible first-position grip agree."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-C-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "7tcJHBkyUx8",
+      "camera": "tomas_icon_lesson",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 139.0,
+      "frame_times": [
+        138.8,
+        138.9,
+        139.0,
+        139.1,
+        139.2
+      ],
+      "evidence": "Instructor’s own lesson notes give Am at 0:36, Em at 1:09, C at 1:55. His onscreen diagram and visible first-position grip agree."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-C-2",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "_B352jxE-70",
+      "camera": "tomas_gray_detail",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 132.0,
+      "frame_times": [
+        131.8,
+        131.9,
+        132.0,
+        132.1,
+        132.2
+      ],
+      "evidence": "Separate instructional recording with the standard C named chapter at 69 s and G chapter at 212 s. Final formed grip appears on camera in both."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-G-2",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "_B352jxE-70",
+      "camera": "tomas_gray_detail",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 242.0,
+      "frame_times": [
+        241.8,
+        241.9,
+        242.0,
+        242.1,
+        242.2
+      ],
+      "evidence": "Separate instructional recording with the standard C named chapter at 69 s and G chapter at 212 s. Final formed grip appears on camera in both."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-D-2",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "zEgbd-YoJdo",
+      "camera": "tomas_gray_detail",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 196.0,
+      "frame_times": [
+        195.8,
+        195.9,
+        196.0,
+        196.1,
+        196.2
+      ],
+      "evidence": "Different D-major recording. The teacher finishes placing the individual fingers; front camera at 196 s shows the full grip after the rear camera explanation."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-Em-2",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "2x06boOaFv0",
+      "camera": "tomas_white_em",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 92.0,
+      "frame_times": [
+        91.8,
+        91.9,
+        92.0,
+        92.1,
+        92.2
+      ],
+      "evidence": "Dedicated separate E-minor recording. The first version visibly forms the first-position open Em and prints its chord diagram."
+    },
+    {
+      "hold": "UCFVUAlYf_jVTSPkd-bpu0CA-Dm-1",
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "source": "69u2kXumBlg",
+      "camera": "tomas_white_dm",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 83.0,
+      "frame_times": [
+        82.8,
+        82.9,
+        83.0,
+        83.1,
+        83.2
+      ],
+      "evidence": "Dedicated D-minor recording. The open first-position shape and chord diagram precede the fifth-fret barre variation."
+    }
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "positive_cutoff": 23,
+  "scope": "Five ordinary open chords on three new instructors. Each hold contributes one decision across five matched timestamps. Camera crops were selected independently of candidate and website predictions.",
+  "label_adjudication": "Publisher chapters and visible grips checked. For Erich Andreas, automatic transcription of his spoken labels was used only to locate their times, then matched to the actual fingers. Tomas Michaud’s chord-changing lesson discusses an alternate C grip, so the C trials use two separately filmed lessons that explicitly teach ordinary C. Nate Savage uses two visibly different recordings. Tomas Michaud physically releases and reforms E major in a continuous camera shot; every other target repeat is in a separately filmed lesson.",
+  "original_identifiability": "Known training, development and historical test identities were excluded. Anonymous older photo contributors cannot be ruled out by identity. Image overlap is screened separately.",
+  "distribution": "Private educational evaluation. Publish URLs, credits, timestamps, coordinates and hashes only. Keep the video assets, derived stills and zip out of Git and off the public demo."
+}

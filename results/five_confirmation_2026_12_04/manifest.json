@@ -1,0 +1,1025 @@
+{
+  "created_utc": "2026-12-04T04:33:05.195564+00:00",
+  "design_sha256": "0afd495370a1c775e0b21d42b2159842a9ed7029f817d6d300170b4cc16f7b2d",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "people": {
+    "UCypK49m1uPqClYnWkF0UQFw": "Lauren Bateman",
+    "UC3k4Tn0XRZ2urVwBLY5s9Zw": "Mario Freiria",
+    "UCASTF4etltuBwPDPHC7wcIw": "David Calabrés"
+  },
+  "sources": [
+    {
+      "id": "lTPHjzI0mF8",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "performer": "Lauren Bateman",
+      "title": "The 7 Chords You NEED To Know - Beginner Chords For Acoustic Guitar",
+      "url": "https://www.youtube.com/watch?v=lTPHjzI0mF8",
+      "archive_license_declared": null,
+      "sha256": "527826024b7c8b925d389301112879a25ec5aa067e06e12802eb08d15de6dc7a",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    {
+      "id": "SIm8gl2SHSI",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "performer": "Lauren Bateman",
+      "title": "7 MUST KNOW Guitar Chords for Beginners to Unlock 1000s of Songs!",
+      "url": "https://www.youtube.com/watch?v=SIm8gl2SHSI",
+      "archive_license_declared": null,
+      "sha256": "3e56f8c7d37c08ab19e910c9b8dc24fee07575c48592e3319c51f5ba4b79c8ef",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    {
+      "id": "tCtpvQlxMZM",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "performer": "Mario Freiria",
+      "title": "Los acordes de guitarra más fáciles que debes aprender el primer día",
+      "url": "https://www.youtube.com/watch?v=tCtpvQlxMZM",
+      "archive_license_declared": null,
+      "sha256": "45d2c525a9b257b70c0f25d6512fed92c131b6ab2fad3e3c7be260a48052cd65",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "kdHMt6H4kDc",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "performer": "Mario Freiria",
+      "title": "Como tocar guitarra fácil! Aprende 8 acordes básicos en 10 minutos!",
+      "url": "https://www.youtube.com/watch?v=kdHMt6H4kDc",
+      "archive_license_declared": null,
+      "sha256": "e63bd5991adc4418c233e9c5eadc86db799744f921dd179f0abdde3add407d55",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997
+    },
+    {
+      "id": "6qqUHsYSNWA",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "performer": "David Calabrés",
+      "title": "ACORDES FÁCILES de Guitarra para Principiantes [PDF] 👍Desde Cero!",
+      "url": "https://www.youtube.com/watch?v=6qqUHsYSNWA",
+      "archive_license_declared": null,
+      "sha256": "3d656b679f9e328086d3c854c35ce7b48be29f25893f302dbc68e8bc45b69854",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0
+    },
+    {
+      "id": "-YV83cUNrKI",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "performer": "David Calabrés",
+      "title": "Cómo tocar el acorde de Do mayor (C) en Guitarra / Curso principiantes",
+      "url": "https://www.youtube.com/watch?v=-YV83cUNrKI",
+      "archive_license_declared": null,
+      "sha256": "e5bfa92a3b38461603730e5b4a2e37b8f3ecf75cbb4c644fc496e78616e3657d",
+      "width": 1280,
+      "height": 720,
+      "fps": 60.010913690735926
+    },
+    {
+      "id": "L28_kzBa-RA",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "performer": "David Calabrés",
+      "title": "🌞 La posición del Acorde de SOL Mayor que te hace brillar con tu Guitarra",
+      "url": "https://www.youtube.com/watch?v=L28_kzBa-RA",
+      "archive_license_declared": null,
+      "sha256": "2e41cd4497b2473c54c5bf2cf1209f7571a83aac909a36d2dd2bd0b21090d78d",
+      "width": 1280,
+      "height": 720,
+      "fps": 60.0
+    },
+    {
+      "id": "CQGh36UeWQs",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "performer": "David Calabrés",
+      "title": "12 Canciones FÁCILES y FAMOSAS en ESPAÑOL | Cómo tocarlas en GUITARRA 🎸 (Acordes + Ritmo)",
+      "url": "https://www.youtube.com/watch?v=CQGh36UeWQs",
+      "archive_license_declared": null,
+      "sha256": "291dc44c978212ddfacf8c4b3564b7512e0486cd95e32e4b3eb83c4b5e441cd1",
+      "width": 1280,
+      "height": 720,
+      "fps": 24.0
+    }
+  ],
+  "cameras": {
+    "lw": {
+      "hand": [
+        0.39,
+        0.565,
+        0.675,
+        0.932
+      ],
+      "fretboard": [
+        0.29,
+        0.505,
+        0.8,
+        0.948
+      ]
+    },
+    "lc": {
+      "hand": [
+        0.462,
+        0.145,
+        0.947,
+        0.952
+      ],
+      "fretboard": [
+        0.425,
+        0.08,
+        0.999,
+        0.984
+      ]
+    },
+    "lr": {
+      "hand": [
+        0.67,
+        0.396,
+        0.985,
+        0.905
+      ],
+      "fretboard": [
+        0.421,
+        0.26,
+        0.991,
+        0.938
+      ]
+    },
+    "m": {
+      "hand": [
+        0.57,
+        0.3,
+        0.91,
+        0.97
+      ],
+      "fretboard": [
+        0.33,
+        0.23,
+        0.992,
+        0.957
+      ]
+    },
+    "m2": {
+      "hand": [
+        0.625,
+        0.442,
+        0.985,
+        0.985
+      ],
+      "fretboard": [
+        0.37,
+        0.439,
+        0.998,
+        0.989
+      ]
+    },
+    "dc": {
+      "hand": [
+        0.279,
+        0.235,
+        0.745,
+        0.93
+      ],
+      "fretboard": [
+        0.09,
+        0.12,
+        0.925,
+        0.965
+      ]
+    },
+    "dg": {
+      "hand": [
+        0.181,
+        0.305,
+        0.599,
+        0.995
+      ],
+      "fretboard": [
+        0.022,
+        0.14,
+        0.88,
+        0.995
+      ]
+    },
+    "de": {
+      "hand": [
+        0.4,
+        0.24,
+        0.8,
+        0.88
+      ],
+      "fretboard": [
+        0.12,
+        0.17,
+        0.81,
+        0.9
+      ]
+    },
+    "dd": {
+      "hand": [
+        0.12,
+        0.21,
+        0.515,
+        0.927
+      ],
+      "fretboard": [
+        0.025,
+        0.175,
+        0.69,
+        0.957
+      ]
+    },
+    "da": {
+      "hand": [
+        0.33,
+        0.2,
+        0.703,
+        0.91
+      ],
+      "fretboard": [
+        0.1,
+        0.13,
+        0.81,
+        0.936
+      ]
+    },
+    "ds": {
+      "hand": [
+        0.643,
+        0.052,
+        0.969,
+        0.463
+      ],
+      "fretboard": [
+        0.475,
+        0.025,
+        0.994,
+        0.556
+      ]
+    }
+  },
+  "holds": [
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-Em-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lw",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 95,
+      "frame_times": [
+        94.8,
+        94.9,
+        95,
+        95.1,
+        95.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-G-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 192,
+      "frame_times": [
+        191.8,
+        191.9,
+        192,
+        192.1,
+        192.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-C-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 273,
+      "frame_times": [
+        272.8,
+        272.9,
+        273,
+        273.1,
+        273.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter. The three-finger C spans the first three frets at 273 s and 281 s. She visibly changes to the compact Em shape at 276.5–277.5 s between these holds; the camera is continuous."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-C-2",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 281,
+      "frame_times": [
+        280.8,
+        280.9,
+        281,
+        281.1,
+        281.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter. The three-finger C spans the first three frets at 273 s and 281 s. She visibly changes to the compact Em shape at 276.5–277.5 s between these holds; the camera is continuous."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-D-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 389,
+      "frame_times": [
+        388.8,
+        388.9,
+        389,
+        389.1,
+        389.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-E-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 515,
+      "frame_times": [
+        514.8,
+        514.9,
+        515,
+        515.1,
+        515.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-Dm-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 751,
+      "frame_times": [
+        750.8,
+        750.9,
+        751,
+        751.1,
+        751.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-D-2",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "lTPHjzI0mF8",
+      "camera": "lc",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 397,
+      "frame_times": [
+        396.8,
+        396.9,
+        397,
+        397.1,
+        397.2
+      ],
+      "evidence": "Creator-named chord chapter and visible settled hand. This lesson compares grips; reviewers checked the actual form within the chapter. A full physical release is visible at 395 s, between the settled D at 389 s and reformed D at 397 s; continuous close-up."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-Em-2",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "SIm8gl2SHSI",
+      "camera": "lr",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 164,
+      "frame_times": [
+        163.8,
+        163.9,
+        164,
+        164.1,
+        164.2
+      ],
+      "evidence": "Separately recorded red-shirt lesson on a black guitar; on-screen chord chart and visible fretting hand. The G-to-Cadd9 section was not used for C. A/Am are in their own explicit instructional section."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-G-2",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "SIm8gl2SHSI",
+      "camera": "lr",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 590,
+      "frame_times": [
+        589.8,
+        589.9,
+        590,
+        590.1,
+        590.2
+      ],
+      "evidence": "Separately recorded red-shirt lesson on a black guitar; on-screen chord chart and visible fretting hand. The G-to-Cadd9 section was not used for C. A/Am are in their own explicit instructional section."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-E-2",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "SIm8gl2SHSI",
+      "camera": "lr",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 228,
+      "frame_times": [
+        227.8,
+        227.9,
+        228,
+        228.1,
+        228.2
+      ],
+      "evidence": "Separately recorded red-shirt lesson on a black guitar; on-screen chord chart and visible fretting hand. The G-to-Cadd9 section was not used for C. A/Am are in their own explicit instructional section."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-Am-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "SIm8gl2SHSI",
+      "camera": "lr",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 374,
+      "frame_times": [
+        373.8,
+        373.9,
+        374,
+        374.1,
+        374.2
+      ],
+      "evidence": "Separately recorded red-shirt lesson on a black guitar; on-screen chord chart and visible fretting hand. The G-to-Cadd9 section was not used for C. A/Am are in their own explicit instructional section."
+    },
+    {
+      "hold": "UCypK49m1uPqClYnWkF0UQFw-A-1",
+      "player": "UCypK49m1uPqClYnWkF0UQFw",
+      "source": "SIm8gl2SHSI",
+      "camera": "lr",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 435,
+      "frame_times": [
+        434.8,
+        434.9,
+        435,
+        435.1,
+        435.2
+      ],
+      "evidence": "Separately recorded red-shirt lesson on a black guitar; on-screen chord chart and visible fretting hand. The G-to-Cadd9 section was not used for C. A/Am are in their own explicit instructional section."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-Em-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 13,
+      "frame_times": [
+        12.8,
+        12.9,
+        13,
+        13.1,
+        13.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-E-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 36,
+      "frame_times": [
+        35.8,
+        35.9,
+        36,
+        36.1,
+        36.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-C-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 69,
+      "frame_times": [
+        68.8,
+        68.9,
+        69,
+        69.1,
+        69.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-D-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 97,
+      "frame_times": [
+        96.8,
+        96.9,
+        97,
+        97.1,
+        97.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-G-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 128,
+      "frame_times": [
+        127.8,
+        127.9,
+        128,
+        128.1,
+        128.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-Am-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 51,
+      "frame_times": [
+        50.8,
+        50.9,
+        51,
+        51.1,
+        51.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-A-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 82,
+      "frame_times": [
+        81.8,
+        81.9,
+        82,
+        82.1,
+        82.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-Dm-1",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "tCtpvQlxMZM",
+      "camera": "m",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 112,
+      "frame_times": [
+        111.8,
+        111.9,
+        112,
+        112.1,
+        112.2
+      ],
+      "evidence": "Publisher chapter, contemporaneous printed chord diagram and visible short labeled performance."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-Em-2",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "kdHMt6H4kDc",
+      "camera": "m2",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 155,
+      "frame_times": [
+        154.8,
+        154.9,
+        155,
+        155.1,
+        155.2
+      ],
+      "evidence": "Separately recorded older tutorial; own chord diagram and different guitar/camera/clothing."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-E-2",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "kdHMt6H4kDc",
+      "camera": "m2",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 234,
+      "frame_times": [
+        233.8,
+        233.9,
+        234,
+        234.1,
+        234.2
+      ],
+      "evidence": "Separately recorded older tutorial; own chord diagram and different guitar/camera/clothing."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-D-2",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "kdHMt6H4kDc",
+      "camera": "m2",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 516,
+      "frame_times": [
+        515.8,
+        515.9,
+        516,
+        516.1,
+        516.2
+      ],
+      "evidence": "Separately recorded older tutorial; own chord diagram and different guitar/camera/clothing."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-C-2",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "kdHMt6H4kDc",
+      "camera": "m2",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 635,
+      "frame_times": [
+        634.8,
+        634.9,
+        635,
+        635.1,
+        635.2
+      ],
+      "evidence": "Separately recorded older tutorial; own chord diagram and different guitar/camera/clothing."
+    },
+    {
+      "hold": "UC3k4Tn0XRZ2urVwBLY5s9Zw-G-2",
+      "player": "UC3k4Tn0XRZ2urVwBLY5s9Zw",
+      "source": "kdHMt6H4kDc",
+      "camera": "m2",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 685,
+      "frame_times": [
+        684.8,
+        684.9,
+        685,
+        685.1,
+        685.2
+      ],
+      "evidence": "Separately recorded older tutorial; own chord diagram and different guitar/camera/clothing."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-Em-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "de",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 241,
+      "frame_times": [
+        240.8,
+        240.9,
+        241,
+        241.1,
+        241.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-E-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "de",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 264,
+      "frame_times": [
+        263.8,
+        263.9,
+        264,
+        264.1,
+        264.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-D-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "dd",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 398,
+      "frame_times": [
+        397.8,
+        397.9,
+        398,
+        398.1,
+        398.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-A-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "da",
+      "chord": "other",
+      "original_chord": "A",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 300,
+      "frame_times": [
+        299.8,
+        299.9,
+        300,
+        300.1,
+        300.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-Am-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "de",
+      "chord": "other",
+      "original_chord": "Am",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 281,
+      "frame_times": [
+        280.8,
+        280.9,
+        281,
+        281.1,
+        281.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-Dm-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "6qqUHsYSNWA",
+      "camera": "dd",
+      "chord": "other",
+      "original_chord": "Dm",
+      "repetition": 1,
+      "primary": false,
+      "center_seconds": 448,
+      "frame_times": [
+        447.8,
+        447.9,
+        448,
+        448.1,
+        448.2
+      ],
+      "evidence": "On-screen Spanish label and chord diagram: Mi m=Em, Mi=E, Re=D, Re m=Dm, La=A, La m=Am. The earlier single-finger C/G demonstrations were set aside because those were simplified partial grips."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-C-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "-YV83cUNrKI",
+      "camera": "dc",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 320,
+      "frame_times": [
+        319.8,
+        319.9,
+        320,
+        320.1,
+        320.2
+      ],
+      "evidence": "Official dedicated standard C chord lesson. Purple-background close camera shows credited David against his dark shirt, distinct from the guest student with blue lighting and a striped shirt."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-G-1",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "L28_kzBa-RA",
+      "camera": "dg",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 1,
+      "primary": true,
+      "center_seconds": 84,
+      "frame_times": [
+        83.8,
+        83.9,
+        84,
+        84.1,
+        84.2
+      ],
+      "evidence": "Official dedicated standard G chord lesson; David plays the full grip after the chart describing full vs abbreviated G. Purple-background white-shirt camera distinguishes him from the guest."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-C-2",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "CQGh36UeWQs",
+      "camera": "ds",
+      "chord": "C",
+      "original_chord": "C",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 106,
+      "frame_times": [
+        105.8,
+        105.9,
+        106,
+        106.1,
+        106.2
+      ],
+      "evidence": "Separately recorded performance. The accompanying chord chart highlights the chord in yellow during the strum, and the visible grip agrees. C/G are in La Bamba, Em in Lamento Boliviano, E in Sin documentos, D in El muelle de San Blas."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-G-2",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "CQGh36UeWQs",
+      "camera": "ds",
+      "chord": "G",
+      "original_chord": "G",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 90,
+      "frame_times": [
+        89.8,
+        89.9,
+        90,
+        90.1,
+        90.2
+      ],
+      "evidence": "Separately recorded performance. The accompanying chord chart highlights the chord in yellow during the strum, and the visible grip agrees. C/G are in La Bamba, Em in Lamento Boliviano, E in Sin documentos, D in El muelle de San Blas."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-E-2",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "CQGh36UeWQs",
+      "camera": "ds",
+      "chord": "E",
+      "original_chord": "E",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 546,
+      "frame_times": [
+        545.8,
+        545.9,
+        546,
+        546.1,
+        546.2
+      ],
+      "evidence": "Separately recorded performance. The accompanying chord chart highlights the chord in yellow during the strum, and the visible grip agrees. C/G are in La Bamba, Em in Lamento Boliviano, E in Sin documentos, D in El muelle de San Blas."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-Em-2",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "CQGh36UeWQs",
+      "camera": "ds",
+      "chord": "Em",
+      "original_chord": "Em",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 162,
+      "frame_times": [
+        161.8,
+        161.9,
+        162,
+        162.1,
+        162.2
+      ],
+      "evidence": "Separately recorded performance. The accompanying chord chart highlights the chord in yellow during the strum, and the visible grip agrees. C/G are in La Bamba, Em in Lamento Boliviano, E in Sin documentos, D in El muelle de San Blas."
+    },
+    {
+      "hold": "UCASTF4etltuBwPDPHC7wcIw-D-2",
+      "player": "UCASTF4etltuBwPDPHC7wcIw",
+      "source": "CQGh36UeWQs",
+      "camera": "ds",
+      "chord": "D",
+      "original_chord": "D",
+      "repetition": 2,
+      "primary": true,
+      "center_seconds": 658,
+      "frame_times": [
+        657.8,
+        657.9,
+        658,
+        658.1,
+        658.2
+      ],
+      "evidence": "Separately recorded performance. The accompanying chord chart highlights the chord in yellow during the strum, and the visible grip agrees. C/G are in La Bamba, Em in Lamento Boliviano, E in Sin documentos, D in El muelle de San Blas."
+    }
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "positive_cutoff": 23,
+  "label_adjudication": "A full ordinary open C/G was not present in the first C/G chapter of David’s primary lesson. The predeclared official-source search identified his dedicated C and G lessons. A separate song play-through reproduces both. Lauren’s alternate lesson uses Dsus4 in the D section, so the original lesson supplies the second ordinary D after a verified complete release. The G-to-Cadd9 segment of Lauren’s other lesson was unsuitable for verifying ordinary C. In her primary lesson a visible change to Em at 277 s separates two standard three-finger C grips. All five target labels and all three players were locked before inference.",
+  "scope": "First-position visual chord shapes on three new named teaching-video performers, using manually reviewed text-free camera crops. These labels describe visibly formed grips and creator teaching labels. Tuning and every hidden fingertip were not independently measured.",
+  "original_identifiability": "Source/performer identifiers are disjoint from all known fitting, development and earlier held-out identities. Anonymous archive contributors cannot be certified.",
+  "distribution": "Private evaluation archive only. Keep original videos, decoded PNGs and contact sheets out of Git and off the public demo. Publish source links, nonpixel annotations and hashes only."
+}

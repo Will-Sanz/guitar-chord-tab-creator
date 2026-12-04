@@ -1,0 +1,1306 @@
+{
+  "archive": "ku-handbook-training.zip",
+  "archive_bytes": 1230699,
+  "archive_sha256": "da4c8101f2d694dc034370d7322782807e9c8db6e4224f36a251f57d4cb31ccc",
+  "cohort_exclusions": [
+    "All prior validation and confirmation sets",
+    "Carl Brown",
+    "Neil Allison / Guitar Mojo",
+    "Pascal / Instinct Guitare",
+    "James Testani",
+    "Kevin Vigil (no confirmed reuse grant)"
+  ],
+  "credit": {
+    "authors": [
+      "Bill Matney",
+      "Brenna Niemuth"
+    ],
+    "changes": "Extracted native photographs only, cropped hand and fretboard separately, kept aspect ratio, centered with RGB padding, encoded JPEG.",
+    "copyright": "© 2019 Bill Matney",
+    "item_url": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b",
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "publisher": "University of Kansas Libraries",
+    "scope": "Private noncommercial course research. The copyright page excludes identified third-party material. The selected photographic plates have no third-party credit. Report the credited publication as one source; photographed identities are unconfirmed.",
+    "source_pdf_sha256": "61b3d86cec4158075ba6141cbf1fa1b86b75ca2de471bc230a1757c4573acbac",
+    "source_pdf_url": "https://kuscholarworks.ku.edu/server/api/core/bitstreams/3de2afa0-42b6-47c8-a251-a4dbd13c53fc/content",
+    "title": "Guitar Chord Handbook: An Introduction to Commonly Used Chords for Music Therapy and Music Education Students",
+    "year": 2019
+  },
+  "development_players": [],
+  "development_sources": [],
+  "exclusions": [
+    "Red-shirt Em variant on PDF 17, a setup present only on Em.",
+    "All diagrams, text, logos outside the crops, and repertoire outside the reviewed chord pages."
+  ],
+  "photo_rows_by_original_label": {
+    "A": 4,
+    "Am": 4,
+    "Bm": 2,
+    "C": 2,
+    "D": 2,
+    "Dm": 2,
+    "E": 4,
+    "Em": 4,
+    "F": 2,
+    "G": 4
+  },
+  "player_aliases": [
+    "Matney-Niemuth KU photo series",
+    "Bill Matney",
+    "William Matney",
+    "Brenna Niemuth"
+  ],
+  "row_count": 30,
+  "rows": [
+    {
+      "camera": "ku-front",
+      "chord": "E",
+      "file": "ku-handbook/ku-E-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-E-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "f57e2b78d73af74e076c2d264497ea2e983b84ca187f956ec066e7be7dcab583",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "9eb168a3280b2db861d390f992d98657eec067726599efc3750ca9f1b590ff08",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-E-fingering-1",
+      "original_chord": "E",
+      "original_photo_size": [
+        401,
+        270
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 2,
+      "published_fingering": 1,
+      "rgb_sha256": "2a931856e1ec9375676c5da67b6c2dd82057d830a6c224f6e483ca0478562426",
+      "sha256": "b463f2e84a02b71cb2dcc420df2f73d3c72f3ca82201d93c10d6aa3f41fad746",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im2",
+      "source_pdf_object": 47,
+      "source_pdf_page": 9,
+      "source_sha256": "c6f125414236859736e4f987f1a0574c1903368d875f1c3b24a8190efd6a0d8b",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "E",
+      "file": "ku-handbook/ku-E-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-E-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "22904f8629c532b8c4822a66e4b85331e23c7cdfcc95b56948f45a1dc8eafc31",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "0793e5a7c7765d622c64bb686c83782632e27cf612947cd452dca39e3d7212c0",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-E-fingering-1",
+      "original_chord": "E",
+      "original_photo_size": [
+        399,
+        269
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 2,
+      "published_fingering": 1,
+      "rgb_sha256": "32f66c9bc195cf21aebd5e7ee75930f12fd2761f4e0fe8e9fdc22d126f49d8d0",
+      "sha256": "e12b32faef0a0e6c129251a8a768d1f930d4e667d3a02f82a2debf42b0f235d0",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im3",
+      "source_pdf_object": 48,
+      "source_pdf_page": 9,
+      "source_sha256": "6cfa53bb3b52774dec52d72ef6537ccb232fe5420b21f131e37fdd15bde61a4e",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "E",
+      "file": "ku-handbook/ku-E-fingering-2-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-E-fingering-2-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "e0975f5a6e7e29296658a9a218788d2cafd6405c3c60dfe08b935bfad82fc491",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "9b2ba1cd04f5a6b6c222576a4ad088dcaf6473466dec6879d957eaa8aee95d3f",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-E-fingering-2",
+      "original_chord": "E",
+      "original_photo_size": [
+        403,
+        270
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 2,
+      "published_fingering": 2,
+      "rgb_sha256": "f6b94d2b10a088ba57b3e476d3d86eb841ac313d2ef21bd521b255de31d3c2a7",
+      "sha256": "aa363bf118bce885ca363ee957c84bdbe4b411bc3d615ab8a34bd5d8487d8c8d",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im5",
+      "source_pdf_object": 51,
+      "source_pdf_page": 9,
+      "source_sha256": "57cb68d7b6b4b01256f164fc581355f255a21733c8feab4a974b3ab6d39c6921",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "E",
+      "file": "ku-handbook/ku-E-fingering-2-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-E-fingering-2-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "f279955a94093cdba5c16357c5b1ccf96694951d9bbfe2fed19eef0c8e8c35dd",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "a0ff8b9530ab1153d4a9f4a03e4c0692026509f4f1a0b4d1c09716272a4f1823",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-E-fingering-2",
+      "original_chord": "E",
+      "original_photo_size": [
+        407,
+        271
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 2,
+      "published_fingering": 2,
+      "rgb_sha256": "39439c2a60cee53224b1c905d735b5c1dbf3035e17dbb28631d57e5a7b5f05c0",
+      "sha256": "ca43b0ad1edd05ae2783be0523299aae09970a138c74855f1e52cf1155deffa1",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im6",
+      "source_pdf_object": 52,
+      "source_pdf_page": 9,
+      "source_sha256": "0b3e6ecb5f5d349ba269c0a7c0dc960662ac80623241cd67646ceb5746501728",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-A-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-A-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "36ec9023c5987e404daa698e9fc934bae4803b1e43f2771ea801a6d3b866785e",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "3bf7699cee47e736696095a2c4f1d34dee081ac75e70faf9701f2455bbee829c",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-A-fingering-1",
+      "original_chord": "A",
+      "original_photo_size": [
+        399,
+        269
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 3,
+      "published_fingering": 1,
+      "rgb_sha256": "b1027660d8d99dd27a262f27b7b3b019395de2a4ce86e61baa0571692c06e2ce",
+      "sha256": "6e03127654c4661b512997c080c92361c1eaf9ccf21dcee5e3e1068ac296c596",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im2",
+      "source_pdf_object": 59,
+      "source_pdf_page": 10,
+      "source_sha256": "1e8dc3ea7f52fe83ab1959ce42d96b6a02359aa2be1cf7f4d16b139941bbb6a4",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-A-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-A-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "e3fdc586f814f9fcd87810dced3832c93585467c71b90c147a6cbd67252eec27",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "229fc49bbf7b65cf498d57516a7a2a7257395890bc9bcec6b8272073e89e079c",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-A-fingering-1",
+      "original_chord": "A",
+      "original_photo_size": [
+        397,
+        269
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 3,
+      "published_fingering": 1,
+      "rgb_sha256": "3b81c22703d8352e63ffb07372f608b4e9feff3a33149a13104a41dd452ed33b",
+      "sha256": "21e05e096269df0db265f7bd5a6892ac6342a9d661f69bbed0dfca10cdc05a05",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im3",
+      "source_pdf_object": 60,
+      "source_pdf_page": 10,
+      "source_sha256": "bbcf910f3e4d94fd4ff8d5ee39982374e75570c4fc7d6174129b9e383014754f",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-A-fingering-2-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-A-fingering-2-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "d820fed0c4db39498db5e954cb637f6ac1df7f87bf82e142cf937e2c006d4705",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "b64fec0ad0954d35461b1ff005666a180a9d63604e69dbb9c71debb5edd24d53",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-A-fingering-2",
+      "original_chord": "A",
+      "original_photo_size": [
+        412,
+        276
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 3,
+      "published_fingering": 2,
+      "rgb_sha256": "bb75d73ecb4566381cdedfc81ae64b8ff9cfecaf15efae59d3681f9352d2f6c9",
+      "sha256": "482311930be7728061a1227107077fd3b458bed5435c03c13450d89524afc268",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im5",
+      "source_pdf_object": 63,
+      "source_pdf_page": 10,
+      "source_sha256": "b3458586cf137ec9f848e20e6656cf59f87bade62ef04b719c53e94e9749d9fc",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-A-fingering-2-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-A-fingering-2-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "e3ee041c1df86f5858355078a2cc18d95d476fe98a77821e080a613aec575f9f",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "b4ecabc1e521c865a44c0d754b0f9d648a5cfce0fe83added5d7d7013e93cb22",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-A-fingering-2",
+      "original_chord": "A",
+      "original_photo_size": [
+        410,
+        275
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 3,
+      "published_fingering": 2,
+      "rgb_sha256": "9a76d6acfefa51d1e82e913f2f13ef80e00f412a151214cbfafec72b29cc6c83",
+      "sha256": "00e5c2a4b5aa5428324d4d99cda40bcb90aecfd4f7b8b70fdc1b9cae04a01180",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im6",
+      "source_pdf_object": 64,
+      "source_pdf_page": 10,
+      "source_sha256": "726ed7189976466aa274b54cc8acd560638c1dddc143dbdabc1658779c7b6b11",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "G",
+      "file": "ku-handbook/ku-G-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-G-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "c1bedcb8d73fdf143dc0245428be135c98daeac2e282c28b39380dc66a7cb5e6",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "cd3cd3ad34b38e67f80677d35a58cea7526cb19f5b5a22d7d878d20ca6e1a459",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-G-fingering-1",
+      "original_chord": "G",
+      "original_photo_size": [
+        421,
+        282
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 4,
+      "published_fingering": 1,
+      "rgb_sha256": "7a86ca66a869e10ba7141e6b5b087b18ee4ccd174b23a8999124eb6715735f29",
+      "sha256": "13cd917616c814a784f7abf31ac9492f24dfad3921e009dd97810998c64779e7",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im2",
+      "source_pdf_object": 69,
+      "source_pdf_page": 11,
+      "source_sha256": "e92850ae17d5da38c1b3e82599cb76e88453c05c6eaab3bae0eb6ada902291cd",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "G",
+      "file": "ku-handbook/ku-G-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-G-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "dee45f4615a1af66b7183fc255ea0aaa784784aaea9059d3addf7a3fec251c64",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "5acbae96493abf8dcf15591ba654e1bb173fcd46d2ae9013d8a1742cd75dbcb5",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-G-fingering-1",
+      "original_chord": "G",
+      "original_photo_size": [
+        421,
+        282
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 4,
+      "published_fingering": 1,
+      "rgb_sha256": "6f4617b0759eec2868b84c2cd6081c89e7816d037147b5cbf6fd5a03d0d91dbe",
+      "sha256": "0dd5e28e87d6a9a75dde2e95fc2cf8398c475edc91a16fcddfbdf934dcce2695",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im3",
+      "source_pdf_object": 70,
+      "source_pdf_page": 11,
+      "source_sha256": "932c6a3a6fdc21b6a6217a8d0acc103931cd34c6eb30df9c8006368316cde7de",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "G",
+      "file": "ku-handbook/ku-G-fingering-2-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-G-fingering-2-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "90db52deb39030860db2ecc8d480453fe22485b53cc33856c82f95658d5f80d3",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "e902bf6172a8662556d7897cee64d79a091949d8ac62a003fc0049f7d5b0a6fd",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-G-fingering-2",
+      "original_chord": "G",
+      "original_photo_size": [
+        422,
+        281
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 4,
+      "published_fingering": 2,
+      "rgb_sha256": "bc45b6d9f0b2912927c4e4f3d3859e7a0537aa11f170c1e9195fbae8cd0a8d0f",
+      "sha256": "aef13432aeaba559afa4c00a49b18b879c3cda05044018c7c158dd19d9746e96",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im5",
+      "source_pdf_object": 73,
+      "source_pdf_page": 11,
+      "source_sha256": "06ba1c6b26065c44fc020bac502505fa800f1b4254b97e2969c00cd2d7a217b4",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "G",
+      "file": "ku-handbook/ku-G-fingering-2-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-G-fingering-2-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "caf126d80da9bf71de839f920e7179fa7d09542666f1ef4bcf6080ff5db842ea",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "2734cb31b040162f9ce23fdf8753b84af0e82aa1a66ba79261f12e01102677b0",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-G-fingering-2",
+      "original_chord": "G",
+      "original_photo_size": [
+        425,
+        284
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 4,
+      "published_fingering": 2,
+      "rgb_sha256": "c3cbcc5b40271c222e7210de269ca5923e6f18ebfc22cb1d9187df3331e90103",
+      "sha256": "429ec1f106877683b0cf9f5faedb2ce5dc63e1c956fc9927351e4ac61826b11e",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im6",
+      "source_pdf_object": 74,
+      "source_pdf_page": 11,
+      "source_sha256": "14077298cf8059d119fbfd9679571b721e0781270cda97817dc7069a88b8ff04",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "D",
+      "file": "ku-handbook/ku-D-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-D-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "929573a29474f4ea1b6da071ba1320a330ed5225c3020328090fe4833c2c2d58",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "016e4b53618654a322fab199e4e63709a304e276415474eebf35c5fc99816e2c",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-D-fingering-1",
+      "original_chord": "D",
+      "original_photo_size": [
+        425,
+        285
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 5,
+      "published_fingering": 1,
+      "rgb_sha256": "3e617ab6706c1f0eac530284e59f76968787f04753c9100f252233e99d5d78c3",
+      "sha256": "fb015d6ede1f1b78b1006630e9b7a126bc9cc86ddf3fcc227e4b9ad425fd0ce0",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-12-object-Im2",
+      "source_pdf_object": 79,
+      "source_pdf_page": 12,
+      "source_sha256": "b36b96b1e4216f769a256b802b8deb807ca19cbc3265a42450be5ca0698d3e8b",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "D",
+      "file": "ku-handbook/ku-D-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-D-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "978ebd45e1696f216498bf96769f7e8bc6af0725a90f2da0acb201b0835ca0f2",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "9135af7dba00a532386b2367fb02477030c6763eed8c53a4b7601bd24738b935",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-D-fingering-1",
+      "original_chord": "D",
+      "original_photo_size": [
+        426,
+        284
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 5,
+      "published_fingering": 1,
+      "rgb_sha256": "329ea3ce698231df7e44c4890d2323ca741bda8078e8080df1f7734889ca451f",
+      "sha256": "7fa078d94f25ef1e06b5fe420ef159733a790851c6aa19589f7130df133c47a7",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-12-object-Im3",
+      "source_pdf_object": 80,
+      "source_pdf_page": 12,
+      "source_sha256": "b0f880f8a24866ca33151e355e78643a20744df4b4bc9bb11d33ac235518ec29",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "C",
+      "file": "ku-handbook/ku-C-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-C-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "e3b17091151573dc1a7d1bf27500e852f44b843d5fd74668d0a0915aca3495ce",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "4dfd7dfc01dc4716e9c4eb949ee7d1310afe493f0e21a3abf08831887ea5e8ff",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-C-fingering-1",
+      "original_chord": "C",
+      "original_photo_size": [
+        414,
+        278
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 6,
+      "published_fingering": 1,
+      "rgb_sha256": "9978d018eec0fa96818a97c104a0adb8659d4f8125eb3656eac5b3d21f768f9f",
+      "sha256": "7a56cdbd2e2f53ac04956084c8ac99b8e2447c8ce80bdffc5056f5fef2e4133c",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-13-object-Im2",
+      "source_pdf_object": 85,
+      "source_pdf_page": 13,
+      "source_sha256": "30d32efdef80dec24fa39d59e566c13a7d4306f7630f3a9007492dfdf7de97d4",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "C",
+      "file": "ku-handbook/ku-C-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-C-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "23b128ef1c34348a1c9348f93e1d8bd40f250660b5123c625fa99a07910c2424",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "394dbaa1126b0a8865f822cc4e86e10095e7884f764cecfd1b156533ccb407f8",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-C-fingering-1",
+      "original_chord": "C",
+      "original_photo_size": [
+        412,
+        276
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 6,
+      "published_fingering": 1,
+      "rgb_sha256": "ec2ef0b2f08bb341d1ef5f0fd2d7261f2cfef69daac93cece1d28f3f3bf30a35",
+      "sha256": "e7c33bacafc076dd2b5634f657402a85803807e2baa28799eb70742901c116e4",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-13-object-Im3",
+      "source_pdf_object": 86,
+      "source_pdf_page": 13,
+      "source_sha256": "f6dbc85a3e445bbeb3845164b3756f58a6e46879c0ba8a8daf051de45d6d19d6",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-F-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-F-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "ced1752ed0e724d517b74e560e9939a4893442cbd11bc5c71b8fc43035df30d2",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "4a9022386a41fac88f772dde2b71d771fb2354d82ba966c3a4abc64bb685e0ed",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-F-fingering-1",
+      "original_chord": "F",
+      "original_photo_size": [
+        364,
+        244
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 7,
+      "published_fingering": 1,
+      "rgb_sha256": "cceeda706cb139c39e0a16e769ef25f2ebac842551bcd215341dbf1a67921ea8",
+      "sha256": "ea42009bba7661b3c137d95e90d0b07e8d847d9fded5f92157ca1e27848adc42",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-14-object-Im2",
+      "source_pdf_object": 92,
+      "source_pdf_page": 14,
+      "source_sha256": "412464feb68b4584dc487becabd4c29bfab88a253781e6471cd6b01d3e0dd83b",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-F-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-F-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "d8642d9d60f3d7d3dc01af0d3e3965552d6baf3d2031e4fcab6b7dd6b93e6ff0",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "10c65742d7a214812a498461bea2b7968906753921caf9b742ec1d73883b4499",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-F-fingering-1",
+      "original_chord": "F",
+      "original_photo_size": [
+        367,
+        244
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 7,
+      "published_fingering": 1,
+      "rgb_sha256": "44a96b7357b80b1e901fd119fe93daa7965fa7afc78008a3e1170ff9bf1f148c",
+      "sha256": "2be0277a6a5039dd3e5edf1abf41360f31921debde9c7596795cabf0a252bfe2",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-14-object-Im3",
+      "source_pdf_object": 93,
+      "source_pdf_page": 14,
+      "source_sha256": "581668dad03529d739a6183b677c95be628bba9031c91d73cb3879c688669111",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "Em",
+      "file": "ku-handbook/ku-Em-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Em-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "7317eb892c3755e03e845af15aaa8701c9de5d89ad9144b4aeba8dbc96517138",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "63a43c17cc8f3c0ac2f04d8d414cb4ac150dea2161de9d0841ddceddbdba87d0",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Em-fingering-1",
+      "original_chord": "Em",
+      "original_photo_size": [
+        384,
+        257
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 10,
+      "published_fingering": 1,
+      "rgb_sha256": "4d6f060e51b0c0d37ed38d3f59f392b04a87e1987e7d0b13db5d7df12fa95504",
+      "sha256": "4eab2c1a7334dc668679d1f03e4071a32cf18c45356609946caa746d5c698b90",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im2",
+      "source_pdf_object": 107,
+      "source_pdf_page": 17,
+      "source_sha256": "173b255a99921372d5b141995147bd1ba330ff058331554922ee5cbf11740ce2",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "Em",
+      "file": "ku-handbook/ku-Em-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Em-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "9ceda89207a6e673dc437ea1d3ca65699a188006e39006722e7bfa48b32a8949",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "4a36f32c45a3d3771e6489354b9a631b54abf1749928feede05f6fb0989e3c68",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Em-fingering-1",
+      "original_chord": "Em",
+      "original_photo_size": [
+        389,
+        259
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 10,
+      "published_fingering": 1,
+      "rgb_sha256": "0b3fbba487e0b3f935027657fc580aaf8bcaf00ef4aab5590bdd0f9cae3fe07b",
+      "sha256": "d98de38047b72b5780591c8809c33d306636601ab2aa66797c15531d2088083c",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im3",
+      "source_pdf_object": 108,
+      "source_pdf_page": 17,
+      "source_sha256": "09a0266776790646849273c0e6756f374fcf81462f1944591285e07e6efcbd14",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "Em",
+      "file": "ku-handbook/ku-Em-fingering-2-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Em-fingering-2-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "fe0e92b16e584ff3edf17bebb541421971db73f229fd7e415a1e2fca9efa2b3c",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "a79ea7c0d92577b60bbdfd76a3c9ccac3b5a5da16c91a0ff484d461590fec27b",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Em-fingering-2",
+      "original_chord": "Em",
+      "original_photo_size": [
+        381,
+        256
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 10,
+      "published_fingering": 2,
+      "rgb_sha256": "77da3b7ed21328b8a0cef7872b1a6363e9e249a38585e5348e2f9a5f2a9eaaae",
+      "sha256": "e0f69398814a49b98b99dd9edd4bd88bea311b47c4383a035c9da968e881acc0",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im5",
+      "source_pdf_object": 112,
+      "source_pdf_page": 17,
+      "source_sha256": "bab512bc20285497a7dd153082d415aa78b03a2a2e4f1d90d862af6593675d39",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "Em",
+      "file": "ku-handbook/ku-Em-fingering-2-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Em-fingering-2-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "dad26365a8bd00f8a9c4ae50cd010e33df86e05d383916de5f143158fe987c7d",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "97ac392fca58cad71995980d2c688ac47660c0b9941bf1d58cf6c2dcc184d2fb",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Em-fingering-2",
+      "original_chord": "Em",
+      "original_photo_size": [
+        386,
+        256
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 10,
+      "published_fingering": 2,
+      "rgb_sha256": "a2a86b134660e0fb2e22ccb6dde9c1ab05e4eab132b66a7bc2620907f91c25c0",
+      "sha256": "8b7baecbed030332e57814403d59e18787cd5c091d3a4f77c0623e7c44e0ccbd",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im6",
+      "source_pdf_object": 113,
+      "source_pdf_page": 17,
+      "source_sha256": "746c1f7dc2cafc0ebed43295c24eb02dfd8b8d1dc808253f7ffa4d9e2d0909ec",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-Am-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Am-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "a4e8545eea6dd57a38129832434b7e0819067f8bc446e27a4086124cd26578a5",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "024ff06bc2041b9f7952c03281e7858990f563ac0efa8971f80ed3ea4ddca76e",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Am-fingering-1",
+      "original_chord": "Am",
+      "original_photo_size": [
+        396,
+        267
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 11,
+      "published_fingering": 1,
+      "rgb_sha256": "85d3133efc293d83c17719f0341be02ff5576f3ca33c6e78984774910acb76df",
+      "sha256": "d5f1ae4d49a0b28b232a7f2750e4f3a551089534de55c679778e78a40a934081",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im2",
+      "source_pdf_object": 123,
+      "source_pdf_page": 18,
+      "source_sha256": "bc9e110c5fa912d3e19bf59e61dd7b0ed1401cd42798a2b28b956747d4065d22",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-Am-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Am-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "4613b29ac9e896aeba6cdcfdd09b434339ae96d2dc6783fc2950478a9a207abb",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "3719ca6a0271dc41213d0d23413169ced4f8601cfbe99bc49b696ba51e8acce8",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Am-fingering-1",
+      "original_chord": "Am",
+      "original_photo_size": [
+        403,
+        267
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 11,
+      "published_fingering": 1,
+      "rgb_sha256": "a5fd3d6a7ad768436738bae1e4d384345a5d8b6e6dcd8c8bd1578727e9574c5c",
+      "sha256": "32524b8802815e1004eb2fbb87b0a37e87203ff1cf95c706bcf6dc8540713fbb",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im3",
+      "source_pdf_object": 124,
+      "source_pdf_page": 18,
+      "source_sha256": "e4684b9611ac4273166ee20f2a557f1b08981d75c13cc959764b6f41ecaa960d",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-Am-fingering-2-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Am-fingering-2-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "25889e2cd649d2c63cf1a8c36876a41efda4f548fece15c00dca92df5b85bf7c",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "5b630ed4324f2220ab0654ccd568cf52b1da61cbdf8d294212629e05466c40d7",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Am-fingering-2",
+      "original_chord": "Am",
+      "original_photo_size": [
+        403,
+        271
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 11,
+      "published_fingering": 2,
+      "rgb_sha256": "52137bd87eb1ade691ad24c405d1d47b2914416e82a68f518aea21652580dbb2",
+      "sha256": "0008e5cd3ebf37643f2288d56c66da86ad196d9e9f1bfab4354dc7e05fec17ce",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im5",
+      "source_pdf_object": 127,
+      "source_pdf_page": 18,
+      "source_sha256": "ffdd965cabb1496b3439f6f545bc54e5f89fd00be7a45f945d3a7ec59c199b9c",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-Am-fingering-2-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Am-fingering-2-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "623ab4c77b9676ec86267238a9c4893c3727b1ed2e97a52a359a43115aa2ef6c",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "9cb17a3b97376dc8f94c8aa47369680bc0e62009fdcb24b00571da1f6b7e231c",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Am-fingering-2",
+      "original_chord": "Am",
+      "original_photo_size": [
+        412,
+        276
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 11,
+      "published_fingering": 2,
+      "rgb_sha256": "e48962d6755fffbca8c18760093ddb0a7d51eed592501ffabaff8a05fdf86b87",
+      "sha256": "f0ebeff043262568091fd98485d625a4dd71f03294cb140f5e1a26d127475978",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im6",
+      "source_pdf_object": 128,
+      "source_pdf_page": 18,
+      "source_sha256": "32c9791b41af50af435966bb98c1381f1eb93a867d44204c776129a8c7586167",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-Dm-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Dm-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "b064c43c74b650aaa7df12e33b585d6c21aa441eec051b23dacc5339dcb0bd8b",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "473223defa563a72bf97bc002210efbe81bd74fb64c18427ba5f576e16643859",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Dm-fingering-1",
+      "original_chord": "Dm",
+      "original_photo_size": [
+        427,
+        287
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 12,
+      "published_fingering": 1,
+      "rgb_sha256": "73a8aa7484c32cba47f6da59a619e388865a0965ca5901040e4dc988b82af26a",
+      "sha256": "96d0f186a712d0a2bc3f679225e943a753b649673bc43d752a6c17763c06356e",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-19-object-Im2",
+      "source_pdf_object": 136,
+      "source_pdf_page": 19,
+      "source_sha256": "b454a0c1925f14f4f82b21ff689034aed86dc66a7b1e08f972ef80a4778290f3",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-Dm-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Dm-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "6d6bef6f5698ed7ad3830ec077729bdecd501f9073526d2ccfd9a1d7ae9b49c5",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "eb0accf5c2fefe5dc0eb67e24c73583d63c80720700ffb24c9f82a05ac0d5546",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Dm-fingering-1",
+      "original_chord": "Dm",
+      "original_photo_size": [
+        433,
+        289
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 12,
+      "published_fingering": 1,
+      "rgb_sha256": "8449e1d4af9289f20f6b48e1fc6fb4aba9de3126beb1255a9e5448bca5522318",
+      "sha256": "4922252acd62f27f15e5140d47f6685d76b0525595ffd3e04fe746e0bd474cb9",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-19-object-Im3",
+      "source_pdf_object": 137,
+      "source_pdf_page": 19,
+      "source_sha256": "cdf77ab94a2502c0b383dc123d1e09a96070683c66cbc384950d0c00d6f0258a",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-front",
+      "chord": "other",
+      "file": "ku-handbook/ku-Bm-fingering-1-front-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Bm-fingering-1-front-fretboard.jpg",
+      "fretboard_rgb_sha256": "9844c02e45f57b5484b2ab2117cbaa12a5d0e9ebd49585a2956e8be23a9d47ac",
+      "fretboard_roi": [
+        0.012,
+        0.028,
+        0.94,
+        0.98
+      ],
+      "fretboard_sha256": "b468ec001353531d868b0504c7d5c4fe9b8029dd5f5dab2670326b2ad91bd26a",
+      "hand_roi": [
+        0.22,
+        0.1,
+        0.9,
+        0.96
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Bm-fingering-1",
+      "original_chord": "Bm",
+      "original_photo_size": [
+        405,
+        270
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 13,
+      "published_fingering": 1,
+      "rgb_sha256": "bf595cc9a04e863bc65203d38078adf7c3b3012f1c0ff1ab814efb3ce6842fae",
+      "sha256": "610be0d037cb0cc7141711fca30545f162ad48bf744c31d5b2152fd740027b7f",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-20-object-Im2",
+      "source_pdf_object": 143,
+      "source_pdf_page": 20,
+      "source_sha256": "6a35e94f965d6735cd26e01494a1d7093f17ba91d84f470e0d37b81c6e5c0574",
+      "split": "train",
+      "view_kind": "paired_source"
+    },
+    {
+      "camera": "ku-oblique",
+      "chord": "other",
+      "file": "ku-handbook/ku-Bm-fingering-1-oblique-hand.jpg",
+      "fretboard_file": "ku-handbook/ku-Bm-fingering-1-oblique-fretboard.jpg",
+      "fretboard_rgb_sha256": "e959905a28423ffd6644215505ffca151953addfd8e1dd120072eb29d56566cb",
+      "fretboard_roi": [
+        0.012,
+        0.018,
+        0.82,
+        0.975
+      ],
+      "fretboard_sha256": "2de2ab9951ed3834c48ecd8bf0089d26b658bce74c9468ff3994cbb7b5f4b0a3",
+      "hand_roi": [
+        0.15,
+        0.075,
+        0.77,
+        0.94
+      ],
+      "has_paired_views": true,
+      "hold": "ku-Bm-fingering-1",
+      "original_chord": "Bm",
+      "original_photo_size": [
+        405,
+        270
+      ],
+      "paired": true,
+      "player": "Matney-Niemuth KU photo series",
+      "pool": "ku_handbook",
+      "printed_page": 13,
+      "published_fingering": 1,
+      "rgb_sha256": "10453eae70e0bf1583f73ae7884d8ee186ccb42dc19ade9e8fe82f288388f41c",
+      "sha256": "40555ea4671fac8014ed9472974dd16d1b8b2a32e26240234b919694796d0e31",
+      "source": "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-20-object-Im3",
+      "source_pdf_object": 144,
+      "source_pdf_page": 20,
+      "source_sha256": "e6e51ffbfc1cd5b0c0609b4eddd9e764d7f5b08e707217a934381e15da5e197f",
+      "split": "train",
+      "view_kind": "paired_source"
+    }
+  ],
+  "source_fingerings_by_original_label": {
+    "A": 2,
+    "Am": 2,
+    "Bm": 1,
+    "C": 1,
+    "D": 1,
+    "Dm": 1,
+    "E": 2,
+    "Em": 2,
+    "F": 1,
+    "G": 2
+  },
+  "source_groups": 1,
+  "training_players": [
+    "Matney-Niemuth KU photo series"
+  ],
+  "training_sources": [
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im5",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-10-object-Im6",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im5",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-11-object-Im6",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-12-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-12-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-13-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-13-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-14-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-14-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im5",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-17-object-Im6",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im5",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-18-object-Im6",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-19-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-19-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-20-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-20-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im2",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im3",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im5",
+    "https://kuscholarworks.ku.edu/items/464b1ef9-519a-435c-b728-46b3c5fa563b#pdf-page-9-object-Im6"
+  ],
+  "weighting": "The two published views of a fingering share a hold ID and have one vote together. Independent performance sessions cannot be inferred from these still photographs."
+}

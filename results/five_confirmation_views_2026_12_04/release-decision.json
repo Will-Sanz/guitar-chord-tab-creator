@@ -1,0 +1,42 @@
+{
+ "primary": {
+  "candidate_correct": 20,
+  "website_correct": 14,
+  "total": 30,
+  "target": 23
+ },
+ "replication": {
+  "candidate_correct": 0,
+  "website_correct": 0,
+  "total": 0
+ },
+ "controls": {
+  "candidate_false_accepts": 3,
+  "website_false_accepts": 4,
+  "total": 9
+ },
+ "requirements": {
+  "reaches_75_percent": false,
+  "beats_website": true,
+  "no_increase_in_unsupported_false_accepts": true
+ },
+ "passes_release_gate": false,
+ "candidate_onnx_sha256": "f3bb98160b15cbfe62825a46e327ea56e1169510d44955423a56f5634b54a7c3",
+ "website_onnx_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "ed257c8fa5527b1dd6f762354505220c99d893163f3f4beffb2ce987cf29209a",
+ "scorer_sha256": "083daaf8d4ce36717c0a4631eb55e236707995d03bc130a295eb0584ca42b233",
+ "previous_scorer_sha256": "cf044b023cf513ccc0c1e4a8b60862f0ddc488c731819ae58d7da9428021acca",
+ "scoring_engine_sha256": "9c7a31a18b334565c2e8fb35df154dfeec5127031630ae9c8106c61bf4647629",
+ "test_freeze_sha256": "d52568f884e87465185aa4ec51530e1bae316012be6d09eeeec6a6cd0b378192",
+ "selection_receipt_sha256": "8837693d700bbffd8aee3f11a0e1b4e716672fac9c153e9149418507b8141e10",
+ "training_archive_sha256": "231a930e3156ed42d8f47dcb2eb0229516125dfa0f3f9199a3a91b57dc74f98f",
+ "training_inputs_receipt_sha256": "b8680b5623040fa0131a60525820437f4289af93cabfa37ce4204ebee4f10f5f",
+ "training_code_sha256": "6d1cac1f958bda18b09d54cb2656d1abf1151e2cc9b0294ff78f0912f385d79f",
+ "parent_training_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+ "expansion_code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+ "effective_split_sha256": "9c7c56721e1fa8b88dfdf7716be56f4a2fc830a22c9661b975fb84118b0ae151",
+ "sample_schedule_sha256": "b61be8c174a0d8dc0bcc066806fa26295fb4e77dddf16d3319d7bba2412e73a9",
+ "previous_confirmation_manifest_sha256": "190b21febb426304dfea022c5f0c80baab5843746b536aaeadbc35cd0d1c8971",
+ "selected_recipe": "paired-tight-wide",
+ "checkpoint_sha256": "ed4fe75dfae6797d7d95eef1cdf333acc14e5eed4220a98ebf98fa52a9d1e55c"
+}

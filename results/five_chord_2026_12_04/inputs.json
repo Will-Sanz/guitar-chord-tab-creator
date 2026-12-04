@@ -1,0 +1,190 @@
+{
+  "archive": "five-chord-inputs.zip",
+  "archive_sha256": "e739cac8a5f7b56517202922d5f25f6e52cda93d3da08e455f26d9e5026e5c1f",
+  "bytes": 65658885,
+  "counts": {
+    "train": {
+      "C": {
+        "frames": 136,
+        "paired_frames": 68,
+        "paired_holds": 27,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "UCwrXscqilnNYGsFdtIP6bIw",
+          "dave_ruchpaul",
+          "hal_stead",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "tom_godfrey",
+          "video_player_1",
+          "video_player_2"
+        ],
+        "shared_photo_fields": 68
+      },
+      "D": {
+        "frames": 133,
+        "paired_frames": 65,
+        "paired_holds": 26,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "UCwrXscqilnNYGsFdtIP6bIw",
+          "dave_ruchpaul",
+          "hal_stead",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "tom_godfrey",
+          "video_player_1",
+          "video_player_2"
+        ],
+        "shared_photo_fields": 68
+      },
+      "E": {
+        "frames": 49,
+        "paired_frames": 19,
+        "paired_holds": 7,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "video_player_2"
+        ],
+        "shared_photo_fields": 30
+      },
+      "Em": {
+        "frames": 70,
+        "paired_frames": 28,
+        "paired_holds": 10,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "UCwrXscqilnNYGsFdtIP6bIw",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "tom_godfrey"
+        ],
+        "shared_photo_fields": 42
+      },
+      "G": {
+        "frames": 132,
+        "paired_frames": 68,
+        "paired_holds": 27,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "UCwrXscqilnNYGsFdtIP6bIw",
+          "dave_ruchpaul",
+          "hal_stead",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "tom_godfrey",
+          "video_player_1",
+          "video_player_2"
+        ],
+        "shared_photo_fields": 64
+      },
+      "other": {
+        "frames": 75,
+        "paired_frames": 75,
+        "paired_holds": 26,
+        "identified_video_players": [
+          "UC9cvVvlvr-qBssphm1EdYGQ",
+          "UCnUY8fpcfUduR-x34hQf8Hw",
+          "UCwrXscqilnNYGsFdtIP6bIw",
+          "justin_sandercoe",
+          "owen_gmm",
+          "rob_swift",
+          "video_player_1",
+          "video_player_2"
+        ],
+        "shared_photo_fields": 0
+      }
+    },
+    "validation": {
+      "C": {
+        "frames": 10,
+        "paired_frames": 10,
+        "paired_holds": 2,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      },
+      "D": {
+        "frames": 10,
+        "paired_frames": 10,
+        "paired_holds": 2,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      },
+      "E": {
+        "frames": 10,
+        "paired_frames": 10,
+        "paired_holds": 2,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      },
+      "Em": {
+        "frames": 10,
+        "paired_frames": 10,
+        "paired_holds": 2,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      },
+      "G": {
+        "frames": 10,
+        "paired_frames": 10,
+        "paired_holds": 2,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      },
+      "other": {
+        "frames": 40,
+        "paired_frames": 40,
+        "paired_holds": 8,
+        "identified_video_players": [
+          "UCXXQ3tERFmoYgybIvI-cU_g",
+          "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+        ],
+        "shared_photo_fields": 0
+      }
+    }
+  },
+  "rows": 685,
+  "recipe_sha256": "1a8d572d3fe2d1b4eecab9fe8b0c974c66f787e8f33a4224355b1aca8aa8e08f",
+  "photo_counts": {
+    "dduka": 32,
+    "published": 160,
+    "smallcalder": 80
+  },
+  "exclusions": "Only train/validation rows. Historical samples and both independent test cohorts are excluded. No input pixels or results from either independent test are read. Tony Valley's low-resolution shots place the written chord too close to the fretting hand and were excluded.",
+  "development": "Jared and YBPlaysMusic are known development teachers previously used for model selection. They are disjoint from named present training people and the listed warm-start training people. Anonymous archive identities cannot be independently certified.",
+  "attribution": {
+    "per_source": "See source_attribution.json inside the private package.",
+    "legacy": "Original prior project training videos retain classroom-only provenance restrictions. Do not distribute private crops, contact sheets or this ZIP.",
+    "photos": "Jasraj Anand, Nikshith Menta, Sara Cortez, five-class guitar fretboard crop dataset, CC BY-SA 4.0, training partition only. Four of these classes match. E is supplied separately.",
+    "supplement": "Smallcalder and dduka training photos retain the source-specific terms recorded in source_photos.json."
+  },
+  "roi_method": "Same frame and camera for both crops. Hand emphasizes fingers. Fretboard includes adjacent neck and nut where visible. Lower-resolution crops preserve native information. Both views use identical 224px aspect-preserving RGB letterboxing. YB uses the close-up inset for both.",
+  "validation_units": "One hold per named teacher \u00d7 five target labels; classify controls separately."
+}

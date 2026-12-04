@@ -22,7 +22,12 @@ def code_files():
     files = set(ROOT.glob("*.py"))
     for name in ["web", "colab", "tests", "scripts", "dist", "results/award_training_2026_12_03",
                  "results/award_test_2026_12_03", "results/final_colab_2026_12_03",
-                 "results/award_confirmation_2026_12_03", "results/award_followup_2026_12_03"]:
+                 "results/award_confirmation_2026_12_03", "results/award_followup_2026_12_03",
+                 "results/five_chord_2026_12_04", "results/five_confirmation_2026_12_04",
+                 "results/five_expanded_2026_12_04", "results/five_confirmation_more_2026_12_04",
+                 "results/five_shapes_2026_12_04", "results/five_confirmation_shapes_2026_12_04",
+                 "results/five_shape_pairs_2026_12_04", "results/five_views_2026_12_04",
+                 "results/five_confirmation_views_2026_12_04", "results/five_diversity_2026_12_04"]:
         files.update(f for f in (ROOT/name).rglob("*") if f.is_file() and "__pycache__" not in f.parts
                      and f.name != ".DS_Store" and f.suffix != ".pyc")
     for f in ["package.json", "package-lock.json", "vercel.json", "requirements.txt", "requirements-web.txt",
@@ -30,7 +35,7 @@ def code_files():
               "results/balanced_nine_2026_11_11/final_results.json", "results/ta_edges_2026_11_11/README.md",
               "results/eight_chord_teachers_2026_11_09/finetuned.pt", "report/RESEARCH_LOG.md",
               "deliverables/build_slides.mjs", "deliverables/build_report.py",
-              "deliverables/assets/g-major-demo-reveal.png"]:
+              "deliverables/assets/g-major-demo-reveal.png", "deliverables/assets/live-studio.png"]:
         files.add(ROOT/f)
     return sorted(files)
 

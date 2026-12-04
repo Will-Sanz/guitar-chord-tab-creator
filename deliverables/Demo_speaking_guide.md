@@ -1,51 +1,64 @@
 # Fret demo-day speaking guide
 
-The divisional slot allows six minutes including questions. The six cues below use five minutes, with one minute left for questions. Open the website, editable deck, slide PDF and backup video before screen sharing.
+Sunday, December 6 is in person from noon to 5 p.m. All three of us attend and speak. We have a five-minute presentation and one minute for questions in the divisional slot. Before our turn, open the local slides, [live studio](https://guitar-chord-tab-creator.vercel.app/#live-studio), the G upload clip and the backup MP4. Check projector or Zoom audio. Our audience can participate without a guitar.
 
-## 0:00–0:25  Will — Fret
+## 0:00–0:25  Will — Why we built Fret
 
-Imagine learning a song from a guitar video. You hear the change, rewind, pause, and still cannot quite see which strings the player is pressing. We built Fret to follow the fretting hand and turn that recording into a chord sheet you can replay and edit. First, we want your guess.
+When I learn a song from a guitar video, I keep pausing to see where the player puts each finger. We built Fret to give the player a first draft of the chords. Start with a shape you can recognize, watch what our model sees, then decide what you would keep on the chord sheet.
 
-*Presenter cue.* Show the cover and advance to the audience challenge.
+*Presenter cue.* Open the live studio on the laptop. We use recorded clips. Share computer sound when projecting over Zoom.
 
-## 0:25–1:15  Amiel — Ask the audience
+## 0:25–1:20  Amiel — Watch the model read a recorded hand
 
-Watch this player form one chord. Who thinks it is A major? A minor? E minor? Here is a fingering clue. From the lowest string up, it goes muted, open, two, two, one, open. It is A minor. On this team recording, the website baseline picked A minor and our earlier nine-chord staged model picked A major. You could use the sound. Both models received only pictures of the hand.
+On Will’s G clip the model called this frame E minor. Now pick E major and then E minor. Watch the dot on the G string disappear. Try another chord and play its recording. The outlined box is the image our model sees. The time and the chord beside it update as the recording plays. Pause and open the crop. What part of the guitar gives away where the hand sits?
 
-*Presenter cue.* Show the QR code to open the same challenge on phones. Play the A minor clip, collect votes and allow five seconds before revealing. The pre-recorded fallback reveals at 0:16.
+*Presenter cue.* Let someone choose a chord. Open the studio on the G recording from slide 2. Switch between E and Em or play the audience’s pick, then show the 224-pixel crop. Read the model’s current call as it appears. The diagram is an instructional reference.
 
-## 1:15–2:05  Sachith — Follow one video frame
+## 1:20–2:10  Will — Turn a mistake into a playable sheet
 
-Here is how one picture becomes a prediction. The player selects a region containing the fretting hand and the nearby guitar neck. Five times a second, the browser crops that area, fits it inside a square and runs MobileNetV2. Look at this example. Will played D major, but the baseline chose D minor. The last finger changes the chord. We preserve uncertainty with an unknown output. Two matching known samples establish a change in the timeline. The displayed diagram is a common fingering a learner can try.
+In Transcribe I can bring my own video. I mark the fretting hand and the nearby neck, then ask Fret to create tabs. The classifier uses the picture. It samples five times a second and joins consecutive matching predictions. On our saved G major example the nine-chord model called it E minor. I can jump to that point, change the chord, replay it and download the result. The diagram gives one common way to play it.
 
-*Presenter cue.* Point to the hand box, the square input and the predicted label in that order.
+*Presenter cue.* Use the prepared G clip in Transcribe. Seek to its segment, select the correct chord and show Download .txt.
 
-## 2:05–3:10  Sachith — Explain the three iterations
+## 2:10–3:15  Sachith — What happened when we added guitarists?
 
-Two validation guitarists played nine chords. Adding thirty training holds and adjusting brightness both left the total at three. Gradually unfreezing the network reached four of eighteen on two seeds. The website got five. We kept MobileNetV2 and added B minor. Two more eighteen-epoch Colab fits compared our guitar weights with and without published fretboard photos. The warm start recognized 7 of twenty-one development holds and the extra photos gave 6. Both selected epoch three. Then we held the guitar features fixed and fitted a new classifier on 2,582 training images. We chose it on 48 development holds.
+Our first five-chord model mistook every A minor control for E or E minor. We tried naming outside chords, matching shapes on the same camera, and training on tight and wide crops from the same frame. For the last experiment we added 78 previously scored holds from six more guitarists. Those six became training players. In each batch, 24 of 32 examples stayed exactly the same. The last eight slots showed the same chords, played by either our original musicians or the six additional ones. Both fits got 16 of 31 targets on development. The broader group made one fewer false accept and won our selection rule. Its browser export matched all 49 development decisions.
 
-*Presenter cue.* Trace the earlier training rows, then introduce the ten-chord study. Hand off to Will.
+*Presenter cue.* Point to the two rows. Development selected the checkpoint. The final recording set was still unopened.
 
-## 3:10–4:20  Will — Show the correction
+## 3:15–4:20  Sachith, then Amiel — One hold short
 
-Let’s try the G recording. Listen once and watch the hand near the nut. This time the website baseline called it E minor. Every sampled frame agreed with that wrong answer. The earlier nine-chord staged model did recognize G. I can seek straight to the segment, set the chord to G, replay it and export the sheet. The quiz replays saved decisions. The upload workspace runs inference in the browser on the video you choose.
+Sachith: We registered our last two models before scoring three new guitarists. Each played all five target chords twice, for 30 holds, plus 9 controls. The website got 14 of 30. The model trained with two crop views got 20. The model trained with six more musicians got 22, or 73.3 percent. Amiel: That is 8 more correct holds than the website on the exact same recordings. It also guessed a named chord on 4 unsupported holds, the same number as the website. We needed 23 correct to reach 75 percent. We kept the nine-chord website model. You can see why that matters by trying the next clip yourself.
 
-*Presenter cue.* Play the G example, take one guess, reveal, then correct a segment in the workspace and open the export. If the site stalls, play the local MP4 from 0:27, or show its export sequence from 1:09.
+*Presenter cue.* Point to 22/30 and 23 required. If asked about 25/30, it forces one of the five names on every target and removes the model’s ability to abstain. The two candidates used the same new participants. Open Game with its answer hidden.
 
-## 4:20–5:00  Amiel, then Will — Close and take questions
+## 4:20–5:00  Amiel, then Will — Let the room play
 
-Amiel: In the first study the ten-chord warm start recognized 15 of 60 holds and the website 18. Three different instructors played the confirmation. The final classifier recognized 12 of 30, or 40 percent. The website recognized 12. On the original nine chords the counts were 12 and 12 of 27. We needed 23 correct on all ten. The website keeps its nine-chord model. Will: Scan to try a clip or upload your own recording. Which result would you like us to show again?
+Amiel: Here is the last challenge. Watch the hand or use the clue. Which do you think Will played: A major, A minor or E minor? I’ll give you five seconds. The answer is A minor. On this recording our saved nine-chord website model got it right, and the earlier staged model guessed A major. Will: You can scan to try another take or bring your own recording. Which prediction would you like to inspect?
 
-*Presenter cue.* Amiel states the evaluation, then Will closes. Reserve the remaining divisional minute for questions.
+*Presenter cue.* Open Take 05 in Game with its answer hidden. Collect a show of hands or let people vote on their phones. Wait five seconds and reveal. Save the last divisional minute for questions.
 
-## Playback backup
+## Playback and course submission
 
-Play the [local MP4](Fret_Demo_Backup.mp4) with computer sound shared. The A minor reveal is at 0:16, the G major reveal at 0:35, the training comparison at 0:55 and the upload workflow at 1:09. The 60-hold result starts at 1:18 and the separate 30-hold confirmation at 1:28 in the 102-second video. The [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) cover the spoken narration and guitar strums. The [slide PDF](Group26_Demo_Slides.pdf) opens offline.
+Our 72-second backup opens in the live studio. The G/Em prediction starts at 0:08, upload at 0:17, Colab iterations at 0:26 and our first five-chord test at 0:35. The game starts at 0:52, reveals A minor at 1:01 and shows the QR code at 1:08. Open the [local video](Fret_Demo_Backup.mp4), [captions](Fret_Demo_Captions.vtt) and [transcript](Fret_Demo_Transcript.txt) before presenting. The [PDF slide deck](Group26_Demo_Slides.pdf) also opens offline. The same prerecorded demo can accompany the December 10 Gradescope submission. Include the final report, code, slides and supporting materials. Staff allow experiments to continue after Demo Day through the report deadline. [Working demo and slides](https://edstem.org/us/courses/102667/discussion/8562669) · [Final deadline and timeline](https://edstem.org/us/courses/102667/discussion/8573373) · [Video reuse](https://edstem.org/us/courses/102667/discussion/8584698)
 
-## Participation
+## Peer participation
 
-All three members speak. Each presenter should evaluate the other teams in the division and complete the award ballot after the final round. Ask a question at another demo, such as how results changed when the team tested a new person or scene.
+Each of us evaluates the other teams in the division, asks at least one question at another demo and completes the finalist award ballot. If a team tests people or scenes it did not train on, ask which predictions changed most. [Demo Day schedule](https://edstem.org/us/courses/102667/discussion/8536152) · [In-person attendance](https://edstem.org/us/courses/102667/discussion/8443624) · [How to explain iterations](https://edstem.org/us/courses/102667/discussion/8530234)
 
-[First audience recording](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge) · [G recording](https://guitar-chord-tab-creator.vercel.app/?take=take-01#challenge) · [Recorded Colab examples](https://colab.research.google.com/drive/1JYsV2WlCwC1_mbaeGSAVNpDY5ZiugMau) · [Ten-chord Colab](https://colab.research.google.com/drive/1essIDBlS23Lwjd4UjdnH9IO8opiKE1aB) · [Full-test evidence](https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_confirmation_2026_12_03)
+## If someone asks
 
-[Original 60-hold study](https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_test_2026_12_03) · [Final source-balanced Colab](https://colab.research.google.com/drive/134KP090bgo3cD4gVhF9btAXZoNKoP5lk)
+- **Is that really running live?** The performance is a recorded clip. The browser crops and classifies the actual frames as they play. Move the box or pause on a frame to see what the model reads.
+- **Why did the other study get 88%?** They used five chords including F, plus a dedicated fretboard detector, and measured still photos. We copied the crop and lighting ideas into our MobileNetV2 and counted video holds from new guitarists once per hold.
+- **Why include the G miss?** It makes the model’s input visible. It also shows why we built an editor. A person can correct the call and keep the timing the model produced.
+- **What does the tab tell us?** It’s a standard way to play each recognized chord. We infer the chord label from the picture and map it to a reference fingering.
+
+[Studio](https://guitar-chord-tab-creator.vercel.app/#live-studio) · [Transcribe](https://guitar-chord-tab-creator.vercel.app/#transcribe) · [Results](https://guitar-chord-tab-creator.vercel.app/#project) · [Game](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge) · [Five-chord notebook](https://colab.research.google.com/drive/1IkoLDvAqlWVu6gqHzhbcTXyWyu_4mjPS)
+
+[Expanded training notebook](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH)
+
+[Matched-camera training notebook](https://colab.research.google.com/drive/1tEfVY1vOKGwHICLzANBjVnF_8zhMsUOn) · [Executed matched-camera cell](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=dvE8NW7PgGoK)
+
+[Paired-view training notebook](https://colab.research.google.com/drive/11msCLByNn1usHRv_WCpLqfwVaGcbOTUv) · [Executed paired-view cell](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=yW2dw5GPlNJf)
+
+[Six-guitarist training notebook](https://colab.research.google.com/drive/11CnNDQP8wSmzmv5UcR5fgKqMXACQI_fw) · [Executed training](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=E3Ur6d43n7YM) · [Joint model evaluation](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=JeuoRQ1GooKD)

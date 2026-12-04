@@ -1,0 +1,61 @@
+{
+  "selection_stage": "Registered before downloading new lesson frames, choosing timestamps, or seeing model predictions.",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "reserve_in_priority_order": [
+    "Nate Savage (Guitareo/GuitarLessons)",
+    "Erich Andreas (YourGuitarSage)",
+    "Tomas Michaud (Real Guitar School)",
+    "David Stefanus"
+  ],
+  "conditions": "Use the first three identified, unexposed performers in this order with a no-capo source covering the target vocabulary and an unobstructed, text-free view of the fretting hand. Require two visibly reformed holds per chord, separated by a different chord or captured in a separately recorded take. Repeated strums or camera cuts do not count. Where exact second performances cannot be verified for every chord and player, use the balanced first 15 and report all verified second trials separately. One hold per unsupported chord per player.",
+  "sampling": "Select the first stable correct view in the registered lesson for each chord. Use a fixed hand and wider neck rectangle for each camera setup. Prepare five RGB frames centered at the chosen timestamp, spaced 0.1s, inside the same stable hold. Exclude diagrams, captions, chord names, other hands, and capos from the model input.",
+  "scoring": "Score one preselected checkpoint and the existing nine-chord website once only after the input manifest and decoded-frame hashes are frozen. At least 23/30 (or 12/15 on fallback) target decisions must be correct to reach 75%. The candidate also must exceed the incumbent target count and must not increase unsupported false accepts on these same untouched controls. Report every row and control result.",
+  "publication": "Keep all third-party video, extracted stills, and combined private evaluation archives out of the public repository and demo. Publish only credits, times, crop geometry, hashes, code and outcomes.",
+  "identity_exclusions": "Exclude all known transcribed or used training, validation, prior-test and audition identities, including the roster exchanged with the fitting agent and all participants in the three earlier dated evaluation manifests. Assess duplicate imagery separately for anonymous historical inputs.",
+  "performers": [
+    {
+      "player": "UCP1ZfPYU0cjhXXnuxlLVhqQ",
+      "name": "Nate Savage",
+      "primary": "pYXJy5O9j2I",
+      "additional_channels": [
+        "UCq8PM0zc1kTaius8VzVtxhQ"
+      ],
+      "second_source": "LmBG9ba0nNk",
+      "credit": "https://www.guitareo.com/starter-kit/"
+    },
+    {
+      "player": "UCWAuPC_qQWYFvCoM5kkL7Jg",
+      "name": "Erich Andreas",
+      "primary": "CfHgMoACPpM",
+      "second_source": "TbJIEg8d4Sk",
+      "credit": "https://www.yourguitarsage.com/"
+    },
+    {
+      "player": "UCFVUAlYf_jVTSPkd-bpu0CA",
+      "name": "Tomas Michaud",
+      "primary_sources": [
+        "tBvSehiWo7g",
+        "5oj2OKk9zjw",
+        "69u2kXumBlg"
+      ],
+      "second_sources": [
+        "ndzAOvB5uZU",
+        "2x06boOaFv0",
+        "_B352jxE-70"
+      ],
+      "credit": "https://tomasmichaud.com/beginner-guitar/"
+    }
+  ],
+  "backup_recording_rule": "A different official tutorial or song lesson by the same registered instructor may supply a missing ordinary chord or independent reformation. Record the reason in the final nonpixel manifest. Require source identity, labels and fingers to agree. Third-party tutorial reposts and other people on the same channel are ineligible."
+}

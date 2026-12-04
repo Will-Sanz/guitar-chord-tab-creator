@@ -1,0 +1,866 @@
+{
+  "archive_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+  "base_archive": "five-chord-expanded.zip",
+  "counting": "One annotated hold counts once regardless of frame count. Use the within-recording sampler only for the four reviewed video groups; other entries document source coverage. Indices address rows.json inside the pinned archive.",
+  "disjoint_within_recording_triples": 5,
+  "groups": [
+    {
+      "counts": {
+        "Am": 2,
+        "E": 2,
+        "Em": 2
+      },
+      "credit": "Rob Swift",
+      "disjoint_within_recording_triples": 2,
+      "eligible_counts": {
+        "Am": 2,
+        "E": 2,
+        "Em": 2
+      },
+      "evidence": "one_recording",
+      "holds": [
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_E_0",
+          "label": "E",
+          "representative_file": "photos/00053-fretboard.png",
+          "representative_index": 53,
+          "representative_seconds": 196.66666666666666,
+          "row_indices_zero_based": [
+            52,
+            53
+          ],
+          "seconds": [
+            196.33333333333334,
+            196.66666666666666
+          ],
+          "source": "rob_swift"
+        },
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_E_1",
+          "label": "E",
+          "representative_file": "photos/00069-fretboard.png",
+          "representative_index": 69,
+          "representative_seconds": 426.6666666666667,
+          "row_indices_zero_based": [
+            68,
+            69
+          ],
+          "seconds": [
+            426.3333333333333,
+            426.6666666666667
+          ],
+          "source": "rob_swift"
+        },
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_Em_0",
+          "label": "Em",
+          "representative_file": "photos/00059-fretboard.png",
+          "representative_index": 59,
+          "representative_seconds": 337.6666666666667,
+          "row_indices_zero_based": [
+            58,
+            59
+          ],
+          "seconds": [
+            337.3333333333333,
+            337.6666666666667
+          ],
+          "source": "rob_swift"
+        },
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_Em_1",
+          "label": "Em",
+          "representative_file": "photos/00073-fretboard.png",
+          "representative_index": 73,
+          "representative_seconds": 451.6666666666667,
+          "row_indices_zero_based": [
+            72,
+            73
+          ],
+          "seconds": [
+            451.3333333333333,
+            451.6666666666667
+          ],
+          "source": "rob_swift"
+        },
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_Am_0",
+          "label": "Am",
+          "representative_file": "photos/00057-fretboard.png",
+          "representative_index": 57,
+          "representative_seconds": 310.6666666666667,
+          "row_indices_zero_based": [
+            56,
+            57
+          ],
+          "seconds": [
+            310.3333333333333,
+            310.6666666666667
+          ],
+          "source": "rob_swift"
+        },
+        {
+          "camera": "rob_swift",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "swift_Am_1",
+          "label": "Am",
+          "representative_file": "expansion/0003-b.jpg",
+          "representative_index": 672,
+          "representative_seconds": 446.6666666666667,
+          "row_indices_zero_based": [
+            671,
+            672
+          ],
+          "seconds": [
+            446.3333333333333,
+            446.6666666666667
+          ],
+          "source": "rob_swift"
+        }
+      ],
+      "player": "rob_swift",
+      "review": "One recording and fixed close camera. Separate chord changes precede the second grips."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 1
+      },
+      "credit": "Owen, Guitar Mastery Method",
+      "disjoint_within_recording_triples": 1,
+      "eligible_counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 1
+      },
+      "evidence": "one_recording",
+      "holds": [
+        {
+          "camera": "owen_gmm",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "owen_gmm_E_4",
+          "label": "E",
+          "representative_file": "photos/00022-fretboard.png",
+          "representative_index": 22,
+          "representative_seconds": 377.625,
+          "row_indices_zero_based": [
+            21,
+            22,
+            23
+          ],
+          "seconds": [
+            377.125,
+            377.625,
+            377.875
+          ],
+          "source": "https://www.youtube.com/watch?v=7qqA1eGAJok"
+        },
+        {
+          "camera": "owen_gmm",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "owen_gmm_Em_3",
+          "label": "Em",
+          "representative_file": "photos/00019-fretboard.png",
+          "representative_index": 19,
+          "representative_seconds": 334.625,
+          "row_indices_zero_based": [
+            18,
+            19,
+            20
+          ],
+          "seconds": [
+            334.125,
+            334.625,
+            334.875
+          ],
+          "source": "https://www.youtube.com/watch?v=7qqA1eGAJok"
+        },
+        {
+          "camera": "owen_gmm",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "owen_gmm_Am_5",
+          "label": "Am",
+          "representative_file": "photos/00025-fretboard.png",
+          "representative_index": 25,
+          "representative_seconds": 412.625,
+          "row_indices_zero_based": [
+            24,
+            25,
+            26
+          ],
+          "seconds": [
+            412.125,
+            412.625,
+            412.875
+          ],
+          "source": "https://www.youtube.com/watch?v=7qqA1eGAJok"
+        }
+      ],
+      "player": "owen_gmm",
+      "review": "All three positions come from one fixed close-up in one recording."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 2,
+        "Em": 1
+      },
+      "credit": "Andy Guitar",
+      "disjoint_within_recording_triples": 1,
+      "eligible_counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 1
+      },
+      "evidence": "one_recording",
+      "holds": [
+        {
+          "camera": "andy7",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "andy7_0",
+          "label": "E",
+          "representative_file": "photos/00180-fretboard.png",
+          "representative_index": 180,
+          "representative_seconds": 88.8,
+          "row_indices_zero_based": [
+            179,
+            180,
+            181
+          ],
+          "seconds": [
+            88.0,
+            88.8,
+            89.8
+          ],
+          "source": "R_qmvyUDvEc"
+        },
+        {
+          "camera": "andy7",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "reformed-R_qmvyUDvEc-E-35",
+          "label": "E",
+          "representative_file": "expansion/0244-b.jpg",
+          "representative_index": 913,
+          "representative_seconds": 35,
+          "row_indices_zero_based": [
+            912,
+            913,
+            914
+          ],
+          "seconds": [
+            34.8,
+            35,
+            35.2
+          ],
+          "source": "R_qmvyUDvEc"
+        },
+        {
+          "camera": "andy7",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "andy7_4",
+          "label": "Em",
+          "representative_file": "photos/00192-fretboard.png",
+          "representative_index": 192,
+          "representative_seconds": 480.8,
+          "row_indices_zero_based": [
+            191,
+            192,
+            193
+          ],
+          "seconds": [
+            480.0,
+            480.8,
+            481.8
+          ],
+          "source": "R_qmvyUDvEc"
+        },
+        {
+          "camera": "andy7",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "andy7_5",
+          "label": "Am",
+          "representative_file": "photos/00195-fretboard.png",
+          "representative_index": 195,
+          "representative_seconds": 510.8,
+          "row_indices_zero_based": [
+            194,
+            195,
+            196
+          ],
+          "seconds": [
+            510.0,
+            510.8,
+            511.8
+          ],
+          "source": "R_qmvyUDvEc"
+        }
+      ],
+      "player": "UC9cvVvlvr-qBssphm1EdYGQ",
+      "review": "One teaching video and close-up; the extra E at 35 s additionally shows an instructor inset and is omitted from matched sampling."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 2,
+        "Em": 2
+      },
+      "credit": "Jacob Lamb",
+      "disjoint_within_recording_triples": 1,
+      "eligible_counts": {
+        "Am": 1,
+        "E": 2,
+        "Em": 2
+      },
+      "evidence": "one_recording",
+      "holds": [
+        {
+          "camera": "jacob",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "jacob_1",
+          "label": "E",
+          "representative_file": "photos/00204-fretboard.png",
+          "representative_index": 204,
+          "representative_seconds": 145.8,
+          "row_indices_zero_based": [
+            203,
+            204,
+            205
+          ],
+          "seconds": [
+            145.0,
+            145.8,
+            146.8
+          ],
+          "source": "iHEVEaVobXg"
+        },
+        {
+          "camera": "jacob",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "reformed-iHEVEaVobXg-E-163",
+          "label": "E",
+          "representative_file": "expansion/0262-b.jpg",
+          "representative_index": 931,
+          "representative_seconds": 163,
+          "row_indices_zero_based": [
+            930,
+            931,
+            932
+          ],
+          "seconds": [
+            162.8,
+            163,
+            163.2
+          ],
+          "source": "iHEVEaVobXg"
+        },
+        {
+          "camera": "jacob",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "jacob_0",
+          "label": "Em",
+          "representative_file": "photos/00201-fretboard.png",
+          "representative_index": 201,
+          "representative_seconds": 120.8,
+          "row_indices_zero_based": [
+            200,
+            201,
+            202
+          ],
+          "seconds": [
+            120.0,
+            120.8,
+            121.8
+          ],
+          "source": "iHEVEaVobXg"
+        },
+        {
+          "camera": "jacob",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "reformed-iHEVEaVobXg-Em-159",
+          "label": "Em",
+          "representative_file": "expansion/0259-b.jpg",
+          "representative_index": 928,
+          "representative_seconds": 159,
+          "row_indices_zero_based": [
+            927,
+            928,
+            929
+          ],
+          "seconds": [
+            158.8,
+            159,
+            159.2
+          ],
+          "source": "iHEVEaVobXg"
+        },
+        {
+          "camera": "jacob",
+          "eligible_for_within_recording_sampler": true,
+          "hold": "jacob_3",
+          "label": "Am",
+          "representative_file": "photos/00210-fretboard.png",
+          "representative_index": 210,
+          "representative_seconds": 295.8,
+          "row_indices_zero_based": [
+            209,
+            210,
+            211
+          ],
+          "seconds": [
+            295.0,
+            295.8,
+            296.8
+          ],
+          "source": "iHEVEaVobXg"
+        }
+      ],
+      "player": "UCnUY8fpcfUduR-x34hQf8Hw",
+      "review": "One fixed close-up inset. E at 145 s, Em at 159 s and E at 163 s show distinct re-formations."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 1
+      },
+      "credit": "Justin Sandercoe",
+      "disjoint_within_recording_triples": 0,
+      "eligible_counts": {},
+      "evidence": "separate_lessons",
+      "holds": [
+        {
+          "camera": "justin_sandercoe",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "justin_sandercoe_E_12",
+          "label": "E",
+          "representative_file": "photos/00034-fretboard.png",
+          "representative_index": 34,
+          "representative_seconds": 180.625,
+          "row_indices_zero_based": [
+            33,
+            34,
+            35
+          ],
+          "seconds": [
+            180.125,
+            180.625,
+            180.875
+          ],
+          "source": "https://www.youtube.com/watch?v=8H393ryDkuY"
+        },
+        {
+          "camera": "justin_sandercoe",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "justin_sandercoe_Em_13",
+          "label": "Em",
+          "representative_file": "photos/00040-fretboard.png",
+          "representative_index": 40,
+          "representative_seconds": 75.625,
+          "row_indices_zero_based": [
+            39,
+            40,
+            41
+          ],
+          "seconds": [
+            75.125,
+            75.625,
+            75.875
+          ],
+          "source": "https://www.youtube.com/watch?v=Hfm4-yOI6oA"
+        },
+        {
+          "camera": "justin_sandercoe",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "justin_sandercoe_Am_14",
+          "label": "Am",
+          "representative_file": "photos/00046-fretboard.png",
+          "representative_index": 46,
+          "representative_seconds": 100.625,
+          "row_indices_zero_based": [
+            45,
+            46,
+            47
+          ],
+          "seconds": [
+            100.125,
+            100.625,
+            100.875
+          ],
+          "source": "https://www.youtube.com/watch?v=kV_EABwevy4"
+        }
+      ],
+      "player": "justin_sandercoe",
+      "review": "The shirt, guitar, background and framing appear similar in three different single-chord recordings. A shared recording session cannot be established."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 1
+      },
+      "credit": "Alexander Mikhalenko, credited photographic series",
+      "disjoint_within_recording_triples": 0,
+      "eligible_counts": {},
+      "evidence": "photo_series",
+      "holds": [
+        {
+          "camera": "Alexander Mikhalenko",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "commons-Mikhalenko-E.jpg",
+          "label": "E",
+          "representative_file": "expansion/0919-b.jpg",
+          "representative_index": 1447,
+          "row_indices_zero_based": [
+            1447
+          ],
+          "source": "https://commons.wikimedia.org/wiki/File:Accord_E_photo.jpg"
+        },
+        {
+          "camera": "Alexander Mikhalenko",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "commons-Mikhalenko-Em.jpg",
+          "label": "Em",
+          "representative_file": "expansion/0920-b.jpg",
+          "representative_index": 1448,
+          "row_indices_zero_based": [
+            1448
+          ],
+          "source": "https://commons.wikimedia.org/wiki/File:Accord_Em_photo.jpg"
+        },
+        {
+          "camera": "Alexander Mikhalenko",
+          "eligible_for_within_recording_sampler": false,
+          "hold": "commons-Mikhalenko-Am.jpg",
+          "label": "Am",
+          "representative_file": "expansion/0915-b.jpg",
+          "representative_index": 1443,
+          "row_indices_zero_based": [
+            1443
+          ],
+          "source": "https://commons.wikimedia.org/wiki/File:Accord_Am_photo.jpg"
+        }
+      ],
+      "player": "Alexander Mikhalenko Commons",
+      "review": "One guitar and similar framing/background. Author credit and the depicted person's identity are separate. One shot per chord."
+    },
+    {
+      "counts": {
+        "Am": 1,
+        "E": 1,
+        "Em": 2
+      },
+      "credit": "Keck photographic archive",
+      "disjoint_within_recording_triples": 0,
+      "eligible_counts": {},
+      "evidence": "unidentified_photo_collection",
+      "holds": [
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "keck/data/images/training/E/E-129.jpg",
+          "label": "E",
+          "representative_file": "expansion/0405-h.jpg",
+          "representative_index": 1053,
+          "row_indices_zero_based": [
+            1053
+          ],
+          "source": "data/images/training/E/E-129.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "keck/data/images/training/Em/Em-133.jpg",
+          "label": "Em",
+          "representative_file": "expansion/0406-h.jpg",
+          "representative_index": 1054,
+          "row_indices_zero_based": [
+            1054
+          ],
+          "source": "data/images/training/Em/Em-133.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "keck/data/images/training/Em/Em-291.jpg",
+          "label": "Em",
+          "representative_file": "expansion/0407-h.jpg",
+          "representative_index": 1055,
+          "row_indices_zero_based": [
+            1055
+          ],
+          "source": "data/images/training/Em/Em-291.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "keck/data/images/training/Am/Am-165.jpg",
+          "label": "Am",
+          "representative_file": "expansion/0400-h.jpg",
+          "representative_index": 1048,
+          "row_indices_zero_based": [
+            1048
+          ],
+          "source": "data/images/training/Am/Am-165.jpg"
+        }
+      ],
+      "player": "Keck training collection",
+      "review": "The blue-tinted subset looks similar. Subject identity and separate re-formations were not released."
+    },
+    {
+      "counts": {
+        "Am": 3,
+        "E": 13,
+        "Em": 2
+      },
+      "credit": "dduka photographic archive",
+      "disjoint_within_recording_triples": 0,
+      "eligible_counts": {},
+      "evidence": "unidentified_photo_collection",
+      "holds": [
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E105_jpg",
+          "label": "E",
+          "representative_file": "photos/00434-hand.png",
+          "representative_index": 434,
+          "row_indices_zero_based": [
+            434
+          ],
+          "source": "train/E/E105_jpg.rf.5e502d11ea7fd7cc26ada4c77558ef72.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E106_jpg",
+          "label": "E",
+          "representative_file": "photos/00429-hand.png",
+          "representative_index": 429,
+          "row_indices_zero_based": [
+            429
+          ],
+          "source": "train/E/E106_jpg.rf.58a135cee86438c3fb273259c24a8d72.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E10_jpg",
+          "label": "E",
+          "representative_file": "expansion/0395-h.jpg",
+          "representative_index": 1043,
+          "row_indices_zero_based": [
+            1043
+          ],
+          "source": "train/E/E10_jpg.rf.fceaa08362721044299b0089cc5435cd.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E113_jpg",
+          "label": "E",
+          "representative_file": "photos/00432-hand.png",
+          "representative_index": 432,
+          "row_indices_zero_based": [
+            432
+          ],
+          "source": "train/E/E113_jpg.rf.56979487f60a93ee74a41b82ad464695.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E117_jpg",
+          "label": "E",
+          "representative_file": "expansion/0396-h.jpg",
+          "representative_index": 1044,
+          "row_indices_zero_based": [
+            1044
+          ],
+          "source": "train/E/E117_jpg.rf.d638cd7cb69401bdba4a883c721f4604.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E126_jpg",
+          "label": "E",
+          "representative_file": "photos/00437-hand.png",
+          "representative_index": 437,
+          "row_indices_zero_based": [
+            437
+          ],
+          "source": "train/E/E126_jpg.rf.2cf97788c8e5fc09ab196eac24e5ed34.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E127_jpg",
+          "label": "E",
+          "representative_file": "photos/00431-hand.png",
+          "representative_index": 431,
+          "row_indices_zero_based": [
+            431
+          ],
+          "source": "train/E/E127_jpg.rf.39d99fbc9ca8efece8169b349f3a6c56.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E129_jpg",
+          "label": "E",
+          "representative_file": "photos/00430-hand.png",
+          "representative_index": 430,
+          "row_indices_zero_based": [
+            430
+          ],
+          "source": "train/E/E129_jpg.rf.1fe5e1bb417196353bf3351c39cddeb4.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E132_jpg",
+          "label": "E",
+          "representative_file": "photos/00435-hand.png",
+          "representative_index": 435,
+          "row_indices_zero_based": [
+            435
+          ],
+          "source": "train/E/E132_jpg.rf.79ed4a709f7504cb31e40a02b4c0d88d.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E133_jpg",
+          "label": "E",
+          "representative_file": "photos/00436-hand.png",
+          "representative_index": 436,
+          "row_indices_zero_based": [
+            436
+          ],
+          "source": "train/E/E133_jpg.rf.ca7704562d5aa9cd3a31aac1e8360db0.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E134_jpg",
+          "label": "E",
+          "representative_file": "photos/00433-hand.png",
+          "representative_index": 433,
+          "row_indices_zero_based": [
+            433
+          ],
+          "source": "train/E/E134_jpg.rf.e2956ffca530bf2be1d651d5c3f3701e.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E135_jpg",
+          "label": "E",
+          "representative_file": "photos/00438-hand.png",
+          "representative_index": 438,
+          "row_indices_zero_based": [
+            438
+          ],
+          "source": "train/E/E135_jpg.rf.2c42a5e3f83dadd3b717a8edfaa06c9a.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/E136_jpg",
+          "label": "E",
+          "representative_file": "expansion/0397-h.jpg",
+          "representative_index": 1045,
+          "row_indices_zero_based": [
+            1045
+          ],
+          "source": "train/E/E136_jpg.rf.64665ac0b8eeb01c5b6c1ea366dbe0c7.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/Em_g211_jpg",
+          "label": "Em",
+          "representative_file": "photos/00440-hand.png",
+          "representative_index": 440,
+          "row_indices_zero_based": [
+            440
+          ],
+          "source": "train/Em/Em_g211_jpg.rf.fa6e8ae91e32d8e60135e4150c86246d.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/Em_g243_jpg",
+          "label": "Em",
+          "representative_file": "photos/00439-hand.png",
+          "representative_index": 439,
+          "row_indices_zero_based": [
+            439
+          ],
+          "source": "train/Em/Em_g243_jpg.rf.2f4a4c1d6429a4c7651e5535c9ed99c8.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/Am_g137_jpg",
+          "label": "Am",
+          "representative_file": "expansion/0389-h.jpg",
+          "representative_index": 1037,
+          "row_indices_zero_based": [
+            1037
+          ],
+          "source": "train/Am/Am_g137_jpg.rf.cd296d985cc94dbe6cd915ca2a8c1741.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/Am_g215_jpg",
+          "label": "Am",
+          "representative_file": "expansion/0388-h.jpg",
+          "representative_index": 1036,
+          "row_indices_zero_based": [
+            1036
+          ],
+          "source": "train/Am/Am_g215_jpg.rf.729f3d166053e1a4cfcb74142a1601c0.jpg"
+        },
+        {
+          "camera": null,
+          "eligible_for_within_recording_sampler": false,
+          "hold": "dduka/Am_g240_jpg",
+          "label": "Am",
+          "representative_file": "expansion/0390-h.jpg",
+          "representative_index": 1038,
+          "row_indices_zero_based": [
+            1038
+          ],
+          "source": "train/Am/Am_g240_jpg.rf.ceb71327e2019897793500778aa41eeb.jpg"
+        }
+      ],
+      "player": "dduka guitar-chords",
+      "review": "Aggregate with mixed camera angles and people. The available labels establish no performer-matched triple."
+    }
+  ],
+  "label_order": [
+    "E",
+    "Em",
+    "Am"
+  ],
+  "omit_from_same_camera_sampling": [
+    {
+      "hold": "reformed-R_qmvyUDvEc-E-35",
+      "source": "R_qmvyUDvEc"
+    }
+  ],
+  "source_mapping": {
+    "rob_swift": "https://www.youtube.com/watch?v=lmWfHQpDKo0"
+  }
+}

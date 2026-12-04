@@ -1,0 +1,93 @@
+{
+  "identity": {
+    "data_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+    "code_sha256": "7dded6febf862e8632a54739d936bb99271cf43de2f95dc5cf408e71cb928eb6",
+    "parent_code_sha256": "b474aa2f617296cafb5bedf655a58ad1d616aa8a1ffafb8f3239ec98045e7f97",
+    "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+    "labels": [
+      "C",
+      "D",
+      "E",
+      "Em",
+      "G",
+      "unknown"
+    ],
+    "cutoff": 0.4,
+    "epochs": 14,
+    "steps": 43,
+    "batch": 32,
+    "seed": 781
+  },
+  "hardware": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "started_utc": "2026-12-04T05:01:26.514808+00:00"
+  },
+  "input_counts": {
+    "all_rows": 1485,
+    "paired_training_rows": 1371,
+    "unmatched_training_rows": 0,
+    "validation_rows": 114,
+    "unmatched_validation_rows": 0,
+    "groups": {
+      "train": 20,
+      "validation": 3
+    },
+    "paired_training_per_chord": {
+      "C": 264,
+      "D": 220,
+      "G": 263,
+      "Em": 143,
+      "E": 77,
+      "unknown": 404
+    },
+    "validation_players": [
+      "Elenaf Commons",
+      "UCXXQ3tERFmoYgybIvI-cU_g",
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw"
+    ]
+  },
+  "arms": {
+    "expanded-fretboard-standard": [
+      "standard",
+      1.0,
+      1.0,
+      false,
+      false
+    ],
+    "expanded-fretboard-centered": [
+      "center",
+      1.0,
+      1.0,
+      false,
+      false
+    ],
+    "expanded-fretboard-hard-shapes": [
+      "center",
+      2.0,
+      1.25,
+      false,
+      false
+    ],
+    "expanded-fretboard-named-negatives": [
+      "center",
+      2.0,
+      1.25,
+      true,
+      false
+    ],
+    "expanded-fretboard-mirrored": [
+      "center",
+      2.0,
+      1.25,
+      true,
+      true
+    ]
+  },
+  "selection": "Maximize macro recall minus 0.30 times the unsupported false-accept rate, then prefer higher recall, fewer false accepts and lower NLL.",
+  "heldout_test_loaded": false
+}

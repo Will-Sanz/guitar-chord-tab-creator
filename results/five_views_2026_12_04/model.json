@@ -1,0 +1,29 @@
+{
+  "file": "five-chords-f3bb98160b.onnx",
+  "onnx_sha256": "f3bb98160b15cbfe62825a46e327ea56e1169510d44955423a56f5634b54a7c3",
+  "checkpoint_sha256": "ed4fe75dfae6797d7d95eef1cdf333acc14e5eed4220a98ebf98fa52a9d1e55c",
+  "name": "Five open chords / MobileNetV2",
+  "profile": "five_chords",
+  "labels": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G",
+    "unknown"
+  ],
+  "cutoff": 0.4,
+  "opset": 17,
+  "input": "input",
+  "input_layout": "NCHW, ImageNet-normalized RGB, 224 square",
+  "crop": "fretboard",
+  "normalization": "center",
+  "outputs": [
+    "logits",
+    "probabilities"
+  ],
+  "explicit_other_supervision": true,
+  "verification_frames": 171,
+  "validation_hold_decisions_matched": 49,
+  "maximum_probability_difference": 4.088878631591797e-05
+}

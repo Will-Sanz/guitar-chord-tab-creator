@@ -1,0 +1,473 @@
+{
+  "distinct_reference_crops": 7750,
+  "source_photos": 31,
+  "numerical_candidates": [],
+  "exact_matches": [],
+  "strongest_geometric_neighbors": [
+    {
+      "hold": "commons-Elenaf-C.jpg",
+      "view": "original",
+      "orientation": "reflected",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "269",
+        "269"
+      ],
+      "p": 22,
+      "d": 16,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-D.jpg",
+      "view": "fretboard",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "video_player_1",
+        "6",
+        "video_6_hold_8",
+        "images/00259.png"
+      ],
+      "p": 26,
+      "d": 15,
+      "inliers": 16,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-Em.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "keck_unresolved",
+        "keck",
+        "keck_129",
+        "keck_129_v0"
+      ],
+      "p": 24,
+      "d": 16,
+      "inliers": 10,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-E.jpg",
+      "view": "hand",
+      "orientation": "reflected",
+      "reference": [
+        "five_train_dev",
+        "Nathan Smallcalder collection",
+        "data/g_chord/d4e09ab38cfdd6ce.jpg",
+        "smallcalder/g_chord/d4e09ab38cfdd6ce",
+        "photos/00684-hand.png"
+      ],
+      "p": 22,
+      "d": 23,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-Am.jpg",
+      "view": "fretboard",
+      "orientation": "reflected",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_16_hold_7",
+        "video_16_frame_221"
+      ],
+      "p": 22,
+      "d": 16,
+      "inliers": 11,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-A.jpg",
+      "view": "fretboard",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "video_player_2",
+        "9",
+        "video_9_hold_9",
+        "images/00343.png"
+      ],
+      "p": 26,
+      "d": 16,
+      "inliers": 8,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-Dm.jpg",
+      "view": "fretboard",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "dduka guitar-chords",
+        "train/Bm/Bm_g140_jpg.rf.87121f4df1a03a6c5e08d0902cc10c6a.jpg",
+        "Bm_g140_jpg",
+        "images/02578.png"
+      ],
+      "p": 24,
+      "d": 17,
+      "inliers": 11,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Elenaf-F.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/C/C_train_105.jpg",
+        "C_train_105",
+        "images/01536.png"
+      ],
+      "p": 26,
+      "d": 20,
+      "inliers": 5,
+      "area": 0.002
+    },
+    {
+      "hold": "commons-Elenaf-G.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/G/G105_jpg.rf.ef5b21595a4c0f83ba9ba70c9bc83721.jpg",
+        "G105_jpg",
+        "images/02368.png"
+      ],
+      "p": 20,
+      "d": 21,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-A.jpg",
+      "view": "hand",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Anand training collection",
+        "training_data/train/G/G128_jpg.rf.2c2e406737e5a801bd07a75fa79fc34e.jpg",
+        "G128_jpg",
+        "images/02410.png"
+      ],
+      "p": 20,
+      "d": 14,
+      "inliers": 6,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-Am.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "frame_0440.jpg",
+        "broad_hf_287"
+      ],
+      "p": 22,
+      "d": 21,
+      "inliers": 6,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-C.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_15_hold_10",
+        "video_15_frame_652"
+      ],
+      "p": 20,
+      "d": 23,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-D.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "video_player_2",
+        "11",
+        "video_11_hold_1",
+        "images/00390.png"
+      ],
+      "p": 20,
+      "d": 20,
+      "inliers": 7,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-Dm.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "frame_2024-07-17 03:18:26.118653_2570.jpg",
+        "broad_hf_155"
+      ],
+      "p": 16,
+      "d": 22,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-E.jpg",
+      "view": "original",
+      "orientation": "reflected",
+      "reference": [
+        "five_train_dev",
+        "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "T3U71ds0Qp4",
+        "jared14_7",
+        "photos/00259-hand.png"
+      ],
+      "p": 26,
+      "d": 16,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-Em.jpg",
+      "view": "fretboard",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_20_hold_6",
+        "video_20_frame_533"
+      ],
+      "p": 26,
+      "d": 16,
+      "inliers": 7,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-F.jpg",
+      "view": "fretboard",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_21_hold_11",
+        "video_21_frame_795"
+      ],
+      "p": 24,
+      "d": 15,
+      "inliers": 7,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Mikhalenko-G.jpg",
+      "view": "hand",
+      "orientation": "reflected",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_16_hold_0",
+        "video_16_frame_6"
+      ],
+      "p": 26,
+      "d": 15,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-A.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "hf_D14_jpg",
+        "hf_19_v0"
+      ],
+      "p": 22,
+      "d": 20,
+      "inliers": 8,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-C.jpg",
+      "view": "original",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "tom_godfrey",
+        "h-Riif23Q1M",
+        "tom_godfrey_G05",
+        "images/00584.png"
+      ],
+      "p": 26,
+      "d": 13,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-D.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "nutrition",
+        "nutrition",
+        "nutrition_Am",
+        "images/01369.png"
+      ],
+      "p": 20,
+      "d": 25,
+      "inliers": 8,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-E.jpg",
+      "view": "fretboard",
+      "orientation": "reflected",
+      "reference": [
+        "older_ta",
+        "hf_unresolved",
+        "huggingface",
+        "frame_0455.jpg",
+        "broad_hf_298"
+      ],
+      "p": 22,
+      "d": 19,
+      "inliers": 7,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-F.jpg",
+      "view": "original",
+      "orientation": "normal",
+      "reference": [
+        "old_60",
+        "UCHXRI5tkKvRuHIEBIJujmvA",
+        "krGxqkMuJnE",
+        "h028",
+        "51149113bd6bb6435022da64fd2186ed14a04315e5bbe2ce84a8b834ec7e1016"
+      ],
+      "p": 26,
+      "d": 17,
+      "inliers": 11,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-DracoRoboter-G.jpg",
+      "view": "original",
+      "orientation": "reflected",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_15_hold_3",
+        "video_15_frame_252"
+      ],
+      "p": 22,
+      "d": 18,
+      "inliers": 8,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Chord series-A.jpg",
+      "view": "fretboard",
+      "orientation": "normal",
+      "reference": [
+        "older_smallcalder",
+        "unresolved_public_person",
+        "kaggle_nathan_v1",
+        "837",
+        "837"
+      ],
+      "p": 22,
+      "d": 20,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Chord series-Am.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "keck_unresolved",
+        "keck",
+        "keck_125",
+        "keck_125_v0"
+      ],
+      "p": 24,
+      "d": 17,
+      "inliers": 5,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Chord series-C.jpg",
+      "view": "hand",
+      "orientation": "normal",
+      "reference": [
+        "older_ta",
+        "video_player_3",
+        "albert_video",
+        "video_21_hold_8",
+        "video_21_frame_548"
+      ],
+      "p": 18,
+      "d": 20,
+      "inliers": 10,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Chord series-D.jpg",
+      "view": "fretboard",
+      "orientation": "normal",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "fitchett",
+        "fitchett",
+        "fitchett_F",
+        "images/01335.png"
+      ],
+      "p": 24,
+      "d": 20,
+      "inliers": 6,
+      "area": 0.0
+    },
+    {
+      "hold": "commons-Chord series-F.jpg",
+      "view": "hand",
+      "orientation": "reflected",
+      "reference": [
+        "ten_legacy_train_dev_and_history",
+        "Albert Nikon",
+        "Albert/2/image177.jpg",
+        "nikon-2-177",
+        "images/01486.png"
+      ],
+      "p": 24,
+      "d": 20,
+      "inliers": 6,
+      "area": 0.001
+    }
+  ],
+  "method": "Each original Commons photo plus both registered crop views, normally oriented and reflected. Against all archived source images check padding-stripped DCT/gradient hashes and use ORB+affine RANSAC on each strict hash hit and the 30 nearest combined hashes. Strong geometry needs 10 inliers, 45% consensus and coverage of 6% of both fields."
+}

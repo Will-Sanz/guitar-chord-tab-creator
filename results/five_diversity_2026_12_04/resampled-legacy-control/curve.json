@@ -1,0 +1,82 @@
+[
+  {
+    "epoch": 1,
+    "training_loss": 2.3482125174431574,
+    "validation_correct": 16,
+    "validation_total": 31,
+    "macro_recall": 0.5142857142857143,
+    "nll": 4.920612525566614,
+    "other_false_accepts": 12,
+    "other_total": 18
+  },
+  {
+    "epoch": 2,
+    "training_loss": 1.7605411580630712,
+    "validation_correct": 15,
+    "validation_total": 31,
+    "macro_recall": 0.47428571428571437,
+    "nll": 4.7789923657193825,
+    "other_false_accepts": 10,
+    "other_total": 18
+  },
+  {
+    "epoch": 3,
+    "training_loss": 2.100628273827689,
+    "validation_correct": 13,
+    "validation_total": 31,
+    "macro_recall": 0.42428571428571427,
+    "nll": 5.107863129966827,
+    "other_false_accepts": 13,
+    "other_total": 18
+  },
+  {
+    "epoch": 4,
+    "training_loss": 0.9258886518932524,
+    "validation_correct": 14,
+    "validation_total": 31,
+    "macro_recall": 0.4576190476190476,
+    "nll": 4.674867377737849,
+    "other_false_accepts": 14,
+    "other_total": 18
+  },
+  {
+    "epoch": 5,
+    "training_loss": 0.7256630297218051,
+    "validation_correct": 12,
+    "validation_total": 31,
+    "macro_recall": 0.3926190476190476,
+    "nll": 4.425140131669923,
+    "other_false_accepts": 13,
+    "other_total": 18
+  },
+  {
+    "epoch": 6,
+    "training_loss": 0.6561260187909717,
+    "validation_correct": 11,
+    "validation_total": 31,
+    "macro_recall": 0.35928571428571426,
+    "nll": 4.178404683584461,
+    "other_false_accepts": 11,
+    "other_total": 18
+  },
+  {
+    "epoch": 7,
+    "training_loss": 0.5779465600138619,
+    "validation_correct": 13,
+    "validation_total": 31,
+    "macro_recall": 0.42428571428571427,
+    "nll": 3.915371083250113,
+    "other_false_accepts": 12,
+    "other_total": 18
+  },
+  {
+    "epoch": 8,
+    "training_loss": 0.5236866786366418,
+    "validation_correct": 11,
+    "validation_total": 31,
+    "macro_recall": 0.3557142857142857,
+    "nll": 3.732455832181442,
+    "other_false_accepts": 12,
+    "other_total": 18
+  }
+]

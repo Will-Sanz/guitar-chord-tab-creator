@@ -1,0 +1,63 @@
+{
+  "selection_stage": "The public lesson titles, chapter markers, author credits, and eight single-chord IDs were identified first. This source rule is frozen before retrieving the new lesson media, selecting actual frames, or accessing model predictions.",
+  "targets": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "controls": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "reserve_in_priority_order": [
+    "Neil Allison (Guitar Mojo)",
+    "Carl Brown (GuitarLessons365)",
+    "Pascal (Instinct Guitare)"
+  ],
+  "conditions": "Exactly the three identified players, one A/Am/Dm control each. Use two target formations per player and chord only if all fifteen second holds can be verified as visibly released/reformed or separate takes. Otherwise test the first balanced fifteen and report verified seconds separately, outside the primary score. Repeated strums, new camera angles or additional frames of one held chord are not independent performances. Do not substitute a player after opening pixels. A missing first target or control is reported before scoring.",
+  "sampling": "For each ordinary uncapoed chord choose an early stable, fully formed example visible after the instructor identifies or teaches it. Use fixed tight hand and wider fretboard rectangles for each camera setup, chosen without predictions. Five frames spaced 0.1 s inside each hold. Keep printed notes, diagrams, captions, and text outside both crops.",
+  "scoring": "Score one preselected checkpoint and the existing nine-chord website once only after the input manifest and decoded-frame hashes are frozen. At least 23/30 (or 12/15 on fallback) target decisions must be correct to reach 75%. The candidate also must exceed the incumbent target count and must not increase unsupported false accepts on these same untouched controls. Report every row and control result.",
+  "publication": "Keep all third-party video, extracted stills, and combined private evaluation archives out of the public repository and demo. Publish only credits, times, crop geometry, hashes, code and outcomes.",
+  "identity_exclusions": "All four previous evaluation cohorts, the current expanded fit/development roster, every earlier named pilot including Good Guitarist, and the proposed Matney/Niemuth training addition. The three IDs are reserved to this test. Some legacy photographic series have anonymous subjects.",
+  "performers": [
+    {
+      "player": "UCcRe9oGSu-Sjbj0lIBgOp8g",
+      "name": "Neil Allison",
+      "credit": "https://nagm.co.uk/?page_id=164",
+      "primary_by_chord": {
+        "C": "FuoAcmfRi2E",
+        "D": "JjtNHrdY3Jw",
+        "E": "XIG9hGzrcQU",
+        "Em": "PyR2zl0wXHs",
+        "G": "LGaU4rVm_FY",
+        "A": "6JYOAewEMDo",
+        "Am": "v_0_H7mqszE",
+        "Dm": "C82L97DprrU"
+      }
+    },
+    {
+      "player": "UCvnfBBzEizi1T5unOXNCxdQ",
+      "name": "Carl Brown",
+      "credit": "https://guitarlessons365.com/author/carl-brown/",
+      "primary_sources": [
+        "L0h3wh2Yc2k",
+        "KpCI369MJnU",
+        "uoS84n-tkS8"
+      ]
+    },
+    {
+      "player": "UCm7aLHKeFtueIENAI5Mpf7A",
+      "name": "Pascal",
+      "credit": "https://www.instinctguitare.com/a-propos/",
+      "primary": "3XPkaqA34d0",
+      "second_source": "B9OXUaYGbio",
+      "official_chord_chart": "https://www.instinctguitare.com/wp-content/uploads/2013/02/Les_8_principaux_accords_a_la_guitare_-_www.instinctguitare.com_.pdf"
+    }
+  ],
+  "backup_recording_rule": "A different official tutorial or song lesson by the same registered instructor may supply a missing ordinary chord or independent reformation. Record the reason in the final nonpixel manifest. Require source identity, labels and fingers to agree. Third-party tutorial reposts and other people on the same channel are ineligible.",
+  "registered_utc": "2026-12-04T05:09:15.244231+00:00",
+  "overlap": "Compare both crop views and their reflections against both prior five-chord confirmation archives, the earlier 60- and 30-hold tests, the original and expanded fit/development packages, and available private historical fields as in the previous overlap audit. Review visually any possible near duplicates and compare full named identity/source rosters."
+}

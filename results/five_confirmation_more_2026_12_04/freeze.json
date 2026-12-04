@@ -1,0 +1,74 @@
+{
+  "archive": "scratch/five_confirmation_more/five-chord-confirmation.zip",
+  "archive_sha256": "7a2da393da85fd60084957fd60b9a7bb7c7d7b34fd79a205a9f2327c60a29d93",
+  "bytes": 19906931,
+  "design_sha256": "8dcfba42817ca58a1aa79ed15e22e01dc9038c361650282158eafdda870633e4",
+  "manifest_sha256": "9b41f83e8891520289855561b5b26624d9fdd5bf23a830287408066ba9992116",
+  "rows_sha256": "070670983543847ff46fc965255d773dc840bc9c533d159020b002875e660647",
+  "target_classes": [
+    "C",
+    "D",
+    "E",
+    "Em",
+    "G"
+  ],
+  "control_classes": [
+    "A",
+    "Am",
+    "Dm"
+  ],
+  "primary_target_holds": 30,
+  "control_holds": 9,
+  "holds": 39,
+  "frames": 195,
+  "matched_crops": 390,
+  "source_recordings": 11,
+  "players": 3,
+  "primary_by_chord": {
+    "G": 6,
+    "C": 6,
+    "D": 6,
+    "E": 6,
+    "Em": 6
+  },
+  "controls_by_chord": {
+    "A": 3,
+    "Am": 3,
+    "Dm": 3
+  },
+  "holds_by_performer": {
+    "Nate Savage": {
+      "primary": 10,
+      "control": 3
+    },
+    "Erich Andreas": {
+      "primary": 10,
+      "control": 3
+    },
+    "Tomas Michaud": {
+      "primary": 10,
+      "control": 3
+    }
+  },
+  "frozen_utc": "2026-12-04T04:56:07.397194+00:00",
+  "overlap_sha256": "0eecb894036c484e8b98d8c3ad660afd7c0a1d16092b0b58e26b72b84284d763",
+  "overlap_reference_distinct_images": 9355,
+  "expanded_training_archive_sha256": "9a5218b352616407a50bd67f08835fe65b22abb5ef2d6499beab66c74fa74a31",
+  "expanded_training_inputs_receipt_sha256": "80149d9f267afc6b9fa981f758a93b4b5a36ba8748dc00f5dd36b0a719000960",
+  "prior_test_manifest_sha256": {
+    "award_test_2026_12_03": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+    "award_confirmation_2026_12_03": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+    "five_confirmation_2026_12_04": "c513502a415dde1bac69e25d02c784b85ee831740b7f7b38bb03ea6d16b2e46b"
+  },
+  "exact_matches": 0,
+  "global_hash_candidate_pairs": 0,
+  "strong_affine_matches": 0,
+  "technical_review": "All 195 chronological entries match the registered player, lesson, known chord, five-time window and held-out split. Verified every encoded and decoded RGB digest in both 224×224 views. The archive contains no audio or full footage.",
+  "visual_review": "Inspected start, center, and end frames in both views of all 39 holds, comparing printed diagrams or instructor-spoken labels against the actual fingers. Reviewed nearest historical input pairs. The camera crop excludes diagrams, lesson captions and promotional text. The source lessons are distinct for all pairs except Tomas Michaud’s E chord; he fully takes off his hand at 47.0 s and forms E major again before the second hold at 57.35 s.",
+  "release_scoring": "No chord model predictions were accessed before this freeze. The 30 balanced held-out targets require at least 23 correct for 75%. Compare on the same footage with the nine-chord website. Require more correct targets and no additional supported-chord guesses on the nine unsupported controls.",
+  "limitations": "Three identifiable teachers play ordinary open chords in edited, fixed-camera lessons. Known people, channels, and recordings are disjoint from prior evaluation and the final training roster. Some historical photo participants have no known identity. Third-party source footage and derived crops are private research assets.",
+  "reproduction": {
+    "prepare": "python colab/prepare_five_confirmation.py results/five_confirmation_more_2026_12_04 scratch/five_confirmation_more scratch/five_confirmation_more/five-chord-confirmation.zip",
+    "overlap": "python results/five_confirmation_more_2026_12_04/overlap_audit.py --expanded-training scratch/five_expanded/five-chord-expanded.zip"
+  }
+}

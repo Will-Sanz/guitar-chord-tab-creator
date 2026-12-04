@@ -2,9 +2,11 @@
 
 ## December demo and final project
 
-Play a recorded chord, make a guess and inspect each frame the model saw. The upload workspace runs the model in the browser and exports an editable six-string chord sheet. [Play the demo](https://guitar-chord-tab-creator.vercel.app/) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge) · [Read the study](https://guitar-chord-tab-creator.vercel.app/research.html)
+Choose a chord, watch its fingering animate and inspect the input to the timestamped prediction. The upload workspace runs the model in the browser and exports an editable six-string chord sheet. The audience challenge comes last. [Open the live studio](https://guitar-chord-tab-creator.vercel.app/) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge)
 
-All nine final-stage fits kept MobileNetV2 and used hosted Google Colab T4 GPUs. On 60 performances from three new guitarists, the first ten-chord candidate recognized **15/60**, and the website recognized **18/60**. A final classifier trained on 2,582 images matched the website at **12/30 (40%)** on three further guitarists. The 75% targets were 45/60 and 23/30. The demo serves the nine-chord website model. [Executed final Colab notebook](https://colab.research.google.com/drive/134KP090bgo3cD4gVhF9btAXZoNKoP5lk) · [60-hold test](results/award_test_2026_12_03/) · [30-hold confirmation](results/award_confirmation_2026_12_03/) · [Report, slides, video and runnable code](deliverables/README.md)
+Fifteen five-chord MobileNetV2 fits ran on hosted Google Colab T4 GPUs. On the final common 30-hold test from three new guitarists, the model trained with six additional guitarists recognized **22/30 (73.3%)**. The paired-crop candidate got **20/30**, and the website got **14/30**. The strongest candidate and website each put **4/9** unsupported holds into one of the five chords. The 75% target required 23 correct, so the demo serves its nine-chord model. [Executed Colab comparison](https://colab.research.google.com/drive/1_qZj6RQ3RRZwiATxkQY1nF0cZzNwWClH#scrollTo=JeuoRQ1GooKD) · [Frozen score files](results/five_confirmation_views_2026_12_04/) · [Report, slides, video and runnable code](deliverables/README.md)
+
+In the earlier ten-chord study, the first candidate recognized **15/60** while the website recognized **18/60**. A later classifier and the website each recognized **12/30** on a different group of guitarists. [60-hold test](results/award_test_2026_12_03/) · [30-hold confirmation](results/award_confirmation_2026_12_03/)
 
 ### Midterm and earlier development
 
