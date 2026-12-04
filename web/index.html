@@ -1,26 +1,77 @@
 <!doctype html>
 <html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Fret / video to guitar tabs</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171a18">
+  <meta name="description" content="Guess the guitar chord, compare your ear and eye with a vision model, and turn a recording into a playable chord sheet.">
+  <title>Fret Lab · Guitar chord recognition</title>
+  <link rel="preload" href="/type/BarlowCondensed-Bold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script><script src="/challenge.js" defer></script>
+</head>
 <body>
-<header><a class="brand" href="/">fret<span> / </span></a><span class="course">CIS 581 · GROUP 26</span></header>
-<main>
-<section class="intro"><p class="eyebrow">FROM WATCHING TO PLAYING</p><h1>Your video.<br>Your next chord.</h1><p class="lede">Upload a guitar clip. Follow the tabs as it plays.<br>Keep a chord sheet you can play again.</p><p id="vocabulary" class="pill">Loading model…</p></section>
-<section class="workspace" aria-label="Video transcription">
-<div class="player-column">
-<div id="empty" class="drop-zone"><span class="strings" aria-hidden="true">≋</span><h2>Start with a guitar video</h2><p>Keep the fretting hand visible. Standard tuning, no capo.</p><label class="button" for="file">Choose video</label><input id="file" type="file" accept="video/*" disabled><p class="fine">Up to 256 MB · 10 minutes · processed on this computer</p></div>
-<div id="video-area" hidden><div class="video-wrap"><video id="video" controls preload="metadata" playsinline></video><canvas id="crop" hidden tabindex="0" aria-label="Drag a box around the fretting hand. Use full frame if keyboard selection is needed."></canvas></div><div id="crop-actions"><p>Pause on a clear frame, then select the fretting hand and nearby neck.</p><button id="select-hand" class="subtle">Select hand region</button><button id="full-frame" class="subtle">Use full frame</button><button id="analyze" class="button" disabled>Create tabs <span aria-hidden="true">↗</span></button><label class="subtle" for="file">Change video</label></div><p id="crop-note" class="fine">Select a region to continue.</p></div>
-<div id="status" role="status" aria-live="polite"></div><progress id="progress" max="1" value="0" hidden></progress>
-<div class="how"><span>01 / UPLOAD</span><span>02 / SELECT HAND</span><span>03 / PLAY & EXPORT</span></div>
-</div>
-<aside class="tab-panel"><div class="panel-heading"><span class="eyebrow">NOW PLAYING</span><span id="clock">00:00</span></div><div class="chord-name" id="chord-name">—</div><p id="chord-note">Your chord will appear here.</p><pre id="current-tab" aria-label="Current guitar tablature">e |---------|
+<a class="skip" href="#challenge">Skip to the chord challenge</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="wordmark" href="#top" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
+  <nav aria-label="Main"><a href="#challenge">Play</a><a href="#transcribe">Transcribe</a><a href="#project">The project</a></nav>
+  <span class="course">Penn · CIS 5810</span>
+</div></header>
+<main id="top">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy"><p class="eyebrow"><span class="line"></span> Guitar chord recognition</p>
+        <h1 id="hero-title">Beat the<br><em>model.</em></h1>
+        <p class="lede">A guitarist plays one chord. You get the picture and the sound. Our model gets just the fretting hand.</p>
+        <div class="hero-links"><a class="button primary" href="#challenge"><span class="play-icon" aria-hidden="true"></span>Play the challenge</a><a class="textlink" href="#transcribe">Try your own video</a></div>
+      </div>
+      <figure class="hero-figure"><img src="/demo-media/hero.jpg" alt="A close view of a guitarist pressing the strings near the headstock of an acoustic guitar." width="1200" height="675" fetchpriority="high">
+        <div class="field-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <figcaption><span>Camera study</span><span>Fretting hand</span></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="challenge band" id="challenge" aria-labelledby="challenge-title">
+    <div class="wrap"><div class="section-heading"><div><p class="eyebrow accent">Audience challenge</p><h2 id="challenge-title">Name that chord.</h2></div>
+      <p class="section-blurb">Play a take, choose a chord, and reveal the model’s call. You can play with sound or use the fingering clue.</p></div>
+      <div class="challenge-grid">
+        <div class="stage"><div class="stage-head"><span id="take-name">Recording</span><button type="button" class="tiny" id="roi-toggle" aria-pressed="false">Show hand crop</button></div>
+          <div class="take-screen"><video id="quiz-video" controls playsinline preload="metadata" poster="/demo-media/take-05.jpg" aria-label="Selected guitarist recording"></video><div class="crop-overlay" hidden id="quiz-crop" aria-hidden="true"><span>Model input</span></div></div>
+          <div class="stage-foot"><strong>Choose a take</strong><div class="take-buttons" id="take-buttons" role="group" aria-label="Choose a recording"></div></div>
+        </div>
+        <div class="guess-panel"><p class="eyebrow muted">Your turn</p><h3>Which chord?</h3><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
+          <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
+          <button type="button" id="reveal" class="button primary" disabled>Reveal the answer</button>
+          <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Loading five team recordings…</p>
+        </div>
+      </div>
+      <div id="quiz-result" hidden><div class="reveal-head"><h3>How did you do?</h3><button type="button" class="button dark" id="next-take">Next take</button></div>
+        <div class="comparison" id="quiz-cards"></div>
+        <details class="frame-details"><summary>Inspect the model’s frame-by-frame calls</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
+      </div>
+      <div class="scorebar"><span id="scoreboard" aria-live="polite">0 of 5 takes revealed</span><button class="tiny" type="button" id="restart" disabled>Restart challenge</button></div>
+    </div>
+  </section>
+  <section class="workbench band" id="transcribe" aria-labelledby="transcribe-title"><div class="wrap">
+    <div class="section-heading"><div><p class="eyebrow">Video workbench</p><h2 id="transcribe-title">From clip to chord sheet.</h2></div><p class="section-blurb">Choose a recording and mark the fretting hand. Follow the predicted changes, correct a chord, and export your tabs.</p></div>
+    <div class="workspace"><div class="player-column">
+      <div id="empty" class="drop-zone"><div class="upload-mark" aria-hidden="true">＋</div><h3>Bring your own recording</h3><p>Standard tuning, no capo. Keep the hand and nearby frets in view.</p><label class="button dark file-label" for="file">Choose a video</label><input id="file" type="file" accept="video/*" disabled><p class="fine">Your video stays on this device. Up to 256 MB and 10 minutes.</p></div>
+      <div id="video-area" hidden><div class="video-wrap"><video id="video" controls preload="metadata" playsinline></video><canvas id="crop" hidden tabindex="0" aria-label="Drag a box around the hand or use the region buttons below."></canvas></div>
+        <div id="crop-actions"><p>Pause on a clear frame and select the fretting hand and nearby neck.</p><button id="select-hand" class="button subtle">Draw a region</button><button id="preset-left" class="button subtle">Left half</button><button id="preset-right" class="button subtle">Right half</button><button id="full-frame" class="button subtle">Full frame</button><button id="analyze" class="button dark" disabled>Create tabs</button><button id="change-file" class="button subtle">Change video</button></div>
+        <p id="crop-note" class="fine">Select a region to continue.</p></div>
+      <div id="status" role="status" aria-live="polite"></div><progress id="progress" max="1" value="0" hidden></progress>
+    </div><aside class="tab-panel"><div class="panel-heading"><span class="eyebrow">Current chord</span><span id="clock">00:00</span></div><div class="chord-name" id="chord-name">—</div><p id="chord-note">Your chord will appear here.</p><pre id="current-tab" aria-label="Current guitar tablature">e |---------|
 B |---------|
 G |---------|
 D |---------|
 A |---------|
-E |---------|</pre><p class="fine">Reference shapes · F uses a barre<br>High e at top · x means do not play</p></aside>
-</section>
-<section id="results" hidden><div class="results-heading"><div><p class="eyebrow">THE WHOLE CLIP</p><h2>Your chord sheet</h2><p>Click a time to seek. Correct any chord before exporting.</p></div><div class="export-actions"><button id="download" class="button">Download .txt</button><button id="print" class="subtle">Print / save PDF</button><button id="reset" class="subtle">New video</button></div></div><div id="segments"></div><p id="summary" class="fine"></p></section>
-<p class="research-link"><a href="/research.html">Research history &amp; latest results</a> · Updated November 18, 2026. Recognition model unchanged.</p>
-<p class="scope">An experimental vision project. Tabs show estimated chord changes and reference fingerings. Exact voicing, strumming and rhythm are not transcribed. Review before sharing.</p>
-</main><footer><span>fret /</span><span>WATCH IT. PLAY IT.</span></footer>
+E |---------|</pre><p class="fine">High e at the top · x marks a muted string</p></aside></div>
+    <section id="results" hidden><div class="results-heading"><div><h3>Your chord sheet</h3><p>Choose a time to seek or edit a chord before exporting.</p></div><div class="export-actions"><button id="download" class="button dark">Download .txt</button><button id="print" class="button subtle">Print / save PDF</button><button id="reset" class="button subtle">New video</button></div></div><div id="segments"></div><p id="summary" class="fine"></p></section>
+  </div></section>
+  <section class="project band" id="project" aria-labelledby="project-title"><div class="wrap">
+    <div class="section-heading"><div><p class="eyebrow accent">Inside the project</p><h2 id="project-title">What the camera learns.</h2></div><p class="section-blurb">A single chord can look different across guitarists, guitars and camera angles. We count each held chord once when we evaluate a model.</p></div>
+    <div class="project-grid"><article><h3>From fingers to tabs</h3><ol class="pipeline"><li>Crop the hand and nearby frets.</li><li>Classify RGB frames with MobileNetV2.</li><li>Group consecutive predictions and display a reference fingering.</li></ol><p class="fine">Website chord vocabulary</p><p id="vocabulary">Loading model…</p></article>
+      <article class="study-card"><h3>Measured on real holds</h3><div id="study-score" aria-live="polite">Loading the study results…</div><a class="textlink" href="/research.html">Read the experiments and limitations</a></article>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><span class="wordmark">Fret<span class="lab">Lab</span></span><p>Group 26 · Penn Computer Vision</p><a href="https://github.com/Will-Sanz/guitar-chord-tab-creator">Project code</a></div></footer>
 </body></html>

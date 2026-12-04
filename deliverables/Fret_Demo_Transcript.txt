@@ -1,0 +1,20 @@
+Fret Lab | Offline demo transcript
+Original guitar recordings by CIS 5810 Group 26. Narration uses the installed Samantha system voice.
+
+00:00:00  Can a camera name the chord you are playing?
+00:00:02  We built Fret to turn video of a guitarist's fretting hand into a readable chord chart.
+00:00:07  Try a round. Watch the hand, listen to the strum, and choose a chord.
+00:00:12  [A guitar strums once and rings out.]
+00:00:16  The guitarist played A minor. The reference website model also chose A minor.
+00:00:21  This diagram gives one common fingering. X means muted, and zero means open.
+00:00:27  Try another recording. Which chord would you pick this time?
+00:00:30  [A guitar strums once and rings out.]
+00:00:35  This chord was G major. The reference model called it E minor.
+00:00:38  Every sampled frame gave the same answer. Repetition can make a wrong prediction look convincing.
+00:00:44  The classifier sees five frames a second. Each crop contains the fretting hand and nearby strings.
+00:00:50  MobileNet reads the pixels. You can still listen to the original recording.
+00:00:55  We trained the same network in Google Colab. Two held-out guitarists played nine chords each.
+00:01:01  The reference training recognized three of eighteen holds. Staged training reached four on both seeds. The website model recognized five.
+00:01:09  Upload a clip, select the hand, and create the tabs.
+00:01:13  Review the chord changes as you play, then export a timed chord sheet.
+00:01:18  Scan to try five team recordings. We measured accuracy on separate guitar footage.

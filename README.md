@@ -1,5 +1,13 @@
 # Guitar Chord Tab Creator
 
+## December demo and final project
+
+Play a recorded chord, make a guess and inspect each frame the model saw. The upload workspace runs the model in the browser and exports an editable six-string chord sheet. [Play the demo](https://guitar-chord-tab-creator.vercel.app/) · [Open the A minor challenge](https://guitar-chord-tab-creator.vercel.app/?take=take-05#challenge) · [Read the study](https://guitar-chord-tab-creator.vercel.app/research.html)
+
+The final study keeps MobileNetV2. Six completed hosted Colab fits compare reviewed examples, brightness correction and staged fine-tuning. A separate ten-chord experiment adds B minor. Its independent evaluation has 60 preselected holds from three guitarists, with 45 correct required for 75%. [Colab results](results/final_colab_2026_12_03/README.md) · [Ten-chord experiment](colab/Fret_Ten_Chord_Training.ipynb) · [Full-test protocol](results/award_test_2026_12_03/README.md) · [Final report, slides, video and runnable code](deliverables/README.md)
+
+### Midterm and earlier development
+
 **Updated November 18, 2026:** [Complete research history](report/RESEARCH_LOG.md) · [Website research page](https://guitar-chord-tab-creator.vercel.app/research.html). Website control **15/27 (55.6%)**; strongest unreleased image model **17/27 (63.0%)**, on the same exposed balanced nine-chord development set. No later candidate qualified for deployment. The November 9 report/PDF and original history snapshots remain dated archives.
 
 

@@ -1,0 +1,21 @@
+{
+  "registered_utc": "2026-12-04T00:12:23.335458+00:00",
+  "code_sha256": "1ec450c25ab87b5bd02bf9bbbc6f2da9338e1440d0a60f1b21c5b2e686acee6c",
+  "archive_sha256": "c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+  "test_manifest_sha256": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+  "deployed_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+  "recipes": [
+    "guitar-warm-start",
+    "published-fretboards"
+  ],
+  "seed": 581,
+  "selection": "Highest ten-class development macro recall, then lowest hold negative log likelihood. All 18 epochs and both recipes fixed before scoring. No changes based on test results.",
+  "independent_test": {
+    "performers": 3,
+    "holds": 60,
+    "core": 54,
+    "full_target_correct": 45,
+    "core_target_correct": 41
+  },
+  "deployment_rule": "Ten-class candidate at least 45/60, at least as many correct on the original nine as the website control, and verified browser export. Report both denominators."
+}

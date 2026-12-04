@@ -21,6 +21,18 @@ test('prediction handles all model classes, low confidence and bad values', () =
   assert.throws(() => prediction([NaN]));
 });
 
+test('expanded model metadata carries B minor through inference, timeline and tab export', () => {
+  const expanded = [...LABELS.slice(0, -1), 'Bm', 'unknown'];
+  const logits = expanded.map(label => label === 'Bm' ? 6 : -3);
+  assert.throws(() => prediction(logits));
+  const { chord } = prediction(logits, expanded);
+  assert.equal(chord, 'Bm');
+  const samples = [{ seconds: 0, chord }, { seconds: 0.2, chord }];
+  const sections = segmentSamples(samples, 0.4, expanded);
+  assert.deepEqual(sections, [{ start: 0, end: 0.4, chord: 'Bm' }]);
+  assert.match(tabText(sections, 0.4, 'Barre chord'), /Bm\ne \|----2----\|\nB \|----3----\|/);
+});
+
 test('timeline confirms two samples, backdates, clears unknown and covers the video', () => {
   const samples = ['G', 'G', 'C', 'G', 'C', 'C', 'unknown', 'D'].map((chord, i) => ({ chord, seconds: i / 5 }));
   assert.deepEqual(segmentSamples(samples, 1.6), [{ start: 0, end: .8, chord: 'G' }, { start: .8, end: 1.2, chord: 'C' }, { start: 1.2, end: 1.6, chord: 'unknown' }]);

@@ -10,3 +10,6 @@ results/online_transfer_demo/**/*.csv -text -eol whitespace=cr-at-eol
 results/supervised_chords_v1/** -text -eol whitespace=cr-at-eol
 # Keep code identities stable across checkout platforms.
 *.py text eol=lf
+# Keep the bundled upstream font license and the renderer's WebVTT cue separators.
+web/type/OFL.txt whitespace=-blank-at-eol
+deliverables/Fret_Demo_Captions.vtt whitespace=-blank-at-eof

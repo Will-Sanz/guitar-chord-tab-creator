@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-12-04T00:08:25.436219+00:00",
+  "manifest_sha256": "e4d5b4741b21c4aec12463e18fe9eb03cd462360472b20e13618a8b29fdee5a5",
+  "fields_npy_sha256": "c1451eaa8e3d6df15ffeb6e191a284acbf41794e350f68279b373c7239074cb8",
+  "rows_json_sha256": "8bbde08d1c48f55131401d931128e952ea8a4ad831b98789dbdfa60c4394598b",
+  "prepared_pixels_sha256": "3abc44629ed4068e22afc3e644f5d844f74a37732fa3ac0027e7fc0a9b2b8623",
+  "frames": 300,
+  "core_holds": 54,
+  "holds": 60,
+  "players": 3,
+  "source_recordings": 9,
+  "prior_exact_prepared_frame_matches": 0,
+  "scoring_at_freeze": "unscored",
+  "visual_review": "All 60 normalized crops reviewed at both boundary frames. One B minor window was moved earlier within the same performance before freeze to remove the transition out of the chord."
+}

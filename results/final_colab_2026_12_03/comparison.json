@@ -1,0 +1,498 @@
+{
+  "validation_table": [
+    {
+      "Training": "Deployed website",
+      "Seed": "–",
+      "Epoch": null,
+      "Correct": "5/18",
+      "Balanced accuracy": 0.278,
+      "Macro F1": 0.235,
+      "Jared": "2/9",
+      "YBPlaysMusic": "3/9"
+    },
+    {
+      "Training": "reference",
+      "Seed": 581,
+      "Epoch": 5,
+      "Correct": "3/18",
+      "Balanced accuracy": 0.167,
+      "Macro F1": 0.089,
+      "Jared": "1/9",
+      "YBPlaysMusic": "2/9"
+    },
+    {
+      "Training": "10-data",
+      "Seed": 581,
+      "Epoch": 2,
+      "Correct": "3/18",
+      "Balanced accuracy": 0.167,
+      "Macro F1": 0.136,
+      "Jared": "2/9",
+      "YBPlaysMusic": "1/9"
+    },
+    {
+      "Training": "11-lighting",
+      "Seed": 581,
+      "Epoch": 3,
+      "Correct": "3/18",
+      "Balanced accuracy": 0.167,
+      "Macro F1": 0.146,
+      "Jared": "3/9",
+      "YBPlaysMusic": "0/9"
+    },
+    {
+      "Training": "12-schedule",
+      "Seed": 581,
+      "Epoch": 11,
+      "Correct": "4/18",
+      "Balanced accuracy": 0.222,
+      "Macro F1": 0.14,
+      "Jared": "2/9",
+      "YBPlaysMusic": "2/9"
+    },
+    {
+      "Training": "reference",
+      "Seed": 582,
+      "Epoch": 5,
+      "Correct": "3/18",
+      "Balanced accuracy": 0.167,
+      "Macro F1": 0.112,
+      "Jared": "2/9",
+      "YBPlaysMusic": "1/9"
+    },
+    {
+      "Training": "12-schedule",
+      "Seed": 582,
+      "Epoch": 12,
+      "Correct": "4/18",
+      "Balanced accuracy": 0.222,
+      "Macro F1": 0.156,
+      "Jared": "2/9",
+      "YBPlaysMusic": "2/9"
+    }
+  ],
+  "selected": {
+    "name": "12-schedule",
+    "expanded": false,
+    "center": false,
+    "staged": true,
+    "seed": 581,
+    "epochs": 24,
+    "steps": 34,
+    "batch": 32,
+    "input_hash": "1b6ef9b43d811f3facfefe78908d4f57fa38da114b43655438847396f5c45600",
+    "code_hash": "ad9dc5cc46954243c45d8ec9d74d3e7d7b729782460ef09914d935d4d1312f0d"
+  },
+  "selected_checkpoint_sha256": "cbdb9ab62e98fe3be25f2cafd7a5db6de9fc4b328485aad038dba5754073a1ae",
+  "runtime": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "colab_release": "release-colab-external-images_20261202-060054_RC00",
+    "started_utc": "2026-12-03T23:27:37.546142+00:00"
+  },
+  "historical_development": {
+    "correct": 7,
+    "total": 27,
+    "balanced_accuracy": 0.2592592592592593,
+    "macro_f1": 0.19620811287477954,
+    "nll": 3.4336676918548954,
+    "per_chord": {
+      "G": [
+        2,
+        3
+      ],
+      "C": [
+        0,
+        3
+      ],
+      "D": [
+        2,
+        3
+      ],
+      "A": [
+        2,
+        3
+      ],
+      "E": [
+        0,
+        3
+      ],
+      "Em": [
+        0,
+        3
+      ],
+      "Am": [
+        1,
+        3
+      ],
+      "Dm": [
+        0,
+        3
+      ],
+      "F": [
+        0,
+        3
+      ]
+    },
+    "per_player": {
+      "couch": [
+        1,
+        9
+      ],
+      "fitchett": [
+        4,
+        9
+      ],
+      "nutrition": [
+        2,
+        9
+      ]
+    },
+    "confusion": [
+      [
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "holds": [
+      {
+        "player": "couch",
+        "hold": "couch_G",
+        "truth": "G",
+        "predicted": "A",
+        "confidence": 0.5546666383743286,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_C",
+        "truth": "C",
+        "predicted": "D",
+        "confidence": 0.5642569065093994,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_D",
+        "truth": "D",
+        "predicted": "A",
+        "confidence": 0.8550940752029419,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_A",
+        "truth": "A",
+        "predicted": "A",
+        "confidence": 0.7857689261436462,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_E",
+        "truth": "E",
+        "predicted": "unknown",
+        "confidence": 0.39746806025505066,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Em",
+        "truth": "Em",
+        "predicted": "G",
+        "confidence": 0.6259781122207642,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Am",
+        "truth": "Am",
+        "predicted": "unknown",
+        "confidence": 0.27019745111465454,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Dm",
+        "truth": "Dm",
+        "predicted": "D",
+        "confidence": 0.4887407720088959,
+        "frames": 5
+      },
+      {
+        "player": "couch",
+        "hold": "couch_F",
+        "truth": "F",
+        "predicted": "unknown",
+        "confidence": 0.37188810110092163,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_G",
+        "truth": "G",
+        "predicted": "G",
+        "confidence": 0.8470748066902161,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_C",
+        "truth": "C",
+        "predicted": "A",
+        "confidence": 0.42657095193862915,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_D",
+        "truth": "D",
+        "predicted": "D",
+        "confidence": 0.7824349999427795,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_A",
+        "truth": "A",
+        "predicted": "A",
+        "confidence": 0.43046846985816956,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_E",
+        "truth": "E",
+        "predicted": "Am",
+        "confidence": 0.5498149991035461,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Em",
+        "truth": "Em",
+        "predicted": "Am",
+        "confidence": 0.6278461813926697,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Am",
+        "truth": "Am",
+        "predicted": "Am",
+        "confidence": 0.49075832962989807,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Dm",
+        "truth": "Dm",
+        "predicted": "unknown",
+        "confidence": 0.37799277901649475,
+        "frames": 5
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_F",
+        "truth": "F",
+        "predicted": "unknown",
+        "confidence": 0.36138415336608887,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_G",
+        "truth": "G",
+        "predicted": "G",
+        "confidence": 0.9467336535453796,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_C",
+        "truth": "C",
+        "predicted": "G",
+        "confidence": 0.4900052547454834,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_D",
+        "truth": "D",
+        "predicted": "D",
+        "confidence": 0.5886180400848389,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_A",
+        "truth": "A",
+        "predicted": "G",
+        "confidence": 0.4945179522037506,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_E",
+        "truth": "E",
+        "predicted": "G",
+        "confidence": 0.6160548329353333,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Em",
+        "truth": "Em",
+        "predicted": "F",
+        "confidence": 0.705844521522522,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Am",
+        "truth": "Am",
+        "predicted": "unknown",
+        "confidence": 0.38272079825401306,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Dm",
+        "truth": "Dm",
+        "predicted": "Am",
+        "confidence": 0.8237773776054382,
+        "frames": 5
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_F",
+        "truth": "F",
+        "predicted": "Am",
+        "confidence": 0.4746834337711334,
+        "frames": 5
+      }
+    ]
+  },
+  "fresh_final_evaluated": false
+}

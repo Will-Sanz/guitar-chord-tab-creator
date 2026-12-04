@@ -3,6 +3,7 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
+import mimetypes
 from pathlib import Path
 import re
 import shutil
@@ -62,12 +63,12 @@ class Handler(BaseHTTPRequestHandler):
         pass
 
     def respond(self, status, data, content_type='application/json'):
-        if content_type == 'application/json':
+        if content_type == 'application/json' and not isinstance(data, bytes):
             data = json.dumps(data, allow_nan=False).encode()
         elif isinstance(data, str):
             data = data.encode()
         self.send_response(status)
-        self.send_header('Content-Type', content_type + '; charset=utf-8')
+        self.send_header('Content-Type', content_type + ('; charset=utf-8' if content_type.startswith('text/') or content_type == 'application/json' else ''))
         self.send_header('Content-Length', str(len(data)))
         self.send_header('Cache-Control', 'no-store')
         self.send_header('X-Content-Type-Options', 'nosniff')
@@ -101,9 +102,13 @@ class Handler(BaseHTTPRequestHandler):
             with app.lock:
                 job = app.jobs.get(path.rsplit('/', 1)[1])
                 return self.respond(200 if job else 404, job or {'error': 'Job not found'})
-        name, mime = {'/': ('index.html', 'text/html'), '/app.js': ('app.js', 'text/javascript'), '/style.css': ('style.css', 'text/css')}.get(path, (None, None))
-        if name:
-            return self.respond(200, (STATIC / name).read_bytes(), mime)
+        name = 'index.html' if path == '/' else path.removeprefix('/')
+        known = {'index.html', 'research.html', 'research-history.html', 'app.js', 'challenge.js', 'style.css', 'model.json', 'study.json',
+                 'type/BarlowCondensed-Bold.ttf', 'demo-media/hero.jpg', 'demo-media/manifest.json'}
+        if name in known or re.fullmatch(r'demo-media/take-0[1-5]\.(jpg|mp4|vtt)', name):
+            file = STATIC / name
+            if file.is_file():
+                return self.respond(200, file.read_bytes(), mimetypes.guess_type(name)[0] or 'application/octet-stream')
         self.respond(404, {'error': 'Not found'})
 
     def do_POST(self):

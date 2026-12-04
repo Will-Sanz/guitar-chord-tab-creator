@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:00.320 --> 00:00:02.351
+Can a camera name the chord you are playing?
+
+00:00:02.501 --> 00:00:06.927
+We built Fret to turn video of a guitarist's fretting hand into a readable chord chart.
+
+00:00:07.778 --> 00:00:12.097
+Try a round. Watch the hand, listen to the strum, and choose a chord.
+
+00:00:12.247 --> 00:00:14.701
+[A guitar strums once and rings out.]
+
+00:00:16.945 --> 00:00:21.473
+The guitarist played A minor. The reference website model also chose A minor.
+
+00:00:21.623 --> 00:00:26.591
+This diagram gives one common fingering. X means muted, and zero means open.
+
+00:00:27.445 --> 00:00:30.626
+Try another recording. Which chord would you pick this time?
+
+00:00:30.776 --> 00:00:33.144
+[A guitar strums once and rings out.]
+
+00:00:35.153 --> 00:00:38.588
+This chord was G major. The reference model called it E minor.
+
+00:00:38.738 --> 00:00:44.145
+Every sampled frame gave the same answer. Repetition can make a wrong prediction look convincing.
+
+00:00:44.987 --> 00:00:50.664
+The classifier sees five frames a second. Each crop contains the fretting hand and nearby strings.
+
+00:00:50.814 --> 00:00:55.045
+MobileNet reads the pixels. You can still listen to the original recording.
+
+00:00:55.903 --> 00:01:01.061
+We trained the same network in Google Colab. Two held-out guitarists played nine chords each.
+
+00:01:01.211 --> 00:01:09.117
+The reference training recognized three of eighteen holds. Staged training reached four on both seeds. The website model recognized five.
+
+00:01:09.987 --> 00:01:13.441
+Upload a clip, select the hand, and create the tabs.
+
+00:01:13.591 --> 00:01:17.673
+Review the chord changes as you play, then export a timed chord sheet.
+
+00:01:18.528 --> 00:01:23.511
+Scan to try five team recordings. We measured accuracy on separate guitar footage.
+

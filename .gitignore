@@ -22,6 +22,7 @@ results/online_transfer_demo/*_annotated.mp4
 node_modules/
 dist/
 .vercel/
+deliverables/Group26_*.zip
 
 tmp/
 output/

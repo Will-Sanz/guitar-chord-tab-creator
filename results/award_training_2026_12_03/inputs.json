@@ -1,0 +1,99 @@
+{
+  "labels": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "Bm",
+    "unknown"
+  ],
+  "archive_sha256": "c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+  "parts": [
+    {
+      "name": "fret-ten-training.zip.001",
+      "bytes": 67108864,
+      "sha256": "51bfceeb3f96213e1152f6e8c0455a5e48f7c46d9fc38413b7d241e488c41300"
+    },
+    {
+      "name": "fret-ten-training.zip.002",
+      "bytes": 67108864,
+      "sha256": "2612bded5ff03ae6ce2db1125a03aee109564efe6a809cb4f8c8995a9f96e874"
+    },
+    {
+      "name": "fret-ten-training.zip.003",
+      "bytes": 49404427,
+      "sha256": "1b750d8e54f7c91c8639c0dc25e381e828e9151db221f753f69439243d03f4d1"
+    }
+  ],
+  "counts": {
+    "train": {
+      "fields": 2281,
+      "groups": 1372,
+      "classes": {
+        "A": 14,
+        "D": 261,
+        "G": 290,
+        "F": 199,
+        "Em": 218,
+        "Am": 28,
+        "C": 292,
+        "Bm": 42,
+        "unknown": 4,
+        "E": 11,
+        "Dm": 13
+      },
+      "images_by_pool": {
+        "project": 1066,
+        "annotated": 140,
+        "published": 1075
+      }
+    },
+    "validation": {
+      "fields": 192,
+      "groups": 21,
+      "classes": {
+        "Am": 2,
+        "A": 2,
+        "Em": 2,
+        "Bm": 3,
+        "Dm": 2,
+        "F": 2,
+        "C": 2,
+        "E": 2,
+        "G": 2,
+        "D": 2
+      },
+      "images_by_pool": {
+        "project": 192
+      }
+    },
+    "historical": {
+      "fields": 135,
+      "groups": 27,
+      "classes": {
+        "F": 3,
+        "A": 3,
+        "G": 3,
+        "Dm": 3,
+        "D": 3,
+        "Em": 3,
+        "C": 3,
+        "Am": 3,
+        "E": 3
+      },
+      "images_by_pool": {
+        "project": 135
+      }
+    }
+  },
+  "initial_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+  "public_training_archive_sha256": "1a6e8afe45165b66316c8e8c23802025f6b775f2ea2eb4269182f7da455f0414",
+  "public_training_license": "CC BY-SA 4.0, Jasraj Anand, Nikshith Menta and Sara Cortez",
+  "original_photo_identities": "Anonymous published training photos cannot certify performer identity.",
+  "test_examples_in_package": 0
+}

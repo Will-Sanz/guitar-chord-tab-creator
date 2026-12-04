@@ -1,0 +1,1138 @@
+{
+  "created_utc": "2026-12-04T00:07:45.390827+00:00",
+  "protocol_sha256": "03e5e0aded2fab7f5d5dc757ff7f29632518a010a93a74dd43207f26626e19ba",
+  "test_unit": "sustained, separately formed chord hold",
+  "nine_chords": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F"
+  ],
+  "ten_chords": [
+    "G",
+    "C",
+    "D",
+    "A",
+    "E",
+    "Em",
+    "Am",
+    "Dm",
+    "F",
+    "Bm"
+  ],
+  "use": "private visual evaluation on normalized, manually selected camera crops; one decision per hold",
+  "players": {
+    "UCLvXPtVg7oX9MgqtS8OQkTw": "Paul Burke",
+    "UCHXRI5tkKvRuHIEBIJujmvA": "Jim Snedeker Music",
+    "UCPaFLuppmN6jPfMVzOn85FA": "NF studio"
+  },
+  "sources": [
+    {
+      "id": "K9W369plz3w",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "channel": "Paul Burke",
+      "title": "Beginners - Learn These 9 Chords First! Guitar Lesson",
+      "url": "https://www.youtube.com/watch?v=K9W369plz3w",
+      "filename": "K9W369plz3w.mp4",
+      "video_sha256": "e6e1179e84cff4125b152414fbd8e9c77c655ceb9db367f5c479d9a558fc26f0",
+      "width": 640,
+      "height": 360,
+      "fps": 25.0,
+      "duration_seconds": 538,
+      "label_evidence": "Spoken alphabetical run followed by an explicitly announced second close-up demonstration of the same nine chord shapes.",
+      "displayed_license": null
+    },
+    {
+      "id": "krGxqkMuJnE",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "channel": "Jim Snedeker Music",
+      "title": "The Only 9 Guitar Chords You Need to Start Playing Songs",
+      "url": "https://www.youtube.com/watch?v=krGxqkMuJnE",
+      "filename": "krGxqkMuJnE.hi.mp4",
+      "video_sha256": "81ba7ceb45ce2fbc8d39cf1e3693c61ca312cb1783fccc39b9deeaf7725ab24d",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 390,
+      "label_evidence": "Use teacher speech, the on-video diagrams and repeated played sequences. The uploader chapter timestamps disagree with the actual lesson.",
+      "displayed_license": null
+    },
+    {
+      "id": "b8cJzbKPllU",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "channel": "NF studio",
+      "title": "สอนจับ\"คอร์ดกีต้าร์\"ทั้งหมด ที่เจอบ่อยๆ",
+      "url": "https://www.youtube.com/watch?v=b8cJzbKPllU",
+      "filename": "b8cJzbKPllU.hi.mp4",
+      "video_sha256": "27256eb65556634a90267e1f615a6ac61b111d27aa7f21faea1fba996d641330",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997,
+      "duration_seconds": 893,
+      "label_evidence": "In-video chord names, fingering demonstration and instructor captions. Separate formations include an explicit lift or intervening chord.",
+      "displayed_license": null
+    },
+    {
+      "id": "QL5jLl2XGAQ",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "channel": "NF studio",
+      "title": "สอนกีต้าร์\"มือใหม่\"เพลงง่าย คอร์ดง่าย EP.33 (เสมอ - ปู พงษ์สิทธิ์ คำภีร์ )",
+      "url": "https://www.youtube.com/watch?v=QL5jLl2XGAQ",
+      "filename": "QL5jLl2XGAQ.hi.mp4",
+      "video_sha256": "22e4baf8b2b9fa2136ec72bc57ee9010b735af2e167f02abe1bfa24db711a41d",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997,
+      "duration_seconds": 263,
+      "label_evidence": "Separate performance on the same NF teaching channel. On-video labels show the original open C and D minor shapes.",
+      "displayed_license": null
+    },
+    {
+      "id": "oYsLV9gTl3w",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "channel": "NF studio",
+      "title": "สอนกีต้าร์ง่ายๆ สูตรจับคอร์ด + ฝึกเปลี่ยนคอร์ดให้ไว  (แบบฝึก G Em Am D) ทำตามทุกวัน เป็นเร็ว",
+      "url": "https://www.youtube.com/watch?v=oYsLV9gTl3w",
+      "filename": "oYsLV9gTl3w.hi.mp4",
+      "video_sha256": "755af4726d2d3d52d85d2cfcad7ed53d40688f235b9aad8b2b8285d3261b05f2",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997,
+      "duration_seconds": 491,
+      "label_evidence": "Separate four-chord practice lesson, with sustained D shown and labeled on screen.",
+      "displayed_license": null
+    },
+    {
+      "id": "gHe3uS7GXHs",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "channel": "NF studio",
+      "title": "สอนกีต้าร์\"มือใหม่\"เพลงง่าย คอร์ดง่าย EP.20 (ฉันจะมีเธออยู่ - สิงโต นำโชค)",
+      "url": "https://www.youtube.com/watch?v=gHe3uS7GXHs",
+      "filename": "gHe3uS7GXHs.hi.mp4",
+      "video_sha256": "3a0fac61a5a11f7d02359457ab1b2ce8e332ca992704b47383c7f6af8a5e3b6b",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997,
+      "duration_seconds": 397,
+      "label_evidence": "Separate lesson that introduces A, E, F-sharp minor and D. Use the explicitly labeled open E major demonstration.",
+      "displayed_license": null
+    },
+    {
+      "id": "Jjw7TxpUspc",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "channel": "NF studio",
+      "title": "สอนกีต้าร์\"มือใหม่\"เพลงง่าย คอร์ดง่าย EP.30 (ผิดที่ไว้ใจ - SILLY FOOLS)",
+      "url": "https://www.youtube.com/watch?v=Jjw7TxpUspc",
+      "filename": "Jjw7TxpUspc.hi.mp4",
+      "video_sha256": "d9ad5da8d19877a251a74022c7321ee9947340d4875c8785b2ecc411c404407f",
+      "width": 1280,
+      "height": 720,
+      "fps": 29.97002997002997,
+      "duration_seconds": 392,
+      "label_evidence": "Separate lesson with a clearly labeled regular B minor barre. No capo is visible.",
+      "displayed_license": null
+    },
+    {
+      "id": "zSO9Ffe3NpA",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "channel": "Paul Burke",
+      "title": "B Minor Chord on Guitar: 5 Easy Ways for Beginners (+ Barre)",
+      "url": "https://www.youtube.com/watch?v=zSO9Ffe3NpA",
+      "filename": "zSO9Ffe3NpA.hi.mp4",
+      "video_sha256": "5f7ba8436e0d757181a5d3d5de837c2be04577b1be7e51bad4d6a91446901daf",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 827,
+      "label_evidence": "Full B minor barre followed by an explicitly demonstrated re-formed three-finger B minor shape in a separate chapter.",
+      "displayed_license": null
+    },
+    {
+      "id": "bYCiwRRO4_E",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "channel": "Jim Snedeker Music",
+      "title": "Master ONE Chord Progression To Take Your Guitar Playing To The Next Level",
+      "url": "https://www.youtube.com/watch?v=bYCiwRRO4_E",
+      "filename": "bYCiwRRO4_E.hi.mp4",
+      "video_sha256": "18c24752e855f8bd2d0c416b0404b665996b98f2fa34668e6913c2b79cafe600",
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "duration_seconds": 663,
+      "label_evidence": "Sixth-degree minor chord in the key of D. Jim returns after G, A and D and then talks through the B minor barre.",
+      "displayed_license": null
+    }
+  ],
+  "cameras": {
+    "paul-wide": [
+      0.69,
+      0.67,
+      0.95,
+      1
+    ],
+    "paul-close": [
+      0.53,
+      0.4,
+      1,
+      1
+    ],
+    "jim": [
+      0.49,
+      0.485,
+      0.79,
+      0.92
+    ],
+    "nf": [
+      0.58,
+      0.3,
+      0.99,
+      0.78
+    ],
+    "paul-bm": [
+      0.5,
+      0.43,
+      0.97,
+      1
+    ],
+    "jim-bm": [
+      0.59,
+      0.55,
+      0.86,
+      0.98
+    ],
+    "nf-outdoor": [
+      0.62,
+      0.27,
+      1,
+      0.86
+    ],
+    "nf-drill": [
+      0.58,
+      0.22,
+      0.96,
+      0.71
+    ],
+    "nf-gray": [
+      0.66,
+      0.32,
+      1,
+      0.88
+    ],
+    "nf-black": [
+      0.56,
+      0.3,
+      0.82,
+      0.88
+    ]
+  },
+  "holds": [
+    {
+      "id": "h001",
+      "chord": "A",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 21.85,
+      "frame_times": [
+        21.61,
+        21.73,
+        21.85,
+        21.97,
+        22.09
+      ]
+    },
+    {
+      "id": "h002",
+      "chord": "Am",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 24.75,
+      "frame_times": [
+        24.51,
+        24.63,
+        24.75,
+        24.87,
+        24.99
+      ]
+    },
+    {
+      "id": "h003",
+      "chord": "C",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 26.85,
+      "frame_times": [
+        26.61,
+        26.73,
+        26.85,
+        26.97,
+        27.09
+      ]
+    },
+    {
+      "id": "h004",
+      "chord": "D",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 29.1,
+      "frame_times": [
+        28.86,
+        28.98,
+        29.1,
+        29.22,
+        29.34
+      ]
+    },
+    {
+      "id": "h005",
+      "chord": "Dm",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 32.0,
+      "frame_times": [
+        31.76,
+        31.88,
+        32.0,
+        32.12,
+        32.24
+      ]
+    },
+    {
+      "id": "h006",
+      "chord": "E",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 34.65,
+      "frame_times": [
+        34.41,
+        34.53,
+        34.65,
+        34.77,
+        34.89
+      ]
+    },
+    {
+      "id": "h007",
+      "chord": "Em",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 37.1,
+      "frame_times": [
+        36.86,
+        36.98,
+        37.1,
+        37.22,
+        37.34
+      ]
+    },
+    {
+      "id": "h008",
+      "chord": "F",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 39.55,
+      "frame_times": [
+        39.31,
+        39.43,
+        39.55,
+        39.67,
+        39.79
+      ]
+    },
+    {
+      "id": "h009",
+      "chord": "G",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-wide",
+      "center_seconds": 42.6,
+      "frame_times": [
+        42.36,
+        42.48,
+        42.6,
+        42.72,
+        42.84
+      ]
+    },
+    {
+      "id": "h010",
+      "chord": "A",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 63.3,
+      "frame_times": [
+        63.06,
+        63.18,
+        63.3,
+        63.42,
+        63.54
+      ]
+    },
+    {
+      "id": "h011",
+      "chord": "Am",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 66.7,
+      "frame_times": [
+        66.46,
+        66.58,
+        66.7,
+        66.82,
+        66.94
+      ]
+    },
+    {
+      "id": "h012",
+      "chord": "C",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 70.2,
+      "frame_times": [
+        69.96,
+        70.08,
+        70.2,
+        70.32,
+        70.44
+      ]
+    },
+    {
+      "id": "h013",
+      "chord": "D",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 73.8,
+      "frame_times": [
+        73.56,
+        73.68,
+        73.8,
+        73.92,
+        74.04
+      ]
+    },
+    {
+      "id": "h014",
+      "chord": "Dm",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 77.65,
+      "frame_times": [
+        77.41,
+        77.53,
+        77.65,
+        77.77,
+        77.89
+      ]
+    },
+    {
+      "id": "h015",
+      "chord": "E",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 81.5,
+      "frame_times": [
+        81.26,
+        81.38,
+        81.5,
+        81.62,
+        81.74
+      ]
+    },
+    {
+      "id": "h016",
+      "chord": "Em",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 85.3,
+      "frame_times": [
+        85.06,
+        85.18,
+        85.3,
+        85.42,
+        85.54
+      ]
+    },
+    {
+      "id": "h017",
+      "chord": "F",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 95.75,
+      "frame_times": [
+        95.51,
+        95.63,
+        95.75,
+        95.87,
+        95.99
+      ]
+    },
+    {
+      "id": "h018",
+      "chord": "G",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "K9W369plz3w",
+      "camera": "paul-close",
+      "center_seconds": 100.3,
+      "frame_times": [
+        100.06,
+        100.18,
+        100.3,
+        100.42,
+        100.54
+      ]
+    },
+    {
+      "id": "h019",
+      "chord": "Em",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 23.3,
+      "frame_times": [
+        23.06,
+        23.18,
+        23.3,
+        23.42,
+        23.54
+      ]
+    },
+    {
+      "id": "h020",
+      "chord": "Am",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 40.0,
+      "frame_times": [
+        39.76,
+        39.88,
+        40.0,
+        40.12,
+        40.24
+      ]
+    },
+    {
+      "id": "h021",
+      "chord": "Dm",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 82.65,
+      "frame_times": [
+        82.41,
+        82.53,
+        82.65,
+        82.77,
+        82.89
+      ]
+    },
+    {
+      "id": "h022",
+      "chord": "E",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 105.7,
+      "frame_times": [
+        105.46,
+        105.58,
+        105.7,
+        105.82,
+        105.94
+      ]
+    },
+    {
+      "id": "h023",
+      "chord": "A",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 133.2,
+      "frame_times": [
+        132.96,
+        133.08,
+        133.2,
+        133.32,
+        133.44
+      ]
+    },
+    {
+      "id": "h024",
+      "chord": "D",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 178.9,
+      "frame_times": [
+        178.66,
+        178.78,
+        178.9,
+        179.02,
+        179.14
+      ]
+    },
+    {
+      "id": "h025",
+      "chord": "C",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 232.4,
+      "frame_times": [
+        232.16,
+        232.28,
+        232.4,
+        232.52,
+        232.64
+      ]
+    },
+    {
+      "id": "h026",
+      "chord": "G",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 259.2,
+      "frame_times": [
+        258.96,
+        259.08,
+        259.2,
+        259.32,
+        259.44
+      ]
+    },
+    {
+      "id": "h027",
+      "chord": "F",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 313.6,
+      "frame_times": [
+        313.36,
+        313.48,
+        313.6,
+        313.72,
+        313.84
+      ]
+    },
+    {
+      "id": "h028",
+      "chord": "Em",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 88.7,
+      "frame_times": [
+        88.46,
+        88.58,
+        88.7,
+        88.82,
+        88.94
+      ]
+    },
+    {
+      "id": "h029",
+      "chord": "Am",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 90.85,
+      "frame_times": [
+        90.61,
+        90.73,
+        90.85,
+        90.97,
+        91.09
+      ]
+    },
+    {
+      "id": "h030",
+      "chord": "Dm",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 92.95,
+      "frame_times": [
+        92.71,
+        92.83,
+        92.95,
+        93.07,
+        93.19
+      ]
+    },
+    {
+      "id": "h031",
+      "chord": "E",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 194.7,
+      "frame_times": [
+        194.46,
+        194.58,
+        194.7,
+        194.82,
+        194.94
+      ]
+    },
+    {
+      "id": "h032",
+      "chord": "A",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 196.7,
+      "frame_times": [
+        196.46,
+        196.58,
+        196.7,
+        196.82,
+        196.94
+      ]
+    },
+    {
+      "id": "h033",
+      "chord": "D",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 198.65,
+      "frame_times": [
+        198.41,
+        198.53,
+        198.65,
+        198.77,
+        198.89
+      ]
+    },
+    {
+      "id": "h034",
+      "chord": "C",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 376.7,
+      "frame_times": [
+        376.46,
+        376.58,
+        376.7,
+        376.82,
+        376.94
+      ]
+    },
+    {
+      "id": "h035",
+      "chord": "G",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 378.6,
+      "frame_times": [
+        378.36,
+        378.48,
+        378.6,
+        378.72,
+        378.84
+      ]
+    },
+    {
+      "id": "h036",
+      "chord": "F",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "krGxqkMuJnE",
+      "camera": "jim",
+      "center_seconds": 381.1,
+      "frame_times": [
+        380.86,
+        380.98,
+        381.1,
+        381.22,
+        381.34
+      ]
+    },
+    {
+      "id": "h037",
+      "chord": "G",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 53.4,
+      "frame_times": [
+        53.16,
+        53.28,
+        53.4,
+        53.52,
+        53.64
+      ]
+    },
+    {
+      "id": "h038",
+      "chord": "C",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 83.3,
+      "frame_times": [
+        83.06,
+        83.18,
+        83.3,
+        83.42,
+        83.54
+      ]
+    },
+    {
+      "id": "h039",
+      "chord": "Em",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 151.4,
+      "frame_times": [
+        151.16,
+        151.28,
+        151.4,
+        151.52,
+        151.64
+      ]
+    },
+    {
+      "id": "h040",
+      "chord": "E",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 190.6,
+      "frame_times": [
+        190.36,
+        190.48,
+        190.6,
+        190.72,
+        190.84
+      ]
+    },
+    {
+      "id": "h041",
+      "chord": "Am",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 247.2,
+      "frame_times": [
+        246.96,
+        247.08,
+        247.2,
+        247.32,
+        247.44
+      ]
+    },
+    {
+      "id": "h042",
+      "chord": "A",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 325.8,
+      "frame_times": [
+        325.56,
+        325.68,
+        325.8,
+        325.92,
+        326.04
+      ]
+    },
+    {
+      "id": "h043",
+      "chord": "D",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 406.8,
+      "frame_times": [
+        406.56,
+        406.68,
+        406.8,
+        406.92,
+        407.04
+      ]
+    },
+    {
+      "id": "h044",
+      "chord": "Dm",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 436.9,
+      "frame_times": [
+        436.66,
+        436.78,
+        436.9,
+        437.02,
+        437.14
+      ]
+    },
+    {
+      "id": "h045",
+      "chord": "F",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 556.1,
+      "frame_times": [
+        555.86,
+        555.98,
+        556.1,
+        556.22,
+        556.34
+      ]
+    },
+    {
+      "id": "h046",
+      "chord": "Bm",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 706.4,
+      "frame_times": [
+        706.16,
+        706.28,
+        706.4,
+        706.52,
+        706.64
+      ]
+    },
+    {
+      "id": "h047",
+      "chord": "G",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 759.6,
+      "frame_times": [
+        759.36,
+        759.48,
+        759.6,
+        759.72,
+        759.84
+      ]
+    },
+    {
+      "id": "h048",
+      "chord": "Em",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 172.3,
+      "frame_times": [
+        172.06,
+        172.18,
+        172.3,
+        172.42,
+        172.54
+      ]
+    },
+    {
+      "id": "h049",
+      "chord": "Am",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 264.9,
+      "frame_times": [
+        264.66,
+        264.78,
+        264.9,
+        265.02,
+        265.14
+      ]
+    },
+    {
+      "id": "h050",
+      "chord": "A",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 382.0,
+      "frame_times": [
+        381.76,
+        381.88,
+        382.0,
+        382.12,
+        382.24
+      ]
+    },
+    {
+      "id": "h051",
+      "chord": "F",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "b8cJzbKPllU",
+      "camera": "nf",
+      "center_seconds": 605.6,
+      "frame_times": [
+        605.36,
+        605.48,
+        605.6,
+        605.72,
+        605.84
+      ]
+    },
+    {
+      "id": "h052",
+      "chord": "C",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "QL5jLl2XGAQ",
+      "camera": "nf-outdoor",
+      "center_seconds": 23.4,
+      "frame_times": [
+        23.16,
+        23.28,
+        23.4,
+        23.52,
+        23.64
+      ]
+    },
+    {
+      "id": "h053",
+      "chord": "Dm",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "QL5jLl2XGAQ",
+      "camera": "nf-outdoor",
+      "center_seconds": 62.0,
+      "frame_times": [
+        61.76,
+        61.88,
+        62.0,
+        62.12,
+        62.24
+      ]
+    },
+    {
+      "id": "h054",
+      "chord": "D",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "oYsLV9gTl3w",
+      "camera": "nf-drill",
+      "center_seconds": 178.0,
+      "frame_times": [
+        177.76,
+        177.88,
+        178.0,
+        178.12,
+        178.24
+      ]
+    },
+    {
+      "id": "h055",
+      "chord": "E",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "gHe3uS7GXHs",
+      "camera": "nf-gray",
+      "center_seconds": 44.4,
+      "frame_times": [
+        44.16,
+        44.28,
+        44.4,
+        44.52,
+        44.64
+      ]
+    },
+    {
+      "id": "h056",
+      "chord": "Bm",
+      "player": "UCPaFLuppmN6jPfMVzOn85FA",
+      "video": "Jjw7TxpUspc",
+      "camera": "nf-black",
+      "center_seconds": 29.2,
+      "frame_times": [
+        28.96,
+        29.08,
+        29.2,
+        29.32,
+        29.44
+      ]
+    },
+    {
+      "id": "h057",
+      "chord": "Bm",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "zSO9Ffe3NpA",
+      "camera": "paul-bm",
+      "center_seconds": 72.2,
+      "frame_times": [
+        71.96,
+        72.08,
+        72.2,
+        72.32,
+        72.44
+      ]
+    },
+    {
+      "id": "h058",
+      "chord": "Bm",
+      "player": "UCLvXPtVg7oX9MgqtS8OQkTw",
+      "video": "zSO9Ffe3NpA",
+      "camera": "paul-bm",
+      "center_seconds": 112.4,
+      "frame_times": [
+        112.16,
+        112.28,
+        112.4,
+        112.52,
+        112.64
+      ]
+    },
+    {
+      "id": "h059",
+      "chord": "Bm",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "bYCiwRRO4_E",
+      "camera": "jim-bm",
+      "center_seconds": 81.7,
+      "frame_times": [
+        81.46,
+        81.58,
+        81.7,
+        81.82,
+        81.94
+      ]
+    },
+    {
+      "id": "h060",
+      "chord": "Bm",
+      "player": "UCHXRI5tkKvRuHIEBIJujmvA",
+      "video": "bYCiwRRO4_E",
+      "camera": "jim-bm",
+      "center_seconds": 104.5,
+      "frame_times": [
+        104.26,
+        104.38,
+        104.5,
+        104.62,
+        104.74
+      ]
+    }
+  ],
+  "provenance": "Channel IDs were checked against the known project inventory. The NF series uses the same branded teacher, fretting hand and ring across lessons, with the instructor often outside the frame. Unidentified historical training photos preclude proving identity separation for the old production model.",
+  "distribution": "Retain original videos and crops in private project storage. The source metadata supplies no explicit separate Creative Commons license. This manifest publishes source references and timestamps only.",
+  "model_outputs_consulted": false
+}

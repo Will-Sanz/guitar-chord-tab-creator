@@ -1,0 +1,287 @@
+{
+  "checkpoint_sha256": "cbdb9ab62e98fe3be25f2cafd7a5db6de9fc4b328485aad038dba5754073a1ae",
+  "backend": "local CPU inference on recovered Colab weights",
+  "threshold": 0.4,
+  "validation": {
+    "correct": 4,
+    "total": 18,
+    "holds": [
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_0",
+        "truth": "A",
+        "predicted": "A"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_1",
+        "truth": "C",
+        "predicted": "A"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_2",
+        "truth": "D",
+        "predicted": "G"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_3",
+        "truth": "E",
+        "predicted": "G"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_4",
+        "truth": "F",
+        "predicted": "G"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_5",
+        "truth": "G",
+        "predicted": "G"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_6",
+        "truth": "Am",
+        "predicted": "A"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_7",
+        "truth": "Dm",
+        "predicted": "A"
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_8",
+        "truth": "Em",
+        "predicted": "A"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_G",
+        "truth": "G",
+        "predicted": "G"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_C",
+        "truth": "C",
+        "predicted": "Am"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_D",
+        "truth": "D",
+        "predicted": "F"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_A",
+        "truth": "A",
+        "predicted": "Am"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_E",
+        "truth": "E",
+        "predicted": "F"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Em",
+        "truth": "Em",
+        "predicted": "unknown"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Am",
+        "truth": "Am",
+        "predicted": "unknown"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Dm",
+        "truth": "Dm",
+        "predicted": "D"
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_F",
+        "truth": "F",
+        "predicted": "F"
+      }
+    ]
+  },
+  "historical": {
+    "correct": 7,
+    "total": 27,
+    "holds": [
+      {
+        "player": "couch",
+        "hold": "couch_G",
+        "truth": "G",
+        "predicted": "A"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_C",
+        "truth": "C",
+        "predicted": "D"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_D",
+        "truth": "D",
+        "predicted": "A"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_A",
+        "truth": "A",
+        "predicted": "A"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_E",
+        "truth": "E",
+        "predicted": "unknown"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Em",
+        "truth": "Em",
+        "predicted": "G"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Am",
+        "truth": "Am",
+        "predicted": "unknown"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_Dm",
+        "truth": "Dm",
+        "predicted": "D"
+      },
+      {
+        "player": "couch",
+        "hold": "couch_F",
+        "truth": "F",
+        "predicted": "unknown"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_G",
+        "truth": "G",
+        "predicted": "G"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_C",
+        "truth": "C",
+        "predicted": "A"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_D",
+        "truth": "D",
+        "predicted": "D"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_A",
+        "truth": "A",
+        "predicted": "A"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_E",
+        "truth": "E",
+        "predicted": "Am"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Em",
+        "truth": "Em",
+        "predicted": "Am"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Am",
+        "truth": "Am",
+        "predicted": "Am"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_Dm",
+        "truth": "Dm",
+        "predicted": "unknown"
+      },
+      {
+        "player": "fitchett",
+        "hold": "fitchett_F",
+        "truth": "F",
+        "predicted": "unknown"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_G",
+        "truth": "G",
+        "predicted": "G"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_C",
+        "truth": "C",
+        "predicted": "G"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_D",
+        "truth": "D",
+        "predicted": "D"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_A",
+        "truth": "A",
+        "predicted": "G"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_E",
+        "truth": "E",
+        "predicted": "G"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Em",
+        "truth": "Em",
+        "predicted": "F"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Am",
+        "truth": "Am",
+        "predicted": "unknown"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_Dm",
+        "truth": "Dm",
+        "predicted": "Am"
+      },
+      {
+        "player": "nutrition",
+        "hold": "nutrition_F",
+        "truth": "F",
+        "predicted": "Am"
+      }
+    ]
+  }
+}

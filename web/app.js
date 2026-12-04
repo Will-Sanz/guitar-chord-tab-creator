@@ -84,6 +84,9 @@ canvas.addEventListener('pointerup', event => {
 });
 canvas.addEventListener('pointercancel', () => { origin = null; });
 $('full-frame').addEventListener('click', () => enableROI([0, 0, 1, 1]));
+$('preset-left').addEventListener('click', () => enableROI([0, .1, .6, .95]));
+$('preset-right').addEventListener('click', () => enableROI([.4, .1, 1, .95]));
+$('change-file').addEventListener('click', () => $('file').click());
 $('file').addEventListener('change', () => {
   const chosen = $('file').files[0]; if (!chosen) return;
   if (chosen.size > config.max_bytes || chosen.size === 0) return status('Choose a nonempty video smaller than 256 MB.', true);
@@ -102,7 +105,8 @@ video.addEventListener('timeupdate', current); video.addEventListener('seeked', 
 $('analyze').addEventListener('click', async () => {
   if (!file || !roi || !Number.isFinite(video.duration) || video.duration > 600 || video.error) return;
   video.pause(); canvas.hidden = true;
-  for (const id of ['analyze', 'file', 'select-hand', 'full-frame']) $(id).disabled = true;
+  const controls = ['analyze', 'file', 'select-hand', 'full-frame', 'preset-left', 'preset-right', 'change-file'];
+  for (const id of controls) $(id).disabled = true;
   $('progress').hidden = false; $('progress').removeAttribute('value'); status('Preparing your video…');
   try {
     result = await api.analyze(file, roi, (value, message) => { $('progress').value = value; status(message || `Finding chord changes… ${Math.round(value * 100)}%`); });
@@ -110,7 +114,7 @@ $('analyze').addEventListener('click', async () => {
     $('progress').value = 1; status('Tabs are ready. Press play to follow along.'); video.currentTime = 0;
     $('summary').textContent = `${segments.length} sections · ${result.duration.toFixed(1)}s video · ${result.processing_seconds.toFixed(1)}s processing · estimated chord changes, not strum timing`;
   } catch (error) { status(error.message, true); }
-  finally { for (const id of ['analyze', 'file', 'select-hand', 'full-frame']) $(id).disabled = false; }
+  finally { for (const id of controls) $(id).disabled = false; }
 });
 $('download').addEventListener('click', async () => {
   try {

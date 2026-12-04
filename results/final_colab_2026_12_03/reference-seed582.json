@@ -1,0 +1,401 @@
+{
+  "epoch": 5,
+  "validation": {
+    "correct": 3,
+    "total": 18,
+    "balanced_accuracy": 0.16666666666666666,
+    "macro_f1": 0.11199294532627865,
+    "nll": 4.498316204407384,
+    "per_chord": {
+      "G": [
+        1,
+        2
+      ],
+      "C": [
+        0,
+        2
+      ],
+      "D": [
+        0,
+        2
+      ],
+      "A": [
+        1,
+        2
+      ],
+      "E": [
+        0,
+        2
+      ],
+      "Em": [
+        0,
+        2
+      ],
+      "Am": [
+        0,
+        2
+      ],
+      "Dm": [
+        0,
+        2
+      ],
+      "F": [
+        1,
+        2
+      ]
+    },
+    "per_player": {
+      "UCjHMWH0YwQ1Fq3wvBc2ClAw": [
+        2,
+        9
+      ],
+      "UCXXQ3tERFmoYgybIvI-cU_g": [
+        1,
+        9
+      ]
+    },
+    "confusion": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "holds": [
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_0",
+        "truth": "A",
+        "predicted": "A",
+        "confidence": 0.5862727165222168,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_1",
+        "truth": "C",
+        "predicted": "G",
+        "confidence": 0.8564030528068542,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_2",
+        "truth": "D",
+        "predicted": "G",
+        "confidence": 0.9818727374076843,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_3",
+        "truth": "E",
+        "predicted": "G",
+        "confidence": 0.7022550106048584,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_4",
+        "truth": "F",
+        "predicted": "G",
+        "confidence": 0.7675399780273438,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_5",
+        "truth": "G",
+        "predicted": "G",
+        "confidence": 0.6174702048301697,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_6",
+        "truth": "Am",
+        "predicted": "A",
+        "confidence": 0.8053309321403503,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_7",
+        "truth": "Dm",
+        "predicted": "G",
+        "confidence": 0.6432278156280518,
+        "frames": 10
+      },
+      {
+        "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+        "hold": "jared14_8",
+        "truth": "Em",
+        "predicted": "G",
+        "confidence": 0.703572154045105,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_G",
+        "truth": "G",
+        "predicted": "unknown",
+        "confidence": 0.3187231123447418,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_C",
+        "truth": "C",
+        "predicted": "unknown",
+        "confidence": 0.38393715023994446,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_D",
+        "truth": "D",
+        "predicted": "F",
+        "confidence": 0.8381034135818481,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_A",
+        "truth": "A",
+        "predicted": "E",
+        "confidence": 0.6019003987312317,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_E",
+        "truth": "E",
+        "predicted": "F",
+        "confidence": 0.8795850872993469,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Em",
+        "truth": "Em",
+        "predicted": "F",
+        "confidence": 0.7584900259971619,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Am",
+        "truth": "Am",
+        "predicted": "F",
+        "confidence": 0.45982488989830017,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_Dm",
+        "truth": "Dm",
+        "predicted": "Am",
+        "confidence": 0.4667895436286926,
+        "frames": 10
+      },
+      {
+        "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+        "hold": "yb_complete_F",
+        "truth": "F",
+        "predicted": "F",
+        "confidence": 0.8780361413955688,
+        "frames": 10
+      }
+    ]
+  },
+  "config": {
+    "name": "reference",
+    "expanded": false,
+    "center": false,
+    "staged": false,
+    "seed": 582,
+    "epochs": 6,
+    "steps": 34,
+    "batch": 32,
+    "input_hash": "1b6ef9b43d811f3facfefe78908d4f57fa38da114b43655438847396f5c45600",
+    "code_hash": "ad9dc5cc46954243c45d8ec9d74d3e7d7b729782460ef09914d935d4d1312f0d"
+  },
+  "runtime": {
+    "provider": "Google Colab",
+    "device": "cuda",
+    "accelerator": "Tesla T4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "cuda": "13.0",
+    "python": "3.13.16",
+    "colab_release": "release-colab-external-images_20261202-060054_RC00",
+    "started_utc": "2026-12-03T23:30:02.934741+00:00"
+  },
+  "seconds": 44.1,
+  "checkpoint_sha256": "a25d7454c86fd9c30c04de5d5792b4d1365acb425001ba3941ca8c97b156d7fe",
+  "history": [
+    {
+      "epoch": 1,
+      "training_loss": 1.716786216287052,
+      "balanced_accuracy": 0.1111111111111111,
+      "macro_f1": 0.11851851851851852,
+      "validation_nll": 2.7595599581737225,
+      "backbone_lr": 0.0001
+    },
+    {
+      "epoch": 2,
+      "training_loss": 0.7449803457540625,
+      "balanced_accuracy": 0.1111111111111111,
+      "macro_f1": 0.07222222222222223,
+      "validation_nll": 3.114697203690749,
+      "backbone_lr": 0.0001
+    },
+    {
+      "epoch": 3,
+      "training_loss": 0.38379569877596464,
+      "balanced_accuracy": 0.1111111111111111,
+      "macro_f1": 0.05,
+      "validation_nll": 3.770732265760602,
+      "backbone_lr": 0.0001
+    },
+    {
+      "epoch": 4,
+      "training_loss": 0.223321172682678,
+      "balanced_accuracy": 0.1111111111111111,
+      "macro_f1": 0.05,
+      "validation_nll": 3.782922379943526,
+      "backbone_lr": 0.0001
+    },
+    {
+      "epoch": 5,
+      "training_loss": 0.13365971609292662,
+      "balanced_accuracy": 0.16666666666666666,
+      "macro_f1": 0.11199294532627865,
+      "validation_nll": 4.498316204407384,
+      "backbone_lr": 0.0001
+    },
+    {
+      "epoch": 6,
+      "training_loss": 0.09729030561249923,
+      "balanced_accuracy": 0.1111111111111111,
+      "macro_f1": 0.04691358024691358,
+      "validation_nll": 5.208989834479521,
+      "backbone_lr": 0.0001
+    }
+  ]
+}

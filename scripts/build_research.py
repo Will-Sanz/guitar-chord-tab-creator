@@ -1,6 +1,7 @@
 """Render the shared research update for the repository and public information page."""
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -35,9 +36,13 @@ for entry in catalog:
     md.append(f'- [{entry["title"]}]({url}) — `{entry["path"]}`')
     page.append(f'<li><a href="{esc(url, quote=True)}">{esc(entry["title"])}</a><small>{esc(entry["path"])}</small></li>')
 tracked = __import__('subprocess').check_output(['git', 'ls-files', 'results'], cwd=ROOT, text=True).splitlines()
-required = {str(Path(p).parent) for p in tracked if Path(p).name in {'README.md', 'selection.json', 'declaration.json', 'decision.json', 'history.json', 'results.json', 'comparison.json'}}
+def in_archive(path):
+    date = re.search(r'(\d{4}_\d{2}_\d{2})(?:/|$)', path)
+    return date is None or date.group(1) <= '2026_11_18'
+
+required = {str(Path(p).parent) for p in tracked if in_archive(p) and Path(p).name in {'README.md', 'selection.json', 'declaration.json', 'decision.json', 'history.json', 'results.json', 'comparison.json'}}
 assert paths == required, 'Refresh the evidence catalog when new investigations are added'
 page.append('</ol></section></main><footer><span>fret /</span><span>Updated November 18, 2026 · Model unchanged</span></footer></body></html>')
 (ROOT / 'report/RESEARCH_LOG.md').write_text('\n'.join(md) + '\n')
-(ROOT / 'web/research.html').write_text('\n'.join(page) + '\n')
+(ROOT / 'web/research-history.html').write_text('\n'.join(page) + '\n')
 print(f'Rendered {len(content["phases"])} update sections and {len(catalog)} evidence entries')

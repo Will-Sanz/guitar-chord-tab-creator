@@ -1,0 +1,367 @@
+{
+  "version": 1,
+  "sampleRateHz": 5,
+  "purpose": "Five audience examples supplied and recorded by the project team. These development recordings do not contribute to test scores.",
+  "recordingCredit": "CIS 5810 Group 26 · original team recordings",
+  "model": {
+    "website": {
+      "name": "Retained MobileNetV2 with F routing",
+      "sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9"
+    },
+    "candidate": {
+      "name": "Colab staged MobileNetV2, seed 581",
+      "sha256": "cbdb9ab62e98fe3be25f2cafd7a5db6de9fc4b328485aad038dba5754073a1ae"
+    },
+    "roi": [
+      0.45,
+      0.2,
+      0.92,
+      0.85
+    ],
+    "aggregation": "Time-average the original-frame class probabilities, then apply the 0.40 threshold."
+  },
+  "clips": [
+    {
+      "id": "take-01",
+      "title": "Take 01",
+      "video": "/demo-media/take-01.mp4",
+      "poster": "/demo-media/take-01.jpg",
+      "captions": "/demo-media/take-01.vtt",
+      "durationSec": 2.368,
+      "truth": "G",
+      "websiteHold": "Em",
+      "candidateHold": "G",
+      "fingering": "3 2 0 0 0 3",
+      "frames": [
+        {
+          "time": 0.2,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 0.4,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 0.6,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 0.8,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 1.0,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 1.2,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 1.4,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 1.6,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 1.8,
+          "website": "Em",
+          "candidate": "G"
+        },
+        {
+          "time": 2.0,
+          "website": "Em",
+          "candidate": "G"
+        }
+      ],
+      "description": "A guitarist holds a shape near the headstock of a black acoustic guitar and plays a single strum.",
+      "sourceSha256": "ceccda6a5369716bd9c4913483b552f6b0ce4d623becca605944e25dc578c355",
+      "mediaSha256": "b869bc1a75164028e665100bee45dd7dbf9cddff665868839472ccff729a1577"
+    },
+    {
+      "id": "take-02",
+      "title": "Take 02",
+      "video": "/demo-media/take-02.mp4",
+      "poster": "/demo-media/take-02.jpg",
+      "captions": "/demo-media/take-02.vtt",
+      "durationSec": 2.267,
+      "truth": "C",
+      "websiteHold": "G",
+      "candidateHold": "Am",
+      "fingering": "x 3 2 0 1 0",
+      "frames": [
+        {
+          "time": 0.2,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.4,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.6,
+          "website": "Em",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.8,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.0,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.2,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.4,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.6,
+          "website": "G",
+          "candidate": "G"
+        },
+        {
+          "time": 1.8,
+          "website": "G",
+          "candidate": "Am"
+        },
+        {
+          "time": 2.0,
+          "website": "G",
+          "candidate": "Am"
+        }
+      ],
+      "description": "A guitarist holds a shape near the headstock of a black acoustic guitar and plays a single strum.",
+      "sourceSha256": "1f99d50b3a9c058d78c7f97012319bd0f5d009fe3a4487e537bb1bdcea667b3c",
+      "mediaSha256": "f61197e295588d7dd17a5d60285d162b83f564ad5ab18e8493270b65b58232ba"
+    },
+    {
+      "id": "take-03",
+      "title": "Take 03",
+      "video": "/demo-media/take-03.mp4",
+      "poster": "/demo-media/take-03.jpg",
+      "captions": "/demo-media/take-03.vtt",
+      "durationSec": 2.41,
+      "truth": "D",
+      "websiteHold": "Dm",
+      "candidateHold": "Am",
+      "fingering": "x x 0 2 3 2",
+      "frames": [
+        {
+          "time": 0.2,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.4,
+          "website": "Dm",
+          "candidate": "G"
+        },
+        {
+          "time": 0.6,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.8,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.0,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.2,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.4,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.6,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.8,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 2.0,
+          "website": "Dm",
+          "candidate": "Am"
+        },
+        {
+          "time": 2.2,
+          "website": "Dm",
+          "candidate": "Am"
+        }
+      ],
+      "description": "A guitarist holds a shape near the headstock of a black acoustic guitar and plays a single strum.",
+      "sourceSha256": "6b0d8ba02d1753d5574986eecc4a5587c2f90033e5574312e89a90e097ed3e71",
+      "mediaSha256": "d22ffd14de55d51042ecbdbfaac237b336941700a98cced66111aa0379d34386"
+    },
+    {
+      "id": "take-04",
+      "title": "Take 04",
+      "video": "/demo-media/take-04.mp4",
+      "poster": "/demo-media/take-04.jpg",
+      "captions": "/demo-media/take-04.vtt",
+      "durationSec": 2.112,
+      "truth": "Em",
+      "websiteHold": "A",
+      "candidateHold": "G",
+      "fingering": "0 2 2 0 0 0",
+      "frames": [
+        {
+          "time": 0.2,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 0.4,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 0.6,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 0.8,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 1.0,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 1.2,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 1.4,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 1.6,
+          "website": "A",
+          "candidate": "G"
+        },
+        {
+          "time": 1.8,
+          "website": "G",
+          "candidate": "G"
+        }
+      ],
+      "description": "A guitarist holds a shape near the headstock of a black acoustic guitar and plays a single strum.",
+      "sourceSha256": "0c0875515f8e5e3d321f2e40aea124a690b4f35e85301a4e590b907651403e9a",
+      "mediaSha256": "72285b117538aece05c985d19c8db9d9d442b9fb6bfa4a1ed2fc38900a89817e"
+    },
+    {
+      "id": "take-05",
+      "title": "Take 05",
+      "video": "/demo-media/take-05.mp4",
+      "poster": "/demo-media/take-05.jpg",
+      "captions": "/demo-media/take-05.vtt",
+      "durationSec": 2.467,
+      "truth": "Am",
+      "websiteHold": "Am",
+      "candidateHold": "A",
+      "fingering": "x 0 2 2 1 0",
+      "frames": [
+        {
+          "time": 0.2,
+          "website": "Am",
+          "candidate": "A"
+        },
+        {
+          "time": 0.4,
+          "website": "Am",
+          "candidate": "A"
+        },
+        {
+          "time": 0.6,
+          "website": "Am",
+          "candidate": "Am"
+        },
+        {
+          "time": 0.8,
+          "website": "Am",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.0,
+          "website": "Am",
+          "candidate": "Am"
+        },
+        {
+          "time": 1.2,
+          "website": "E",
+          "candidate": "unknown"
+        },
+        {
+          "time": 1.4,
+          "website": "Em",
+          "candidate": "A"
+        },
+        {
+          "time": 1.6,
+          "website": "Em",
+          "candidate": "A"
+        },
+        {
+          "time": 1.8,
+          "website": "Em",
+          "candidate": "A"
+        },
+        {
+          "time": 2.0,
+          "website": "Em",
+          "candidate": "Am"
+        },
+        {
+          "time": 2.2,
+          "website": "Em",
+          "candidate": "A"
+        }
+      ],
+      "description": "A guitarist holds a shape near the headstock of a black acoustic guitar and plays a single strum.",
+      "sourceSha256": "3a7d0c5794f93ba84b707d1872afb10fbdaf507c2284a25ffa8116a91283c57c",
+      "mediaSha256": "a10d466964d1f6ed269f0c43fbc9dde6e598de67b18780acfafd6424166cfbb9"
+    }
+  ],
+  "hero": "/demo-media/hero.jpg",
+  "contactSheet": "/demo-media/contact-sheet.jpg"
+}

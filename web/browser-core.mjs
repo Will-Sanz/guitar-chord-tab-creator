@@ -1,5 +1,6 @@
 export const FINGERINGS = { G: '320003', C: 'x32010', D: 'xx0232', A: 'x02220', E: '022100', Em: '022000', Am: 'x02210', Dm: 'xx0231', F: '133211' };
 export const LABELS = [...Object.keys(FINGERINGS), 'unknown'];
+export const REFERENCE_FINGERINGS = { ...FINGERINGS, Bm: 'x24432' };
 const roundEven = x => x % 1 === .5 ? 2 * Math.round(x / 2) : Math.round(x);
 
 // Pillow uses a separable, antialiased bilinear filter with 22-bit coefficients.
@@ -41,19 +42,19 @@ export function normalized(pixels) {
   return tensor;
 }
 
-export function prediction(logits) {
-  if (logits.length !== LABELS.length || !Array.from(logits).every(Number.isFinite)) throw Error('Invalid model output');
+export function prediction(logits, labels = LABELS) {
+  if (logits.length !== labels.length || !Array.from(logits).every(Number.isFinite)) throw Error('Invalid model output');
   const maximum = Math.max(...logits), p = Array.from(logits, x => Math.exp(x - maximum)), total = p.reduce((a, b) => a + b, 0);
   const score = Math.max(...p) / total;
-  return { chord: score >= .4 ? LABELS[p.indexOf(Math.max(...p))] : 'unknown', uncalibrated_score: score };
+  return { chord: score >= .4 ? labels[p.indexOf(Math.max(...p))] : 'unknown', uncalibrated_score: score };
 }
 
-export function segmentSamples(samples, duration) {
+export function segmentSamples(samples, duration, labels = LABELS) {
   if (!samples.length || !Number.isFinite(duration) || duration <= 0 || duration > 600) throw Error('Invalid timeline');
   const events = [{ start: 0, end: duration, chord: 'unknown' }];
   let pending, since = 0, count = 0, previous = -1;
   for (const { seconds: t, chord: label } of samples) {
-    if (!Number.isFinite(t) || t < 0 || t >= duration || t <= previous || !LABELS.includes(label)) throw Error('Invalid prediction sample');
+    if (!Number.isFinite(t) || t < 0 || t >= duration || t <= previous || !labels.includes(label)) throw Error('Invalid prediction sample');
     previous = t;
     if (label === events.at(-1).chord) { pending = undefined; count = 0; continue; }
     if (label !== pending) { pending = label; since = t; count = 0; }
@@ -69,14 +70,14 @@ export function tabText(segments, duration, title) {
   if (!Array.isArray(segments) || segments.length < 1 || segments.length > 6000 || !Number.isFinite(duration) || duration <= 0 || duration > 600) throw Error('Invalid timeline');
   let previous = 0;
   for (const s of segments) {
-    if (!Number.isFinite(s.start) || !Number.isFinite(s.end) || Math.abs(s.start - previous) > .001 || s.start >= s.end || s.end > duration + .001 || !LABELS.includes(s.chord)) throw Error('Invalid chord section');
+    if (!Number.isFinite(s.start) || !Number.isFinite(s.end) || Math.abs(s.start - previous) > .001 || s.start >= s.end || s.end > duration + .001 || !(s.chord === 'unknown' || Object.hasOwn(REFERENCE_FINGERINGS, s.chord))) throw Error('Invalid chord section');
     previous = s.end;
   }
   if (Math.abs(previous - duration) > .001) throw Error('Incomplete timeline');
   const lines = [String(title).replace(/\s+/g, ' ').trim().slice(0, 160), 'TIMED GUITAR CHORD TAB', 'Standard tuning: E A D G B e (low to high). No capo.', 'Reference chord arrangement; F uses a barre shape. Review the estimates before sharing.', 'Each column is a chord change, not a strum. Follow timestamps for duration.', 'x = do not play; 0 = open string; ? = unrecognized.', ''];
   for (const s of segments) {
     lines.push(`${s.start.toFixed(2)} - ${s.end.toFixed(2)} s | ${s.chord}${s.manually_edited ? ' (reviewed)' : ''}`);
-    const shape = FINGERINGS[s.chord];
+    const shape = REFERENCE_FINGERINGS[s.chord];
     ['e', 'B', 'G', 'D', 'A', 'E'].forEach((name, i) => lines.push(`${name} |----${shape ? shape[5 - i] : '?'}----|`));
     lines.push('');
   }

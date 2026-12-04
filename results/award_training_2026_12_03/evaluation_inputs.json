@@ -1,0 +1,10 @@
+{
+  "support": {
+    "name": "fret-score-support.zip",
+    "sha256": "941a67247ee46c9dea692930247e25c63a30f6d0c93560b6228dfa26c97b4a7a"
+  },
+  "evaluation": {
+    "name": "fret-60-holds-private-evaluation.zip",
+    "sha256": "df6abbe13a3d58f8eda8515cf08c74560ff16c6ce39eac21b3d305c405a64222"
+  }
+}

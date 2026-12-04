@@ -1,0 +1,302 @@
+{
+  "expanded_package_sha256": "c812e4c33420615160ed01c4ce48c8ac9bc312be0e562851bb856608f249fac8",
+  "test_npy_sha256": "c1451eaa8e3d6df15ffeb6e191a284acbf41794e350f68279b373c7239074cb8",
+  "training_package_images": 2608,
+  "package_by_split": {
+    "train": 2281,
+    "validation": 192,
+    "historical": 135
+  },
+  "test_images": 300,
+  "pair_count": 782400,
+  "same_decoded_rgb": 0,
+  "same_horizontally_flipped_rgb": 0,
+  "declared_source_intersections": [],
+  "declared_player_intersections": [],
+  "screen": "Remove the uniform project padding. Compare 63-bit DCT perceptual hashes and 64-bit gradient hashes on every test/archive pair in both orientations. Screen dct<=8, gradient<=5, or dct<=14 and gradient<=9. For each of 60 center frames and its reflection, also compare ORB local features against retrieved neighbors, with affine RANSAC and a 3-pixel tolerance.",
+  "minimum_phash_hamming": 14,
+  "minimum_gradient_hamming": 11,
+  "global_hash_flag_frame_pairs_including_orientation": 0,
+  "local_geometry_flag_rule": "At least ten inliers, at least 45% of ratio-filtered matches, spanning 6% of each normalized image.",
+  "local_geometry_flags": [],
+  "private_visual_review_pairs": [
+    {
+      "test": 67,
+      "archive": 746,
+      "orientation": "mirror",
+      "p_distance": 32,
+      "d_distance": 33,
+      "inliers": 11,
+      "accepted_matches": 29,
+      "hull_fraction": 0.01
+    },
+    {
+      "test": 257,
+      "archive": 675,
+      "orientation": "original",
+      "p_distance": 24,
+      "d_distance": 36,
+      "inliers": 9,
+      "accepted_matches": 16,
+      "hull_fraction": 0.018
+    },
+    {
+      "test": 82,
+      "archive": 1411,
+      "orientation": "mirror",
+      "p_distance": 26,
+      "d_distance": 36,
+      "inliers": 9,
+      "accepted_matches": 28,
+      "hull_fraction": 0.002
+    },
+    {
+      "test": 57,
+      "archive": 1591,
+      "orientation": "original",
+      "p_distance": 28,
+      "d_distance": 35,
+      "inliers": 9,
+      "accepted_matches": 16,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 262,
+      "archive": 1799,
+      "orientation": "mirror",
+      "p_distance": 26,
+      "d_distance": 31,
+      "inliers": 9,
+      "accepted_matches": 15,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 267,
+      "archive": 713,
+      "orientation": "mirror",
+      "p_distance": 22,
+      "d_distance": 19,
+      "inliers": 9,
+      "accepted_matches": 13,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 77,
+      "archive": 1411,
+      "orientation": "original",
+      "p_distance": 30,
+      "d_distance": 28,
+      "inliers": 8,
+      "accepted_matches": 20,
+      "hull_fraction": 0.047
+    },
+    {
+      "test": 42,
+      "archive": 1445,
+      "orientation": "original",
+      "p_distance": 36,
+      "d_distance": 31,
+      "inliers": 8,
+      "accepted_matches": 16,
+      "hull_fraction": 0.035
+    },
+    {
+      "test": 62,
+      "archive": 1411,
+      "orientation": "mirror",
+      "p_distance": 30,
+      "d_distance": 39,
+      "inliers": 8,
+      "accepted_matches": 22,
+      "hull_fraction": 0.002
+    },
+    {
+      "test": 82,
+      "archive": 837,
+      "orientation": "mirror",
+      "p_distance": 30,
+      "d_distance": 33,
+      "inliers": 8,
+      "accepted_matches": 18,
+      "hull_fraction": 0.001
+    },
+    {
+      "test": 7,
+      "archive": 1835,
+      "orientation": "original",
+      "p_distance": 36,
+      "d_distance": 28,
+      "inliers": 8,
+      "accepted_matches": 18,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 17,
+      "archive": 865,
+      "orientation": "mirror",
+      "p_distance": 28,
+      "d_distance": 31,
+      "inliers": 8,
+      "accepted_matches": 14,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 87,
+      "archive": 613,
+      "orientation": "mirror",
+      "p_distance": 30,
+      "d_distance": 26,
+      "inliers": 8,
+      "accepted_matches": 11,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 192,
+      "archive": 1437,
+      "orientation": "mirror",
+      "p_distance": 34,
+      "d_distance": 33,
+      "inliers": 8,
+      "accepted_matches": 11,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 237,
+      "archive": 656,
+      "orientation": "mirror",
+      "p_distance": 28,
+      "d_distance": 30,
+      "inliers": 8,
+      "accepted_matches": 15,
+      "hull_fraction": 0.0
+    },
+    {
+      "test": 267,
+      "archive": 677,
+      "orientation": "original",
+      "p_distance": 28,
+      "d_distance": 23,
+      "inliers": 7,
+      "accepted_matches": 15,
+      "hull_fraction": 0.011
+    }
+  ],
+  "limitation": "The tests can find identical images and many visually similar crops. Unknown people in the two public image pools may still appear in multiple sources.",
+  "reviewed_utc": "2026-12-04T00:12:49.961206+00:00",
+  "global_nearest_pairs": [
+    {
+      "test_frame_index": 152,
+      "archive_image_index": 1168,
+      "orientation": "mirror",
+      "p_distance": 14,
+      "d_distance": 21
+    },
+    {
+      "test_frame_index": 7,
+      "archive_image_index": 1405,
+      "orientation": "mirror",
+      "p_distance": 14,
+      "d_distance": 22
+    },
+    {
+      "test_frame_index": 157,
+      "archive_image_index": 2173,
+      "orientation": "mirror",
+      "p_distance": 18,
+      "d_distance": 18
+    },
+    {
+      "test_frame_index": 82,
+      "archive_image_index": 1979,
+      "orientation": "original",
+      "p_distance": 16,
+      "d_distance": 21
+    },
+    {
+      "test_frame_index": 72,
+      "archive_image_index": 1727,
+      "orientation": "original",
+      "p_distance": 18,
+      "d_distance": 19
+    },
+    {
+      "test_frame_index": 177,
+      "archive_image_index": 1251,
+      "orientation": "mirror",
+      "p_distance": 22,
+      "d_distance": 15
+    },
+    {
+      "test_frame_index": 282,
+      "archive_image_index": 1775,
+      "orientation": "mirror",
+      "p_distance": 24,
+      "d_distance": 13
+    },
+    {
+      "test_frame_index": 2,
+      "archive_image_index": 920,
+      "orientation": "original",
+      "p_distance": 18,
+      "d_distance": 20
+    },
+    {
+      "test_frame_index": 162,
+      "archive_image_index": 1882,
+      "orientation": "original",
+      "p_distance": 18,
+      "d_distance": 20
+    },
+    {
+      "test_frame_index": 267,
+      "archive_image_index": 678,
+      "orientation": "original",
+      "p_distance": 18,
+      "d_distance": 20
+    },
+    {
+      "test_frame_index": 62,
+      "archive_image_index": 1726,
+      "orientation": "original",
+      "p_distance": 20,
+      "d_distance": 18
+    },
+    {
+      "test_frame_index": 57,
+      "archive_image_index": 1483,
+      "orientation": "original",
+      "p_distance": 22,
+      "d_distance": 16
+    },
+    {
+      "test_frame_index": 102,
+      "archive_image_index": 2473,
+      "orientation": "mirror",
+      "p_distance": 14,
+      "d_distance": 25
+    },
+    {
+      "test_frame_index": 252,
+      "archive_image_index": 376,
+      "orientation": "original",
+      "p_distance": 14,
+      "d_distance": 25
+    },
+    {
+      "test_frame_index": 72,
+      "archive_image_index": 1503,
+      "orientation": "mirror",
+      "p_distance": 16,
+      "d_distance": 23
+    },
+    {
+      "test_frame_index": 277,
+      "archive_image_index": 2473,
+      "orientation": "original",
+      "p_distance": 16,
+      "d_distance": 23
+    }
+  ],
+  "visual_inspection": "Reviewed 16 representative closest global-hash neighbors and 16 strongest distinct local-feature neighbors side by side against original or horizontally reflected test images. All were visually different captures. No class predictions were generated.",
+  "conclusion": "No matching frame or candidate near-duplicate detected. Unknown identities in public material prevent a complete person-overlap audit."
+}
