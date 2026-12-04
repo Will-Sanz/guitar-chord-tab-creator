@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141110">
+  <meta name="description" content="Create and review guitar tabs from your own video.">
+  <title>Upload a guitar video · Fret Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/studio-shell.css">
+  <link rel="stylesheet" href="/studio-activities.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#transcribe">Skip to the main content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
+  <nav aria-label="Main"><a href="/#performance">Performance</a><a href="/#how-it-works">How it works</a><a href="/#live-studio">Studio</a><a href="/upload.html" aria-current="page">Upload</a><a href="/about.html">About</a><a href="/challenge.html">Challenge</a></nav>
+</div></header>
+<main>
+  <section class="workbench band" id="transcribe" tabindex="-1" aria-labelledby="transcribe-title"><div class="wrap">
+    <div class="section-heading"><div><h1 class="activity-title" id="transcribe-title">From clip to chord sheet.</h1></div><p class="section-blurb">Mark the fretting hand, review the chords, and download your tabs.</p></div>
+    <div class="workspace"><div class="player-column">
+      <div id="empty" class="drop-zone"><div class="upload-mark" aria-hidden="true">＋</div><h3>Bring your own recording</h3><p>Standard tuning, no capo. Keep the hand and nearby frets in view.</p><label class="button dark file-label" for="file">Choose a video</label><input id="file" type="file" accept="video/*" disabled><p class="fine">Your video stays on this device. Up to 256 MB and 10 minutes.</p></div>
+      <div id="video-area" hidden><div class="video-wrap"><video id="video" controls preload="metadata" playsinline></video><canvas id="crop" hidden tabindex="0" aria-label="Drag a box around the hand or use the region buttons below."></canvas></div>
+        <div id="crop-actions"><p>Pause on a clear frame and select the fretting hand and nearby neck.</p><button id="select-hand" class="button subtle">Draw a region</button><button id="preset-left" class="button subtle">Left half</button><button id="preset-right" class="button subtle">Right half</button><button id="full-frame" class="button subtle">Full frame</button><button id="analyze" class="button dark" disabled>Create tabs</button><button id="change-file" class="button subtle">Change video</button></div>
+        <p id="crop-note" class="fine">Select a region to continue.</p></div>
+      <div id="status" role="status" aria-live="polite"></div><progress id="progress" max="1" value="0" hidden></progress>
+    </div><aside class="tab-panel"><div class="panel-heading"><span class="eyebrow">Current chord</span><span id="clock">00:00</span></div><div class="chord-name" id="chord-name">—</div><p id="chord-note">Your chord will appear here.</p><pre id="current-tab" aria-label="Current guitar tablature">e |---------|
+B |---------|
+G |---------|
+D |---------|
+A |---------|
+E |---------|</pre><p class="fine">High e at the top · x marks a muted string</p></aside></div>
+    <section id="results" hidden><div class="results-heading"><div><h3>Your chord sheet</h3><p>Choose a time to seek or edit a chord before exporting.</p></div><div class="export-actions"><button id="download" class="button dark">Download .txt</button><button id="print" class="button subtle">Print / save PDF</button><button id="reset" class="button subtle">New video</button></div></div><div id="segments"></div><p id="summary" class="fine"></p></section>
+    <noscript><p>Turn on JavaScript to create tabs from your video.</p></noscript>
+  </div></section>
+</main>
+<footer><div class="wrap"><a class="wordmark" href="/" aria-label="Fret Lab home">Fret<span class="lab">Lab</span></a><p>Group 26 · Penn Computer Vision</p><a href="https://github.com/Will-Sanz/guitar-chord-tab-creator">Project code</a></div></footer>
+</body>
+</html>

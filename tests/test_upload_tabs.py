@@ -77,7 +77,7 @@ class UploadTabsTests(unittest.TestCase):
             thread.start()
             connection = http.client.HTTPConnection('127.0.0.1', server.server_port, timeout=10)
             try:
-                connection.request('GET', '/')
+                connection.request('GET', '/upload.html')
                 response = connection.getresponse()
                 self.assertEqual(response.status, 200); self.assertIn(b'Your video', response.read())
                 connection.request('POST', '/api/jobs?roi=0,0,1,1', body=(root / 'clip.avi').read_bytes(), headers={'X-Tab-Request': '1'})

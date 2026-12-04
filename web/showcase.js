@@ -4,9 +4,6 @@
   const studio = get('live-studio');
   if (!studio) return;
   const video = get('live-video'), surface = get('live-surface'), region = get('live-region');
-  const crop = get('live-crop'), output = crop.getContext('2d');
-  crop.width = crop.height = 224;
-  const preview = output.createImageData(224, 224);
   const source = document.createElement('canvas');
   const reader = source.getContext('2d', {willReadFrequently: true});
   const controls = [...get('live-chords').querySelectorAll('button[data-chord]')];
@@ -23,32 +20,11 @@
   let version = 0, selection = 0, busy = false, pendingStill = false, stopped = false;
   let callback = null, lastStart = -Infinity, lastTime = -Infinity, gesture;
   let studioVisible = !('IntersectionObserver' in window);
-  let studioVisited = studioVisible || !['#challenge','#transcribe','#project'].includes(location.hash);
   const status = message => { get('live-status').textContent = message; };
   function clearCall() {
     get('live-call').textContent = '—';
     get('live-time').textContent = '—';
-    output.clearRect(0,0,224,224);
   }
-  function showCredit(example) {
-    const holder=get('live-credit');
-    if (!holder) return;
-    holder.replaceChildren(); holder.hidden=!example?.credit;
-    if (holder.hidden) return;
-    holder.append(document.createTextNode(example.credit));
-    for (const source of Array.isArray(example.sources)?example.sources:[]) {
-      if (!source) continue;
-      const href=typeof source==='string'?source:source.url || source.href;
-      if (typeof href!=='string') continue;
-      let url; try {url=new URL(href,location.href);} catch {continue;}
-      if (!['http:','https:'].includes(url.protocol)) continue;
-      const link=document.createElement('a');
-      link.href=url.href; link.textContent=typeof source==='object'?(source.label || source.title || 'Source'):'Source';
-      link.target='_blank';link.rel='noopener noreferrer';
-      holder.append(' · ',link);
-    }
-  }
-
   function svgNode(tag, attributes, text) {
     const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
     Object.entries(attributes).forEach(([name, value]) => node.setAttribute(name, value));
@@ -159,15 +135,8 @@
       .catch(()=>{if (clip) { stopped=true; status('The model could not load. Select the region again to retry.'); }})
       .finally(()=>{opening=undefined;});
   }
-  function showInput(pixels) {
-    for (let i=0,j=0;i<pixels.length;i+=3,j+=4) {
-      preview.data[j]=pixels[i];preview.data[j+1]=pixels[i+1];
-      preview.data[j+2]=pixels[i+2];preview.data[j+3]=255;
-    }
-    output.putImageData(preview,0,0);
-  }
   async function sample(seconds, now, force=false) {
-    if (!studioVisible || !studioVisited || !clip || !roi || video.readyState<2 || video.seeking || stopped) return;
+    if (!studioVisible || !clip || !roi || video.readyState<2 || video.seeking || stopped) return;
     if (!classifier) {openClassifier(); return;}
     if (busy) {if (force) pendingStill=true; return;}
     if (!force && (now-lastStart<200 || Math.abs(seconds-lastTime)<.001)) return;
@@ -183,11 +152,9 @@
       const rgba=reader.getImageData(0,0,width,height).data;
       const answer=await classifier(rgba,width,height);
       if (id!==version) return;
-      showInput(answer.input);
       get('live-call').textContent=answer.chord==='unknown'?'Unsure':answer.chord;
       get('live-time').textContent=seconds.toFixed(2)+' s';
-      const message=video.paused?'Paused frame · model result':'Classifying the selected region';
-      if (get('live-status').textContent!==message) status(message);
+      if (get('live-status').textContent) status('');
     } catch {
       if (id===version) {stopped=true;clearCall();status('Frame inference failed. Select the region again to retry.');}
     } finally {
@@ -206,7 +173,6 @@
     mediaURL=undefined;
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
     clip=clips.find(c=>button.dataset.clip?c.id===button.dataset.clip:c.truth===chord);
-    showCredit(clip);
     suggested=clip && (validRegion(clip.roi)?clip.roi:defaultRegion);
     roi=suggested?.slice(); paintRegion(); clearCall();
     drawShape(chord,shapes[chord] || clip?.fingering || (chord==='E'?'022100':''));
@@ -309,19 +275,9 @@
   document.addEventListener('visibilitychange',()=>{if(document.hidden) video.pause();});
   if ('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{
     studioVisible=entry.isIntersecting;
-    if (!studioVisible) {
-      // A deep link can start at the top of the page while the browser scrolls to the game.
-      studioVisited=true;
-      video.pause();
-    }
+    if (!studioVisible) video.pause();
     else if (video.paused) sample(video.currentTime,performance.now(),true);
   }).observe(studio);
-  window.addEventListener('hashchange',()=>{
-    if (location.hash==='#live-studio' || location.hash==='#top') {
-      studioVisited=true;
-      if (video.paused) sample(video.currentTime,performance.now(),true);
-    }
-  });
   window.addEventListener('pagehide',event=>{
     if (event.persisted) return;
     version++;selection++;mediaRequest?.abort();cancelFrame();if(mediaURL) URL.revokeObjectURL(mediaURL);

@@ -2,7 +2,7 @@ import { build } from 'esbuild';
 import { mkdir, copyFile, cp, readFile, writeFile, rm } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 
-const staticFiles = new Set(['index.html', 'research.html', 'research-history.html', 'style.css', 'showcase.js',
+const staticFiles = new Set(['index.html', 'upload.html', 'about.html', 'challenge.html', 'research.html', 'research-history.html', 'style.css', 'showcase.js',
   'challenge.js', 'study.json', 'performance.js', 'performance.css', 'fret-process.js', 'fret-process.css', 'browser-core.mjs',
   'studio-shell.css', 'studio-activities.css', 'studio-research.css', 'studio-room.webp']);
 for (const name of ['model.json', 'studio-model.json']) {
@@ -22,11 +22,13 @@ for (const name of ['model.json', 'studio-model.json']) {
 await rm('dist', { recursive: true, force: true });
 await mkdir('dist/runtime', { recursive: true });
 for (const name of staticFiles) await copyFile(`web/${name}`, `dist/${name}`);
-for (const dir of ['demo-media','type']) await cp(`web/${dir}`, `dist/${dir}`, {recursive:true});
+await cp('web/demo-media', 'dist/demo-media', {recursive:true, filter: src => !/performance-grip\.(jpg|mp4)$/.test(src)});
 for (const name of ['ort-wasm-simd-threaded.wasm', 'ort-wasm-simd-threaded.mjs']) await copyFile(`node_modules/onnxruntime-web/dist/${name}`, `dist/runtime/${name}`);
 await copyFile('node_modules/onnxruntime-web/dist/ort.wasm.min.js', 'dist/runtime/ort.wasm.min.js');
 await copyFile('web/ONNXRUNTIME-LICENSE', 'dist/runtime/LICENSE');
-const html = await readFile('dist/index.html', 'utf8');
 const csp = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob:; connect-src 'self' blob:; object-src 'none'; base-uri 'self'";
-await writeFile('dist/index.html', html.replace('<meta charset="utf-8">', `<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${csp}">`).replace('<script src="/app.js" defer>', '<script src="/runtime/ort.wasm.min.js" defer></script><script src="/app.js" defer>'));
+for (const page of ['index.html', 'upload.html']) {
+  const html = await readFile(`dist/${page}`, 'utf8');
+  await writeFile(`dist/${page}`, html.replace('<meta charset="utf-8">', `<meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="${csp}">`).replace('<script src="/app.js" defer>', '<script src="/runtime/ort.wasm.min.js" defer></script><script src="/app.js" defer>'));
+}
 await build({ entryPoints: ['web/hosted.js'], outfile: 'dist/app.js', bundle: true, minify: true, target: 'es2022' });

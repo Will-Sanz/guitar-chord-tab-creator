@@ -49,7 +49,7 @@ export function prediction(logits, labels = LABELS) {
   return { chord: score >= .4 ? labels[p.indexOf(Math.max(...p))] : 'unknown', uncalibrated_score: score };
 }
 
-export function segmentSamples(samples, duration, labels = LABELS) {
+export function segmentSamples(samples, duration, labels = LABELS, { confirmKnown = 2, confirmUnknown = 1 } = {}) {
   if (!samples.length || !Number.isFinite(duration) || duration <= 0 || duration > 600) throw Error('Invalid timeline');
   const events = [{ start: 0, end: duration, chord: 'unknown' }];
   let pending, since = 0, count = 0, previous = -1;
@@ -58,7 +58,7 @@ export function segmentSamples(samples, duration, labels = LABELS) {
     previous = t;
     if (label === events.at(-1).chord) { pending = undefined; count = 0; continue; }
     if (label !== pending) { pending = label; since = t; count = 0; }
-    if (++count < 2 && label !== 'unknown') continue;
+    if (++count < (label === 'unknown' ? confirmUnknown : confirmKnown)) continue;
     if (since === events.at(-1).start) events.at(-1).chord = label;
     else { events.at(-1).end = since; events.push({ start: since, end: duration, chord: label }); }
     pending = undefined; count = 0;

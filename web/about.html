@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141110">
+  <meta name="description" content="Learn how Fret Lab recognizes guitar chords, see the test results, and find the recording credits.">
+  <title>About · Fret Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/studio-shell.css">
+  <link rel="stylesheet" href="/studio-activities.css">
+  <link rel="stylesheet" href="/studio-research.css">
+  <script src="/challenge.js" defer></script>
+</head>
+<body class="research-page">
+<a class="skip" href="#about">Skip to the main content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
+  <nav aria-label="Main"><a href="/#performance">Performance</a><a href="/#how-it-works">How it works</a><a href="/#live-studio">Studio</a><a href="/upload.html">Upload</a><a href="/about.html" aria-current="page">About</a><a href="/challenge.html">Challenge</a></nav>
+</div></header>
+<main class="research-led wrap" id="about" tabindex="-1">
+  <h1>About Fret Lab.</h1>
+  <p class="lede">A beginner watching a guitar video can hear the chord change and still miss what the fingers did. Fret turns the shape of the fretting hand into a chord sheet you can follow and edit.</p>
+  <section id="project" aria-labelledby="project-title">
+    <h2 id="project-title">From fingers to tabs</h2>
+    <ol class="pipeline"><li>Crop the hand and nearby frets.</li><li>Use MobileNetV2 to identify the chord from the video frames.</li><li>Group consecutive predictions and display a standard fingering for each chord.</li></ol>
+    <p>Fret recognizes <span id="vocabulary">G · C · D · A · E · Em · Am · Dm · F</span>. The tabs estimate chord changes and show standard fingerings.</p>
+  </section>
+  <section id="model-results" aria-labelledby="model-results-title">
+    <h2 id="model-results-title">Model results</h2>
+    <p>A single chord can look different across guitarists, guitars, and camera angles. We count each held chord once when we evaluate a model.</p>
+    <div id="study-score" class="research-score" aria-live="polite">Loading the study results…</div>
+    <ul><li><a href="/research.html#five-chord-study">Five-chord test and earlier experiments</a></li><li><a href="/research.html#evidence">Full test results</a></li><li><a href="/research-history.html">Development history</a></li></ul>
+  </section>
+  <section id="credits" aria-labelledby="credits-title">
+    <h2 id="credits-title">Recording credits</h2>
+    <p><a href="https://www.youtube.com/watch?v=R_qmvyUDvEc&amp;t=703s">First 7 Chords To Learn on Guitar</a> by Andy Guitar, licensed under <a href="https://support.google.com/youtube/answer/2797468?hl=en">Creative Commons Attribution (CC BY)</a>. The main performance uses a continuous excerpt with original sound and added captions. The <a href="https://www.youtube.com/watch?v=R_qmvyUDvEc&amp;t=88s">E-major studio clip</a> is cropped from the same lesson and keeps its original sound. This lesson supplied training examples, and its excerpts are excluded from the reported test scores.</p>
+    <p>The challenge uses five recordings by team member Will Sanz. The walkthrough compares frames from the E-major studio clip with frames from his E-minor and A-minor recordings.</p>
+  </section>
+</main>
+<footer><div class="wrap"><a class="wordmark" href="/" aria-label="Fret Lab home">Fret<span class="lab">Lab</span></a><p>Group 26 · Penn Computer Vision</p><a href="https://github.com/Will-Sanz/guitar-chord-tab-creator">Project code</a></div></footer>
+</body>
+</html>

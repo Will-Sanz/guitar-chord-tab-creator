@@ -35,9 +35,8 @@
 
   .mast .wordmark, footer .wordmark {
     color: var(--studio-text);
-    font: 700 2rem/1 var(--studio-heading);
-    letter-spacing: .055em;
-    text-transform: uppercase;
+    font: 720 clamp(1.45rem, 2.2vw, 1.8rem)/1 var(--studio-heading);
+    letter-spacing: -.055em;
   }
 
   .wordmark .lab {
@@ -55,19 +54,17 @@
     align-items: center;
     padding-block: .3rem;
     color: var(--studio-text);
-    font: 700 clamp(1rem, 1.5vw, 1.24rem)/1.2 var(--studio-heading);
+    font: 620 clamp(.89rem, 1.22vw, 1rem)/1.2 var(--studio-heading);
     white-space: nowrap;
     text-underline-offset: .38em;
   }
 
   .mast nav a:hover,
+  .mast nav a[aria-current="page"],
   body:not(:has(main :target)) .mast nav a[href="#performance"],
   body:has(#performance:target) .mast nav a[href="#performance"],
   body:has(#how-it-works:target) .mast nav a[href="#how-it-works"],
-  body:has(#live-studio:target) .mast nav a[href="#live-studio"],
-  body:has(#transcribe:target) .mast nav a[href="#transcribe"],
-  body:has(#project:target) .mast nav a[href="#project"],
-  body:has(#challenge:target) .mast nav a[href="#challenge"] {
+  body:has(#live-studio:target) .mast nav a[href="#live-studio"] {
     color: var(--studio-amber);
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -86,6 +83,17 @@
   }
 
   footer a { color: var(--studio-amber); }
+
+  .activity-title {
+    margin: 0;
+    font-size: clamp(2.45rem, 5vw, 4.7rem);
+    line-height: 1.04;
+    letter-spacing: -.05em;
+    text-transform: none;
+    text-wrap: balance;
+  }
+
+  .guess-panel h2 { font-size: clamp(1.4rem, 2.4vw, 1.95rem); }
 
   .skip {
     background: var(--studio-text);

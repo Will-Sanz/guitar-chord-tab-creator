@@ -2,6 +2,8 @@ import { REFERENCE_FINGERINGS, segmentSamples, tabText } from './browser-core.mj
 
 const period = 0.2;
 const labels = [...Object.keys(REFERENCE_FINGERINGS), 'unknown'];
+// A hand moving between shapes can look like a third chord for several samples.
+const stability = { confirmKnown: 4, confirmUnknown: 3 };
 const knownName = chord => chord === 'unknown' ? 'Unknown' : chord;
 const seconds = time => Number(time).toFixed(2) + ' s';
 const bucket = time => Math.floor(time / period + 0.00001);
@@ -54,7 +56,8 @@ function mount(section) {
   const el = key => section.querySelector('#performance-' + key);
   const video = el('video'), play = el('play'), sound = el('sound'), captions = el('captions');
   const status = el('status'), call = el('call'), clock = el('elapsed'), progress = el('progress');
-  const liveStaff = el('staff'), changes = el('changes'), sheet = el('sheet'), fullTab = el('full-tab');
+  const liveStaff = el('staff'), livePanel = el('live-panel'), sheet = el('sheet'), fullTab = el('full-tab');
+  const liveButton = el('live-tab'), fullButton = el('full-tab-button');
   const download = el('download'), hitList = el('hit-list'), overlay = el('roi');
   const canvas = document.createElement('canvas'), context = canvas.getContext('2d', {willReadFrequently:true});
   const modelPath = section.dataset.modelManifest || '/model.json';
@@ -135,18 +138,23 @@ function mount(section) {
       const measured = observations.get(i);
       samples.push(measured && measured.seconds < end ? measured : {seconds:i*period, chord:'unknown'});
     }
-    return segmentSamples(samples, end, labels);
+    return segmentSamples(samples, end, labels, stability);
   }
 
   function summarize(events) {
     liveStaff.textContent = staff(events.slice(-4));
-    let previous, count = 0;
-    for (const event of events) {
-      if (event.chord === 'unknown') continue;
-      if (previous && previous !== event.chord) count++;
-      previous = event.chord;
+    call.textContent = events.length ? knownName(events.at(-1).chord) : '—';
+  }
+
+  function selectTab(button, focus = false) {
+    const full = button === fullButton;
+    if (button.disabled) return;
+    livePanel.hidden = full; sheet.hidden = !full;
+    for (const tab of [liveButton, fullButton]) {
+      tab.setAttribute('aria-selected', String(tab === button));
+      tab.tabIndex = tab === button ? 0 : -1;
     }
-    changes.textContent = String(count);
+    if (focus) button.focus();
   }
 
   function showFinal(events) {
@@ -163,7 +171,8 @@ function mount(section) {
     });
     hitList.replaceChildren(...items);
     finalText = tabText(events, duration(), clip.title + ' · estimated from video');
-    sheet.hidden = false; download.disabled = false;
+    fullButton.disabled = false; download.disabled = false;
+    selectTab(fullButton, livePanel.contains(document.activeElement) || document.activeElement === liveButton);
   }
 
   function stopFrames() {
@@ -181,7 +190,7 @@ function mount(section) {
   function sample(t) {
     if (!classifier || video.seeking || video.readyState < 2 || !Number.isFinite(t) || t < 0 || t >= duration()) return;
     const i = bucket(t), prior = observations.get(i);
-    if (prior) { call.textContent = knownName(prior.chord); return; }
+    if (prior) return;
     if (inFlight) return inFlight;
     const index = generation, vw = video.videoWidth, vh = video.videoHeight;
     const x = Math.floor(region[0]*vw), y = Math.floor(region[1]*vh);
@@ -194,8 +203,7 @@ function mount(section) {
       if (index !== generation) return;
       const chord = labels.includes(output.chord) ? output.chord : 'unknown';
       observations.set(i, {seconds:t,chord});
-      if (Math.abs(video.currentTime-t) < .5 && !video.seeking) call.textContent = knownName(chord);
-      if (state !== 'complete') summarize(segmentsUntil(Math.min(duration(),t+.001)));
+      if (!video.seeking && state !== 'complete') summarize(segmentsUntil(Math.min(duration(),t+.001)));
     }).finally(() => { if (inFlight === work) inFlight = undefined; });
     inFlight = work;
     return work;
@@ -205,7 +213,6 @@ function mount(section) {
     frameCallback = undefined;
     if (state !== 'playing' || video.paused || video.ended) return;
     clockAt(video.currentTime);
-    if (video.seeking || (!observations.has(bucket(t)) && !observations.has(bucket(t)-1))) call.textContent = '…';
     if (!video.seeking && !inFlight) {
       try { sample(t)?.catch(fail); } catch (error) { fail(error); return; }
     }
@@ -217,40 +224,52 @@ function mount(section) {
     else frameCallback = requestAnimationFrame(() => frame(video.currentTime));
   }
 
+  async function playReady() {
+    setState('playing');
+    try {
+      await video.play();
+      say(''); queueFrame();
+    } catch (error) {
+      if (error.name === 'NotAllowedError') { setState('paused'); say('Press Resume to play.'); }
+      else fail(error);
+    }
+  }
+
   async function start() {
     if (state === 'loading' || state === 'finishing' || state === 'playing') return;
     const replay = state === 'complete' || video.ended;
     if (!replay && classifier && observations.size && video.readyState >= 2 && !video.seeking) {
-      setState('playing');
-      try { await video.play(); say('Following the fretting hand.'); queueFrame(); } catch (error) { fail(error); }
+      await playReady();
       return;
     }
     setState('loading'); say(classifier ? 'Preparing playback…' : 'Loading the chord model…');
     try {
-      await loadClip();
       if (replay) {
         generation++; observations.clear(); finalText = undefined;
-        sheet.hidden = true; download.disabled = true; hitList.replaceChildren();
-        summarize([]); call.textContent = '—';
-        if (video.currentTime > 0) await waitForMedia(video,'seeked',() => { video.currentTime = 0; });
+        selectTab(liveButton);
+        fullButton.disabled = true; download.disabled = true; hitList.replaceChildren();
+        summarize([]);
+        video.currentTime = 0;
       }
       if (!window.tabAPI?.openLiveClassifier) throw new Error('The browser classifier is unavailable.');
-      const decoded = video.readyState >= 2 ? Promise.resolve() : waitForMedia(video,'loadeddata',() => { video.preload='auto';video.load(); });
-      const [opened] = await Promise.all([classifier || window.tabAPI.openLiveClassifier(modelPath), decoded]);
+      // Unlock audible playback inside the click, then hold at the start while the model loads.
+      const decoded = video.play().then(() => {
+        video.pause();
+        if (video.currentTime > .001) return waitForMedia(video, 'seeked', () => { video.currentTime = 0; });
+      });
+      const [opened] = await Promise.all([classifier || window.tabAPI.openLiveClassifier(modelPath), decoded, loadClip()]);
       classifier = opened; paintRegion();
       if (!observations.has(bucket(video.currentTime))) {
         say('Reading the first visible frame…');
         await sample(video.currentTime);
       }
-      setState('playing');
-      await video.play();
-      say('Following the fretting hand.'); queueFrame();
+      await playReady();
     } catch(error) { fail(error); }
   }
 
   function pause() {
     if (state !== 'playing') return;
-    stopFrames(); setState('paused'); video.pause(); clockAt(video.currentTime); say('Paused. Resume to continue your tab.');
+    stopFrames(); setState('paused'); video.pause(); clockAt(video.currentTime); say('');
   }
   async function finish() {
     if (state === 'complete' || state === 'finishing' || !classifier) return;
@@ -259,27 +278,31 @@ function mount(section) {
       if (inFlight) await inFlight;
       const events = segmentsUntil(duration());
       showFinal(events); clockAt(duration()); setState('complete');
-      call.textContent = knownName(events.at(-1).chord);
-      say('Your complete tab is ready.');
+      say('Full tab sheet available.');
     } catch(error) { fail(error); }
   }
 
   play.addEventListener('click', () => state === 'playing' ? pause() : start());
+  for (const tab of [liveButton, fullButton]) {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', event => {
+      if (fullButton.disabled || !['ArrowLeft','ArrowRight','Home','End'].includes(event.key)) return;
+      event.preventDefault();
+      const target = event.key === 'Home' ? liveButton : event.key === 'End' ? fullButton : tab === liveButton ? fullButton : liveButton;
+      selectTab(target, true);
+    });
+  }
   sound.addEventListener('click', () => { video.muted = !video.muted; syncToggles(); });
   video.addEventListener('volumechange', syncToggles);
   captions.addEventListener('click', () => { captionsOn = !captionsOn; syncToggles(); });
   video.addEventListener('ended',finish);
   video.addEventListener('pause',() => { if (!video.ended && state === 'playing') pause(); });
-  video.addEventListener('play',() => {
-    if (state === 'playing') { queueFrame(); return; }
-    video.pause();
-    if (state !== 'loading' && state !== 'finishing') start();
-  });
+  video.addEventListener('play', queueFrame);
   video.addEventListener('timeupdate',() => { if (state !== 'idle' && state !== 'loading') clockAt(video.currentTime); });
   video.addEventListener('seeked',() => {
     clockAt(video.currentTime);
     if (!classifier || state === 'complete' || state === 'loading' || state === 'finishing') return;
-    call.textContent = '…';
+    if (observations.has(bucket(video.currentTime))) summarize(segmentsUntil(Math.min(duration(), video.currentTime + .001)));
     try { sample(video.currentTime)?.catch(fail); } catch (error) { fail(error); }
     if (state === 'playing') queueFrame();
   });
@@ -300,4 +323,13 @@ function mount(section) {
 }
 
 const performanceSection = document.getElementById('performance');
-if (performanceSection) mount(performanceSection);
+const legacyPages = { '#transcribe': '/upload.html', '#project': '/about.html', '#challenge': '/challenge.html' };
+function redirectLegacy() {
+  if (!Object.hasOwn(legacyPages, location.hash)) return false;
+  location.replace(legacyPages[location.hash] + location.search + location.hash);
+  return true;
+}
+if (performanceSection && !redirectLegacy()) {
+  mount(performanceSection);
+  window.addEventListener('hashchange', redirectLegacy);
+}

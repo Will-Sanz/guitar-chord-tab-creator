@@ -382,8 +382,8 @@
       ],
       "sourceStartSeconds": 88,
       "sourceEndSeconds": 90,
-      "description": "Silent close-up of an E-major shape. The dots beside the recording show standard fingering.",
-      "credit": "Teaching clip from our training footage. First 7 Chords To Learn on Guitar by Andy Guitar. Cropped and muted (1:28–1:30). Creative Commons Attribution.",
+      "description": "Close-up of an E-major shape with the original sound. The dots beside the recording show standard fingering.",
+      "credit": "Teaching clip from our training footage. First 7 Chords To Learn on Guitar by Andy Guitar. Cropped with original sound (1:28–1:30). Creative Commons Attribution.",
       "sources": [
         {
           "label": "Original video",
@@ -396,7 +396,7 @@
       ],
       "purpose": "Teaching example from a training source. Excluded from evaluation.",
       "sourceSha256": "3449e54dcd8862ef4f481696ea00fda60e8d22f638c77d03a0855baa9958b58c",
-      "mediaSha256": "6769d1965f04dbda28b2c12198563d2524176875e433fbbe77027b59816a3684"
+      "mediaSha256": "f968b6ce602f677065eab44f91acbc07bd60b7f818e232d7a0861876f202d963"
     }
   ]
 }

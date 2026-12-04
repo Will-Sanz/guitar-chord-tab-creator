@@ -1,5 +1,4 @@
 @media screen {
-  .fret-process,
   .live-studio,
   .workbench,
   .project,
@@ -19,8 +18,7 @@
     margin-bottom: clamp(1.6rem, 3.8vw, 3rem);
   }
 
-  :is(.live-intro, .section-heading) h2,
-  .fret-process .fp-intro h2 {
+  :is(.live-intro, .section-heading) h2 {
     color: var(--studio-text);
     font: 700 clamp(2.8rem, 6.1vw, 5.7rem)/.97 var(--studio-heading, var(--display));
     letter-spacing: -.026em;
@@ -35,8 +33,6 @@
     color: var(--studio-amber);
   }
 
-  .fp-stage,
-  .fp-change-player,
   .studio,
   .workspace > .player-column,
   .workspace > .tab-panel,
@@ -47,12 +43,12 @@
     box-shadow: 0 0 0 3px var(--equipment-bezel), 0 14px 32px #08050474;
   }
 
-  :is(.fret-process, .live-studio, .workbench, .challenge) :is(.button, .tiny) {
+  :is(.live-studio, .workbench, .challenge) :is(.button, .tiny) {
     border-radius: .32rem;
     min-height: 44px;
   }
 
-  :is(.fret-process, .live-studio, .workbench, .challenge) :is(.button.primary, .button.dark) {
+  :is(.live-studio, .workbench, .challenge) :is(.button.primary, .button.dark) {
     color: #211308;
     background: var(--studio-amber);
     border-color: var(--studio-amber);
@@ -73,122 +69,6 @@
   :is(.live-studio, .challenge) .tiny[aria-pressed="true"] {
     color: var(--studio-amber);
     border-color: var(--studio-amber);
-  }
-
-  .fret-process {
-    --fp-ink: var(--studio-text);
-    --fp-tint: var(--studio-amber);
-    --fp-amber: #ffc283;
-    --fp-line: var(--studio-line);
-    background: radial-gradient(ellipse at 86% 24%, #28232c, transparent 58%),
-      linear-gradient(155deg, #251b16, var(--studio-bg) 68%);
-  }
-
-  .fret-process :is(.fp-intro, .fp-layout, .fp-credit, .fp-change) {
-    width: min(1280px, calc(100% - 8vw));
-  }
-
-  .fret-process .fp-intro p,
-  .fret-process .fp-credit,
-  .fp-caption-detail,
-  .fp-chapter p,
-  .fp-change-heading p,
-  .fp-change-credit {
-    color: var(--studio-muted);
-  }
-
-  .fp-toolbar,
-  .fp-change-controls {
-    background: linear-gradient(180deg, #332820, var(--equipment-face));
-  }
-
-  .fp-toolbar,
-  .fp-caption {
-    color: var(--studio-text);
-  }
-
-  .fp-picker button,
-  .fp-change-play {
-    border-radius: .32rem;
-  }
-
-  .fp-picker button,
-  .fp-tabs .fp-tab {
-    color: var(--studio-text);
-    background: var(--equipment-key);
-    border-color: var(--equipment-key-edge);
-  }
-
-  .fp-picker button[aria-pressed="true"] {
-    color: #211308;
-  }
-
-  .fp-stage :is(.fp-picker button, .fp-tab):hover {
-    color: #211308;
-    background: #ffd29a;
-  }
-
-  .fp-tabs,
-  .fp-tabs .fp-tab,
-  .fp-change-controls {
-    border-color: var(--studio-line);
-  }
-
-  .fp-tabs .fp-tab[aria-pressed="true"] {
-    color: var(--studio-amber);
-    background: #493322;
-    box-shadow: inset 0 -3px var(--studio-amber);
-  }
-
-  .fp-scene {
-    border-color: var(--equipment-bezel);
-    background: radial-gradient(ellipse at 50% 75%, #33241c, #111010 75%);
-  }
-
-  .fp-roi {
-    border-color: var(--studio-amber);
-    box-shadow: 0 0 0 1px #241308, inset 0 0 0 1px #241308;
-  }
-
-  .fp-roi span,
-  .fp-change-play {
-    color: #211308;
-  }
-
-  :is(.fp-readout, .fp-change-frets) .fp-board {
-    border-top-color: var(--studio-text);
-    background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--fp-fret-height) - 1px),
-      #aa8870 calc(var(--fp-fret-height) - 1px) var(--fp-fret-height));
-  }
-
-  .fp-string {
-    background: #c7a98d;
-  }
-
-  :is(.fp-open, .fp-string-name, .fp-caption-title, .fp-change-grip) {
-    color: var(--studio-text);
-  }
-
-  :is(.fp-tool-label, .fp-field, .fp-readout-label, .fp-shape-label, .fp-change-label, .fp-change-notes, .fp-change-clock, .fp-time) {
-    color: var(--studio-muted);
-  }
-
-  .fp-change-view {
-    background: var(--equipment-bezel);
-  }
-
-  .fp-change-diagram {
-    background: repeating-linear-gradient(90deg, #241b17 0 1px, #271d19 1px 5px, #211915 5px 7px);
-  }
-
-  .fp-chapter.fp-current::before {
-    background: var(--studio-amber);
-  }
-
-  .fp-credit a,
-  .fp-change-credit a,
-  .studio-credit a {
-    color: var(--studio-amber);
   }
 
   .live-studio {
@@ -503,12 +383,6 @@
     border-color: var(--studio-amber);
   }
 
-  @media (max-width: 800px) {
-    .fret-process :is(.fp-intro, .fp-layout, .fp-credit, .fp-change) {
-      width: calc(100% - 2rem);
-    }
-  }
-
   @media (max-width: 635px) {
     .studio,
     .workspace {
@@ -524,24 +398,6 @@
     .project-grid article + article {
       border-left: 0;
       border-top: 1px solid var(--equipment-edge);
-    }
-  }
-
-  @media (max-width: 400px) {
-    .fp-toolbar {
-      gap: .5rem;
-    }
-
-    .fp-picker button {
-      padding-inline: .62rem;
-    }
-
-    .fp-change-controls {
-      flex-wrap: wrap;
-    }
-
-    .fp-change-controls input {
-      min-width: 35%;
     }
   }
 }

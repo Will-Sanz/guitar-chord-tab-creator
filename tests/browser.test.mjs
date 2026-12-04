@@ -65,6 +65,16 @@ test('timeline confirms two samples, backdates, clears unknown and covers the vi
   assert.throws(() => segmentSamples([{ chord: 'G', seconds: 1 }, { chord: 'G', seconds: 0 }], 2));
 });
 
+test('performance confirmation skips short chord flashes and preserves a sustained unknown', () => {
+  const samples = ['E', 'E', 'E', 'E', 'Am', 'Am', 'Am', 'A', 'A', 'A', 'A',
+    'unknown', 'unknown', 'unknown'].map((chord, i) => ({ chord, seconds: i / 5 }));
+  assert.deepEqual(segmentSamples(samples, 2.8, LABELS, { confirmKnown: 4, confirmUnknown: 3 }), [
+    { start: 0, end: 1.4, chord: 'E' },
+    { start: 1.4, end: 2.2, chord: 'A' },
+    { start: 2.2, end: 2.8, chord: 'unknown' }
+  ]);
+});
+
 test('export covers nine shapes including F barre, unknowns and reviewed edits', () => {
   const segments = LABELS.map((chord, i) => ({ chord, start: i, end: i + 1, manually_edited: i === 0 }));
   const text = tabText(segments, LABELS.length, 'test\nvideo');

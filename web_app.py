@@ -103,9 +103,12 @@ class Handler(BaseHTTPRequestHandler):
                 job = app.jobs.get(path.rsplit('/', 1)[1])
                 return self.respond(200 if job else 404, job or {'error': 'Job not found'})
         name = 'index.html' if path == '/' else path.removeprefix('/')
-        known = {'index.html', 'research.html', 'research-history.html', 'app.js', 'showcase.js', 'challenge.js', 'style.css', 'model.json', 'study.json',
-                 'type/BarlowCondensed-Bold.ttf', 'demo-media/hero.jpg', 'demo-media/manifest.json'}
-        if name in known or re.fullmatch(r'demo-media/(take-0[1-5]|studio-e)\.(jpg|mp4|vtt)', name):
+        known = {'index.html', 'upload.html', 'about.html', 'challenge.html', 'research.html', 'research-history.html',
+                 'app.js', 'showcase.js', 'challenge.js', 'style.css', 'model.json', 'study.json',
+                 'performance.js', 'performance.css', 'browser-core.mjs', 'fret-process.js', 'fret-process.css',
+                 'studio-shell.css', 'studio-activities.css', 'studio-research.css', 'studio-room.webp',
+                 'demo-media/hero.jpg', 'demo-media/manifest.json', 'demo-media/performance.json'}
+        if name in known or re.fullmatch(r'demo-media/(take-0[1-5]|studio-e|performance)\.(jpg|mp4|vtt)', name):
             file = STATIC / name
             if file.is_file():
                 return self.respond(200, file.read_bytes(), mimetypes.guess_type(name)[0] or 'application/octet-stream')

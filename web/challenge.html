@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141110">
+  <meta name="description" content="Guess guitar chords from five recorded clips and compare your answers with Fret Lab.">
+  <title>Name that chord · Fret Lab</title>
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/studio-shell.css">
+  <link rel="stylesheet" href="/studio-activities.css">
+  <script src="/challenge.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#challenge">Skip to the main content</a>
+<header class="mast"><div class="wrap mast-inner">
+  <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
+  <nav aria-label="Main"><a href="/#performance">Performance</a><a href="/#how-it-works">How it works</a><a href="/#live-studio">Studio</a><a href="/upload.html">Upload</a><a href="/about.html">About</a><a href="/challenge.html" aria-current="page">Challenge</a></nav>
+</div></header>
+<main>
+  <section class="challenge band" id="challenge" tabindex="-1" aria-labelledby="challenge-title">
+    <div class="wrap"><div class="section-heading"><div><h1 class="activity-title" id="challenge-title">Name that chord.</h1></div>
+      <p class="section-blurb">Play a clip, guess the chord, and compare your guess with the model’s.</p></div>
+      <div class="challenge-grid">
+        <div class="stage"><div class="stage-head"><span id="take-name">Recording</span><button type="button" class="tiny" id="roi-toggle" aria-pressed="false">Show hand crop</button></div>
+          <div class="take-screen"><video id="quiz-video" controls playsinline preload="metadata" poster="/demo-media/take-05.jpg" aria-label="Selected guitarist recording"></video><div class="crop-overlay" hidden id="quiz-crop" aria-hidden="true"><span>Model input</span></div></div>
+          <div class="stage-foot"><strong>Choose a take</strong><div class="take-buttons" id="take-buttons" role="group" aria-label="Choose a recording"></div></div>
+        </div>
+        <div class="guess-panel"><h2>Your guess</h2><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
+          <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
+          <button type="button" id="reveal" class="button primary" disabled>Reveal the answer</button>
+          <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Loading five team recordings…</p>
+        </div>
+      </div>
+      <div id="quiz-result" hidden><div class="reveal-head"><h3>How did you do?</h3><button type="button" class="button dark" id="next-take">Next take</button></div>
+        <div class="comparison" id="quiz-cards"></div>
+        <details class="frame-details"><summary>Inspect the model’s frame-by-frame calls</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
+      </div>
+      <div class="scorebar"><span id="scoreboard" aria-live="polite">0 of 5 takes revealed</span><button class="tiny" type="button" id="restart" disabled>Restart challenge</button></div>
+      <noscript><p>Turn on JavaScript to play the challenge.</p></noscript>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><a class="wordmark" href="/" aria-label="Fret Lab home">Fret<span class="lab">Lab</span></a><p>Group 26 · Penn Computer Vision</p><a href="https://github.com/Will-Sanz/guitar-chord-tab-creator">Project code</a></div></footer>
+</body>
+</html>

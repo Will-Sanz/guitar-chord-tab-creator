@@ -185,5 +185,5 @@
     const found=takes.findIndex(take=>take.id===requested);
     choose(found<0 ? takes.length-1 : found);
   }
-  load().catch(() => { byId('quiz-status').textContent='The recorded clips could not load. Reload this page or try the video workbench below.'; });
+  load().catch(() => { byId('quiz-status').textContent='The recorded clips could not load. Reload this page to try again.'; });
 })();
