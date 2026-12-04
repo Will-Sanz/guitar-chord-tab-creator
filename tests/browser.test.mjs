@@ -4,6 +4,24 @@ import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { LABELS, FINGERINGS, preparePixels, normalized, prediction, segmentSamples, tabText } from '../web/browser-core.mjs';
 
+test('the public guitarist explorer reproduces all thirty paired hold decisions', () => {
+  const load = path => JSON.parse(readFileSync(new URL(path, import.meta.url)));
+  const folder = '../results/award_confirmation_2026_12_03';
+  const manifest = load(`${folder}/manifest.json`);
+  const website = load(`${folder}/website-baseline-score.json`).holds;
+  const candidate = load(`${folder}/source-balanced-head-score.json`).holds;
+  const publicCalls = load('../web/study.json').confirmationPlayers;
+  assert.deepEqual(Object.keys(publicCalls).sort(), Object.values(manifest.players).sort());
+  for (const [player, name] of Object.entries(manifest.players)) {
+    const expected = manifest.ten_chords.map(chord => {
+      const original = website.find(hold => hold.player === player && hold.truth === chord);
+      const updated = candidate.find(hold => hold.player === player && hold.hold === original.hold);
+      return [chord, original.predicted, updated.predicted];
+    });
+    assert.deepEqual(publicCalls[name], expected);
+  }
+});
+
 test('preprocessing matches Pillow fixtures including non-square up/downsampling', () => {
   const fixtures = JSON.parse(readFileSync(new URL('./fixtures/browser-preprocess.json', import.meta.url)));
   for (const f of fixtures) {

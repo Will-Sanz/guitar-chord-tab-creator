@@ -1,0 +1,12 @@
+{
+ "candidate": 12,
+ "control": 12,
+ "total": 30,
+ "candidate_core": 12,
+ "control_core": 12,
+ "core_total": 27,
+ "target": 23,
+ "passes_confirmation": false,
+ "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+ "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989"
+}

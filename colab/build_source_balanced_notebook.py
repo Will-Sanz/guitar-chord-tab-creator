@@ -99,12 +99,21 @@ saved = output / 'confirmation'
 saved.mkdir(exist_ok=True)
 for name in ('decision.json', 'source-balanced-head-score.json', 'website-baseline-score.json'):
     shutil.copyfile(scored / name, saved / name)
+print(json.dumps(json.loads((saved / 'decision.json').read_text()), indent=2))
 print('Scores and individual predictions saved in', saved)''')
     receipt=FOLDER/'training.json'; decision_path=ROOT/'results/award_confirmation_2026_12_03/decision.json'
     if receipt.is_file() and decision_path.is_file():
         fit=json.loads(receipt.read_text()); decision=json.loads(decision_path.read_text())
-        add('measured','markdown',f"## Measured results\n\nOn a Google Colab {fit['accelerator']}, the selected head recognized **{fit['selected']['development']['correct']}/48** development performances. On the separate confirmation it recognized **{decision['candidate']}/30**. The live website control recognized **{decision['control']}/30**. See the code repository for every hold decision.")
+        add('measured','markdown',f"## Measured results\n\nThe hosted Colab {fit['accelerator']} encoded four views of each of {fit['train_fields']:,} training images. The selected head recognized **{fit['selected']['development']['correct']}/48** development performances.\n\n| Frozen confirmation | New classifier | Live website |\n| --- | ---: | ---: |\n| All ten chords | {decision['candidate']}/30 ({decision['candidate']/decision['total']:.0%}) | {decision['control']}/30 ({decision['control']/decision['total']:.0%}) |\n| Original nine | {decision['candidate_core']}/27 | {decision['control_core']}/27 |\n| B minor | {decision['candidate']-decision['candidate_core']}/3 | {decision['control']-decision['control_core']}/3 |\n\nThe 75% target required {decision['target']}/30. The new classifier recognized E minor in all three recordings. The live model recognized it once. Independent inference reproduced all 60 paired decisions. [Every held-out prediction](https://github.com/Will-Sanz/guitar-chord-tab-creator/tree/main/results/award_confirmation_2026_12_03)")
         cells.insert(1,cells.pop())
+        captured=json.loads((FOLDER/'colab-execution.json').read_text())
+        if captured['head_sha256']!=fit['head_sha256'] or captured['confirmation_counts']!=decision:
+            raise ValueError('Notebook evidence differs from the saved Colab run')
+        import re
+        training_lines=re.split(r' (?=Encoded view|Ridge [0-9]|Selected development|Selected head)',captured['training_stdout'])
+        by_id={c['id']:c for c in cells}
+        by_id['fit']['outputs']=[{'output_type':'stream','name':'stdout','text':[line+'\n' for line in training_lines]}]
+        by_id['confirm-run']['outputs']=[{'output_type':'stream','name':'stdout','text':(json.dumps(decision,indent=2)+'\n').splitlines(keepends=True)}]
     return {'cells':cells,'metadata':{'accelerator':'GPU','colab':{'name':'Fret_Source_Balanced_Training.ipynb','gpuType':'T4'},'kernelspec':{'name':'python3','display_name':'Python 3'},'language_info':{'name':'python'}},'nbformat':4,'nbformat_minor':5}
 
 

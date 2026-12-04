@@ -2,6 +2,16 @@
 
 Three additional guitarists each demonstrate G, C, D, A, E, Em, Am, Dm, F and Bm. Each performer contributes ten held shapes, giving 30 scored decisions. A result of 23/30 reaches the 75% target. Every teacher covers all ten classes. The five frames from each hold support one decision. The original nine-chord subset has 27 holds and requires 21 correct to reach 75%.
 
+The selected source-balanced classifier and the deployed website each recognized **12/30 performances (40.0%)**. Each recognized **12/27** on the original nine chords and **0/3** on B minor. The descriptive 95% Wilson interval for each 12/30 result is 24.6%–57.7%. The sample contains only three performers. The registered release threshold was 23/30. [Decision](decision.json) · [Candidate predictions](source-balanced-head-score.json) · [Website predictions](website-baseline-score.json) · [Independent reproduction of every hold](reproduction.json)
+
+| Guitarist | Website | Source-balanced classifier |
+| --- | ---: | ---: |
+| Michael Hernandez | 4/10 | 2/10 |
+| Richard Herrejón | 5/10 | 6/10 |
+| Piku Attri | 3/10 | 4/10 |
+
+The new classifier recognized E minor from all three guitarists, compared with one for the website. It missed all G, F, D minor and B minor examples. The first experiment tested a different ten-chord classifier and produced 15/60 against 18/60 for the website on a different cohort. [First full test](../award_test_2026_12_03/) · [Colab training](../award_followup_2026_12_03/) · [Explore the individual calls](https://guitar-chord-tab-creator.vercel.app/research.html#confirmation)
+
 | Instructor | Source recordings | Label evidence |
 | --- | --- | --- |
 | Michael Hernandez | [Major and minor chords](https://www.youtube.com/watch?v=zT7Rak_cHgY) | The teacher plays a major-chord sequence followed by a minor sequence. Each chosen segment displays the chord name and diagram. |

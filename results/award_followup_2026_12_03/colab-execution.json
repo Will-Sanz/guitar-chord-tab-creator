@@ -1,0 +1,20 @@
+{
+  "source": "Google Colab notebook with the recorded run",
+  "notebook": "https://colab.research.google.com/drive/134KP090bgo3cD4gVhF9btAXZoNKoP5lk",
+  "accelerator": "Tesla T4",
+  "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+  "returned_archive_sha256": "8f8567e54b2069f16215fb518e7eefccee002476f7f090f3db6e80d0238506ea",
+  "training_stdout": "Encoded view 1 of 4 for 2582 images Encoded view 2 of 4 for 2582 images Encoded view 3 of 4 for 2582 images Encoded view 4 of 4 for 2582 images Encoded view 1 of 1 for 327 images Ridge 0.01 scale 4.0 development 9 of 48 Ridge 0.2 scale 4.0 development 10 of 48 Ridge 2.0 scale 8.0 development 16 of 48 Selected development result 16 / 48 Selected head SHA-256 5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+  "confirmation_counts": {
+    "candidate": 12,
+    "control": 12,
+    "total": 30,
+    "candidate_core": 12,
+    "control_core": 12,
+    "core_total": 27,
+    "target": 23,
+    "passes_confirmation": false,
+    "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+    "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989"
+  }
+}

@@ -1,0 +1,1399 @@
+{
+ "method": "MobileNetV2 frozen guitar backbone, source-balanced ridge head",
+ "provider": "Google Colab",
+ "accelerator": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "code_sha256": "eadf844c34a760b5763e05e4d4980de490836faec12f495d42dd4b8ae603db3a",
+ "primary_weights_sha256": "49d8476632c5544f9d6bd430b83706ce8a8effedc474a1475536106ee835d8fc",
+ "supplement_sha256": "a1c4d516b6114bdec1868d864fe8e3cfe95ba8f3f289643f70dd781a442c02b7",
+ "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+ "train_fields": 2582,
+ "additional_fields": 301,
+ "training_views": 4,
+ "development_holds": 48,
+ "label_order": [
+  "G",
+  "C",
+  "D",
+  "A",
+  "E",
+  "Em",
+  "Am",
+  "Dm",
+  "F",
+  "Bm",
+  "unknown"
+ ],
+ "selected": {
+  "ridge": 2.0,
+  "scale": 8.0,
+  "development": {
+   "correct": 16,
+   "total": 48,
+   "per_chord": {
+    "A": [
+     3,
+     5
+    ],
+    "C": [
+     3,
+     5
+    ],
+    "D": [
+     2,
+     5
+    ],
+    "E": [
+     2,
+     5
+    ],
+    "F": [
+     1,
+     5
+    ],
+    "G": [
+     3,
+     5
+    ],
+    "Am": [
+     1,
+     5
+    ],
+    "Dm": [
+     1,
+     5
+    ],
+    "Em": [
+     0,
+     5
+    ],
+    "Bm": [
+     0,
+     3
+    ]
+   },
+   "balanced_accuracy": 0.32,
+   "nll": 1.7523739548700064,
+   "holds": [
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_0",
+     "truth": "A",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_1",
+     "truth": "C",
+     "predicted": "F"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_2",
+     "truth": "D",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_3",
+     "truth": "E",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_4",
+     "truth": "F",
+     "predicted": "F"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_5",
+     "truth": "G",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_6",
+     "truth": "Am",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_7",
+     "truth": "Dm",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+     "hold": "jared14_8",
+     "truth": "Em",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_G",
+     "truth": "G",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_C",
+     "truth": "C",
+     "predicted": "C"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_D",
+     "truth": "D",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_A",
+     "truth": "A",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_E",
+     "truth": "E",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_Em",
+     "truth": "Em",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_Am",
+     "truth": "Am",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_Dm",
+     "truth": "Dm",
+     "predicted": "unknown"
+    },
+    {
+     "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+     "hold": "yb_complete_F",
+     "truth": "F",
+     "predicted": "unknown"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_G",
+     "truth": "G",
+     "predicted": "G"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_C",
+     "truth": "C",
+     "predicted": "Am"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_D",
+     "truth": "D",
+     "predicted": "A"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_A",
+     "truth": "A",
+     "predicted": "A"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_E",
+     "truth": "E",
+     "predicted": "E"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_Em",
+     "truth": "Em",
+     "predicted": "unknown"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_Am",
+     "truth": "Am",
+     "predicted": "E"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_Dm",
+     "truth": "Dm",
+     "predicted": "unknown"
+    },
+    {
+     "player": "couch",
+     "hold": "couch_F",
+     "truth": "F",
+     "predicted": "unknown"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_G",
+     "truth": "G",
+     "predicted": "G"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_C",
+     "truth": "C",
+     "predicted": "C"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_D",
+     "truth": "D",
+     "predicted": "D"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_A",
+     "truth": "A",
+     "predicted": "A"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_E",
+     "truth": "E",
+     "predicted": "unknown"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_Em",
+     "truth": "Em",
+     "predicted": "A"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_Am",
+     "truth": "Am",
+     "predicted": "Am"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_Dm",
+     "truth": "Dm",
+     "predicted": "Dm"
+    },
+    {
+     "player": "fitchett",
+     "hold": "fitchett_F",
+     "truth": "F",
+     "predicted": "Dm"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_G",
+     "truth": "G",
+     "predicted": "G"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_C",
+     "truth": "C",
+     "predicted": "C"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_D",
+     "truth": "D",
+     "predicted": "D"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_A",
+     "truth": "A",
+     "predicted": "A"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_E",
+     "truth": "E",
+     "predicted": "E"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_Em",
+     "truth": "Em",
+     "predicted": "F"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_Am",
+     "truth": "Am",
+     "predicted": "E"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_Dm",
+     "truth": "Dm",
+     "predicted": "unknown"
+    },
+    {
+     "player": "nutrition",
+     "hold": "nutrition_F",
+     "truth": "F",
+     "predicted": "Am"
+    },
+    {
+     "player": "video_player_3",
+     "hold": "video_19_hold_0",
+     "truth": "Bm",
+     "predicted": "unknown"
+    },
+    {
+     "player": "video_player_3",
+     "hold": "video_19_hold_4",
+     "truth": "Bm",
+     "predicted": "G"
+    },
+    {
+     "player": "video_player_3",
+     "hold": "video_19_hold_8",
+     "truth": "Bm",
+     "predicted": "unknown"
+    }
+   ]
+  }
+ },
+ "trials": [
+  {
+   "ridge": 0.01,
+   "scale": 4.0,
+   "development": {
+    "correct": 9,
+    "total": 48,
+    "per_chord": {
+     "A": [
+      2,
+      5
+     ],
+     "C": [
+      1,
+      5
+     ],
+     "D": [
+      1,
+      5
+     ],
+     "E": [
+      0,
+      5
+     ],
+     "F": [
+      1,
+      5
+     ],
+     "G": [
+      3,
+      5
+     ],
+     "Am": [
+      0,
+      5
+     ],
+     "Dm": [
+      1,
+      5
+     ],
+     "Em": [
+      0,
+      5
+     ],
+     "Bm": [
+      0,
+      3
+     ]
+    },
+    "balanced_accuracy": 0.18,
+    "nll": 1.9092251788931982,
+    "holds": [
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_0",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_1",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_2",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_3",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_4",
+      "truth": "F",
+      "predicted": "F"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_5",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_6",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_7",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_8",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_G",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_C",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_D",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_A",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_C",
+      "truth": "C",
+      "predicted": "Am"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_D",
+      "truth": "D",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_C",
+      "truth": "C",
+      "predicted": "C"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_D",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Em",
+      "truth": "Em",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Dm",
+      "truth": "Dm",
+      "predicted": "Dm"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_F",
+      "truth": "F",
+      "predicted": "C"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_C",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_D",
+      "truth": "D",
+      "predicted": "D"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_A",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Am",
+      "truth": "Am",
+      "predicted": "Em"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_0",
+      "truth": "Bm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_4",
+      "truth": "Bm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_8",
+      "truth": "Bm",
+      "predicted": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "ridge": 0.2,
+   "scale": 4.0,
+   "development": {
+    "correct": 10,
+    "total": 48,
+    "per_chord": {
+     "A": [
+      3,
+      5
+     ],
+     "C": [
+      1,
+      5
+     ],
+     "D": [
+      2,
+      5
+     ],
+     "E": [
+      0,
+      5
+     ],
+     "F": [
+      0,
+      5
+     ],
+     "G": [
+      3,
+      5
+     ],
+     "Am": [
+      0,
+      5
+     ],
+     "Dm": [
+      1,
+      5
+     ],
+     "Em": [
+      0,
+      5
+     ],
+     "Bm": [
+      0,
+      3
+     ]
+    },
+    "balanced_accuracy": 0.2,
+    "nll": 1.8177026026679381,
+    "holds": [
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_0",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_1",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_2",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_3",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_4",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_5",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_6",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_7",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_8",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_G",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_C",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_D",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_A",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_C",
+      "truth": "C",
+      "predicted": "Am"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_D",
+      "truth": "D",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_C",
+      "truth": "C",
+      "predicted": "C"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_D",
+      "truth": "D",
+      "predicted": "D"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Em",
+      "truth": "Em",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Dm",
+      "truth": "Dm",
+      "predicted": "Dm"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_C",
+      "truth": "C",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_D",
+      "truth": "D",
+      "predicted": "D"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_F",
+      "truth": "F",
+      "predicted": "Am"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_0",
+      "truth": "Bm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_4",
+      "truth": "Bm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_8",
+      "truth": "Bm",
+      "predicted": "unknown"
+     }
+    ]
+   }
+  },
+  {
+   "ridge": 2.0,
+   "scale": 8.0,
+   "development": {
+    "correct": 16,
+    "total": 48,
+    "per_chord": {
+     "A": [
+      3,
+      5
+     ],
+     "C": [
+      3,
+      5
+     ],
+     "D": [
+      2,
+      5
+     ],
+     "E": [
+      2,
+      5
+     ],
+     "F": [
+      1,
+      5
+     ],
+     "G": [
+      3,
+      5
+     ],
+     "Am": [
+      1,
+      5
+     ],
+     "Dm": [
+      1,
+      5
+     ],
+     "Em": [
+      0,
+      5
+     ],
+     "Bm": [
+      0,
+      3
+     ]
+    },
+    "balanced_accuracy": 0.32,
+    "nll": 1.7523739548700064,
+    "holds": [
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_0",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_1",
+      "truth": "C",
+      "predicted": "F"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_2",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_3",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_4",
+      "truth": "F",
+      "predicted": "F"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_5",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_6",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_7",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCjHMWH0YwQ1Fq3wvBc2ClAw",
+      "hold": "jared14_8",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_G",
+      "truth": "G",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_C",
+      "truth": "C",
+      "predicted": "C"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_D",
+      "truth": "D",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_A",
+      "truth": "A",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Am",
+      "truth": "Am",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "UCXXQ3tERFmoYgybIvI-cU_g",
+      "hold": "yb_complete_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_C",
+      "truth": "C",
+      "predicted": "Am"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_D",
+      "truth": "D",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_E",
+      "truth": "E",
+      "predicted": "E"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Em",
+      "truth": "Em",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Am",
+      "truth": "Am",
+      "predicted": "E"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "couch",
+      "hold": "couch_F",
+      "truth": "F",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_C",
+      "truth": "C",
+      "predicted": "C"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_D",
+      "truth": "D",
+      "predicted": "D"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_E",
+      "truth": "E",
+      "predicted": "unknown"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Em",
+      "truth": "Em",
+      "predicted": "A"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Am",
+      "truth": "Am",
+      "predicted": "Am"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_Dm",
+      "truth": "Dm",
+      "predicted": "Dm"
+     },
+     {
+      "player": "fitchett",
+      "hold": "fitchett_F",
+      "truth": "F",
+      "predicted": "Dm"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_G",
+      "truth": "G",
+      "predicted": "G"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_C",
+      "truth": "C",
+      "predicted": "C"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_D",
+      "truth": "D",
+      "predicted": "D"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_A",
+      "truth": "A",
+      "predicted": "A"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_E",
+      "truth": "E",
+      "predicted": "E"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Em",
+      "truth": "Em",
+      "predicted": "F"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Am",
+      "truth": "Am",
+      "predicted": "E"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_Dm",
+      "truth": "Dm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "nutrition",
+      "hold": "nutrition_F",
+      "truth": "F",
+      "predicted": "Am"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_0",
+      "truth": "Bm",
+      "predicted": "unknown"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_4",
+      "truth": "Bm",
+      "predicted": "G"
+     },
+     {
+      "player": "video_player_3",
+      "hold": "video_19_hold_8",
+      "truth": "Bm",
+      "predicted": "unknown"
+     }
+    ]
+   }
+  }
+ ],
+ "confirmation_used_for_selection": false,
+ "cutoff": 0.4
+}

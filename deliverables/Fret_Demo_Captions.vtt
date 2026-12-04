@@ -51,9 +51,9 @@ Review the chord changes as you play, then export a timed chord sheet.
 00:01:18.528 --> 00:01:28.213
 Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen.
 
-00:01:28.363 --> 00:01:33.858
-Learning B minor helped on two examples, but cost five correct calls on the original chords.
+00:01:28.363 --> 00:01:35.718
+On thirty more performances, our final classifier and the website each recognized twelve. Our goal was seventy-five percent.
 
-00:01:34.695 --> 00:01:39.678
+00:01:36.570 --> 00:01:41.553
 Scan to try five team recordings. We measured accuracy on separate guitar footage.
 

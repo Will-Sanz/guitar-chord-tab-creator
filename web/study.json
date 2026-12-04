@@ -1,7 +1,7 @@
 {
   "score": "18 / 60",
   "measure": "correct holds for the live model on the independent ten-chord test",
-  "context": "Three guitarists each played ten chords twice. The ten-chord candidate recognized 15/60, including two B minor holds. The target was 45/60.",
+  "context": "Three guitarists each played ten chords twice. The ten-chord candidate recognized 15/60. A later study with three more guitarists gave the live model and the new classifier 12/30 each.",
   "chords": {
     "G": [
       4,
@@ -84,6 +84,164 @@
     "Bm": [
       2,
       6
+    ]
+  },
+  "confirmationPlayers": {
+    "Michael Hernandez": [
+      [
+        "G",
+        "G",
+        "unknown"
+      ],
+      [
+        "C",
+        "E",
+        "unknown"
+      ],
+      [
+        "D",
+        "D",
+        "D"
+      ],
+      [
+        "A",
+        "D",
+        "unknown"
+      ],
+      [
+        "E",
+        "E",
+        "unknown"
+      ],
+      [
+        "Em",
+        "Em",
+        "Em"
+      ],
+      [
+        "Am",
+        "E",
+        "E"
+      ],
+      [
+        "Dm",
+        "D",
+        "unknown"
+      ],
+      [
+        "F",
+        "G",
+        "unknown"
+      ],
+      [
+        "Bm",
+        "E",
+        "unknown"
+      ]
+    ],
+    "Richard Herrejón": [
+      [
+        "G",
+        "E",
+        "E"
+      ],
+      [
+        "C",
+        "C",
+        "C"
+      ],
+      [
+        "D",
+        "D",
+        "D"
+      ],
+      [
+        "A",
+        "A",
+        "A"
+      ],
+      [
+        "E",
+        "E",
+        "E"
+      ],
+      [
+        "Em",
+        "A",
+        "Em"
+      ],
+      [
+        "Am",
+        "Am",
+        "Am"
+      ],
+      [
+        "Dm",
+        "Am",
+        "unknown"
+      ],
+      [
+        "F",
+        "E",
+        "unknown"
+      ],
+      [
+        "Bm",
+        "unknown",
+        "unknown"
+      ]
+    ],
+    "Piku Attri": [
+      [
+        "G",
+        "E",
+        "unknown"
+      ],
+      [
+        "C",
+        "E",
+        "E"
+      ],
+      [
+        "D",
+        "D",
+        "D"
+      ],
+      [
+        "A",
+        "E",
+        "A"
+      ],
+      [
+        "E",
+        "E",
+        "E"
+      ],
+      [
+        "Em",
+        "A",
+        "Em"
+      ],
+      [
+        "Am",
+        "E",
+        "E"
+      ],
+      [
+        "Dm",
+        "Dm",
+        "Am"
+      ],
+      [
+        "F",
+        "C",
+        "C"
+      ],
+      [
+        "Bm",
+        "C",
+        "C"
+      ]
     ]
   }
 }

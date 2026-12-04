@@ -1,0 +1,32 @@
+{
+  "comparison": "Colab execution and independent local CPU inference using the saved checkpoint and identical frozen crops",
+  "accelerator": "Tesla T4",
+  "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+  "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+  "remote_decision": {
+    "candidate": 12,
+    "control": 12,
+    "total": 30,
+    "candidate_core": 12,
+    "control_core": 12,
+    "core_total": 27,
+    "target": 23,
+    "passes_confirmation": false,
+    "head_sha256": "5efebf25cd18dc8387fd12673312783b0cff6cf52da4c39b864e62227ccf5108",
+    "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989"
+  },
+  "models": {
+    "source-balanced-head": {
+      "identical_decisions": 30,
+      "holds": 30,
+      "max_confidence_difference": 8.298678588758435e-07,
+      "local_score_sha256": "13753e0e5436a3606c6abe14dc6a13e63e5830b68352e3ec2062e237f5a828e9"
+    },
+    "website-baseline": {
+      "identical_decisions": 30,
+      "holds": 30,
+      "max_confidence_difference": 1.101966476457772e-06,
+      "local_score_sha256": "6979f675da8031c686f0104dcce08038ee0eb4b011892681805c5e2227e70d55"
+    }
+  }
+}

@@ -1,0 +1,374 @@
+{
+ "ten_chords": {
+  "correct": 12,
+  "total": 30,
+  "accuracy": 0.4,
+  "wilson95": [
+   0.24590628116801852,
+   0.5767963974667752
+  ],
+  "by_chord": {
+   "A": [
+    1,
+    3
+   ],
+   "Am": [
+    1,
+    3
+   ],
+   "Bm": [
+    0,
+    3
+   ],
+   "C": [
+    1,
+    3
+   ],
+   "D": [
+    3,
+    3
+   ],
+   "Dm": [
+    1,
+    3
+   ],
+   "E": [
+    3,
+    3
+   ],
+   "Em": [
+    1,
+    3
+   ],
+   "F": [
+    0,
+    3
+   ],
+   "G": [
+    1,
+    3
+   ]
+  },
+  "by_player": {
+   "UCZviKjIaKxi-qDfyRpcD_2w": [
+    3,
+    10
+   ],
+   "UCeH_D2ygm8b1jm1lLbEbDzg": [
+    5,
+    10
+   ],
+   "UCg3Z08idemId6vMEODhA8Bg": [
+    4,
+    10
+   ]
+  }
+ },
+ "original_nine": {
+  "correct": 12,
+  "total": 27,
+  "accuracy": 0.4444444444444444,
+  "wilson95": [
+   0.27585858177023004,
+   0.6268697548677552
+  ],
+  "by_chord": {
+   "A": [
+    1,
+    3
+   ],
+   "Am": [
+    1,
+    3
+   ],
+   "C": [
+    1,
+    3
+   ],
+   "D": [
+    3,
+    3
+   ],
+   "Dm": [
+    1,
+    3
+   ],
+   "E": [
+    3,
+    3
+   ],
+   "Em": [
+    1,
+    3
+   ],
+   "F": [
+    0,
+    3
+   ],
+   "G": [
+    1,
+    3
+   ]
+  },
+  "by_player": {
+   "UCZviKjIaKxi-qDfyRpcD_2w": [
+    3,
+    9
+   ],
+   "UCeH_D2ygm8b1jm1lLbEbDzg": [
+    5,
+    9
+   ],
+   "UCg3Z08idemId6vMEODhA8Bg": [
+    4,
+    9
+   ]
+  }
+ },
+ "holds": [
+  {
+   "hold": "confirmation_PsLekyPMBqY_Bm",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "Bm",
+   "predicted": "C",
+   "confidence": 0.9872629046440125,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_PsLekyPMBqY_D",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "D",
+   "predicted": "D",
+   "confidence": 0.9991847276687622,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_PsLekyPMBqY_Dm",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "Dm",
+   "predicted": "Dm",
+   "confidence": 0.5708999037742615,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_PsLekyPMBqY_F",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "F",
+   "predicted": "C",
+   "confidence": 0.9999958872795105,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_PsLekyPMBqY_G",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "G",
+   "predicted": "E",
+   "confidence": 0.9719880223274231,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_rTMN8rCBWkw_A",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "A",
+   "predicted": "E",
+   "confidence": 0.6230567693710327,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_rTMN8rCBWkw_Am",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "Am",
+   "predicted": "E",
+   "confidence": 0.9999933242797852,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_rTMN8rCBWkw_C",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "C",
+   "predicted": "E",
+   "confidence": 0.9972385168075562,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_rTMN8rCBWkw_E",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "E",
+   "predicted": "E",
+   "confidence": 0.9891408681869507,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_rTMN8rCBWkw_Em",
+   "player": "UCZviKjIaKxi-qDfyRpcD_2w",
+   "truth": "Em",
+   "predicted": "A",
+   "confidence": 0.5078276991844177,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_A",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "A",
+   "predicted": "A",
+   "confidence": 0.9584915041923523,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_C",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "C",
+   "predicted": "C",
+   "confidence": 0.922558605670929,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_D",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "D",
+   "predicted": "D",
+   "confidence": 1.0,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_E",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "E",
+   "predicted": "E",
+   "confidence": 0.9824442863464355,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_F",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "F",
+   "predicted": "E",
+   "confidence": 0.596758246421814,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_UzvuN6oeY_U_G",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "G",
+   "predicted": "E",
+   "confidence": 0.9999435544013977,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_dJU9Hp-B6aY_Am",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "Am",
+   "predicted": "Am",
+   "confidence": 0.8350071907043457,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_dJU9Hp-B6aY_Bm",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "Bm",
+   "predicted": "unknown",
+   "confidence": 0.34853699803352356,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_dJU9Hp-B6aY_Dm",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "Dm",
+   "predicted": "Am",
+   "confidence": 0.5146706700325012,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_dJU9Hp-B6aY_Em",
+   "player": "UCeH_D2ygm8b1jm1lLbEbDzg",
+   "truth": "Em",
+   "predicted": "A",
+   "confidence": 0.8708181381225586,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_A",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "A",
+   "predicted": "D",
+   "confidence": 0.49505335092544556,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_Am",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "Am",
+   "predicted": "E",
+   "confidence": 0.9996461868286133,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_Bm",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "Bm",
+   "predicted": "E",
+   "confidence": 0.9908940196037292,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_C",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "C",
+   "predicted": "E",
+   "confidence": 0.9916837811470032,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_D",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "D",
+   "predicted": "D",
+   "confidence": 0.7038396596908569,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_Dm",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "Dm",
+   "predicted": "D",
+   "confidence": 0.9716965556144714,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_E",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "E",
+   "predicted": "E",
+   "confidence": 0.7398943901062012,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_Em",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "Em",
+   "predicted": "Em",
+   "confidence": 0.9999912977218628,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_F",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "F",
+   "predicted": "G",
+   "confidence": 0.8212283253669739,
+   "frames": 5
+  },
+  {
+   "hold": "confirmation_zT7Rak_cHgY_G",
+   "player": "UCg3Z08idemId6vMEODhA8Bg",
+   "truth": "G",
+   "predicted": "G",
+   "confidence": 0.5363414883613586,
+   "frames": 5
+  }
+ ],
+ "model": "website-baseline",
+ "weights_sha256": "200b4d9e745dfbd2f483af859125a79eefd8077a25c683765adfc4d52a08cbd9",
+ "manifest_sha256": "60085a64c19e441850c71a2d4771c02af2c3b9ba5c2d96ad44d1ecd9a87c2989",
+ "cutoff": 0.4
+}

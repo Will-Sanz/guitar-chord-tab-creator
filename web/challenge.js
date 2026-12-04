@@ -20,6 +20,36 @@
       }
       breakdown.append(table);breakdown.hidden=false;
     }
+    const review = byId('player-review');
+    if (review && data.confirmationPlayers) {
+      const select = byId('review-player');
+      for (const name of Object.keys(data.confirmationPlayers)) select.add(new Option(name, name));
+      function showPlayer() {
+        const performances = data.confirmationPlayers[select.value];
+        const body = byId('player-calls');
+        body.replaceChildren();
+        let websiteHits = 0, classifierHits = 0;
+        for (const [chord, website, candidate] of performances) {
+          const row = body.insertRow(), played = document.createElement('th');
+          played.scope = 'row'; played.textContent = chord; row.append(played);
+          for (const called of [website, candidate]) {
+            const cell = row.insertCell();
+            cell.textContent = called === 'unknown' ? 'Unknown' : called;
+            if (called === chord) {
+              cell.className = 'matching-call';
+              cell.append(document.createTextNode(' ✓'));
+              cell.setAttribute('aria-label', `${called}, correct`);
+            }
+          }
+          websiteHits += Number(website === chord);
+          classifierHits += Number(candidate === chord);
+        }
+        byId('player-score').textContent = `${select.value} · Website ${websiteHits} of ${performances.length} · New classifier ${classifierHits} of ${performances.length}`;
+      }
+      select.addEventListener('change', showPlayer);
+      showPlayer();
+      review.hidden = false;
+    }
   }).catch(()=>{measurement.textContent='The measured results are in the experiment record below.';});
   if (!byId('quiz-video')) return;
   const video = byId('quiz-video');

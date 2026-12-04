@@ -55,7 +55,7 @@ SCENES = [
         ("voice", "Review the chord changes as you play, then export a timed chord sheet.")]),
     ("full_test", [
         ("voice", "Three new guitarists each played ten chords twice. The website recognized eighteen of sixty performances. The model trained to include B minor recognized fifteen."),
-        ("voice", "Learning B minor helped on two examples, but cost five correct calls on the original chords.")]),
+        ("voice", "On thirty more performances, our final classifier and the website each recognized twelve. Our goal was seventy-five percent.")]),
     ("visit", [
         ("voice", "Scan to try five team recordings. We measured accuracy on separate guitar footage.")]),
 ]
@@ -325,8 +325,9 @@ def stage_plate(key, clips, captures):
             txt(d,(x,352),label,22,MUTED,"mono")
             txt(d,(x,401),f"{count} / {decision['full_total']}",94,color,"head")
         d.line((55,555,1225,555),fill=LINE,width=2)
-        txt(d,(55,593),"The ten-chord candidate recognized 2 of 6 B minor holds.",26,PAPER)
-        txt(d,(55,641),"On the original nine chords, it recognized 13 of 54. The website recognized 18 of 54.",21,MUTED)
+        confirmation = json.loads((ROOT / 'results/award_confirmation_2026_12_03/decision.json').read_text())
+        txt(d,(55,593),"A second test with three more guitarists",26,PAPER)
+        txt(d,(55,641),f"Final classifier {confirmation['candidate']}/30   ·   Website {confirmation['control']}/30   ·   75% required {confirmation['target']}/30",21,MUTED)
     elif key=="visit":
         subtitle(d,"PLAY THE AUDIENCE CHALLENGE")
         txt(d,(50,166),"Your turn.",101,PAPER,"head")
