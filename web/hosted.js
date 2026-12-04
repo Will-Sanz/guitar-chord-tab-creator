@@ -39,7 +39,7 @@ function waitFor(video, event, action) {
 window.tabAPI = {
   config: async () => {
     const labels=(await readMetadata()).labels.slice(0,-1);
-    return { labels, fingerings: Object.fromEntries(labels.map(c=>[c,REFERENCE_FINGERINGS[c]])), max_bytes:256*1024*1024 };
+    return { labels, fingerings: REFERENCE_FINGERINGS, max_bytes:256*1024*1024 };
   },
   async analyze(file, roi, progress) {
     if (!file.size || file.size > 256 * 1024 * 1024 || roi.length !== 4 || !roi.every(Number.isFinite) || !(0 <= roi[0] && roi[0] < roi[2] && roi[2] <= 1 && 0 <= roi[1] && roi[1] < roi[3] && roi[3] <= 1)) throw Error('Invalid video or hand region');

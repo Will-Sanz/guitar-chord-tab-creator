@@ -25,7 +25,7 @@ Unzip Group26_Project_Code.zip and open a terminal in the extracted directory. T
 python3 -m http.server 8000 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8000 in a current browser. To run a saved example through actual inference, select a file such as `web/demo-media/take-05.mp4` under **Try your own video**, choose **Right half**, then **Create tabs**. Change a chord using the menu on the resulting timeline and download the text tab.
+Open http://127.0.0.1:8000 in a current browser. To run a saved example through actual inference, select a file such as `web/demo-media/take-05.mp4` under **Try your own video**, choose **Right half**, then **Create tabs**. Change a chord using the menu on the resulting timeline and download the text tab. The editor also supports **Bm (manual entry)** and marks the correction as reviewed in the export.
 
 For a fresh build from the included source, use Node 22 in that same directory.
 

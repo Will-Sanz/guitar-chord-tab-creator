@@ -51,6 +51,13 @@ test('expanded model metadata carries B minor through inference, timeline and ta
   assert.match(tabText(sections, 0.4, 'Barre chord'), /Bm\ne \|----2----\|\nB \|----3----\|/);
 });
 
+test('B minor can be entered by a reviewer with the nine-chord model loaded', () => {
+  assert.equal(LABELS.includes('Bm'), false);
+  assert.throws(() => segmentSamples([{ seconds: 0, chord: 'Bm' }], 1));
+  const text = tabText([{ start: 0, end: 1, chord: 'Bm', manually_edited: true }], 1, 'Edited chord');
+  assert.match(text, /Bm \(reviewed\)\ne \|----2----\|\nB \|----3----\|\nG \|----4----\|\nD \|----4----\|\nA \|----2----\|\nE \|----x----\|/);
+});
+
 test('timeline confirms two samples, backdates, clears unknown and covers the video', () => {
   const samples = ['G', 'G', 'C', 'G', 'C', 'C', 'unknown', 'D'].map((chord, i) => ({ chord, seconds: i / 5 }));
   assert.deepEqual(segmentSamples(samples, 1.6), [{ start: 0, end: .8, chord: 'G' }, { start: .8, end: 1.2, chord: 'C' }, { start: 1.2, end: 1.6, chord: 'unknown' }]);

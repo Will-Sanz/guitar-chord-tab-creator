@@ -47,7 +47,11 @@ function renderSegments() {
     seek.setAttribute('aria-label', `Seek to ${segment.start.toFixed(2)} seconds`);
     seek.addEventListener('click', () => { video.currentTime = segment.start; current(); });
     const select = document.createElement('select'); select.setAttribute('aria-label', `Chord at ${stamp(segment.start)}`);
-    [...Object.keys(config.fingerings), 'unknown'].forEach(label => { const option = document.createElement('option'); option.value = label; option.textContent = label === 'unknown' ? 'Unrecognized' : label; select.append(option); });
+    for (const label of Object.keys(config.fingerings)) {
+      const title = config.labels.includes(label) ? label : `${label} (manual entry)`;
+      select.add(new Option(title, label));
+    }
+    select.add(new Option('Unrecognized', 'unknown'));
     select.value = segment.chord;
     const hint = document.createElement('small'); hint.textContent = `${(segment.end - segment.start).toFixed(2)} seconds`;
     const notation = document.createElement('pre'); notation.textContent = tab(segment.chord);
