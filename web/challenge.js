@@ -6,19 +6,19 @@
     measurement.replaceChildren();
     const line=document.createElement('p'),number=document.createElement('strong'),caption=document.createElement('p');
     number.className='score-number';number.textContent=data.score;
-    line.append(number,document.createTextNode(data.measure));caption.className='study-caption';caption.textContent=data.context;
+    line.append(number,document.createTextNode(` ${data.measure}`));caption.className='study-caption';caption.textContent=data.context;
     measurement.append(line,caption);
     const breakdown=byId('test-breakdown');
     if (breakdown && data.chords) {
       const table=document.createElement('table'),head=table.createTHead().insertRow(),body=table.createTBody();
-      const caption=table.createCaption();caption.textContent='Correct calls per chord on the same six performances';
+      const caption=table.createCaption();caption.id='test-breakdown-caption';caption.textContent='Correct calls per chord on the same six performances';
       for (const name of ['Chord','Website','Ten-chord model']) {const th=document.createElement('th');th.scope='col';th.textContent=name;head.append(th);}
       for (const [name,[correct,total]] of Object.entries(data.chords)) {
         const row=body.insertRow(),th=document.createElement('th');th.scope='row';th.textContent=name;row.append(th);
         row.insertCell().textContent=`${correct} / ${total}`;
         const other=data.challengerChords[name];row.insertCell().textContent=`${other[0]} / ${other[1]}`;
       }
-      breakdown.append(table);breakdown.hidden=false;
+      byId('test-breakdown-table').append(table);breakdown.hidden=false;
     }
     const review = byId('player-review');
     if (review && data.confirmationPlayers) {
@@ -50,9 +50,16 @@
       showPlayer();
       review.hidden = false;
     }
-  }).catch(()=>{measurement.textContent='The measured results are in the experiment record below.';});
+  }).catch(()=>{
+    const fallback = document.createElement('a');
+    fallback.href = '/research.html#confirmation';
+    fallback.textContent = 'Read the later test results';
+    measurement.replaceChildren('Study summary unavailable. ', fallback);
+  });
   if (!byId('quiz-video')) return;
   const video = byId('quiz-video');
+  const mediaStatus = byId('quiz-media-status');
+  const reveal = byId('reveal');
   const fullName = {G:'G major',C:'C major',D:'D major',A:'A major',E:'E major',Em:'E minor',Am:'A minor',Dm:'D minor',F:'F major',Bm:'B minor',unknown:'Unknown'};
   const answers = new Map();
   let takes = [], index = 0, guess, showCrop = false, roi, modelCaption = 'Website model';
@@ -85,10 +92,16 @@
     const take = takes[index];
     const result = byId('quiz-result');
     result.hidden = !answers.has(take.id);
+    byId('quiz-pick').hidden = !result.hidden;
     if (result.hidden) return;
+    const answer = answers.get(take.id);
+    byId('quiz-outcome').textContent = !answer ? 'Take revealed' : answer === take.truth ? 'Correct guess' : 'Incorrect guess';
     const cards = byId('quiz-cards'); cards.replaceChildren();
-    for (const [name, answer] of [['Played by guitarist',take.truth],['Your guess',answers.get(take.id)],[modelCaption,take.websiteHold]]) {
-      const box = create('div'); box.append(create('p',name),create('strong',answer ? fullName[answer] || answer : 'Skipped','answer-value')); cards.append(box);
+    const predictionLabel = modelCaption === 'Website model' ? 'Model prediction' : 'Recorded model prediction';
+    for (const [label, chord] of [['Played', take.truth], ['Your guess', answer], [predictionLabel, take.websiteHold]]) {
+      const row = create('div');
+      row.append(create('dt', label), create('dd', chord ? fullName[chord] || chord : 'Skipped', 'answer-value'));
+      cards.append(row);
     }
     const frames = byId('frame-calls'); frames.replaceChildren();
     for (const frame of take.frames) {
@@ -103,11 +116,21 @@
       button.setAttribute('aria-pressed', String(button.dataset.chord === guess));
       button.disabled = answers.has(take.id);
     }
+    reveal.textContent = guess ? 'Reveal the answer' : 'Reveal without a guess';
   }
+  function showMediaError() {
+    mediaStatus.hidden = false;
+    mediaStatus.textContent = 'The clip could not load. Choose another take or open the fingering clue.';
+  }
+  video.addEventListener('error', () => {
+    if (video.hasAttribute('src')) showMediaError();
+  });
   function choose(i) {
     index = i;
     const take = takes[i];
     guess = answers.get(take.id);
+    mediaStatus.hidden = true;
+    mediaStatus.textContent = '';
     movieRequest?.abort();
     const request = new AbortController(); movieRequest=request;
     video.pause(); video.removeAttribute('src'); video.replaceChildren(); video.poster = take.poster;video.load();
@@ -124,15 +147,15 @@
       if (request!==movieRequest) return;
       movieURL=URL.createObjectURL(blob);video.src=movieURL;video.load();
     }).catch(()=>{
-      if (!request.signal.aborted) byId('quiz-status').textContent='The video could not load. Choose another take or use the fingering clue.';
+      if (!request.signal.aborted) showMediaError();
     });
     byId('take-name').textContent = take.title;
     byId('clue-text').textContent = `One common fingering from the lowest string to the highest is ${take.fingering}. Zero means open. An x marks a muted string.`;
     document.querySelector('.clue').open = false;
     document.querySelector('.frame-details').open = false;
     for (const [n, el] of Array.from(byId('take-buttons').children).entries()) el.setAttribute('aria-pressed', String(n===i));
-    byId('reveal').disabled=answers.has(take.id);
-    byId('quiz-status').textContent=answers.has(take.id) ? 'Answer revealed for this take.' : 'You can also reveal a take without entering a guess.';
+    reveal.disabled = answers.has(take.id);
+    byId('quiz-status').textContent = '';
     paintGuesses(); renderAnswer(); drawScore();
   }
   byId('roi-toggle').addEventListener('click', () => {
@@ -142,11 +165,12 @@
     byId('roi-toggle').setAttribute('aria-pressed', String(showCrop));
     byId('roi-toggle').textContent = showCrop ? 'Hide hand crop' : 'Show hand crop';
   });
-  byId('reveal').addEventListener('click', () => {
+  reveal.addEventListener('click', () => {
     const take=takes[index]; if (!take || answers.has(take.id)) return;
-    answers.set(take.id,guess || null); byId('reveal').disabled=true;
-    byId('quiz-status').textContent=`Played ${fullName[take.truth]}. ${modelCaption} predicted ${fullName[take.websiteHold]}. ${guess ? (guess===take.truth ? 'Your guess was right.' : 'Try another take.') : ''}`;
+    answers.set(take.id, guess || null);
+    reveal.disabled = true;
     paintGuesses(); renderAnswer(); drawScore();
+    byId('quiz-outcome').focus();
   });
   byId('next-take').addEventListener('click', () => {
     let next=(index+1)%takes.length;

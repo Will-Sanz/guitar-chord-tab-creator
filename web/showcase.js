@@ -6,12 +6,12 @@
   const video = get('live-video'), surface = get('live-surface'), region = get('live-region');
   const source = document.createElement('canvas');
   const reader = source.getContext('2d', {willReadFrequently: true});
-  const controls = [...get('live-chords').querySelectorAll('button[data-chord]')];
+  const chordPicker = get('live-chords');
+  const controls = [...chordPicker.querySelectorAll('button[data-chord]')];
   const shell = surface.contains(video) ? surface : video.parentElement;
   const callPanel = get('live-call').parentElement;
-  callPanel.setAttribute('aria-live','polite');
   callPanel.setAttribute('aria-atomic','true');
-  const toggle = get('live-toggle'), reset = get('live-select-region');
+  const reset = get('live-select-region');
   const names = {C:'C major', D:'D major', E:'E major', Em:'E minor', G:'G major'};
   const fingers = {C:'032010', D:'000132', E:'023100', Em:'023000', G:'210003'};
   const strings = ['E','A','D','G','B','e'];
@@ -19,11 +19,37 @@
   let clips = [], shapes = {}, suggested, roi, clip, mediaRequest, mediaURL, classifier, opening;
   let version = 0, selection = 0, busy = false, pendingStill = false, stopped = false;
   let callback = null, lastStart = -Infinity, lastTime = -Infinity, gesture;
-  let studioVisible = !('IntersectionObserver' in window);
-  const status = message => { get('live-status').textContent = message; };
+  let studioVisible = false;
+  const statusNode = get('live-status');
+  let manualSelection = false, hovering = false, rotationTimer;
+  const status = message => { if (statusNode.textContent !== message) statusNode.textContent = message; };
+
+  function canRotate() {
+    const focused = document.activeElement;
+    const keyboardFocus = focused!==studio && studio.contains(focused) && focused.matches(':focus-visible');
+    return !reduced.matches && !controls[0].disabled && studioVisible && !document.hidden &&
+      !hovering && !keyboardFocus && !gesture && video.paused;
+  }
+
+  function scheduleRotation() {
+    clearTimeout(rotationTimer);
+    if (!canRotate()) return;
+    rotationTimer = setTimeout(() => {
+      if (!canRotate()) return;
+      const active = controls.findIndex(button => button.getAttribute('aria-pressed') === 'true');
+      select(controls[(active + 1) % controls.length]);
+    }, 4000);
+  }
+
+  function syncAnnouncements() {
+    const mode = manualSelection || reduced.matches ? 'polite' : 'off';
+    callPanel.setAttribute('aria-live', video.paused ? mode : 'off');
+    statusNode.setAttribute('aria-live', mode);
+  }
+
   function clearCall() {
     get('live-call').textContent = '—';
-    get('live-time').textContent = '—';
+    get('live-time').textContent = '';
   }
   function svgNode(tag, attributes, text) {
     const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
@@ -103,6 +129,9 @@
     return frame && [clamp((event.clientX-frame.left)/frame.width),clamp((event.clientY-frame.top)/frame.height)];
   }
   function setRegion(box, animate=false) {
+    manualSelection = true;
+    syncAnnouncements();
+    scheduleRotation();
     roi=box.slice(); version++; lastStart=lastTime=-Infinity; clearCall(); paintRegion();
     if (animate && !reduced.matches && region.animate) region.animate([{opacity:.25},{opacity:1}],{duration:230});
     stopped=false;
@@ -127,7 +156,7 @@
   function openClassifier() {
     if (opening) return;
     if (!window.tabAPI?.openLiveClassifier) {
-      stopped=true; status('Live browser inference is available on the hosted site.'); return;
+      stopped=true; status('The visual model is unavailable. You can still play the recording.'); return;
     }
     status('Loading the visual model…');
     opening=window.tabAPI.openLiveClassifier(studio.dataset.modelManifest || '/model.json')
@@ -136,7 +165,7 @@
       .finally(()=>{opening=undefined;});
   }
   async function sample(seconds, now, force=false) {
-    if (!studioVisible || !clip || !roi || video.readyState<2 || video.seeking || stopped) return;
+    if (!studioVisible || document.hidden || !clip || !roi || video.readyState<2 || video.seeking || stopped) return;
     if (!classifier) {openClassifier(); return;}
     if (busy) {if (force) pendingStill=true; return;}
     if (!force && (now-lastStart<200 || Math.abs(seconds-lastTime)<.001)) return;
@@ -154,7 +183,7 @@
       if (id!==version) return;
       get('live-call').textContent=answer.chord==='unknown'?'Unsure':answer.chord;
       get('live-time').textContent=seconds.toFixed(2)+' s';
-      if (get('live-status').textContent) status('');
+      status('');
     } catch {
       if (id===version) {stopped=true;clearCall();status('Frame inference failed. Select the region again to retry.');}
     } finally {
@@ -164,21 +193,24 @@
   }
 
   let defaultRegion;
-  async function select(button, play=false) {
+  async function select(button, manual=false) {
     const chord=button.dataset.chord, id=++selection;
+    manualSelection=manual;
     version++; stopped=false; pendingStill=false; lastStart=lastTime=-Infinity; gesture=undefined;
     mediaRequest?.abort(); cancelFrame(); video.pause(); video.removeAttribute('src');
     video.removeAttribute('poster'); video.replaceChildren(); video.load();
     if (mediaURL) URL.revokeObjectURL(mediaURL);
     mediaURL=undefined;
     controls.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    syncAnnouncements();
+    scheduleRotation();
     clip=clips.find(c=>button.dataset.clip?c.id===button.dataset.clip:c.truth===chord);
     suggested=clip && (validRegion(clip.roi)?clip.roi:defaultRegion);
     roi=suggested?.slice(); paintRegion(); clearCall();
     drawShape(chord,shapes[chord] || clip?.fingering || (chord==='E'?'022100':''));
     const title=get('live-clip-title');
     if (title) title.textContent=clip ? (clip.title || names[chord]) : names[chord]+' reference';
-    reset.disabled=true; if (toggle) toggle.disabled=true;
+    reset.disabled=true;
     if (!clip) {status('Reference shape only. A matching recording is unavailable.'); return;}
     status('Preparing the recording…');
     if (clip.poster) video.poster=clip.poster;
@@ -194,42 +226,51 @@
       const blob=await response.blob();
       if (id!==selection) return;
       mediaURL=URL.createObjectURL(blob);video.src=mediaURL;video.load();
-      reset.disabled=false;if(toggle) toggle.disabled=false;
-      if (play) video.play().catch(()=>{if (id===selection && video.paused && !video.error) status('Press play to hear or watch the recording.');});
     } catch {
       if (!request.signal.aborted && id===selection) {
-        clip=null;reset.disabled=true;if(toggle) toggle.disabled=true;
+        clip=null;reset.disabled=true;
         status('The recording could not load. Choose a chord to try again.');
       }
     }
   }
-  function updateToggle() {
-    if (!toggle) return;
-    toggle.setAttribute('aria-pressed',String(!video.paused));
-    toggle.textContent=video.paused?'Play clip':'Pause clip';
-  }
   video.addEventListener('loadedmetadata',()=>paintRegion());
   video.addEventListener('loadeddata',()=>{
     if (!clip) return;
+    reset.disabled=false;
+    status('Recording ready. Play the clip to follow the prediction.');
     paintRegion();
     // With a poster, some decoders expose dimensions before the first drawable
     // frame. Seek into the take so a paused opening measures actual image pixels.
     if (video.currentTime<.001 && video.duration>.2) {video.currentTime=.2;return;}
     sample(video.currentTime,performance.now(),true);
   });
-  video.addEventListener('play',()=>{callPanel.setAttribute('aria-live','off');updateToggle();nextFrame();});
+  video.addEventListener('play',()=>{
+    manualSelection=true;
+    syncAnnouncements();scheduleRotation();nextFrame();
+  });
   video.addEventListener('pause',()=>{
-    callPanel.setAttribute('aria-live','polite');updateToggle();cancelFrame();
+    syncAnnouncements();scheduleRotation();cancelFrame();
     if (!video.seeking && !video.ended) sample(video.currentTime,performance.now(),true);
   });
+  video.addEventListener('ended',scheduleRotation);
   video.addEventListener('seeking',()=>{version++;clearCall();lastTime=lastStart=-Infinity;});
   video.addEventListener('seeked',()=>{sample(video.currentTime,performance.now(),true);nextFrame();});
   video.addEventListener('error',()=>{
     if (!clip || !video.getAttribute('src')) return;
-    reset.disabled=true;if(toggle) toggle.disabled=true;
+    reset.disabled=true;
     clearCall();status('This browser could not decode the recording.');
   });
-  toggle?.addEventListener('click',()=>{if (video.paused) video.play().catch(()=>status('Use the video controls to play the recording.')); else video.pause();});
+  for (const control of [chordPicker, video, reset]) {
+    control.addEventListener('pointerenter',event=>{
+      if (event.pointerType==='mouse') {hovering=true;scheduleRotation();}
+    });
+    control.addEventListener('pointerleave',event=>{
+      if (event.pointerType==='mouse') {hovering=false;scheduleRotation();}
+    });
+  }
+  studio.addEventListener('focusin',scheduleRotation);
+  studio.addEventListener('focusout',()=>queueMicrotask(scheduleRotation));
+  reduced.addEventListener('change',()=>{syncAnnouncements();scheduleRotation();});
   reset.addEventListener('click',()=>{if(suggested) {setRegion(suggested,true);nextFrame();}});
   const arrowDelta={ArrowLeft:[-.04,0],ArrowRight:[.04,0],ArrowUp:[0,-.04],ArrowDown:[0,.04]};
   reset.setAttribute('aria-description','Arrow keys move the crop. Hold Shift and use the arrows to resize it.');
@@ -253,35 +294,57 @@
     if (event.clientY>frame.bottom-42 || event.clientY<frame.top) return;
     const start=point(event);if (!start) return;
     gesture={start,id:event.pointerId};shell.setPointerCapture(event.pointerId);
+    scheduleRotation();
   });
   shell.addEventListener('pointerup',event=>{
     if (!gesture || gesture.id!==event.pointerId) return;
     const [ax,ay]=gesture.start; gesture=undefined;
-    const end=point(event);if (!end) return;
+    const end=point(event);if (!end) {scheduleRotation();return;}
     const [bx,by]=end, drag=[Math.min(ax,bx),Math.min(ay,by),Math.max(ax,bx),Math.max(ay,by)];
     if (validRegion(drag)) {setRegion(drag,true);nextFrame();return;}
     const width=suggested[2]-suggested[0], height=suggested[3]-suggested[1];
     const x=Math.max(0,Math.min(1-width,bx-width/2)), y=Math.max(0,Math.min(1-height,by-height/2));
     setRegion([x,y,x+width,y+height],true);nextFrame();
   });
-  shell.addEventListener('pointercancel',()=>{gesture=undefined;paintRegion();});
+  shell.addEventListener('pointercancel',()=>{gesture=undefined;paintRegion();scheduleRotation();});
   shell.addEventListener('pointermove',event=>{
     if (!gesture || !roi || gesture.id!==event.pointerId) return;
     const end=point(event);if (!end) return;
     const [x,y]=gesture.start,box=[Math.min(x,end[0]),Math.min(y,end[1]),Math.max(x,end[0]),Math.max(y,end[1])];
     if (validRegion(box)) paintRegion(box);
   });
-  new ResizeObserver(()=>paintRegion()).observe(video);
-  document.addEventListener('visibilitychange',()=>{if(document.hidden) video.pause();});
-  if ('IntersectionObserver' in window) new IntersectionObserver(([entry])=>{
-    studioVisible=entry.isIntersecting;
+  if ('ResizeObserver' in window) new ResizeObserver(()=>paintRegion()).observe(video);
+  else window.addEventListener('resize',()=>paintRegion());
+  document.addEventListener('visibilitychange',()=>{
+    scheduleRotation();
+    if (document.hidden) video.pause();
+    else if (video.paused) sample(video.currentTime,performance.now(),true);
+  });
+  function updateStudioVisibility(visible) {
+    if (studioVisible===visible) return;
+    studioVisible=visible;
+    scheduleRotation();
     if (!studioVisible) video.pause();
     else if (video.paused) sample(video.currentTime,performance.now(),true);
-  }).observe(studio);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry])=>updateStudioVisibility(entry.intersectionRatio>=.15),
+      {threshold:.15}).observe(studio);
+  } else {
+    const checkVisibility=()=>{
+      const {top,bottom,height}=studio.getBoundingClientRect();
+      updateStudioVisibility(height>0 && Math.min(bottom,window.innerHeight)-Math.max(top,0)>=height*.15);
+    };
+    window.addEventListener('scroll',checkVisibility,{passive:true});
+    window.addEventListener('resize',checkVisibility);
+    checkVisibility();
+  }
   window.addEventListener('pagehide',event=>{
+    clearTimeout(rotationTimer);
     if (event.persisted) return;
     version++;selection++;mediaRequest?.abort();cancelFrame();if(mediaURL) URL.revokeObjectURL(mediaURL);
   });
+  window.addEventListener('pageshow',event=>{if (event.persisted) scheduleRotation();});
   async function init() {
     const config=window.tabAPI?.config ? window.tabAPI.config() : fetch('/api/config').then(r=>r.json());
     const [manifest,settings]=await Promise.all([fetch('/demo-media/manifest.json').then(r=>{

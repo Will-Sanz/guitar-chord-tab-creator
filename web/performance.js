@@ -4,12 +4,11 @@ const period = 0.2;
 const labels = [...Object.keys(REFERENCE_FINGERINGS), 'unknown'];
 // A hand moving between shapes can look like a third chord for several samples.
 const stability = { confirmKnown: 4, confirmUnknown: 3 };
-const knownName = chord => chord === 'unknown' ? 'Unknown' : chord;
+const knownName = chord => chord === 'unknown' ? 'Unsure' : chord;
 const seconds = time => Number(time).toFixed(2) + ' s';
 const bucket = time => Math.floor(time / period + 0.00001);
 
 function staff(events) {
-  if (!events.length) return ['e', 'B', 'G', 'D', 'A', 'E'].map(s => s + ' |————|').join('\n');
   const cell = text => String(text).padStart(5).padEnd(7);
   const lines = [
     '   ' + events.map(event => cell(event.start.toFixed(1) + 's')).join(''),
@@ -57,6 +56,7 @@ function mount(section) {
   const video = el('video'), play = el('play'), sound = el('sound'), captions = el('captions');
   const status = el('status'), call = el('call'), clock = el('elapsed'), progress = el('progress');
   const liveStaff = el('staff'), livePanel = el('live-panel'), sheet = el('sheet'), fullTab = el('full-tab');
+  const prompt = el('prompt'), key = el('key'), sheetHint = el('sheet-hint');
   const liveButton = el('live-tab'), fullButton = el('full-tab-button');
   const download = el('download'), hitList = el('hit-list'), overlay = el('roi');
   const canvas = document.createElement('canvas'), context = canvas.getContext('2d', {willReadFrequently:true});
@@ -72,6 +72,11 @@ function mount(section) {
     section.dataset.state = next;
     play.disabled = ['loading', 'finishing'].includes(next);
     setButton(play, { idle:'Play performance', loading:'Preparing…', playing:'Pause', paused:'Resume', finishing:'Finishing…', complete:'Replay', error:'Try again' }[next]);
+    prompt.textContent = next === 'idle' || next === 'error'
+      ? 'Play the performance to see the chord changes here.'
+      : 'The first chord will appear here as playback starts.';
+    if (next === 'idle' || next === 'loading') sheetHint.textContent = 'Full tab sheet opens when playback ends.';
+    if (next === 'complete') sheetHint.textContent = 'Estimated chord changes and reference fingerings';
   }
 
   function clockAt(t) {
@@ -142,8 +147,13 @@ function mount(section) {
   }
 
   function summarize(events) {
-    liveStaff.textContent = staff(events.slice(-4));
-    call.textContent = events.length ? knownName(events.at(-1).chord) : '—';
+    const chord = events.at(-1)?.chord;
+    liveStaff.hidden = !chord;
+    key.dataset.ready = String(Boolean(chord));
+    prompt.hidden = Boolean(chord);
+    liveStaff.textContent = chord ? staff(events.slice(-4)) : '';
+    call.textContent = chord ? knownName(chord) : '—';
+    call.classList.toggle('unsure', chord === 'unknown');
   }
 
   function selectTab(button, focus = false) {
@@ -319,7 +329,9 @@ function mount(section) {
   video.loop = false; video.playsInline = true;
   sheet.hidden = true; download.disabled = true; setState('idle');
   clockAt(0); syncToggles(); summarize([]);
-  loadClip().catch(() => { say('Select Play to load the recording.'); });
+  loadClip().catch(() => {
+    if (state === 'idle') say('Select Play to load the recording.');
+  });
 }
 
 const performanceSection = document.getElementById('performance');

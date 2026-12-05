@@ -15,26 +15,32 @@
 <a class="skip" href="#challenge">Skip to the main content</a>
 <header class="mast"><div class="wrap mast-inner">
   <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
-  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html">Upload</a><a href="/about.html">About</a><a href="/challenge.html" aria-current="page">Challenge</a></nav>
+  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html">Upload</a><a href="/about.html">Results</a><a href="/challenge.html" aria-current="page">Challenge</a></nav>
 </div></header>
 <main>
   <section class="challenge band" id="challenge" tabindex="-1" aria-labelledby="challenge-title">
-    <div class="wrap"><div class="section-heading"><div><h1 class="activity-title" id="challenge-title">Name that chord.</h1></div>
-      <p class="section-blurb">Play a clip, guess the chord, and compare your guess with the model’s.</p></div>
+    <div class="wrap"><div class="section-heading"><h1 class="activity-title" id="challenge-title">Name that chord.</h1>
+      <p class="section-blurb">Play the clip, pick a chord, then reveal what the guitarist played.</p></div>
       <div class="challenge-grid">
         <div class="stage"><div class="stage-head"><span id="take-name">Recording</span><button type="button" class="tiny" id="roi-toggle" aria-pressed="false">Show hand crop</button></div>
           <div class="take-screen"><video id="quiz-video" controls playsinline preload="metadata" poster="/demo-media/take-05.jpg" aria-label="Selected guitarist recording"></video><div class="crop-overlay" hidden id="quiz-crop" aria-hidden="true"><span>Model input</span></div></div>
+          <p id="quiz-media-status" class="quiz-media-status" role="status" hidden></p>
           <div class="stage-foot"><strong>Choose a take</strong><div class="take-buttons" id="take-buttons" role="group" aria-label="Choose a recording"></div></div>
         </div>
-        <div class="guess-panel"><h2>Your guess</h2><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
-          <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
-          <button type="button" id="reveal" class="button primary" disabled>Reveal the answer</button>
-          <p id="quiz-status" class="quiz-status" role="status" aria-live="polite">Loading five team recordings…</p>
+        <div class="guess-panel">
+          <div id="quiz-pick">
+            <h2>Your guess</h2><div id="guesses" class="guess-grid" role="group" aria-label="Your chord guess"></div>
+            <details class="clue"><summary>Fingering clue</summary><p id="clue-text">Loading the recorded examples…</p></details>
+            <button type="button" id="reveal" class="button primary" disabled>Reveal without a guess</button>
+            <p id="quiz-status" class="quiz-status" role="status">Loading five team recordings…</p>
+          </div>
+          <section id="quiz-result" hidden aria-labelledby="quiz-outcome">
+            <h2 id="quiz-outcome" tabindex="-1">Take revealed</h2>
+            <dl class="comparison" id="quiz-cards"></dl>
+            <button type="button" class="button primary" id="next-take">Next take</button>
+            <details class="frame-details"><summary>Frame-by-frame predictions</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
+          </section>
         </div>
-      </div>
-      <div id="quiz-result" hidden><div class="reveal-head"><h3>How did you do?</h3><button type="button" class="button dark" id="next-take">Next take</button></div>
-        <div class="comparison" id="quiz-cards"></div>
-        <details class="frame-details"><summary>Inspect the model’s frame-by-frame calls</summary><p>Choose a timestamp to seek in the recording. The whole-hold prediction averages the sampled probabilities.</p><div id="frame-calls" class="frame-calls"></div></details>
       </div>
       <div class="scorebar"><span id="scoreboard" aria-live="polite">0 of 5 takes revealed</span><button class="tiny" type="button" id="restart" disabled>Restart challenge</button></div>
       <noscript><p>Turn on JavaScript to play the challenge.</p></noscript>
