@@ -3,33 +3,62 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#141110">
-  <meta name="description" content="Learn how Fret Lab recognizes guitar chords, see the test results, and find the recording credits.">
-  <title>About · Fret Lab</title>
+  <meta name="description" content="See Fret Lab’s best model results, meet the project team, and find the recording credits.">
+  <title>Results · Fret Lab</title>
   <link rel="stylesheet" href="/style.css">
   <link rel="stylesheet" href="/studio-shell.css">
-  <link rel="stylesheet" href="/studio-activities.css">
   <link rel="stylesheet" href="/studio-research.css">
-  <script src="/challenge.js" defer></script>
 </head>
 <body class="research-page">
 <a class="skip" href="#about">Skip to the main content</a>
 <header class="mast"><div class="wrap mast-inner">
   <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
-  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html">Upload</a><a href="/about.html" aria-current="page">About</a><a href="/challenge.html">Challenge</a></nav>
+  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html">Upload</a><a href="/about.html" aria-current="page">Results</a><a href="/challenge.html">Challenge</a></nav>
 </div></header>
 <main class="research-led wrap" id="about" tabindex="-1">
-  <h1>About Fret Lab.</h1>
-  <p class="lede">A beginner watching a guitar video can hear the chord change and still miss what the fingers did. Fret turns the shape of the fretting hand into a chord sheet you can follow and edit.</p>
+  <h1>Fret Lab results</h1>
+  <div class="results-team" id="team">
+    <p>Group 26 · Penn Computer Vision</p>
+    <ul aria-label="Project team" role="list"><li>Amiel Shah</li><li>Sachith Mankala</li><li>Will Sanz</li></ul>
+  </div>
+  <section class="results-evaluation" id="model-results" aria-labelledby="model-results-title">
+    <h2 id="model-results-title">Five-chord recognition on held-out guitarists</h2>
+    <div class="results-comparison" id="study-score">
+      <article class="result-card">
+        <h3>Best five-chord result</h3>
+        <p class="result-primary"><strong>73.3%</strong> <span>22 of 30 correct</span></p>
+        <p>We trained the experimental model with six additional guitarists and tested it on three held-out guitarists. The live website scored <strong>14/30 (46.7%)</strong> on the same clips.</p>
+      </article>
+      <article class="result-card">
+        <h3>Separate test on ten new guitarists</h3>
+        <p class="result-primary"><strong>52%</strong> <span>13 of 25 correct</span></p>
+        <p>This run used a closer crop for the experimental model. The live website scored <strong>11/25 (44%)</strong> on the same clips.</p>
+      </article>
+    </div>
+    <p class="results-takeaway"><strong>Why we kept the nine-chord website.</strong> On five grips outside the test’s five target chords, the website gave two target-chord answers and the closer-crop model gave four. The website also supports a wider chord vocabulary.</p>
+    <p>Each score counts one sustained hold of C, D, E, Em, or G. These tests measure chord recognition on marked holds.</p>
+    <details class="research-disclosure">
+      <summary>Results by chord on the 25-hold test</summary>
+      <div class="table-scroll" tabindex="0" role="region" aria-labelledby="fresh-test-caption">
+        <table>
+          <caption id="fresh-test-caption">Correct calls on five holds per chord from the same ten guitarists</caption>
+          <thead><tr><th scope="col">Played</th><th scope="col">Closer crop</th><th scope="col">Live website</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">C</th><td>3 / 5</td><td>1 / 5</td></tr>
+            <tr><th scope="row">D</th><td>4 / 5</td><td>3 / 5</td></tr>
+            <tr><th scope="row">E</th><td>1 / 5</td><td>3 / 5</td></tr>
+            <tr><th scope="row">Em</th><td>1 / 5</td><td>0 / 5</td></tr>
+            <tr><th scope="row">G</th><td>4 / 5</td><td>4 / 5</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </details>
+    <ul class="research-links"><li><a href="/research.html#five-chord-study">Five-chord experiments</a></li><li><a href="/research.html#evidence">Broader test results</a></li><li><a href="/research-history.html">Development history</a></li></ul>
+  </section>
   <section id="project" aria-labelledby="project-title">
     <h2 id="project-title">From fingers to tabs</h2>
-    <ol class="pipeline"><li>Crop the hand and nearby frets.</li><li>Use MobileNetV2 to identify the chord from the video frames.</li><li>Group consecutive predictions and display a standard fingering for each chord.</li></ol>
-    <p>Fret recognizes <span id="vocabulary">G · C · D · A · E · Em · Am · Dm · F</span>. The tabs estimate chord changes and show standard fingerings.</p>
-  </section>
-  <section id="model-results" aria-labelledby="model-results-title">
-    <h2 id="model-results-title">Model results</h2>
-    <p>A single chord can look different across guitarists, guitars, and camera angles. We count each held chord once when we evaluate a model.</p>
-    <div id="study-score" class="research-score" aria-live="polite">Loading the study results…</div>
-    <ul><li><a href="/research.html#five-chord-study">Five-chord test and earlier experiments</a></li><li><a href="/research.html#evidence">Full test results</a></li><li><a href="/research-history.html">Development history</a></li></ul>
+    <p>Fret Lab reads the fretting hand with MobileNetV2, groups consecutive predictions into timed chords, and shows standard fingerings in an editable sheet.</p>
+    <p class="chord-vocabulary"><strong>Supported chords</strong> <span id="vocabulary">G · C · D · A · E · Em · Am · Dm · F</span></p>
   </section>
   <section id="credits" aria-labelledby="credits-title">
     <h2 id="credits-title">Recording credits</h2>

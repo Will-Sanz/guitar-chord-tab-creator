@@ -14,24 +14,79 @@
 <a class="skip" href="#transcribe">Skip to the main content</a>
 <header class="mast"><div class="wrap mast-inner">
   <a class="wordmark" href="/" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
-  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html" aria-current="page">Upload</a><a href="/about.html">About</a><a href="/challenge.html">Challenge</a></nav>
+  <nav aria-label="Main"><a href="/">Performance</a><a href="/upload.html" aria-current="page">Upload</a><a href="/about.html">Results</a><a href="/challenge.html">Challenge</a></nav>
 </div></header>
 <main>
   <section class="workbench band" id="transcribe" tabindex="-1" aria-labelledby="transcribe-title"><div class="wrap">
-    <div class="section-heading"><div><h1 class="activity-title" id="transcribe-title">From clip to chord sheet.</h1></div><p class="section-blurb">Mark the fretting hand, review the chords, and download your tabs.</p></div>
-    <div class="workspace"><div class="player-column">
-      <div id="empty" class="drop-zone"><div class="upload-mark" aria-hidden="true">＋</div><h3>Bring your own recording</h3><p>Standard tuning, no capo. Keep the hand and nearby frets in view.</p><label class="button dark file-label" for="file">Choose a video</label><input id="file" type="file" accept="video/*" disabled><p class="fine">Your video stays on this device. Up to 256 MB and 10 minutes.</p></div>
-      <div id="video-area" hidden><div class="video-wrap"><video id="video" controls preload="metadata" playsinline></video><canvas id="crop" hidden tabindex="0" aria-label="Drag a box around the hand or use the region buttons below."></canvas></div>
-        <div id="crop-actions"><p>Pause on a clear frame and select the fretting hand and nearby neck.</p><button id="select-hand" class="button subtle">Draw a region</button><button id="preset-left" class="button subtle">Left half</button><button id="preset-right" class="button subtle">Right half</button><button id="full-frame" class="button subtle">Full frame</button><button id="analyze" class="button dark" disabled>Create tabs</button><button id="change-file" class="button subtle">Change video</button></div>
-        <p id="crop-note" class="fine">Select a region to continue.</p></div>
-      <div id="status" role="status" aria-live="polite"></div><progress id="progress" max="1" value="0" hidden></progress>
-    </div><aside class="tab-panel"><div class="panel-heading"><span class="eyebrow">Current chord</span><span id="clock">00:00</span></div><div class="chord-name" id="chord-name">—</div><p id="chord-note">Your chord will appear here.</p><pre id="current-tab" aria-label="Current guitar tablature">e |---------|
-B |---------|
-G |---------|
-D |---------|
-A |---------|
-E |---------|</pre><p class="fine">High e at the top · x marks a muted string</p></aside></div>
-    <section id="results" hidden><div class="results-heading"><div><h3>Your chord sheet</h3><p>Choose a time to seek or edit a chord before exporting.</p></div><div class="export-actions"><button id="download" class="button dark">Download .txt</button><button id="print" class="button subtle">Print / save PDF</button><button id="reset" class="button subtle">New video</button></div></div><div id="segments"></div><p id="summary" class="fine"></p></section>
+    <div class="section-heading"><h1 class="activity-title" id="transcribe-title">From clip to chord sheet.</h1></div>
+    <ol class="upload-steps" aria-label="Upload progress">
+      <li id="step-choose" aria-current="step">Choose video</li>
+      <li id="step-mark">Mark fretting hand</li>
+      <li id="step-create">Create tabs</li>
+      <li id="step-review">Review and export</li>
+    </ol>
+    <div class="workspace">
+      <div class="player-column">
+        <div id="empty" class="drop-zone">
+          <h2>Bring your own recording</h2>
+          <p>Use standard tuning and keep the fretting hand and nearby frets in view.</p>
+          <div class="file-actions">
+            <label class="button dark file-label" for="file">Choose a video</label>
+            <span class="fine">or drop it here</span>
+          </div>
+          <input id="file" type="file" accept="video/*" aria-describedby="upload-limits" disabled>
+          <p class="fine" id="upload-limits"><span id="upload-privacy">Your video stays on this device.</span> Up to 256 MB and 10 minutes.</p>
+        </div>
+        <div id="video-area" hidden>
+          <div class="video-wrap">
+            <video id="video" aria-label="Your guitar recording" controls preload="metadata" playsinline></video>
+            <canvas id="crop" hidden tabindex="-1" aria-label="Hand region drawing area" aria-describedby="crop-note"></canvas>
+          </div>
+          <div id="crop-actions">
+            <div class="region-choices" role="group" aria-label="Fretting hand region">
+              <button id="select-hand" class="button subtle" aria-pressed="false" disabled>Draw a region</button>
+              <button id="preset-left" class="button subtle" aria-pressed="false" disabled>Left half</button>
+              <button id="preset-right" class="button subtle" aria-pressed="false" disabled>Right half</button>
+              <button id="full-frame" class="button subtle" aria-pressed="false" disabled>Full frame</button>
+            </div>
+            <p id="crop-note" class="fine">Select a region to continue.</p>
+            <div class="analysis-actions">
+              <button id="analyze" class="button dark" aria-describedby="crop-note" disabled>Create tabs</button>
+              <button id="change-file" class="button subtle">Change video</button>
+            </div>
+          </div>
+        </div>
+        <div id="status" role="status"></div>
+        <progress id="progress" aria-label="Chord analysis progress" max="1" value="0" hidden></progress>
+      </div>
+      <aside class="tab-panel" id="upload-guide" aria-labelledby="upload-guide-title">
+        <h2 id="upload-guide-title">Set up a clear shot</h2>
+        <ul>
+          <li>Film from an angle where you can see which strings your fingers press.</li>
+          <li>Keep the camera still and take the capo off before recording.</li>
+          <li>When you mark the hand, include the nearby frets and room for your fingers to move.</li>
+        </ul>
+      </aside>
+      <aside class="tab-panel" id="upload-preview" hidden aria-label="Current guitar tab">
+        <div class="panel-heading"><span class="eyebrow">Current chord</span><span id="clock">00:00</span></div>
+        <div class="chord-name" id="chord-name"></div>
+        <p id="chord-note"></p>
+        <pre id="current-tab" aria-label="Current guitar tablature"></pre>
+        <p class="fine">High e at the top · x marks a muted string</p>
+      </aside>
+    </div>
+    <section id="results" hidden aria-labelledby="results-title">
+      <div class="results-heading">
+        <div><h2 id="results-title" tabindex="-1">Your chord sheet</h2><p>Choose a time to seek or edit a chord before exporting.</p></div>
+        <div class="export-actions">
+          <button id="download" class="button dark">Download .txt</button>
+          <button id="print" class="button subtle">Print / save PDF</button>
+          <button id="reset" class="button subtle">New video</button>
+        </div>
+      </div>
+      <div id="segments"></div>
+      <p id="summary" class="fine"></p>
+    </section>
     <noscript><p>Turn on JavaScript to create tabs from your video.</p></noscript>
   </div></section>
 </main>

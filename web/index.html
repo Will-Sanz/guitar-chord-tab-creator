@@ -6,10 +6,10 @@
   <meta name="description" content="Watch a guitarist play and see Fret Lab turn the video into live guitar tabs. Inspect the model’s input, transcribe a recording, or try the chord challenge.">
   <title>Fret Lab · Guitar chord recognition</title>
   <link rel="stylesheet" href="/style.css">
-  <link rel="stylesheet" href="/performance.css">
-  <link rel="stylesheet" href="/fret-process.css">
   <link rel="stylesheet" href="/studio-shell.css">
   <link rel="stylesheet" href="/studio-activities.css">
+  <link rel="stylesheet" href="/performance.css">
+  <link rel="stylesheet" href="/fret-process.css">
   <script src="/app.js" defer></script><script src="/showcase.js" defer></script>
   <script type="module" src="/performance.js"></script>
   <script type="module" src="/fret-process.js"></script>
@@ -18,7 +18,7 @@
 <a class="skip" href="#performance">Skip to the live performance</a>
 <header class="mast"><div class="wrap mast-inner">
   <a class="wordmark" href="#top" aria-label="Fret Lab home"><span class="pick" aria-hidden="true"></span>Fret<span class="lab">Lab</span></a>
-  <nav aria-label="Main"><a href="/" aria-current="page">Performance</a><a href="/upload.html">Upload</a><a href="/about.html">About</a><a href="/challenge.html">Challenge</a></nav>
+  <nav aria-label="Main"><a href="/" aria-current="page">Performance</a><a href="/upload.html">Upload</a><a href="/about.html">Results</a><a href="/challenge.html">Challenge</a></nav>
 </div></header>
 <main id="top">
   <section class="performance" id="performance" aria-labelledby="performance-title" data-model-manifest="/model.json" data-state="idle" tabindex="-1">
@@ -42,22 +42,20 @@
             <div class="performance-toggles"><button type="button" id="performance-sound" aria-controls="performance-video" aria-pressed="true"><span data-label>Sound on</span></button><button type="button" id="performance-captions" aria-controls="performance-video" aria-pressed="true"><span data-label>Captions on</span></button></div>
           </div>
           <div class="performance-position"><progress id="performance-progress" value="0" max="31.8" aria-label="Performance playback position"></progress><span id="performance-elapsed">0.0 s</span><span class="performance-duration"> / 31.8 s</span></div>
+          <p id="performance-status" role="status"></p>
         </div>
         <section class="performance-transcript" id="performance-transcript" aria-label="Performance tabs">
           <div class="performance-transcript-head" role="tablist" aria-label="Tab views">
             <button type="button" role="tab" id="performance-live-tab" aria-controls="performance-live-panel" aria-selected="true">Live Guitar Tab</button>
-            <button type="button" role="tab" id="performance-full-tab-button" aria-controls="performance-sheet" aria-selected="false" tabindex="-1" disabled>Full Tab Sheet</button>
+            <button type="button" role="tab" id="performance-full-tab-button" aria-controls="performance-sheet" aria-describedby="performance-sheet-hint" aria-selected="false" tabindex="-1" disabled>Full Tab Sheet</button>
           </div>
+          <p id="performance-sheet-hint">Full tab sheet opens when playback ends.</p>
           <div id="performance-live-panel" role="tabpanel" aria-labelledby="performance-live-tab">
-          <div class="performance-figures">
             <div class="performance-prediction"><span>Current chord</span><strong id="performance-call">—</strong></div>
-          </div>
-          <figure class="performance-staff-wrap"><pre id="performance-staff" tabindex="0" aria-label="Latest predicted guitar tab, high E string first">e |————|
-B |————|
-G |————|
-D |————|
-A |————|
-E |————|</pre></figure>
+            <figure class="performance-staff-wrap">
+              <p id="performance-prompt">Play the performance to see the chord changes here.</p>
+              <pre id="performance-staff" tabindex="0" aria-label="Latest predicted guitar tab, high E string first" hidden></pre>
+            </figure>
           </div>
           <div id="performance-sheet" class="performance-sheet" role="tabpanel" aria-labelledby="performance-full-tab-button" hidden>
             <pre id="performance-full-tab" tabindex="0" aria-label="Complete estimated guitar tab. High E string first. X marks a muted string and a question mark indicates an unsure chord."></pre>
@@ -66,7 +64,7 @@ E |————|</pre></figure>
               <details><summary>Timed chord changes</summary><ol id="performance-hit-list" aria-label="Predicted chord names and times"></ol></details>
             </div>
           </div>
-          <p id="performance-status" role="status"></p>
+          <p class="performance-key" id="performance-key" data-ready="false">? Unsure chord · x Muted string</p>
         </section>
       </div>
       <div class="performance-foot">
@@ -87,7 +85,7 @@ E |————|</pre></figure>
         <p class="demo-guide">Choose a chord to compare its standard fingering with the model’s prediction from a short clip.</p>
       </div>
       <div class="studio">
-        <aside class="studio-controls" aria-label="Chord fingering">
+        <div class="studio-picker">
           <p class="eyebrow" id="pick-label">Choose a chord</p>
           <div id="live-chords" role="group" aria-labelledby="pick-label">
             <button type="button" data-chord="C" aria-pressed="false" disabled>C</button>
@@ -96,20 +94,22 @@ E |————|</pre></figure>
             <button type="button" data-chord="Em" aria-pressed="false" disabled>Em</button>
             <button type="button" data-chord="G" aria-pressed="false" disabled>G</button>
           </div>
-          <div class="studio-shape"><h2 id="live-shape-name">Fretboard</h2><div id="live-shape"></div><p id="live-shape-text"></p></div>
-        </aside>
+        </div>
         <div class="studio-player">
-          <div class="studio-bar"><strong id="live-clip-title">Recorded example</strong><button type="button" class="button primary" id="live-toggle" aria-controls="live-video" disabled>Play clip</button></div>
+          <div class="studio-bar"><strong id="live-clip-title">Recorded example</strong></div>
           <div class="studio-screen">
             <video id="live-video" controls playsinline preload="metadata" width="960" height="540" poster="/demo-media/studio-e.jpg" aria-label="Recorded guitarist example"></video>
             <div id="live-surface" aria-hidden="true"><div id="live-region" hidden><span>Model input</span></div></div>
-            <div class="studio-call" aria-label="Model prediction"><span>Model predicts</span><strong id="live-call">—</strong><span id="live-time"></span></div>
           </div>
           <div class="studio-actions">
             <button class="tiny" type="button" id="live-select-region" disabled>Use suggested region</button>
             <p id="live-status" role="status">Loading the studio…</p>
           </div>
         </div>
+        <aside class="studio-controls" aria-label="Prediction and reference fingering">
+          <div class="studio-call"><span>Model prediction</span><strong id="live-call">—</strong><span id="live-time"></span></div>
+          <div class="studio-shape"><p class="eyebrow">Reference fingering</p><h3 id="live-shape-name">Fretboard</h3><div id="live-shape"></div><p id="live-shape-text"></p></div>
+        </aside>
       </div>
     </div>
   </section>

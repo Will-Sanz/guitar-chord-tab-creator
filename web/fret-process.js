@@ -28,7 +28,7 @@ const steps = [
   { label: 'Model crop', title: 'Keep the hand and first frets.' },
   { label: 'Chord call', title: 'Turn the chord into a shape.' }
 ];
-const readingTime = 6500;
+const readingTime = 4000;
 
 function element(tag, className, text) {
   const node = document.createElement(tag);
@@ -133,8 +133,8 @@ function drawReference(node, chord) {
 function buildProcess(root) {
   const stage = element('div', 'fp-stage');
   stage.innerHTML = `<div class="fp-toolbar">
-    <button class="fp-play" type="button"></button>
     <div class="fp-picker" role="group" aria-label="Choose a recorded chord"></div>
+    <div class="fp-tabs" role="group" aria-label="Choose a recognition step"></div>
   </div>
   <div class="fp-columns" aria-live="off">
     <figure class="fp-media">
@@ -166,16 +166,15 @@ function buildProcess(root) {
       <p class="fp-credit"></p>
     </div>
   </div>
-  <div class="fp-tabs" role="group" aria-label="Choose a recognition step"></div>
   <p class="fp-sr" role="status"></p>`;
   root.append(stage);
   const q = selector => stage.querySelector(selector);
   const frame = q('.fp-frame'), poster = q('.fp-poster'), region = q('.fp-roi'), marks = q('.fp-marks');
-  const source = q('.fp-source'), field = q('.fp-field'), play = q('.fp-play');
+  const source = q('.fp-source'), field = q('.fp-field');
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const states = new Map();
   let step = 0, exampleIndex = 0;
-  let automatic = !reducedMotion.matches, onScreen = false, hovering = false, focused = false;
+  let onScreen = false, hovering = false, focused = false;
   let timer, manifestRequest;
 
   const activeKey = () => examplesInOrder[exampleIndex];
@@ -341,8 +340,7 @@ function buildProcess(root) {
 
   function schedule() {
     clearTimeout(timer);
-    play.textContent = automatic ? 'Pause walkthrough' : 'Play walkthrough';
-    if (!automatic || !onScreen || hovering || focused || document.hidden) return;
+    if (reducedMotion.matches || !onScreen || hovering || focused || document.hidden) return;
 
     timer = setTimeout(() => {
       step = (step + 1) % steps.length;
@@ -354,7 +352,6 @@ function buildProcess(root) {
   }
 
   function showManually(index, selectedStep) {
-    automatic = false;
     exampleIndex = index;
     step = selectedStep;
     const key = activeKey();
@@ -365,28 +362,20 @@ function buildProcess(root) {
     schedule();
   }
 
-  play.addEventListener('click', () => {
-    automatic = !automatic;
-    if (automatic) {
-      hovering = false;
-      focused = false;
-    }
-    schedule();
-  });
   stage.addEventListener('pointerenter', event => {
     if (event.pointerType === 'mouse') { hovering = true; schedule(); }
   });
   stage.addEventListener('pointerleave', event => {
     if (event.pointerType === 'mouse') { hovering = false; schedule(); }
   });
-  stage.addEventListener('focusin', () => { focused = true; schedule(); });
+  stage.addEventListener('focusin', event => {
+    focused = event.target.matches(':focus-visible');
+    schedule();
+  });
   stage.addEventListener('focusout', event => {
     if (!stage.contains(event.relatedTarget)) { focused = false; schedule(); }
   });
-  reducedMotion.addEventListener('change', event => {
-    if (event.matches) automatic = false;
-    schedule();
-  });
+  reducedMotion.addEventListener('change', schedule);
   document.addEventListener('visibilitychange', schedule);
 
   render();
