@@ -1,0 +1,97 @@
+{
+ "_note": "Visual review of model-visible training crops per labelled segment (scripts/acc_review_crops.py). drop_video removes every frame; drop lists [video, segment index]; keep_window keeps only frames inside [start, end] seconds for that segment.",
+ "drop_video": {
+  "38j0QYM80pc": "fretting-hand selection mostly picks the strumming hand",
+  "d52MZJw-hIE": "hand detection kept only 4/78 frames",
+  "MI6YJfkULx8": "Guitar Goddess: hand selection often picks the strumming hand",
+  "NLdvsOD31Zk": "Guitar Goddess: hand selection often picks the strumming hand",
+  "ZO0U7hwrjtM": "Guitar Goddess: hand selection often picks the strumming hand",
+  "3-vtJ2BZsYc": "Guitar Goddess: hand selection often picks the strumming hand",
+  "n-hZ7z5oSWk": "Guitar Goddess: hand selection often picks the strumming hand",
+  "xHiJ1jAkemM": "Guitar Goddess: hand selection often picks the strumming hand"
+ },
+ "drop": [
+  [
+   "R_qmvyUDvEc",
+   2,
+   "D: mostly strumming hand in split screen"
+  ],
+  [
+   "R_qmvyUDvEc",
+   3,
+   "G: mostly strumming hand"
+  ],
+  [
+   "R_qmvyUDvEc",
+   4,
+   "C: mostly strumming hand"
+  ],
+  [
+   "MeAATM_PVAA",
+   1,
+   "Em: mostly talking gestures"
+  ],
+  [
+   "MeAATM_PVAA",
+   3,
+   "C: mostly talking gestures"
+  ],
+  [
+   "MeAATM_PVAA",
+   4,
+   "Dm: mostly talking gestures"
+  ],
+  [
+   "eX1HZgHMvB8",
+   2,
+   "G: blurry wide shot, gestures"
+  ],
+  [
+   "hOCiIRu5Mdg",
+   1,
+   "G: many gesture frames"
+  ],
+  [
+   "lTPHjzI0mF8",
+   0,
+   "Em: mostly gestures"
+  ],
+  [
+   "tw09AanVXQo",
+   0,
+   "G: many strumming-hand crops"
+  ]
+ ],
+ "keep_window": [
+  [
+   "ZUEtaRhLctw",
+   0,
+   53,
+   79
+  ],
+  [
+   "ZUEtaRhLctw",
+   1,
+   100,
+   137
+  ],
+  [
+   "C5EmKua0hpY",
+   0,
+   110,
+   180
+  ],
+  [
+   "WGIcfDCWysQ",
+   0,
+   100,
+   145
+  ],
+  [
+   "lTPHjzI0mF8",
+   6,
+   600,
+   674
+  ]
+ ]
+}
